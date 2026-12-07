@@ -4,6 +4,13 @@
   "mode": "solo",
   "title": "Varalica",
   "intro": "Svi na mobitelu vide isti tajni pojam, osim varalice. Svatko redom kaže jednu riječ povezanu s pojmom, pa se glasa tko blefira.",
+  "howTo": [
+    "Pogledaj mobitel: svi vide tajni pojam, varalica samo kategoriju.",
+    "Svatko redom naglas kaže jednu riječ povezanu s pojmom.",
+    "Glasajte tko je varalica; ako se izvuče, bodovi idu njoj.",
+    "Uhvaćena varalica još može pogoditi pojam i spasiti bodove."
+  ],
+  "bestMin": 5,
   "timeLimitSeconds": 30,
   "defaultQuestions": 3,
   "questions": [

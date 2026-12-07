@@ -17,6 +17,9 @@ public class BluffRound : IRoundType
     sealed record Entry(string Text, List<string> Authors);
 
     public string Id => "bluff";
+    public string? OwnForm => "text";
+    public int Par => 500;
+    public int MinPlayers => 3;
 
     public IEnumerable<string> Validate(QuestionDef q)
     {
@@ -31,8 +34,9 @@ public class BluffRound : IRoundType
     {
         var lies = ctx.For(Collect)
             .GroupBy(s => TextMatch.Key(s.Value.Value.GetString()!))
-            .Select(g => new Entry(g.First().Value.Value.GetString()!, [.. g.Select(s => s.Key)]));
-        return ctx.Shuffle(lies.Append(new Entry(ctx.Question.Answer!, [])));
+            .Select(g => new Entry(g.First().Value.Value.GetString()!.Trim().ToUpperInvariant(), [.. g.Select(s => s.Key)]));
+        // All in capitals: the truth must not stand out by being the only one typed neatly.
+        return ctx.Shuffle(lies.Append(new Entry(ctx.Question.Answer!.Trim().ToUpperInvariant(), [])));
     });
 
     static List<Entry> BallotFor(QuestionContext ctx, string playerId) => [.. Ballot(ctx).Where(e => !e.Authors.Contains(playerId))];
@@ -81,6 +85,9 @@ public class BluffRound : IRoundType
         return view;
     }
 
+    /// <summary>Right means having picked the truth; points for a lie that fooled somebody do not make a wrong pick right.</summary>
+    public bool IsCorrect(QuestionContext ctx, Player player, int gain) => Picked(ctx, player.Id) is { Authors.Count: 0 };
+
     /// <summary>The lie that fooled most players.</summary>
     public Highlight? Highlight(QuestionContext ctx)
     {
@@ -103,6 +110,10 @@ public class WhoOfUsRound : IRoundType
     const string Vote = "Voting";
 
     public string Id => "who-of-us";
+    public string? OwnForm => "prompt";
+    public int Par => 250; // one vote per player
+    public int MinPlayers => 3;
+    public bool Streaks => false;
 
     public IEnumerable<string> Validate(QuestionDef q)
     {
@@ -153,6 +164,9 @@ public class HerdRound : IRoundType
     sealed record Group(string Key, string Text, List<string> Members);
 
     public string Id => "herd";
+    public string? OwnForm => "prompt";
+    public int Par => 200;
+    public int MinPlayers => 2;
 
     public IEnumerable<string> Validate(QuestionDef q)
     {
@@ -213,7 +227,7 @@ public class HerdRound : IRoundType
     /// <summary>First click picks an answer, the second merges it into the clicked one.</summary>
     public bool HostAction(QuestionContext ctx, JsonElement action)
     {
-        if (action.Prop("merge")?.AsText() is not { } key) return false;
+        if (!ctx.Revealed || action.Prop("merge")?.AsText() is not { } key) return false;
         key = Canonical(ctx, key);
         if (ctx.State.GetValueOrDefault("pick") is not string picked) ctx.State["pick"] = key;
         else
@@ -231,6 +245,9 @@ public class CaptionRound : IRoundType
     const string Collect = "Collecting", Vote = "Voting";
 
     public string Id => "caption";
+    public string? OwnForm => "prompt";
+    public int Par => 250;
+    public bool Streaks => false;
 
     public IEnumerable<string> Validate(QuestionDef q)
     {

@@ -180,7 +180,7 @@ public class WordsRound : IRoundType
 
 /// <summary>
 /// "Remember the sequence": coloured pads light up one after another on the TV, then everybody repeats the
-/// sequence on their phone. Question: "length" (how many flashes, 3 to 12).
+/// sequence on their phone. Question: "length" (how many flashes, 3 to 10).
 /// </summary>
 public class MemoryRound : IRoundType
 {
@@ -194,7 +194,7 @@ public class MemoryRound : IRoundType
 
     public IEnumerable<string> Validate(QuestionDef q)
     {
-        if (Length(q) is < 3 or > 12) yield return "\"length\" mora biti od 3 do 12";
+        if (Length(q) is < 3 or > 10) yield return "\"length\" mora biti od 3 do 10";
     }
 
     static List<int> Sequence(QuestionContext ctx) => ctx.Once("sequence", () =>

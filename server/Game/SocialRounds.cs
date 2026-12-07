@@ -12,6 +12,7 @@ public class MajorityRound : IRoundType
     const string Vote = "Vote";
 
     public string Id => "majority";
+    public int Par => 200;
     public int MinPlayers => 2;
 
     public IEnumerable<string> Validate(QuestionDef q)
@@ -29,21 +30,25 @@ public class MajorityRound : IRoundType
 
     static ILookup<int, string> Sides(QuestionContext ctx) => ctx.For(Vote).ToLookup(v => v.Value.Value.GetInt32(), v => v.Key);
 
-    public Dictionary<string, int> Score(QuestionContext ctx)
+    /// <summary>The option more players picked than any other; null when the top is shared, so a split pays nobody.</summary>
+    static int? Winner(QuestionContext ctx)
     {
-        var sides = Sides(ctx);
-        var most = sides.Select(s => s.Count()).DefaultIfEmpty(0).Max();
-        return sides.Where(s => s.Count() == most).SelectMany(s => s).ToDictionary(id => id, _ => ctx.Scoring.Herd);
+        var sides = Sides(ctx).OrderByDescending(s => s.Count()).ToList();
+        return sides.Count > 0 && (sides.Count == 1 || sides[0].Count() > sides[1].Count()) ? sides[0].Key : null;
     }
+
+    public Dictionary<string, int> Score(QuestionContext ctx) =>
+        Winner(ctx) is { } winner ? Sides(ctx)[winner].ToDictionary(id => id, _ => ctx.Scoring.Herd) : [];
 
     public HostQuestion HostView(QuestionContext ctx)
     {
         var view = HostQuestion.For(ctx);
         var sides = Sides(ctx);
-        var most = sides.Select(s => s.Count()).DefaultIfEmpty(0).Max();
+        var winner = Winner(ctx);
         view.Options = [.. ctx.Question.Options!.Select((option, i) => ctx.Revealed
-            ? new OptionView(option, most > 0 && sides[i].Count() == most ? "correct" : "wrong", [.. sides[i]])
+            ? new OptionView(option, i == winner ? "correct" : "wrong", [.. sides[i]])
             : new OptionView(option))];
+        if (ctx.Revealed && winner == null && ctx.For(Vote).Count > 0) view.Note = "Neriješeno: nema većine, nitko ne dobiva bodove.";
         return view;
     }
 
@@ -61,6 +66,8 @@ public class NeverRound : IRoundType
     const int NearMiss = 200;
 
     public string Id => "never";
+    public string? OwnForm => "prompt";
+    public int Par => 200;
     public int MinPlayers => 3;
 
     public IEnumerable<string> Validate(QuestionDef q)
@@ -127,8 +134,11 @@ public class ScaleRound : IRoundType
 {
     const string Clue = "Clue", Guess = "Guess";
     static readonly (int Within, int Points)[] Bands = [(5, 1000), (12, 600), (25, 300)];
+    /// <summary>A clue may not carry a number: on a scale it would be the answer, on a board the cards' labels.</summary>
+    public const string NoDigits = "Trag ne smije sadržavati brojke.";
 
     public string Id => "scale";
+    public int Par => 300;
     public bool Streaks => false;
     public int MinPlayers => 2;
 
@@ -163,7 +173,7 @@ public class ScaleRound : IRoundType
 
     public string? Reject(QuestionContext ctx, Player player, JsonElement value) => ctx.Step switch
     {
-        Clue => value.AsText() is { Length: <= 60 } ? null : "Upiši kratak trag.",
+        Clue => value.AsText() is not { Length: <= 60 } clue ? "Upiši kratak trag." : clue.Any(char.IsDigit) ? NoDigits : null,
         _ => value.AsInt() is >= 0 and <= 100 ? null : "Neispravan odgovor.",
     };
 
@@ -216,6 +226,8 @@ public class CodesRound : IRoundType
     const int BoardSize = 12, PerTeam = 3, MaxBoards = 5, PerHit = 200;
 
     public string Id => "codes";
+    public string? OwnForm => "word";
+    public int Par => 300;
     public int MinPlayers => 4;
     public int MaxQuestions(RoundDef round) => Math.Clamp(round.Questions.Count / BoardSize, 1, MaxBoards);
 
@@ -239,7 +251,12 @@ public class CodesRound : IRoundType
         ctx.Once("targets", () => ctx.Shuffle(Enumerable.Range(0, BoardSize), 1)).Skip(team * PerTeam).Take(PerTeam).ToList();
 
     static int TeamOf(QuestionContext ctx, Player player) => Teams(ctx).FindIndex(members => members.Contains(player));
-    static Player Giver(QuestionContext ctx, int team) => Teams(ctx)[team][ctx.QuestionIndex % Teams(ctx)[team].Count];
+    /// <summary>Teammates take turns giving the clue; whoever is not connected is passed over.</summary>
+    static Player Giver(QuestionContext ctx, int team) => ctx.Once($"giver:{team}", () =>
+    {
+        var able = Teams(ctx)[team].Where(p => p.Connected).DefaultIfEmpty(Teams(ctx)[team][0]).ToList();
+        return able[ctx.QuestionIndex % able.Count];
+    });
     static string? ClueOf(QuestionContext ctx, int team) => ctx.For(Clue).TryGetValue(Giver(ctx, team).Id, out var clue) ? clue.Value.GetString() : null;
 
     /// <summary>Board indices this player has picked so far, in order.</summary>
@@ -273,11 +290,13 @@ public class CodesRound : IRoundType
         if (ctx.Step != Clue)
             return value.AsIndex(BoardSize) is { } index && !Picks(ctx, player.Id).Contains(index) ? null : "Neispravan odgovor.";
         if (value.AsText() is not { Length: <= 30 } text || text.Contains(' ')) return "Trag je jedna riječ.";
+        if (text.Any(char.IsDigit)) return ScaleRound.NoDigits;
         return Board(ctx).Any(word => TextMatch.Key(word) == TextMatch.Key(text)) ? "Trag ne smije biti riječ s ploče." : null;
     }
 
+    /// <summary>How many of its three words the team found: a word counts once, however many teammates picked it.</summary>
     static int Hits(QuestionContext ctx, int team) =>
-        Teams(ctx)[team].Where(p => p != Giver(ctx, team)).Sum(p => Picks(ctx, p.Id).Count(Targets(ctx, team).Contains));
+        Targets(ctx, team).Count(word => Teams(ctx)[team].Any(p => p != Giver(ctx, team) && Picks(ctx, p.Id).Contains(word)));
 
     public Dictionary<string, int> Score(QuestionContext ctx) =>
         Teams(ctx).SelectMany((members, team) => members.Select(p => (p.Id, Points: Hits(ctx, team) * PerHit)))

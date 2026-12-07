@@ -4,6 +4,11 @@
   "category": "Science & nature",
   "title": "Science quiz",
   "intro": "Four answers, one correct.",
+  "howTo": [
+    "Read the science question on the TV.",
+    "Pick one of the four answers on your phone.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
@@ -15,27 +20,12 @@
       "accepted": null,
       "options": [
         "Liver",
-        "Pancreas",
+        "Spleen",
         "Kidney",
-        "Spleen"
+        "Pancreas"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-002",
-      "prompt": "What is the chemical symbol for potassium?",
-      "image": null,
-      "answer": "K",
-      "accepted": null,
-      "options": [
-        "Ka",
-        "Kl",
-        "K",
-        "P"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-003",
@@ -46,11 +36,11 @@
       "options": [
         "Nicolaus Copernicus",
         "Galileo Galilei",
-        "Isaac Newton",
-        "Johannes Kepler"
+        "Johannes Kepler",
+        "Isaac Newton"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-004",
@@ -65,7 +55,7 @@
         "Rhinoceros"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-005",
@@ -74,13 +64,13 @@
       "answer": "46",
       "accepted": null,
       "options": [
-        "46",
-        "23",
         "44",
+        "23",
+        "46",
         "48"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-006",
@@ -95,7 +85,7 @@
         "Vega"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-007",
@@ -110,37 +100,7 @@
         "Melting"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-008",
-      "prompt": "Which planet rotates \"on its side\"?",
-      "image": null,
-      "answer": "Uranus",
-      "accepted": null,
-      "options": [
-        "Uranus",
-        "Neptune",
-        "Saturn",
-        "Venus"
-      ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-009",
-      "prompt": "What is the unit of electrical resistance?",
-      "image": null,
-      "answer": "Ohm",
-      "accepted": null,
-      "options": [
-        "Volt",
-        "Ampere",
-        "Ohm",
-        "Watt"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-010",
@@ -150,12 +110,12 @@
       "accepted": null,
       "options": [
         "Liver",
-        "Skin",
         "Lungs",
+        "Skin",
         "Intestines"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-011",
@@ -164,43 +124,13 @@
       "answer": "Carbon dioxide",
       "accepted": null,
       "options": [
-        "Oxygen",
-        "Nitrogen",
         "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen",
         "Hydrogen"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-012",
-      "prompt": "Which gas is the most abundant in Earth's atmosphere?",
-      "image": null,
-      "answer": "Nitrogen",
-      "accepted": null,
-      "options": [
-        "Oxygen",
-        "Nitrogen",
-        "Carbon dioxide",
-        "Argon"
-      ],
-      "funFact": "Nitrogen makes up about 78% of the air, and oxygen about 21%.",
-      "placeholder": false
-    },
-    {
-      "id": "sq-013",
-      "prompt": "What is the chemical symbol for iron?",
-      "image": null,
-      "answer": "Fe",
-      "accepted": null,
-      "options": [
-        "Ir",
-        "Fr",
-        "Zn",
-        "Fe"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-014",
@@ -209,13 +139,13 @@
       "answer": "Alexander Fleming",
       "accepted": null,
       "options": [
-        "Louis Pasteur",
-        "Robert Koch",
         "Alexander Fleming",
+        "Robert Koch",
+        "Louis Pasteur",
         "Marie Curie"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-015",
@@ -230,22 +160,7 @@
         "B negative"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-016",
-      "prompt": "In which village was Nikola Tesla born?",
-      "image": null,
-      "answer": "Smiljan",
-      "accepted": null,
-      "options": [
-        "Gospić",
-        "Smiljan",
-        "Karlovac",
-        "Otočac"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-017",
@@ -255,12 +170,12 @@
       "accepted": null,
       "options": [
         "Lavoslav Ružička",
-        "Vladimir Prelog",
+        "Ruđer Bošković",
         "Andrija Mohorovičić",
-        "Ruđer Bošković"
+        "Vladimir Prelog"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-018",
@@ -275,7 +190,7 @@
         "The ozone layer"
       ],
       "funFact": "The boundary is named after him: the Mohorovičić discontinuity, or Moho for short.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-019",
@@ -286,11 +201,11 @@
       "options": [
         "Quartz",
         "Granite",
-        "Diamond",
-        "Ruby"
+        "Ruby",
+        "Diamond"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-020",
@@ -305,7 +220,7 @@
         "Jupiter"
       ],
       "funFact": "Venus's thick carbon dioxide atmosphere heats it to more than 460 °C.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-021",
@@ -315,12 +230,12 @@
       "accepted": null,
       "options": [
         "Proton",
-        "Neutron",
         "Electron",
+        "Neutron",
         "Photon"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-022",
@@ -331,26 +246,11 @@
       "options": [
         "Vitamin A",
         "Vitamin C",
-        "Vitamin D",
-        "Vitamin K"
+        "Vitamin K",
+        "Vitamin D"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-023",
-      "prompt": "What is the smallest bone in the human body?",
-      "image": null,
-      "answer": "Stirrup",
-      "accepted": null,
-      "options": [
-        "Hammer",
-        "Anvil",
-        "Tailbone",
-        "Stirrup"
-      ],
-      "funFact": "It sits in the middle ear and is about three millimetres long.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-024",
@@ -360,12 +260,12 @@
       "accepted": null,
       "options": [
         "Wind speed",
-        "Earthquake strength",
         "Mineral hardness",
+        "Earthquake strength",
         "Acidity of a solution"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-025",
@@ -380,7 +280,7 @@
         "Dolphin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-026",
@@ -389,13 +289,13 @@
       "answer": "NaCl",
       "accepted": null,
       "options": [
-        "NaCl",
-        "KCl",
         "NaOH",
+        "KCl",
+        "NaCl",
         "CaCO₃"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-027",
@@ -404,28 +304,13 @@
       "answer": "Hydrogen",
       "accepted": null,
       "options": [
-        "Helium",
+        "Hydrogen",
         "Oxygen",
         "Carbon",
-        "Hydrogen"
+        "Helium"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-028",
-      "prompt": "What does ornithology study?",
-      "image": null,
-      "answer": "Birds",
-      "accepted": null,
-      "options": [
-        "Insects",
-        "Birds",
-        "Fish",
-        "Reptiles"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-029",
@@ -436,11 +321,11 @@
       "options": [
         "Nucleus",
         "Ribosome",
-        "Mitochondrion",
-        "Cell membrane"
+        "Cell membrane",
+        "Mitochondrion"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-030",
@@ -455,22 +340,7 @@
         "Fingerprinting"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-031",
-      "prompt": "What is the chemical symbol for gold?",
-      "image": null,
-      "answer": "Au",
-      "accepted": null,
-      "options": [
-        "Ag",
-        "Au",
-        "Gl",
-        "Go"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-032",
@@ -485,7 +355,7 @@
         "Mars"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sq-033",
@@ -500,7 +370,7 @@
         "Triangulum"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-034",
@@ -509,13 +379,13 @@
       "answer": "CH₄",
       "accepted": null,
       "options": [
-        "CO₂",
+        "CH₄",
         "NH₃",
         "C₂H₆",
-        "CH₄"
+        "CO₂"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-035",
@@ -525,12 +395,12 @@
       "accepted": null,
       "options": [
         "Neon",
-        "Helium",
         "Argon",
+        "Helium",
         "Hydrogen"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-036",
@@ -545,22 +415,7 @@
         "6"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-037",
-      "prompt": "What is the longest bone in the human body?",
-      "image": null,
-      "answer": "Femur",
-      "accepted": null,
-      "options": [
-        "Femur",
-        "Tibia",
-        "Humerus",
-        "Fibula"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-038",
@@ -569,13 +424,13 @@
       "answer": "Iris",
       "accepted": null,
       "options": [
-        "Cornea",
+        "Iris",
         "Retina",
         "Pupil",
-        "Iris"
+        "Cornea"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-039",
@@ -590,7 +445,7 @@
         "Lymphocytes"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-040",
@@ -600,12 +455,12 @@
       "accepted": null,
       "options": [
         "Marie Curie",
-        "Wilhelm Röntgen",
         "Henri Becquerel",
+        "Wilhelm Röntgen",
         "Ernest Rutherford"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sq-041",
@@ -614,13 +469,13 @@
       "answer": "Dmitri Mendeleev",
       "accepted": null,
       "options": [
-        "Dmitri Mendeleev",
+        "John Dalton",
         "Antoine Lavoisier",
         "Niels Bohr",
-        "John Dalton"
+        "Dmitri Mendeleev"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-042",
@@ -629,13 +484,13 @@
       "answer": "Galileo Galilei",
       "accepted": null,
       "options": [
-        "Johannes Kepler",
+        "Galileo Galilei",
         "Nicolaus Copernicus",
         "Isaac Newton",
-        "Galileo Galilei"
+        "Johannes Kepler"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-043",
@@ -645,12 +500,12 @@
       "accepted": null,
       "options": [
         "Watt",
-        "Hertz",
+        "Joule",
         "Pascal",
-        "Joule"
+        "Hertz"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-044",
@@ -661,11 +516,11 @@
       "options": [
         "Voltage",
         "Power",
-        "Magnetic flux density",
-        "Frequency"
+        "Frequency",
+        "Magnetic flux density"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sq-045",
@@ -674,13 +529,13 @@
       "answer": "Lavoslav Ružička",
       "accepted": null,
       "options": [
-        "Lavoslav Ružička",
+        "Milutin Milanković",
         "Vladimir Prelog",
         "Andrija Mohorovičić",
-        "Milutin Milanković"
+        "Lavoslav Ružička"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-046",
@@ -690,12 +545,12 @@
       "accepted": null,
       "options": [
         "Ruđer Bošković",
-        "Marin Getaldić",
+        "Faust Vrančić",
         "Ivan Lupis",
-        "Faust Vrančić"
+        "Marin Getaldić"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-047",
@@ -710,7 +565,7 @@
         "Franjo Hanaman"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sq-048",
@@ -725,22 +580,7 @@
         "Leopard"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-049",
-      "prompt": "Which is the only mammal capable of true flight?",
-      "image": null,
-      "answer": "Bat",
-      "accepted": null,
-      "options": [
-        "Bat",
-        "Flying squirrel",
-        "Lemur",
-        "Marten"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-050",
@@ -749,13 +589,13 @@
       "answer": "Chlorophyll",
       "accepted": null,
       "options": [
-        "Melanin",
+        "Chlorophyll",
         "Carotene",
         "Haemoglobin",
-        "Chlorophyll"
+        "Melanin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-051",
@@ -764,13 +604,13 @@
       "answer": "−273.15 °C",
       "accepted": null,
       "options": [
-        "−100 °C",
         "−273.15 °C",
+        "−100 °C",
         "−196 °C",
         "−373.15 °C"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-052",
@@ -785,7 +625,7 @@
         "Zinc"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-053",
@@ -794,13 +634,13 @@
       "answer": "Air pressure",
       "accepted": null,
       "options": [
-        "Air pressure",
+        "Rainfall",
         "Air humidity",
         "Wind speed",
-        "Rainfall"
+        "Air pressure"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-054",
@@ -815,7 +655,7 @@
         "Smallpox"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-055",
@@ -830,7 +670,7 @@
         "Pituitary gland"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-056",
@@ -840,12 +680,12 @@
       "accepted": null,
       "options": [
         "Pasteur and Koch",
-        "Hahn and Meitner",
         "Watson and Crick",
+        "Hahn and Meitner",
         "Banting and Best"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-057",
@@ -856,11 +696,11 @@
       "options": [
         "Ham the chimpanzee",
         "Félicette the cat",
-        "Laika the dog",
-        "Albert the monkey"
+        "Albert the monkey",
+        "Laika the dog"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-058",
@@ -875,7 +715,7 @@
         "Boron"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-059",
@@ -884,13 +724,13 @@
       "answer": "Vitamin C",
       "accepted": null,
       "options": [
-        "Vitamin A",
+        "Vitamin C",
         "Vitamin B12",
         "Vitamin K",
-        "Vitamin C"
+        "Vitamin A"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     }
   ]
 }

@@ -4,77 +4,82 @@
   "category": "Logic",
   "title": "Connect the Path",
   "intro": "Connect the numbers in order, from 1 to the last, with a single line that passes through every square.",
+  "howTo": [
+    "Your phone shows a grid with numbers.",
+    "Draw one line with your finger from 1 to the last number, in order.",
+    "The line must pass through every cell; you can try again."
+  ],
   "timeLimitSeconds": 75,
   "defaultQuestions": 3,
   "questions": [
     {
-      "id": "sp-001",
+      "id": "pt-001",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 4,
       "dots": 4
     },
     {
-      "id": "sp-002",
+      "id": "pt-002",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 5,
       "dots": 5
     },
     {
-      "id": "sp-003",
+      "id": "pt-003",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 5,
       "dots": 6
     },
     {
-      "id": "sp-004",
+      "id": "pt-004",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 5,
       "dots": 4
     },
     {
-      "id": "sp-005",
+      "id": "pt-005",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 6,
       "dots": 6
     },
     {
-      "id": "sp-006",
+      "id": "pt-006",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 6,
       "dots": 7
     },
     {
-      "id": "sp-007",
+      "id": "pt-007",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 4,
       "dots": 3
     },
     {
-      "id": "sp-008",
+      "id": "pt-008",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 5,
       "dots": 5
     },
     {
-      "id": "sp-009",
+      "id": "pt-009",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 6,
       "dots": 5
     },
     {
-      "id": "sp-010",
+      "id": "pt-010",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 5,
       "dots": 7
     },
     {
-      "id": "sp-011",
+      "id": "pt-011",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 6,
       "dots": 8
     },
     {
-      "id": "sp-012",
+      "id": "pt-012",
       "prompt": "Connect the numbers in order and pass through every square.",
       "size": 4,
       "dots": 5

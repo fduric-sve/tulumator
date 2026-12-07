@@ -4,6 +4,11 @@
   "category": "Logic",
   "title": "Number sequence",
   "intro": "Which number comes next in the sequence?",
+  "howTo": [
+    "Look at the number sequence on the TV and find the rule.",
+    "Pick the number that comes next.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 25,
   "defaultQuestions": 5,
   "questions": [
@@ -14,13 +19,13 @@
       "answer": "56",
       "accepted": null,
       "options": [
-        "57",
+        "56",
         "55",
         "58",
-        "56"
+        "57"
       ],
       "funFact": "Each is 9 more than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-002",
@@ -29,13 +34,13 @@
       "answer": "18",
       "accepted": null,
       "options": [
-        "19",
+        "18",
         "20",
         "17",
-        "18"
+        "19"
       ],
       "funFact": "Each is 3 more than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-003",
@@ -44,13 +49,13 @@
       "answer": "53",
       "accepted": null,
       "options": [
-        "53",
-        "55",
         "54",
+        "55",
+        "53",
         "52"
       ],
       "funFact": "Each is 11 more than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-004",
@@ -60,12 +65,12 @@
       "accepted": null,
       "options": [
         "44",
-        "47",
+        "45",
         "46",
-        "45"
+        "47"
       ],
       "funFact": "Each is 6 more than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-005",
@@ -80,7 +85,7 @@
         "28"
       ],
       "funFact": "Each is 6 more than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-006",
@@ -91,11 +96,11 @@
       "options": [
         "53",
         "51",
-        "54",
-        "52"
+        "52",
+        "54"
       ],
       "funFact": "Each is 9 more than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-007",
@@ -105,12 +110,12 @@
       "accepted": null,
       "options": [
         "51",
-        "52",
+        "50",
         "49",
-        "50"
+        "52"
       ],
       "funFact": "Each is 10 more than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-008",
@@ -119,13 +124,13 @@
       "answer": "37",
       "accepted": null,
       "options": [
-        "37",
+        "39",
         "38",
         "36",
-        "39"
+        "37"
       ],
       "funFact": "Each is 5 more than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-009",
@@ -136,11 +141,11 @@
       "options": [
         "52",
         "50",
-        "53",
-        "51"
+        "51",
+        "53"
       ],
       "funFact": "Each is 8 less than the previous one.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-010",
@@ -150,12 +155,12 @@
       "accepted": null,
       "options": [
         "65",
-        "63",
         "64",
+        "63",
         "66"
       ],
       "funFact": "Each is 7 less than the previous one.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-011",
@@ -164,13 +169,13 @@
       "answer": "30",
       "accepted": null,
       "options": [
-        "30",
         "32",
+        "30",
         "29",
         "31"
       ],
       "funFact": "Each is 10 less than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-012",
@@ -179,13 +184,13 @@
       "answer": "25",
       "accepted": null,
       "options": [
-        "26",
+        "25",
         "27",
         "24",
-        "25"
+        "26"
       ],
       "funFact": "Each is 9 less than the previous one.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-013",
@@ -195,12 +200,12 @@
       "accepted": null,
       "options": [
         "64",
-        "62",
+        "61",
         "63",
-        "61"
+        "62"
       ],
       "funFact": "Each is 6 less than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-014",
@@ -215,7 +220,7 @@
         "61"
       ],
       "funFact": "Each is 10 less than the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-015",
@@ -225,12 +230,12 @@
       "accepted": null,
       "options": [
         "50",
-        "48",
+        "47",
         "49",
-        "47"
+        "48"
       ],
       "funFact": "Each is 2 times the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-016",
@@ -245,7 +250,7 @@
         "163"
       ],
       "funFact": "Each is 3 times the previous one.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-017",
@@ -254,13 +259,13 @@
       "answer": "16",
       "accepted": null,
       "options": [
-        "15",
+        "16",
         "18",
         "17",
-        "16"
+        "15"
       ],
       "funFact": "Each is 2 times the previous one.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-018",
@@ -269,13 +274,13 @@
       "answer": "34",
       "accepted": null,
       "options": [
-        "34",
         "36",
+        "34",
         "35",
         "33"
       ],
       "funFact": "The difference keeps growing: +2, +4, +6…",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-019",
@@ -285,12 +290,12 @@
       "accepted": null,
       "options": [
         "18",
-        "19",
+        "20",
         "21",
-        "20"
+        "19"
       ],
       "funFact": "The difference keeps growing: +1, +2, +3…",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-020",
@@ -299,13 +304,13 @@
       "answer": "48",
       "accepted": null,
       "options": [
-        "49",
+        "48",
         "50",
         "47",
-        "48"
+        "49"
       ],
       "funFact": "The difference keeps growing: +3, +6, +9…",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-021",
@@ -320,7 +325,7 @@
         "54"
       ],
       "funFact": "The difference keeps growing: +3, +6, +9…",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-022",
@@ -329,13 +334,13 @@
       "answer": "38",
       "accepted": null,
       "options": [
-        "39",
-        "40",
         "38",
+        "40",
+        "39",
         "37"
       ],
       "funFact": "The difference keeps growing: +2, +4, +6…",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-023",
@@ -344,13 +349,13 @@
       "answer": "51",
       "accepted": null,
       "options": [
-        "51",
         "52",
+        "51",
         "53",
         "50"
       ],
       "funFact": "The difference keeps growing: +3, +6, +9…",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-024",
@@ -360,12 +365,12 @@
       "accepted": null,
       "options": [
         "106",
-        "104",
+        "105",
         "107",
-        "105"
+        "104"
       ],
       "funFact": "Each is the sum of the previous two.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-025",
@@ -375,12 +380,12 @@
       "accepted": null,
       "options": [
         "72",
-        "71",
+        "73",
         "70",
-        "73"
+        "71"
       ],
       "funFact": "Each is the sum of the previous two.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-026",
@@ -391,11 +396,11 @@
       "options": [
         "87",
         "85",
-        "88",
-        "86"
+        "86",
+        "88"
       ],
       "funFact": "Each is the sum of the previous two.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-027",
@@ -410,7 +415,7 @@
         "93"
       ],
       "funFact": "Each is the sum of the previous two.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-028",
@@ -419,13 +424,13 @@
       "answer": "21",
       "accepted": null,
       "options": [
-        "20",
-        "23",
         "21",
+        "23",
+        "20",
         "22"
       ],
       "funFact": "Each is the sum of the previous two.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-029",
@@ -434,13 +439,13 @@
       "answer": "49",
       "accepted": null,
       "options": [
-        "49",
-        "48",
         "50",
+        "48",
+        "49",
         "51"
       ],
       "funFact": "These are the squares of consecutive numbers.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-030",
@@ -455,7 +460,7 @@
         "27"
       ],
       "funFact": "These are the squares of consecutive numbers.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "nb-031",
@@ -466,11 +471,11 @@
       "options": [
         "37",
         "35",
-        "38",
-        "36"
+        "36",
+        "38"
       ],
       "funFact": "These are the squares of consecutive numbers.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-032",
@@ -479,13 +484,13 @@
       "answer": "15",
       "accepted": null,
       "options": [
-        "17",
+        "15",
         "14",
         "16",
-        "15"
+        "17"
       ],
       "funFact": "Alternately +6, then −2.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-033",
@@ -496,11 +501,11 @@
       "options": [
         "26",
         "29",
-        "27",
-        "28"
+        "28",
+        "27"
       ],
       "funFact": "Alternately +8, then −1.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-034",
@@ -509,13 +514,13 @@
       "answer": "16",
       "accepted": null,
       "options": [
-        "16",
-        "15",
         "18",
+        "15",
+        "16",
         "17"
       ],
       "funFact": "Alternately +7, then −3.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-035",
@@ -524,13 +529,13 @@
       "answer": "25",
       "accepted": null,
       "options": [
-        "25",
-        "24",
         "26",
+        "24",
+        "25",
         "27"
       ],
       "funFact": "Alternately +8, then −2.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-036",
@@ -545,7 +550,7 @@
         "22"
       ],
       "funFact": "Alternately +6, then −2.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-037",
@@ -556,11 +561,11 @@
       "options": [
         "63",
         "64",
-        "61",
-        "62"
+        "62",
+        "61"
       ],
       "funFact": "Each is double the previous one plus 2.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-038",
@@ -569,13 +574,13 @@
       "answer": "125",
       "accepted": null,
       "options": [
-        "125",
         "127",
+        "125",
         "126",
         "124"
       ],
       "funFact": "Each is double the previous one plus 3.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-039",
@@ -586,11 +591,11 @@
       "options": [
         "92",
         "95",
-        "93",
-        "94"
+        "94",
+        "93"
       ],
       "funFact": "Each is double the previous one plus 3.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-040",
@@ -601,11 +606,11 @@
       "options": [
         "125",
         "128",
-        "126",
-        "127"
+        "127",
+        "126"
       ],
       "funFact": "Each is double the previous one plus 2.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "nb-041",
@@ -615,12 +620,12 @@
       "accepted": null,
       "options": [
         "12",
-        "13",
+        "14",
         "15",
-        "14"
+        "13"
       ],
       "funFact": "These are the prime numbers.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-042",
@@ -631,11 +636,11 @@
       "options": [
         "126",
         "124",
-        "127",
-        "125"
+        "125",
+        "127"
       ],
       "funFact": "These are the cubes: 1³, 2³, 3³…",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-043",
@@ -650,7 +655,7 @@
         "21"
       ],
       "funFact": "Triangular numbers: +2, +3, +4…",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "nb-044",
@@ -659,13 +664,13 @@
       "answer": "30",
       "accepted": null,
       "options": [
-        "30",
         "29",
+        "30",
         "31",
         "32"
       ],
       "funFact": "The number of days in each month, starting from January.",
-      "placeholder": false
+      "level": 3
     }
   ]
 }

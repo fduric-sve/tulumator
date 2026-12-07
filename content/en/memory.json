@@ -4,6 +4,11 @@
   "category": "Logic",
   "title": "Remember the Sequence",
   "intro": "The tiles light up one after another. Memorise the order and repeat it on your phone. Each sequence gets longer.",
+  "howTo": [
+    "Watch the TV: coloured pads light up one after another.",
+    "Repeat the same sequence by tapping on your phone.",
+    "The whole sequence scores most; a correct start counts too."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 5,
   "questions": [

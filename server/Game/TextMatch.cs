@@ -26,35 +26,48 @@ public static class TextMatch
     public static bool Matches(string input, QuestionDef question) =>
         Matches(input, [question.Answer ?? "", .. question.Accepted ?? []]);
 
+    /// <summary>Comparison key without a leading English article, so "Beatles" answers "The Beatles".</summary>
+    static string Bare(string text)
+    {
+        var words = Normalize(text);
+        foreach (var article in (string[])["the ", "an ", "a "])
+            if (words.StartsWith(article) && words.Length > article.Length) return words[article.Length..].Replace(" ", "");
+        return words.Replace(" ", "");
+    }
+
     public static bool Matches(string input, IEnumerable<string> accepted)
     {
-        var typed = Key(input);
+        var typed = Bare(input);
         if (typed.Length == 0) return false;
         foreach (var candidate in accepted)
         {
-            var target = Key(candidate);
+            var target = Bare(candidate);
             if (target.Length == 0) continue;
             if (typed == target) return true;
-            // Typos: up to 2 edits for answers longer than 6 characters, 1 for shorter ones. Very short answers
-            // and anything with digits must be exact, otherwise "1985" would pass for "1984" and "at" for "It".
-            var tolerance = target.Length <= 3 || target.Any(char.IsDigit) ? 0 : target.Length > 6 ? 2 : 1;
-            if (tolerance > 0 && Math.Abs(typed.Length - target.Length) <= tolerance && Levenshtein(typed, target) <= tolerance) return true;
+            // Typos: 1 edit for answers of 5 to 8 characters, 2 for longer ones. Short answers and anything with
+            // digits must be exact, otherwise "1985" would pass for "1984" and "Irak" for "Iran".
+            var tolerance = target.Length <= 4 || target.Any(char.IsDigit) ? 0 : target.Length > 8 ? 2 : 1;
+            if (tolerance > 0 && Math.Abs(typed.Length - target.Length) <= tolerance && Edits(typed, target) <= tolerance) return true;
         }
         return false;
     }
 
-    public static int Levenshtein(string a, string b)
+    /// <summary>Edit distance where swapping two neighbouring letters is one slip, as it is on a phone keyboard.</summary>
+    public static int Edits(string a, string b)
     {
-        var previous = Enumerable.Range(0, b.Length + 1).ToArray();
+        var rows = new int[a.Length + 1][];
+        rows[0] = [.. Enumerable.Range(0, b.Length + 1)];
         for (var i = 1; i <= a.Length; i++)
         {
-            var current = new int[b.Length + 1];
+            var current = rows[i] = new int[b.Length + 1];
             current[0] = i;
             for (var j = 1; j <= b.Length; j++)
-                current[j] = Math.Min(Math.Min(current[j - 1], previous[j]) + 1, previous[j - 1] + (a[i - 1] == b[j - 1] ? 0 : 1));
-            previous = current;
+            {
+                current[j] = Math.Min(Math.Min(current[j - 1], rows[i - 1][j]) + 1, rows[i - 1][j - 1] + (a[i - 1] == b[j - 1] ? 0 : 1));
+                if (i > 1 && j > 1 && a[i - 1] == b[j - 2] && a[i - 2] == b[j - 1]) current[j] = Math.Min(current[j], rows[i - 2][j - 2] + 1);
+            }
         }
-        return previous[b.Length];
+        return rows[a.Length][b.Length];
     }
 
     static readonly CultureInfo Croatian = CultureInfo.GetCultureInfo("hr-HR");

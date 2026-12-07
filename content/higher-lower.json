@@ -4,6 +4,11 @@
   "category": "Opće znanje",
   "title": "Više ili niže",
   "intro": "Ima li druga stvar više ili niže od prve? Svaki pogodak u nizu vrijedi više.",
+  "howTo": [
+    "Usporedi dva pojma na TV-u.",
+    "Odaberi ima li drugi više ili niže od prvog.",
+    "Svaki pogodak u nizu vrijedi više; promašaj prekida niz."
+  ],
   "timeLimitSeconds": 15,
   "questions": [
     {
@@ -17,8 +22,7 @@
       "a": "Zagreb",
       "aValue": 767131,
       "b": "Split",
-      "bValue": 160577,
-      "placeholder": false
+      "bValue": 160577
     },
     {
       "id": "hl-002",
@@ -32,8 +36,7 @@
       "aValue": 330,
       "b": "Empire State Building",
       "bValue": 443,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-003",
@@ -44,11 +47,10 @@
       "options": null,
       "funFact": null,
       "a": "Sava",
-      "aValue": 990,
+      "aValue": 945,
       "b": "Dunav",
       "bValue": 2850,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "hl-004",
@@ -61,8 +63,7 @@
       "a": "Titanic",
       "aValue": 1997,
       "b": "Matrix",
-      "bValue": 1999,
-      "placeholder": false
+      "bValue": 1999
     },
     {
       "id": "hl-005",
@@ -76,38 +77,7 @@
       "aValue": 56594,
       "b": "Slovenija",
       "bValue": 20273,
-      "unit": "km²",
-      "placeholder": false
-    },
-    {
-      "id": "hl-006",
-      "prompt": "Visina vrha",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Mont Blanc",
-      "aValue": 4806,
-      "b": "Kilimandžaro",
-      "bValue": 5895,
-      "unit": "m",
-      "placeholder": false
-    },
-    {
-      "id": "hl-007",
-      "prompt": "Visina vrha",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Triglav",
-      "aValue": 2864,
-      "b": "Olimp",
-      "bValue": 2917,
-      "unit": "m",
-      "placeholder": false
+      "unit": "km²"
     },
     {
       "id": "hl-008",
@@ -121,8 +91,7 @@
       "aValue": 1033,
       "b": "Učka",
       "bValue": 1396,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-009",
@@ -135,8 +104,7 @@
       "a": "Wolfgang Amadeus Mozart",
       "aValue": 1756,
       "b": "Ludwig van Beethoven",
-      "bValue": 1770,
-      "placeholder": false
+      "bValue": 1770
     },
     {
       "id": "hl-010",
@@ -149,8 +117,7 @@
       "a": "Nikola Tesla",
       "aValue": 1856,
       "b": "Albert Einstein",
-      "bValue": 1879,
-      "placeholder": false
+      "bValue": 1879
     },
     {
       "id": "hl-011",
@@ -163,8 +130,7 @@
       "a": "Kum",
       "aValue": 1972,
       "b": "Ratovi zvijezda",
-      "bValue": 1977,
-      "placeholder": false
+      "bValue": 1977
     },
     {
       "id": "hl-012",
@@ -177,8 +143,7 @@
       "a": "Kralj lavova",
       "aValue": 1994,
       "b": "Priča o igračkama",
-      "bValue": 1995,
-      "placeholder": false
+      "bValue": 1995
     },
     {
       "id": "hl-013",
@@ -191,8 +156,7 @@
       "a": "Harry Potter i Kamen mudraca",
       "aValue": 1997,
       "b": "Gospodar prstenova: Prstenova družina",
-      "bValue": 1954,
-      "placeholder": false
+      "bValue": 1954
     },
     {
       "id": "hl-014",
@@ -205,24 +169,8 @@
       "a": "Italija",
       "aValue": 301340,
       "b": "Njemačka",
-      "bValue": 357590,
-      "unit": "km²",
-      "placeholder": false
-    },
-    {
-      "id": "hl-015",
-      "prompt": "Površina otoka",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Brač",
-      "aValue": 395,
-      "b": "Hvar",
-      "bValue": 297,
-      "unit": "km²",
-      "placeholder": false
+      "bValue": 357592,
+      "unit": "km²"
     },
     {
       "id": "hl-016",
@@ -236,8 +184,7 @@
       "aValue": 1064,
       "b": "Željezo",
       "bValue": 1538,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "hl-017",
@@ -250,8 +197,7 @@
       "a": "Zlato",
       "aValue": 79,
       "b": "Srebro",
-      "bValue": 47,
-      "placeholder": false
+      "bValue": 47
     },
     {
       "id": "hl-018",
@@ -264,8 +210,7 @@
       "a": "Facebook",
       "aValue": 2004,
       "b": "YouTube",
-      "bValue": 2005,
-      "placeholder": false
+      "bValue": 2005
     },
     {
       "id": "hl-019",
@@ -278,8 +223,7 @@
       "a": "Apple",
       "aValue": 1976,
       "b": "Microsoft",
-      "bValue": 1975,
-      "placeholder": false
+      "bValue": 1975
     },
     {
       "id": "hl-020",
@@ -293,23 +237,7 @@
       "aValue": 6779,
       "b": "Venera",
       "bValue": 12104,
-      "unit": "km",
-      "placeholder": false
-    },
-    {
-      "id": "hl-021",
-      "prompt": "Najveća dubina jezera",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Bajkalsko jezero",
-      "aValue": 1642,
-      "b": "Tanganjika",
-      "bValue": 1470,
-      "unit": "m",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "hl-022",
@@ -323,8 +251,7 @@
       "aValue": 93,
       "b": "Big Ben",
       "bValue": 96,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-023",
@@ -337,8 +264,7 @@
       "a": "Eiffelov toranj",
       "aValue": 1889,
       "b": "Kip slobode",
-      "bValue": 1886,
-      "placeholder": false
+      "bValue": 1886
     },
     {
       "id": "hl-024",
@@ -351,8 +277,7 @@
       "a": "Rijeka",
       "aValue": 107964,
       "b": "Osijek",
-      "bValue": 96313,
-      "placeholder": false
+      "bValue": 96313
     },
     {
       "id": "hl-025",
@@ -366,8 +291,7 @@
       "aValue": 2404,
       "b": "Golden Gate",
       "bValue": 2737,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-026",
@@ -380,8 +304,7 @@
       "a": "Hrvatska",
       "aValue": 5,
       "b": "Austrija",
-      "bValue": 8,
-      "placeholder": false
+      "bValue": 8
     },
     {
       "id": "hl-027",
@@ -394,23 +317,7 @@
       "a": "Ragbi",
       "aValue": 15,
       "b": "Nogomet",
-      "bValue": 11,
-      "placeholder": false
-    },
-    {
-      "id": "hl-028",
-      "prompt": "Duljina rijeke",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Rajna",
-      "aValue": 1233,
-      "b": "Laba",
-      "bValue": 1094,
-      "unit": "km",
-      "placeholder": false
+      "bValue": 11
     },
     {
       "id": "hl-029",
@@ -423,24 +330,8 @@
       "a": "Kupa",
       "aValue": 296,
       "b": "Drava",
-      "bValue": 749,
-      "unit": "km",
-      "placeholder": false
-    },
-    {
-      "id": "hl-030",
-      "prompt": "Nadmorska visina vrha",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Aconcagua",
-      "aValue": 6961,
-      "b": "Denali",
-      "bValue": 6190,
-      "unit": "m",
-      "placeholder": false
+      "bValue": 710,
+      "unit": "km"
     },
     {
       "id": "hl-031",
@@ -454,8 +345,7 @@
       "aValue": 1757,
       "b": "Dinara",
       "bValue": 1831,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-032",
@@ -469,8 +359,7 @@
       "aValue": 5642,
       "b": "Mount Kenya",
       "bValue": 5199,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-033",
@@ -483,8 +372,7 @@
       "a": "Leonardo da Vinci",
       "aValue": 1452,
       "b": "Michelangelo",
-      "bValue": 1475,
-      "placeholder": false
+      "bValue": 1475
     },
     {
       "id": "hl-034",
@@ -497,8 +385,7 @@
       "a": "Pablo Picasso",
       "aValue": 1881,
       "b": "Albert Einstein",
-      "bValue": 1879,
-      "placeholder": false
+      "bValue": 1879
     },
     {
       "id": "hl-035",
@@ -511,8 +398,7 @@
       "a": "Ivo Andrić",
       "aValue": 1892,
       "b": "Miroslav Krleža",
-      "bValue": 1893,
-      "placeholder": false
+      "bValue": 1893
     },
     {
       "id": "hl-036",
@@ -522,11 +408,10 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "a": "Čeljusti",
+      "a": "Ralje",
       "aValue": 1975,
       "b": "Rocky",
-      "bValue": 1976,
-      "placeholder": false
+      "bValue": 1976
     },
     {
       "id": "hl-037",
@@ -539,8 +424,7 @@
       "a": "Top Gun",
       "aValue": 1986,
       "b": "Povratak u budućnost",
-      "bValue": 1985,
-      "placeholder": false
+      "bValue": 1985
     },
     {
       "id": "hl-038",
@@ -553,38 +437,7 @@
       "a": "Gladijator",
       "aValue": 2000,
       "b": "Avatar",
-      "bValue": 2009,
-      "placeholder": false
-    },
-    {
-      "id": "hl-039",
-      "prompt": "Površina države",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Austrija",
-      "aValue": 83879,
-      "b": "Mađarska",
-      "bValue": 93030,
-      "unit": "km²",
-      "placeholder": false
-    },
-    {
-      "id": "hl-040",
-      "prompt": "Površina države",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Japan",
-      "aValue": 377975,
-      "b": "Njemačka",
-      "bValue": 357590,
-      "unit": "km²",
-      "placeholder": false
+      "bValue": 2009
     },
     {
       "id": "hl-041",
@@ -597,8 +450,7 @@
       "a": "Pula",
       "aValue": 52220,
       "b": "Zadar",
-      "bValue": 70779,
-      "placeholder": false
+      "bValue": 70779
     },
     {
       "id": "hl-042",
@@ -611,8 +463,7 @@
       "a": "Željezo",
       "aValue": 26,
       "b": "Bakar",
-      "bValue": 29,
-      "placeholder": false
+      "bValue": 29
     },
     {
       "id": "hl-043",
@@ -625,8 +476,7 @@
       "a": "Uran",
       "aValue": 92,
       "b": "Olovo",
-      "bValue": 82,
-      "placeholder": false
+      "bValue": 82
     },
     {
       "id": "hl-044",
@@ -640,8 +490,7 @@
       "aValue": 1085,
       "b": "Zlato",
       "bValue": 1064,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "hl-045",
@@ -655,8 +504,7 @@
       "aValue": 232,
       "b": "Olovo",
       "bValue": 327,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "hl-046",
@@ -670,8 +518,7 @@
       "aValue": 50724,
       "b": "Neptun",
       "bValue": 49244,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "hl-047",
@@ -684,8 +531,7 @@
       "a": "Netflix",
       "aValue": 1997,
       "b": "Google",
-      "bValue": 1998,
-      "placeholder": false
+      "bValue": 1998
     },
     {
       "id": "hl-048",
@@ -698,8 +544,7 @@
       "a": "Instagram",
       "aValue": 2010,
       "b": "Twitter",
-      "bValue": 2006,
-      "placeholder": false
+      "bValue": 2006
     },
     {
       "id": "hl-049",
@@ -712,23 +557,7 @@
       "a": "Sueski kanal",
       "aValue": 1869,
       "b": "Panamski kanal",
-      "bValue": 1914,
-      "placeholder": false
-    },
-    {
-      "id": "hl-050",
-      "prompt": "Površina otoka",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Sardinija",
-      "aValue": 24090,
-      "b": "Sicilija",
-      "bValue": 25711,
-      "unit": "km²",
-      "placeholder": false
+      "bValue": 1914
     },
     {
       "id": "hl-051",
@@ -742,8 +571,7 @@
       "aValue": 687,
       "b": "Venera",
       "bValue": 225,
-      "unit": "dana",
-      "placeholder": false
+      "unit": "dana"
     },
     {
       "id": "hl-052",
@@ -756,8 +584,7 @@
       "a": "Mali princ",
       "aValue": 1943,
       "b": "1984.",
-      "bValue": 1949,
-      "placeholder": false
+      "bValue": 1949
     },
     {
       "id": "hl-053",
@@ -770,8 +597,7 @@
       "a": "Hrvatska abeceda",
       "aValue": 30,
       "b": "Engleska abeceda",
-      "bValue": 26,
-      "placeholder": false
+      "bValue": 26
     },
     {
       "id": "hl-054",
@@ -785,8 +611,7 @@
       "aValue": 78,
       "b": "Voda",
       "bValue": 100,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "hl-055",
@@ -799,8 +624,7 @@
       "a": "Slovenija",
       "aValue": 2004,
       "b": "Bugarska",
-      "bValue": 2007,
-      "placeholder": false
+      "bValue": 2007
     },
     {
       "id": "hl-056",
@@ -813,8 +637,7 @@
       "a": "Violina",
       "aValue": 4,
       "b": "Klasična gitara",
-      "bValue": 6,
-      "placeholder": false
+      "bValue": 6
     },
     {
       "id": "sh-001",
@@ -828,8 +651,7 @@
       "aValue": 70,
       "b": "Grenlandski morski pas",
       "bValue": 272,
-      "unit": "godina",
-      "placeholder": false
+      "unit": "godina"
     },
     {
       "id": "sh-002",
@@ -843,8 +665,7 @@
       "aValue": 110,
       "b": "Sivi sokol u obrušavanju",
       "bValue": 390,
-      "unit": "km/h",
-      "placeholder": false
+      "unit": "km/h"
     },
     {
       "id": "sh-003",
@@ -858,23 +679,7 @@
       "aValue": 19.3,
       "b": "Olovo",
       "bValue": 11.3,
-      "unit": "g/cm³",
-      "placeholder": false
-    },
-    {
-      "id": "sh-004",
-      "prompt": "Talište",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Željezo",
-      "aValue": 1538,
-      "b": "Zlato",
-      "bValue": 1064,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-005",
@@ -888,8 +693,7 @@
       "aValue": 6779,
       "b": "Merkur",
       "bValue": 4879,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "sh-006",
@@ -903,8 +707,7 @@
       "aValue": 280,
       "b": "Konj",
       "bValue": 340,
-      "unit": "dana",
-      "placeholder": false
+      "unit": "dana"
     },
     {
       "id": "sh-007",
@@ -918,23 +721,7 @@
       "aValue": 44.7,
       "b": "Gepard",
       "bValue": 110,
-      "unit": "km/h",
-      "placeholder": false
-    },
-    {
-      "id": "sh-008",
-      "prompt": "Vrelište",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Voda",
-      "aValue": 100,
-      "b": "Etanol",
-      "bValue": 78,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "km/h"
     },
     {
       "id": "sh-009",
@@ -948,8 +735,7 @@
       "aValue": 12104,
       "b": "Zemlja",
       "bValue": 12742,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "sh-010",
@@ -963,8 +749,7 @@
       "aValue": 225,
       "b": "Merkur",
       "bValue": 88,
-      "unit": "dana",
-      "placeholder": false
+      "unit": "dana"
     },
     {
       "id": "sh-011",
@@ -977,8 +762,7 @@
       "a": "Pauk",
       "aValue": 8,
       "b": "Jastog",
-      "bValue": 10,
-      "placeholder": false
+      "bValue": 10
     },
     {
       "id": "sh-012",
@@ -991,36 +775,7 @@
       "a": "Odrastao čovjek",
       "aValue": 206,
       "b": "Novorođenče",
-      "bValue": 270,
-      "placeholder": false
-    },
-    {
-      "id": "sh-013",
-      "prompt": "Atomski broj",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Srebro",
-      "aValue": 47,
-      "b": "Zlato",
-      "bValue": 79,
-      "placeholder": false
-    },
-    {
-      "id": "sh-014",
-      "prompt": "Atomski broj",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Bakar",
-      "aValue": 29,
-      "b": "Željezo",
-      "bValue": 26,
-      "placeholder": false
+      "bValue": 270
     },
     {
       "id": "sh-015",
@@ -1034,8 +789,7 @@
       "aValue": 660,
       "b": "Bakar",
       "bValue": 1085,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-016",
@@ -1049,8 +803,7 @@
       "aValue": 1,
       "b": "Led",
       "bValue": 0.92,
-      "unit": "g/cm³",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-017",
@@ -1064,8 +817,7 @@
       "aValue": 11.3,
       "b": "Živa",
       "bValue": 13.5,
-      "unit": "g/cm³",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-018",
@@ -1079,8 +831,7 @@
       "aValue": 343,
       "b": "Voda",
       "bValue": 1480,
-      "unit": "m/s",
-      "placeholder": false
+      "unit": "m/s"
     },
     {
       "id": "sh-019",
@@ -1093,8 +844,7 @@
       "a": "Čovjek",
       "aValue": 46,
       "b": "Čimpanza",
-      "bValue": 48,
-      "placeholder": false
+      "bValue": 48
     },
     {
       "id": "sh-020",
@@ -1108,8 +858,7 @@
       "aValue": 330,
       "b": "Afrički slon",
       "bValue": 645,
-      "unit": "dana",
-      "placeholder": false
+      "unit": "dana"
     },
     {
       "id": "sh-021",
@@ -1122,8 +871,7 @@
       "a": "Čovjek",
       "aValue": 32,
       "b": "Pas",
-      "bValue": 42,
-      "placeholder": false
+      "bValue": 42
     },
     {
       "id": "sh-022",
@@ -1137,8 +885,7 @@
       "aValue": 100,
       "b": "Živa",
       "bValue": 357,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-023",
@@ -1151,8 +898,7 @@
       "a": "Nikola Tesla",
       "aValue": 1856,
       "b": "Thomas Edison",
-      "bValue": 1847,
-      "placeholder": false
+      "bValue": 1847
     },
     {
       "id": "sh-024",
@@ -1165,8 +911,7 @@
       "a": "Bellov telefon",
       "aValue": 1876,
       "b": "Edisonova žarulja",
-      "bValue": 1880,
-      "placeholder": false
+      "bValue": 1880
     },
     {
       "id": "sh-025",
@@ -1180,8 +925,7 @@
       "aValue": 1.62,
       "b": "Mars",
       "bValue": 3.71,
-      "unit": "m/s²",
-      "placeholder": false
+      "unit": "m/s²"
     },
     {
       "id": "sh-026",
@@ -1195,8 +939,7 @@
       "aValue": 167,
       "b": "Venera",
       "bValue": 464,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-027",
@@ -1209,8 +952,7 @@
       "a": "Limunov sok",
       "aValue": 2,
       "b": "Crna kava",
-      "bValue": 5,
-      "placeholder": false
+      "bValue": 5
     },
     {
       "id": "sh-028",
@@ -1224,8 +966,7 @@
       "aValue": 0.93,
       "b": "Ugljikov dioksid",
       "bValue": 0.04,
-      "unit": "%",
-      "placeholder": false
+      "unit": "%"
     },
     {
       "id": "sh-030",
@@ -1239,38 +980,7 @@
       "aValue": 8.96,
       "b": "Željezo",
       "bValue": 7.87,
-      "unit": "g/cm³",
-      "placeholder": false
-    },
-    {
-      "id": "sh-031",
-      "prompt": "Talište",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Kositar",
-      "aValue": 232,
-      "b": "Olovo",
-      "bValue": 327,
-      "unit": "°C",
-      "placeholder": false
-    },
-    {
-      "id": "sh-032",
-      "prompt": "Promjer planeta",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Uran",
-      "aValue": 50724,
-      "b": "Neptun",
-      "bValue": 49244,
-      "unit": "km",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-033",
@@ -1283,8 +993,7 @@
       "a": "Hobotnica",
       "aValue": 8,
       "b": "Lignja",
-      "bValue": 10,
-      "placeholder": false
+      "bValue": 10
     },
     {
       "id": "sh-034",
@@ -1297,8 +1006,7 @@
       "a": "Čovjek",
       "aValue": 46,
       "b": "Pas",
-      "bValue": 78,
-      "placeholder": false
+      "bValue": 78
     },
     {
       "id": "sh-035",
@@ -1311,8 +1019,7 @@
       "a": "Marie Curie",
       "aValue": 1867,
       "b": "Albert Einstein",
-      "bValue": 1879,
-      "placeholder": false
+      "bValue": 1879
     },
     {
       "id": "sh-036",
@@ -1326,8 +1033,7 @@
       "aValue": 4.5,
       "b": "Aluminij",
       "bValue": 2.7,
-      "unit": "g/cm³",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-037",
@@ -1341,8 +1047,7 @@
       "aValue": 150,
       "b": "Svinja",
       "bValue": 114,
-      "unit": "dana",
-      "placeholder": false
+      "unit": "dana"
     },
     {
       "id": "sh-038",
@@ -1355,8 +1060,7 @@
       "a": "Natrij",
       "aValue": 11,
       "b": "Kalij",
-      "bValue": 19,
-      "placeholder": false
+      "bValue": 19
     },
     {
       "id": "sh-039",
@@ -1370,8 +1074,7 @@
       "aValue": 3474,
       "b": "Pluton",
       "bValue": 2377,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "sh-040",
@@ -1384,8 +1087,7 @@
       "a": "Mačka",
       "aValue": 30,
       "b": "Čovjek",
-      "bValue": 32,
-      "placeholder": false
+      "bValue": 32
     },
     {
       "id": "sh-041",
@@ -1399,8 +1101,7 @@
       "aValue": 9.81,
       "b": "Jupiter",
       "bValue": 24.79,
-      "unit": "m/s²",
-      "placeholder": false
+      "unit": "m/s²"
     },
     {
       "id": "sh-042",
@@ -1414,8 +1115,7 @@
       "aValue": 1064,
       "b": "Srebro",
       "bValue": 962,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-043",
@@ -1428,8 +1128,7 @@
       "a": "Mlijeko",
       "aValue": 6.5,
       "b": "Ljudska krv",
-      "bValue": 7.4,
-      "placeholder": false
+      "bValue": 7.4
     },
     {
       "id": "sh-044",
@@ -1443,8 +1142,7 @@
       "aValue": 5900,
       "b": "Voda",
       "bValue": 1480,
-      "unit": "m/s",
-      "placeholder": false
+      "unit": "m/s"
     },
     {
       "id": "sh-045",
@@ -1458,8 +1156,7 @@
       "aValue": 37,
       "b": "Kokoš",
       "bValue": 41,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-046",
@@ -1472,8 +1169,7 @@
       "a": "Čovjek",
       "aValue": 70,
       "b": "Slon",
-      "bValue": 30,
-      "placeholder": false
+      "bValue": 30
     },
     {
       "id": "sh-047",
@@ -1486,8 +1182,7 @@
       "a": "Gregor Mendel",
       "aValue": 1822,
       "b": "Charles Darwin",
-      "bValue": 1809,
-      "placeholder": false
+      "bValue": 1809
     },
     {
       "id": "sh-048",
@@ -1501,8 +1196,7 @@
       "aValue": 7,
       "b": "Mast",
       "bValue": 9,
-      "unit": "kcal",
-      "placeholder": false
+      "unit": "kcal"
     },
     {
       "id": "sh-049",
@@ -1516,8 +1210,7 @@
       "aValue": 76,
       "b": "Saturn",
       "bValue": 29,
-      "unit": "godina",
-      "placeholder": false
+      "unit": "godina"
     },
     {
       "id": "sh-050",
@@ -1530,8 +1223,7 @@
       "a": "Pčela",
       "aValue": 5,
       "b": "Većina pauka",
-      "bValue": 8,
-      "placeholder": false
+      "bValue": 8
     },
     {
       "id": "sh-051",
@@ -1545,23 +1237,7 @@
       "aValue": -183,
       "b": "Tekući dušik",
       "bValue": -196,
-      "unit": "°C",
-      "placeholder": false
-    },
-    {
-      "id": "sh-052",
-      "prompt": "Visina planine",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Mount Everest",
-      "aValue": 8.8,
-      "b": "Olympus Mons na Marsu",
-      "bValue": 21.9,
-      "unit": "km",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-053",
@@ -1574,8 +1250,7 @@
       "a": "Nobelov patent dinamita",
       "aValue": 1867,
       "b": "Bellov patent telefona",
-      "bValue": 1876,
-      "placeholder": false
+      "bValue": 1876
     },
     {
       "id": "sh-054",
@@ -1589,8 +1264,7 @@
       "aValue": 21.45,
       "b": "Zlato",
       "bValue": 19.3,
-      "unit": "g/cm³",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-055",
@@ -1603,8 +1277,7 @@
       "a": "Olovo",
       "aValue": 82,
       "b": "Živa",
-      "bValue": 80,
-      "placeholder": false
+      "bValue": 80
     },
     {
       "id": "sh-056",
@@ -1618,8 +1291,7 @@
       "aValue": 24,
       "b": "Mars",
       "bValue": 24.6,
-      "unit": "sati",
-      "placeholder": false
+      "unit": "sati"
     },
     {
       "id": "sh-057",
@@ -1632,8 +1304,7 @@
       "a": "Prvi let braće Wright",
       "aValue": 1903,
       "b": "Einsteinova posebna teorija relativnosti",
-      "bValue": 1905,
-      "placeholder": false
+      "bValue": 1905
     },
     {
       "id": "sh-058",
@@ -1646,8 +1317,918 @@
       "a": "Mars",
       "aValue": 2,
       "b": "Zemlja",
-      "bValue": 1,
-      "placeholder": false
+      "bValue": 1
+    },
+    {
+      "id": "gh-001",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Italija",
+      "aValue": 301340,
+      "b": "Poljska",
+      "bValue": 312696,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-002",
+      "prompt": "Broj stanovnika (2023., procjena UN-a)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Nigerija",
+      "aValue": 228000000,
+      "b": "Rusija",
+      "bValue": 145000000
+    },
+    {
+      "id": "gh-003",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Mont Blanc",
+      "aValue": 4806,
+      "b": "Kilimandžaro",
+      "bValue": 5895,
+      "unit": "m"
+    },
+    {
+      "id": "gh-004",
+      "prompt": "Duljina rijeke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Dunav",
+      "aValue": 2850,
+      "b": "Volga",
+      "bValue": 3530,
+      "unit": "km"
+    },
+    {
+      "id": "gh-005",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Grenland",
+      "aValue": 2166000,
+      "b": "Meksiko",
+      "bValue": 1964000,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-006",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Hrvatska",
+      "aValue": 56594,
+      "b": "Bosna i Hercegovina",
+      "bValue": 51197,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-007",
+      "prompt": "Najveća dubina jezera",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Bajkalsko jezero",
+      "aValue": 1642,
+      "b": "Tanganjika",
+      "bValue": 1470,
+      "unit": "m"
+    },
+    {
+      "id": "gh-008",
+      "prompt": "Nadmorska visina grada",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "La Paz",
+      "aValue": 3640,
+      "b": "Quito",
+      "bValue": 2850,
+      "unit": "m"
+    },
+    {
+      "id": "gh-009",
+      "prompt": "Površina otoka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Brač",
+      "aValue": 395,
+      "b": "Hvar",
+      "bValue": 297,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-010",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Španjolska",
+      "aValue": 505990,
+      "b": "Francuska (europski dio)",
+      "bValue": 551695,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-011",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Njemačka",
+      "aValue": 357592,
+      "b": "Japan",
+      "bValue": 377975,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-012",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Slovenija",
+      "aValue": 20273,
+      "b": "Crna Gora",
+      "bValue": 13812,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-013",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Austrija",
+      "aValue": 83879,
+      "b": "Mađarska",
+      "bValue": 93030,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-014",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Argentina",
+      "aValue": 2780400,
+      "b": "Kazahstan",
+      "bValue": 2724900,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-015",
+      "prompt": "Broj stanovnika (2023., procjena UN-a)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Japan",
+      "aValue": 124000000,
+      "b": "Meksiko",
+      "bValue": 130000000
+    },
+    {
+      "id": "gh-016",
+      "prompt": "Broj stanovnika (2023., procjena UN-a)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Brazil",
+      "aValue": 211000000,
+      "b": "Indonezija",
+      "bValue": 281000000
+    },
+    {
+      "id": "gh-017",
+      "prompt": "Broj stanovnika (2023., procjena UN-a)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Njemačka",
+      "aValue": 85000000,
+      "b": "Egipat",
+      "bValue": 115000000
+    },
+    {
+      "id": "gh-018",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Triglav",
+      "aValue": 2864,
+      "b": "Olimp",
+      "bValue": 2917,
+      "unit": "m"
+    },
+    {
+      "id": "gh-019",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Dinara (Sinjal)",
+      "aValue": 1831,
+      "b": "Biokovo (Sveti Jure)",
+      "bValue": 1762,
+      "unit": "m"
+    },
+    {
+      "id": "gh-020",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Fuji",
+      "aValue": 3776,
+      "b": "Teide",
+      "bValue": 3715,
+      "unit": "m"
+    },
+    {
+      "id": "gh-021",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Kilimandžaro",
+      "aValue": 5895,
+      "b": "Denali",
+      "bValue": 6190,
+      "unit": "m"
+    },
+    {
+      "id": "gh-022",
+      "prompt": "Duljina rijeke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Drava",
+      "aValue": 710,
+      "b": "Sava",
+      "bValue": 945,
+      "unit": "km"
+    },
+    {
+      "id": "gh-023",
+      "prompt": "Duljina rijeke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Temza",
+      "aValue": 346,
+      "b": "Seina",
+      "bValue": 777,
+      "unit": "km"
+    },
+    {
+      "id": "gh-024",
+      "prompt": "Duljina rijeke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Kupa",
+      "aValue": 296,
+      "b": "Neretva",
+      "bValue": 225,
+      "unit": "km"
+    },
+    {
+      "id": "gh-025",
+      "prompt": "Površina otoka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Sardinija",
+      "aValue": 24090,
+      "b": "Sicilija",
+      "bValue": 25711,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-026",
+      "prompt": "Površina otoka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Madagaskar",
+      "aValue": 587041,
+      "b": "Borneo",
+      "bValue": 743330,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-027",
+      "prompt": "Najveća dubina mora",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Jadransko more",
+      "aValue": 1233,
+      "b": "Crno more",
+      "bValue": 2212,
+      "unit": "m"
+    },
+    {
+      "id": "gh-028",
+      "prompt": "Površina jezera",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Gardsko jezero",
+      "aValue": 370,
+      "b": "Balaton",
+      "bValue": 592,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-029",
+      "prompt": "Broj susjednih država",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Francuska (europski dio)",
+      "aValue": 8,
+      "b": "Njemačka",
+      "bValue": 9
+    },
+    {
+      "id": "gh-030",
+      "prompt": "Broj susjednih država",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Hrvatska",
+      "aValue": 5,
+      "b": "Mađarska",
+      "bValue": 7
+    },
+    {
+      "id": "gh-031",
+      "prompt": "Visina slapa",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Viktorijini slapovi",
+      "aValue": 108,
+      "b": "Niagarini slapovi",
+      "bValue": 51,
+      "unit": "m"
+    },
+    {
+      "id": "gh-032",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Finska",
+      "aValue": 338455,
+      "b": "Švedska",
+      "bValue": 450295,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-033",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Turska",
+      "aValue": 783562,
+      "b": "Čile",
+      "bValue": 756102,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-034",
+      "prompt": "Broj stanovnika (2023., procjena UN-a)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Španjolska",
+      "aValue": 48000000,
+      "b": "Italija",
+      "bValue": 59000000
+    },
+    {
+      "id": "gh-035",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Elbrus",
+      "aValue": 5642,
+      "b": "Mont Blanc",
+      "bValue": 4806,
+      "unit": "m"
+    },
+    {
+      "id": "gh-036",
+      "prompt": "Duljina rijeke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Laba",
+      "aValue": 1094,
+      "b": "Rajna",
+      "bValue": 1233,
+      "unit": "km"
+    },
+    {
+      "id": "gh-037",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Island",
+      "aValue": 103000,
+      "b": "Portugal",
+      "bValue": 92212,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-038",
+      "prompt": "Površina otoka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Kreta",
+      "aValue": 8336,
+      "b": "Korzika",
+      "bValue": 8680,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-039",
+      "prompt": "Broj susjednih država",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Austrija",
+      "aValue": 8,
+      "b": "Švicarska",
+      "bValue": 5
+    },
+    {
+      "id": "gh-040",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Rumunjska",
+      "aValue": 238397,
+      "b": "Ujedinjeno Kraljevstvo",
+      "bValue": 243610,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-041",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Triglav",
+      "aValue": 2864,
+      "b": "Musala",
+      "bValue": 2925,
+      "unit": "m"
+    },
+    {
+      "id": "gh-042",
+      "prompt": "Broj stanovnika (2023., procjena UN-a)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Kanada",
+      "aValue": 39000000,
+      "b": "Australija",
+      "bValue": 26000000
+    },
+    {
+      "id": "gh-043",
+      "prompt": "Duljina rijeke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Dnjepar",
+      "aValue": 2201,
+      "b": "Don",
+      "bValue": 1870,
+      "unit": "km"
+    },
+    {
+      "id": "gh-044",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "DR Kongo",
+      "aValue": 2344858,
+      "b": "Alžir",
+      "bValue": 2381741,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-045",
+      "prompt": "Površina jezera",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Bodensko jezero",
+      "aValue": 536,
+      "b": "Gardsko jezero",
+      "bValue": 370,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-046",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Vezuv",
+      "aValue": 1281,
+      "b": "Medvednica (Sljeme)",
+      "bValue": 1033,
+      "unit": "m"
+    },
+    {
+      "id": "gh-047",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Mongolija",
+      "aValue": 1564116,
+      "b": "Iran",
+      "bValue": 1648195,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-048",
+      "prompt": "Broj susjednih država",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Italija",
+      "aValue": 6,
+      "b": "Poljska",
+      "bValue": 7
+    },
+    {
+      "id": "gh-049",
+      "prompt": "Duljina rijeke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Krka",
+      "aValue": 73,
+      "b": "Cetina",
+      "bValue": 101,
+      "unit": "km"
+    },
+    {
+      "id": "gh-050",
+      "prompt": "Broj stanovnika (2023., procjena UN-a)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Vijetnam",
+      "aValue": 100000000,
+      "b": "Turska",
+      "bValue": 87000000
+    },
+    {
+      "id": "gh-051",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Vatikan",
+      "aValue": 0.49,
+      "b": "Monako",
+      "bValue": 2.02,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-052",
+      "prompt": "Površina otoka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Honshu",
+      "aValue": 227960,
+      "b": "Velika Britanija",
+      "bValue": 209331,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-053",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Denali",
+      "aValue": 6190,
+      "b": "Aconcagua",
+      "bValue": 6961,
+      "unit": "m"
+    },
+    {
+      "id": "gh-054",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Irska",
+      "aValue": 70273,
+      "b": "Hrvatska",
+      "bValue": 56594,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-055",
+      "prompt": "Najveća dubina jezera",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Ohridsko jezero",
+      "aValue": 288,
+      "b": "Gardsko jezero",
+      "bValue": 346,
+      "unit": "m"
+    },
+    {
+      "id": "gh-056",
+      "prompt": "Broj stanovnika (2023., procjena UN-a)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Japan",
+      "aValue": 124000000,
+      "b": "Bangladeš",
+      "bValue": 171000000
+    },
+    {
+      "id": "gh-057",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Pustinja Sahara",
+      "aValue": 9200000,
+      "b": "Australija",
+      "bValue": 7692000,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-058",
+      "prompt": "Broj susjednih država",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Brazil",
+      "aValue": 10,
+      "b": "Kina",
+      "bValue": 14
+    },
+    {
+      "id": "gh-059",
+      "prompt": "Površina otoka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Mljet",
+      "aValue": 98,
+      "b": "Rab",
+      "bValue": 86,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-060",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Njemačka",
+      "aValue": 357592,
+      "b": "Kaspijsko jezero",
+      "bValue": 371000,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-061",
+      "prompt": "Nadmorska visina grada",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Bogota",
+      "aValue": 2640,
+      "b": "Ciudad de México",
+      "bValue": 2240,
+      "unit": "m"
+    },
+    {
+      "id": "gh-062",
+      "prompt": "Visina vrha",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Ben Nevis",
+      "aValue": 1345,
+      "b": "Biokovo (Sveti Jure)",
+      "bValue": 1762,
+      "unit": "m"
+    },
+    {
+      "id": "gh-063",
+      "prompt": "Površina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Slovačka",
+      "aValue": 49035,
+      "b": "Danska (bez Grenlanda)",
+      "bValue": 42933,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-064",
+      "prompt": "Duljina rijeke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Drava",
+      "aValue": 710,
+      "b": "Tisa",
+      "bValue": 966,
+      "unit": "km"
+    },
+    {
+      "id": "gh-065",
+      "prompt": "Sjeverna geografska širina grada",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Rim",
+      "aValue": 41.9,
+      "b": "New York",
+      "bValue": 40.7,
+      "unit": "°"
+    },
+    {
+      "id": "gh-066",
+      "prompt": "Površina jezera",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Viktorijino jezero",
+      "aValue": 68800,
+      "b": "Gornje jezero",
+      "bValue": 82100,
+      "unit": "km²"
     }
   ]
 }

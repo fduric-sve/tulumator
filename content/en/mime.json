@@ -4,6 +4,12 @@
   "mode": "pairs",
   "title": "Charades",
   "intro": "No words and no sounds: one player from the team acts out what is on their phone, and their partner types what they see.",
+  "howTo": [
+    "One teammate sees a word on the phone and mimes it in silence.",
+    "The others type what they think it is.",
+    "Every hit scores for the team; a hard word can be skipped."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 75,
   "defaultQuestions": 2,
   "verb": "acts out",

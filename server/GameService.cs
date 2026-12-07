@@ -4,6 +4,7 @@ using System.Net.Sockets;
 using System.Text.Json;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Options;
+using Trivia.Content;
 using Trivia.Game;
 
 namespace Trivia;
@@ -104,24 +105,268 @@ public class GameService(IHubContext<GameHub> hub, IReadOnlyList<Round> rounds, 
                 _ = hub.Clients.Clients(room.HostConnections.ToList()).SendAsync("reaction", new { emoji, name, color });
         }
     }
-    readonly string[] recommended = config.GetSection("RecommendedPlaylist").Get<string[]>() ?? [];
-    readonly int gamesPerCategory = config.GetValue("GamesPerCategory", 2);
+
+    // The settings (everything in GameConfig but the playlist) are kept in a small file, so the Wi-Fi name and the
+    // host's preferences are there again after a restart and in every new room.
+    readonly string settingsPath = config.GetValue("SettingsPath", "../data/settings.json")!;
+    readonly Lock settingsLock = new();
+    GameConfig? settings;
+    bool settingsRead;
+
+    GameConfig? Settings()
+    {
+        lock (settingsLock)
+        {
+            if (settingsRead) return settings;
+            settingsRead = true;
+            try { settings = File.Exists(settingsPath) ? JsonSerializer.Deserialize<GameConfig>(File.ReadAllText(settingsPath)) : null; }
+            catch (Exception e) when (e is IOException or JsonException) { logger.LogWarning(e, "Settings could not be read"); }
+            return settings;
+        }
+    }
+
+    /// <summary>The host changes the settings: the room takes them, and so will every room made after it.</summary>
+    public bool Configure(Room room, GameConfig wanted)
+    {
+        if (!Act(room, (r, _) => r.Configure(wanted))) return false;
+        lock (settingsLock)
+        {
+            lock (room) settings = room.Config with { Playlist = null };
+            settingsRead = true;
+            try
+            {
+                Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(settingsPath))!);
+                File.WriteAllText(settingsPath, JsonSerializer.Serialize(settings, new JsonSerializerOptions { WriteIndented = true }));
+            }
+            catch (IOException e) { logger.LogWarning(e, "Settings could not be saved"); }
+        }
+        return true;
+    }
+
+    // Rooms are checkpointed at game boundaries, so a restarted server (a crash, a laptop that rebooted) brings the
+    // room back in the menu with everybody's points, and phones rejoin with the tokens they already hold.
+    readonly string roomsPath = config.GetValue("RoomsPath", "../data/rooms.json")!;
+    readonly Lock roomsLock = new();
+    readonly Dictionary<string, RoomCheckpoint> checkpoints = [];
+    static readonly TimeSpan CheckpointsLast = TimeSpan.FromHours(12);
+
+    /// <summary>Brings back the rooms checkpointed in the last twelve hours. Called once, at startup.</summary>
+    public void RestoreRooms()
+    {
+        List<RoomCheckpoint> saved;
+        try { saved = File.Exists(roomsPath) ? JsonSerializer.Deserialize<List<RoomCheckpoint>>(File.ReadAllText(roomsPath)) ?? [] : []; }
+        catch (Exception e) when (e is IOException or JsonException) { logger.LogWarning(e, "Rooms could not be read"); return; }
+        foreach (var checkpoint in saved.Where(c => c?.Code != null && c.Players != null && c.Config != null && DateTime.UtcNow - c.Saved < CheckpointsLast))
+        {
+            var room = NewRoom(checkpoint.Code);
+            if (!Add(room)) continue;
+            lock (room) room.Restore(checkpoint);
+            lock (roomsLock) checkpoints[room.Code] = checkpoint;
+            logger.LogInformation("Room {Code} restored with {Players} players", room.Code, checkpoint.Players.Count);
+        }
+    }
+
+    /// <summary>Writes the room's checkpoint when it differs from the one on disk. Called under the room's lock.</summary>
+    void Checkpoint(Room room)
+    {
+        var checkpoint = room.Export();
+        if (checkpoint.Players.Count == 0) return; // nothing to lose yet
+        lock (roomsLock)
+        {
+            if (checkpoints.TryGetValue(room.Code, out var last) && JsonSerializer.Serialize(last with { Saved = default }) == JsonSerializer.Serialize(checkpoint)) return;
+            checkpoints[room.Code] = checkpoint with { Saved = DateTime.UtcNow };
+            foreach (var old in checkpoints.Where(c => DateTime.UtcNow - c.Value.Saved >= CheckpointsLast).Select(c => c.Key).ToList()) checkpoints.Remove(old);
+            try
+            {
+                Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(roomsPath))!);
+                File.WriteAllText(roomsPath, JsonSerializer.Serialize(checkpoints.Values));
+            }
+            catch (IOException e) { logger.LogWarning(e, "Rooms could not be saved"); }
+        }
+    }
+
+    Room NewRoom(string code)
+    {
+        var room = new Room(code, hr, scoring.Value, used: Used(), english: en) { Hall = HallView() };
+        if (Settings() is { } saved) room.Configure(saved with { Playlist = room.Config.Playlist });
+        return room;
+    }
+
+    bool Add(Room room)
+    {
+        var timer = new Timer(_ =>
+        {
+            // An exception escaping a timer callback would take the whole server (and every room) down.
+            try { Act(room, (r, now) => r.Tick(now)); }
+            catch (Exception e) { logger.LogError(e, "Tick failed in room {Code}", room.Code); }
+        });
+        if (rooms.TryAdd(room.Code, (room, timer))) return true;
+        timer.Dispose();
+        return false;
+    }
 
     public Room Create()
     {
         while (true)
         {
-            var code = string.Concat(Enumerable.Range(0, 4).Select(_ => CodeLetters[Random.Shared.Next(CodeLetters.Length)]));
-            var room = new Room(code, rounds, scoring.Value, recommended, gamesPerCategory: gamesPerCategory, used: Used(), english: english.Rounds) { Hall = HallView() };
-            var timer = new Timer(_ =>
-            {
-                // An exception escaping a timer callback would take the whole server (and every room) down.
-                try { Act(room, (r, now) => r.Tick(now)); }
-                catch (Exception e) { logger.LogError(e, "Tick failed in room {Code}", room.Code); }
-            });
-            if (rooms.TryAdd(code, (room, timer))) return room;
-            timer.Dispose();
+            var room = NewRoom(string.Concat(Enumerable.Range(0, 4).Select(_ => CodeLetters[Random.Shared.Next(CodeLetters.Length)])));
+            if (Add(room)) return room;
         }
+    }
+
+    // ---- the host's own questions ----
+    // Kept in one small file per language and game (data/own/hr/<game>.json) and added to that game's questions.
+    // The libraries are arrays that every room reads: a change swaps one element for a new Round with a new question
+    // list, which is atomic, so a room picking questions at that moment sees either the old game or the new one, whole.
+    readonly Round[] hr = [.. rounds];
+    readonly Round[] en = [.. english.Rounds];
+    readonly string ownPath = config.GetValue("OwnPath", "../data/own")!;
+    readonly Lock ownLock = new();
+    const int MostOwnQuestions = 200;
+    static readonly JsonSerializerOptions OwnJson = new()
+    {
+        PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+        PropertyNameCaseInsensitive = true,
+        DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault,
+        WriteIndented = true,
+        Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+    };
+
+    /// <summary>A question as the host's form sends it; which fields count depends on the game's form.</summary>
+    public record OwnQuestion(string? Id, string? Prompt, string? Answer, List<string>? Options, List<string>? Accepted, string? Unit);
+
+    Round[] Library(string? language) => language == "en" && en.Length > 0 ? en : hr;
+    string OwnFile(Round[] library, Round game) => Path.Combine(ownPath, library == en ? "en" : "hr", $"{game.Def.Id}.json");
+
+    /// <summary>The form for a game's own questions. A free-text quiz whose questions all come with options is filled in as a choice.</summary>
+    static string? Form(Round game) =>
+        game.Type is QuizRound && game.Type.OwnForm == "text" && game.Def.Questions.Where(q => !q.Own).All(q => q.Options != null) ? "choice" : game.Type.OwnForm;
+
+    static Round WithOwn(Round game, IEnumerable<QuestionDef> own) =>
+        game with { Def = game.Def with { Questions = [.. game.Def.Questions.Where(q => !q.Own), .. own] } };
+
+    /// <summary>Adds the saved own questions to the games. Called once, at startup; a question that no longer fits its game is left out, with a warning.</summary>
+    public void LoadOwnQuestions()
+    {
+        foreach (var library in new[] { hr, en })
+            for (var i = 0; i < library.Length; i++)
+            {
+                var (game, file) = (library[i], OwnFile(library, library[i]));
+                if (Form(game) == null || !File.Exists(file)) continue;
+                try
+                {
+                    var own = new List<QuestionDef>();
+                    foreach (var question in JsonSerializer.Deserialize<List<QuestionDef>>(File.ReadAllText(file), OwnJson) ?? [])
+                        if (question is { Own: true } && own.All(q => q.Id != question.Id) && !game.Type.Validate(question).Any()) own.Add(question);
+                        else logger.LogWarning("Own question {Id} in {File} is not valid and was left out", question?.Id, file);
+                    library[i] = WithOwn(game, own);
+                }
+                catch (Exception e) when (e is IOException or JsonException) { logger.LogWarning(e, "Own questions in {File} could not be read", file); }
+            }
+    }
+
+    /// <summary>Every game of the language that takes own questions, with the ones it has.</summary>
+    public object OwnQuestions(string? language) => new
+    {
+        games = Library(language).Where(g => Form(g) != null).Select(g => new
+        {
+            id = g.Def.Id,
+            title = g.Def.Title,
+            group = g.Def.Group,
+            form = Form(g),
+            questions = g.Def.Questions.Where(q => q.Own).Select(q => new { id = q.Id, prompt = q.Prompt, answer = q.Answer, options = q.Options, accepted = q.Accepted, unit = q.Text("unit") }).ToList(),
+        }).ToList(),
+    };
+
+    /// <summary>The question as the game's file would hold it: only the fields its form has, trimmed.</summary>
+    static QuestionDef Build(string form, string id, OwnQuestion q)
+    {
+        static string? Text(string? text, int most) => text?.Trim() is { Length: > 0 } trimmed ? trimmed[..Math.Min(trimmed.Length, most)] : null;
+        static List<string>? Texts(List<string>? list, int most) => list?.Select(x => Text(x, 80)).OfType<string>().Take(most).ToList() is { Count: > 0 } kept ? kept : null;
+        var question = new QuestionDef(
+            id,
+            form == "word" ? null : Text(q.Prompt, 200),
+            null,
+            form == "prompt" ? null : Text(q.Answer, 100),
+            form == "text" ? Texts(q.Accepted, 10) : null,
+            form == "choice" ? Texts(q.Options, 7) : null, // one more than a question may have, so too many are refused rather than cut
+            null);
+        return form == "number" && Text(q.Unit, 20) is { } unit ? question with { Extra = new() { ["unit"] = JsonSerializer.SerializeToElement(unit) } } : question;
+    }
+
+    /// <summary>Adds an own question (no id) or changes one. The next game started sees it; a game being played keeps its questions.</summary>
+    public object SaveOwnQuestion(string? language, string? gameId, OwnQuestion? question)
+    {
+        static object Result(string? error, string? id = null) => new { ok = error == null, error, id };
+        lock (ownLock)
+        {
+            var library = Library(language);
+            var index = Array.FindIndex(library, g => g.Def.Id == gameId);
+            if (question == null || index < 0 || Form(library[index]) is not { } form) return Result("Ova igra ne prima vlastita pitanja.");
+            var own = library[index].Def.Questions.Where(q => q.Own).ToList();
+            var at = own.FindIndex(q => q.Id == question.Id);
+            if (question.Id != null && at < 0) return Result("Tog pitanja više nema.");
+            if (at < 0 && own.Count >= MostOwnQuestions) return Result("Ova igra već ima previše vlastitih pitanja.");
+            var id = question.Id ?? $"own-{own.Select(q => int.TryParse(q.Id[4..], out var n) ? n : 0).DefaultIfEmpty().Max() + 1}";
+            var built = Build(form, id, question);
+            if (library[index].Type.Validate(built).FirstOrDefault() is { } problem) return Result($"Pitanje nije potpuno: {problem}");
+            if (at < 0) own.Add(built);
+            else own[at] = built;
+            StoreOwn(library, index, own);
+            return Result(null, id);
+        }
+    }
+
+    public bool DeleteOwnQuestion(string? language, string? gameId, string? id)
+    {
+        lock (ownLock)
+        {
+            var library = Library(language);
+            var index = Array.FindIndex(library, g => g.Def.Id == gameId);
+            if (index < 0) return false;
+            var own = library[index].Def.Questions.Where(q => q.Own).ToList();
+            if (own.RemoveAll(q => q.Id == id) == 0) return false;
+            StoreOwn(library, index, own);
+            return true;
+        }
+    }
+
+    void StoreOwn(Round[] library, int index, List<QuestionDef> own)
+    {
+        var file = OwnFile(library, library[index]);
+        library[index] = WithOwn(library[index], own);
+        try
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(file))!);
+            File.WriteAllText(file, JsonSerializer.Serialize(own, OwnJson));
+        }
+        catch (IOException e) { logger.LogWarning(e, "Own questions could not be saved"); }
+    }
+
+    // ---- the photo game ----
+
+    /// <summary>A picture a player took, as their answer in the photo game. Returns the HTTP status for the phone.</summary>
+    public int Photo(string? code, string? token, byte[] jpeg)
+    {
+        if (jpeg.Length is < 4 or > Room.MaxPhotoGameBytes || jpeg[0] != 0xFF || jpeg[1] != 0xD8) return 400;
+        if (Find(code) is not { } room) return 404;
+        Player? player;
+        lock (room) player = room.Players.FirstOrDefault(p => !p.IsBot && p.Token == token);
+        if (player == null) return 404;
+        return Act(room, (r, now) => r.SubmitPhoto(player, jpeg, now)) == null ? 200 : 409;
+    }
+
+    public byte[]? Photo(string? code, string id)
+    {
+        if (Find(code) is not { } room) return null;
+        lock (room) return room.Photo(id);
+    }
+
+    /// <summary>Whether a room exists and which of its players are away right now.</summary>
+    public object Who(string? code)
+    {
+        if (Find(code) is not { } room) return new { exists = false, away = Array.Empty<string>() };
+        lock (room) return new { exists = true, away = room.Away.ToArray() };
     }
 
     public Room? Find(string? code) =>
@@ -133,8 +378,11 @@ public class GameService(IHubContext<GameHub> hub, IReadOnlyList<Round> rounds, 
         lock (room)
         {
             var now = DateTimeOffset.UtcNow;
+            var inMenu = room.Phase == Phases.Lobby;
             var result = action(room, now);
             SaveUsed();
+            // Game boundaries: the menu, the table after a game, the end, and the moment a game leaves the menu.
+            if (room.AtBoundary || inMenu) Checkpoint(room);
             if (room.Finished is { } finished)
             {
                 room.Finished = null;
@@ -164,8 +412,10 @@ public class GameService(IHubContext<GameHub> hub, IReadOnlyList<Round> rounds, 
     {
         lock (room)
         {
-            if (room.Stroke(player, stroke) && room.HostConnections.Count > 0)
-                _ = hub.Clients.Clients(room.HostConnections.ToList()).SendAsync("stroke", stroke);
+            if (!room.Stroke(player, stroke)) return;
+            // Without a TV the other phones show the drawing as it grows.
+            var screens = room.HostConnections.Concat(room.Config.NoTv ? room.Players.Where(p => p != player).Select(p => p.ConnectionId).OfType<string>() : []).ToList();
+            if (screens.Count > 0) _ = hub.Clients.Clients(screens).SendAsync("stroke", stroke);
         }
     }
 

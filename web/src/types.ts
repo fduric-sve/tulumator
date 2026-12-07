@@ -7,6 +7,8 @@ export type PlayerInfo = {
   score: number
   connected: boolean
   isBot: boolean
+  /** Whether the host may take this player out right now: anybody in the menu, later only somebody who dropped out, between games. */
+  removable: boolean
   answered: boolean
   waiting: boolean
   gain: number | null
@@ -43,6 +45,8 @@ export type InputSpec = {
   size?: number
   cells?: number[]
   passive?: boolean
+  /** Pictures that go with the options (a vote between photos). */
+  images?: string[]
 }
 
 /** Generic TV payload (HostQuestion on the server): render whichever parts are set. */
@@ -64,7 +68,7 @@ export type HostQuestion = {
   /** A path puzzle; path is the solution, shown at Reveal. */
   grid: { size: number; marks: number[]; path: number[] | null } | null
   /** Several drawings side by side; name and voters come at Reveal. */
-  gallery: { label: string; strokes: Stroke[]; name: string | null; players: string[] | null; state: string | null }[] | null
+  gallery: { label: string; strokes?: Stroke[] | null; image?: string | null; name: string | null; players: string[] | null; state: string | null }[] | null
 }
 
 export type MapData = {
@@ -77,15 +81,12 @@ export type MapData = {
 export type Stroke = { pts?: number[]; start?: boolean; clear?: boolean; color?: string }
 
 export type PlaylistItem = { id: string; questions: number; multiplier: number }
-/** playlist: the games in play; gamesPerCategory: how many of them each category plays (0 = all). */
 export type GameConfig = {
   /** "hr" or "en". */
   language: string
   playlist: PlaylistItem[]
   jokers: boolean
-  lastPicks: boolean
   finalWager: boolean
-  gamesPerCategory: number
   /** 0 relaxed, 1 normal, 2 fast. */
   speed: number
   /** 0 short, 1 normal, 2 long. */
@@ -104,6 +105,21 @@ export type GameConfig = {
   mini: boolean
   /** The host's own challenges for last place; empty = the built-in ones. */
   challenges: string[] | null
+  /** Seconds after which a reveal or a table moves on by itself; 0 = somebody has to press. */
+  autoNext?: number
+  /** Every phone may move the game on, not only the captain's. */
+  anyoneNext?: boolean
+  /** The home network, shown as a QR code next to the game's. */
+  wifiName?: string | null
+  wifiPassword?: string | null
+  /** A card after every table changes the rules of the next game. */
+  twists?: boolean
+  /** No shared screen: the phones show the question too. */
+  noTv?: boolean
+  /** Which questions the quizzes ask: 0 mixed, 1 easier, 2 harder. */
+  difficulty?: number
+  /** The whole company plays for a bonus together. */
+  teamGoal?: boolean
 }
 /** A card in the main menu. mode: quiz | solo | pairs. group: the shelf it sits on. problem: why it cannot start right now. */
 export type MenuItem = {
@@ -116,15 +132,18 @@ export type MenuItem = {
   /** How many questions it gets tonight, and roughly how long one of them takes with its reveal. */
   questions: number
   questionSeconds: number
+  /** How many players the game is at its best with; null where it does not matter. */
+  bestMin?: number | null
+  bestMax?: number | null
 }
 export type LobbyInfo = {
-  library: { id: string; title: string; category: string; max: number; default: number }[]
   config: GameConfig
-  recommended: PlaylistItem[]
   /** Who won the last party and who has won most often. */
   hall: { last: { date: string; winner: string } | null; wins: { name: string; wins: number }[]; parties: number } | null
   /** Why a party cannot start right now (teams missing in a party in teams). */
   partyProblem: string | null
+  /** A party cut short by a restart of the server that can be picked up again, and how many games it has left. */
+  resume?: { games: number } | null
 }
 
 export type Snapshot = {
@@ -132,11 +151,21 @@ export type Snapshot = {
   /** "hr" or "en": the language the room is set to. */
   lang?: string
   code: string
-  phase: string // Lobby | RoundPick | Wheel | RoundIntro | Wager | <module step> | Reveal | Scoreboard | FinalResults
+  phase: string // Lobby | RoundPick | RoundIntro | Wager | <module step> | Reveal | Scoreboard | FinalResults
   paused: boolean
   serverNow: number
   deadline: number | null
   durationMs: number | null
+  /** The twist in force in this game (a card drawn after the last table); null when there is none. */
+  twist?: { title: string; text: string } | null
+  /** The company's common goal in this game: points to reach, points so far, what everybody gets, whether it is reached. */
+  goal?: { target: number; reached: number; bonus: number; done: boolean } | null
+  /** The evening is played without a shared screen. */
+  noTv?: boolean
+  /** When the game moves on by itself (server clock, like deadline); null when it waits for somebody. */
+  autoAt?: number | null
+  /** This phone may pause the game and add time (phone only). */
+  controls?: boolean
   players: PlayerInfo[]
   round: {
     index: number
@@ -157,18 +186,24 @@ export type Snapshot = {
     questionIndex: number
     questionCount: number
     images: string[] | null
+    /** How the game is played, step by step, for the intro. */
+    howTo?: string[] | null
+    /** An extra question between players level on points. */
+    tiebreak?: boolean
   } | null
-  question: HostQuestion | null // host only
+  question: HostQuestion | null // the TV, and the phones when there is no TV (noTv)
   lobby: LobbyInfo | null // host only
   /** The main menu: on the TV and on the leader's phone, while nothing is being played. */
   menu: MenuItem[] | null
   volume: number
   /** Whether this screen may show points right now. */
   showPoints: boolean
-  /** Label of the leader's "move on" button (that player's phone only). */
+  /** Label of the "move on" button, on every phone that may press it. */
   next: string | null
   meId: string | null
   input: InputSpec | null
+  /** What this player sent in the current step (phone only). */
+  sent?: unknown
   reveal: { title: string; text: string | null; tone: string | null } | null
   jokers: Record<string, 'ready' | 'active' | 'used' | 'unavailable'> | null
   /** Used-up superpowers this player may buy back right now, with their prices (phone only). */
@@ -191,7 +226,7 @@ export type Snapshot = {
   /** The titles handed out with the final table. */
   awards: { title: string; player: string; color: string; text: string }[] | null
   /** The final screen's second page: what players wrote and drew that the others liked best (TV only). */
-  highlights: { title: string; player: string; text: string | null; strokes: Stroke[] | null; votes: number }[] | null
+  highlights: { title: string; player: string; text: string | null; strokes: Stroke[] | null; image?: string | null; votes: number }[] | null
   /** A party in teams: the team table, best first. */
   teams: { team: number; name: string; score: number; members: string[] }[] | null
 }
@@ -216,4 +251,4 @@ export const REACTIONS = ['😂', '👏', '😱', '🔥', '💩', '❤️']
 
 export type SubmitResult = { ok: boolean; error?: string | null }
 
-export const LETTERS = 'ABCDEFGH'
+export const LETTERS = 'ABCDEFGHIJ' // a bluff with eight players has nine entries

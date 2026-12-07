@@ -4,255 +4,253 @@
   "mode": "solo",
   "title": "Poredaj ekipu",
   "intro": "Svatko poreda ekipu. Bodove nosi svako mjesto na kojem se slažeš s većinom.",
+  "howTo": [
+    "Pročitaj pitanje i poredaj sve igrače na mobitelu.",
+    "Dodiruj imena redom: prvo onaj na koga se najviše odnosi.",
+    "Bodove nosi svako mjesto na kojem se slažeš s ekipom."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 45,
   "defaultQuestions": 4,
   "questions": [
     {
-      "id": "r1",
-      "prompt": "Tko bi najdulje preživio na pustom otoku?"
-    },
-    {
-      "id": "r2",
+      "id": "rk-002",
       "prompt": "Tko bi bio najbolji šef?"
     },
     {
-      "id": "r3",
+      "id": "rk-003",
       "prompt": "Tko je najbolji kuhar u ekipi?"
     },
     {
-      "id": "r4",
+      "id": "rk-004",
       "prompt": "Tko bi osvojio najviše u Milijunašu?"
     },
     {
-      "id": "r5",
+      "id": "rk-005",
       "prompt": "Tko je najveća spavalica?"
     },
     {
-      "id": "r6",
+      "id": "rk-006",
       "prompt": "Tko bi najbrže potrošio milijun eura?"
     },
     {
-      "id": "r7",
-      "prompt": "Tko bi najdulje izdržao bez mobitela?"
-    },
-    {
-      "id": "r8",
+      "id": "rk-008",
       "prompt": "Tko je najbolji vozač?"
     },
     {
-      "id": "r9",
+      "id": "rk-009",
       "prompt": "Tko bi najbolje prošao u zombi apokalipsi?"
     },
     {
-      "id": "r10",
+      "id": "rk-010",
       "prompt": "Tko je najveći romantičar?"
     },
     {
-      "id": "r11",
+      "id": "rk-011",
       "prompt": "Tko bi najdulje izdržao u šatoru bez tuša?"
     },
     {
-      "id": "r12",
+      "id": "rk-012",
       "prompt": "Tko je najbolji plesač?"
     },
     {
-      "id": "r13",
+      "id": "rk-013",
       "prompt": "Tko bi najbolje čuvao tajnu?"
     },
     {
-      "id": "r14",
+      "id": "rk-014",
       "prompt": "Tko najdulje bira što će naručiti?"
     },
     {
-      "id": "r15",
+      "id": "rk-015",
       "prompt": "Tko je najtvrdoglaviji?"
     },
     {
-      "id": "r16",
+      "id": "rk-016",
       "prompt": "Tko bi se najbolje snašao u stranoj zemlji bez znanja jezika?"
     },
     {
-      "id": "r17",
+      "id": "rk-017",
       "prompt": "Tko najviše priča?"
     },
     {
-      "id": "r18",
+      "id": "rk-018",
       "prompt": "Tko bi bio najbolji predsjednik države?"
     },
     {
-      "id": "r19",
+      "id": "rk-019",
       "prompt": "Tko je najveći gurman?"
     },
     {
-      "id": "r20",
+      "id": "rk-020",
       "prompt": "Tko bi prvi stigao na dogovor?"
     },
     {
-      "id": "r21",
+      "id": "rk-021",
       "prompt": "Tko bi bio najbolji stand-up komičar?"
     },
     {
-      "id": "r22",
+      "id": "rk-022",
       "prompt": "Tko je najveći avanturist?"
     },
     {
-      "id": "r23",
+      "id": "rk-023",
       "prompt": "Tko bi najbolje organizirao putovanje za cijelu ekipu?"
     },
     {
-      "id": "r24",
+      "id": "rk-024",
       "prompt": "Tko najbolje pjeva pod tušem?"
     },
     {
-      "id": "r25",
+      "id": "rk-025",
       "prompt": "Tko bi najdulje izdržao u sobi punoj pauka?"
     },
     {
-      "id": "r26",
+      "id": "rk-026",
       "prompt": "Tko daje najbolje savjete?"
     },
     {
-      "id": "r27",
+      "id": "rk-027",
       "prompt": "Tko bi se najbolje cjenkao na tržnici?"
     },
     {
-      "id": "r28",
+      "id": "rk-028",
       "prompt": "Tko je najveći ljubitelj životinja?"
     },
     {
-      "id": "r29",
+      "id": "rk-029",
       "prompt": "Tko bi najbolje glumio u sapunici?"
     },
     {
-      "id": "r30",
+      "id": "rk-030",
       "prompt": "Tko ima najzarazniji smijeh?"
     },
     {
-      "id": "r31",
+      "id": "rk-031",
       "prompt": "Tko bi bio najbolji tajni agent?"
     },
     {
-      "id": "r32",
+      "id": "rk-032",
       "prompt": "Tko bi najdulje izdržao bez kave?"
     },
     {
-      "id": "r33",
+      "id": "rk-033",
       "prompt": "Tko bi bio najstroži roditelj?"
     },
     {
-      "id": "r34",
+      "id": "rk-034",
       "prompt": "Tko najviše kasni?"
     },
     {
-      "id": "r35",
+      "id": "rk-035",
       "prompt": "Tko bi prvi zaspao na tulumu?"
     },
     {
-      "id": "r36",
+      "id": "rk-036",
       "prompt": "Tko se najviše uživi u društvene igre?"
     },
     {
-      "id": "r37",
+      "id": "rk-037",
       "prompt": "Tko bi bio najbolji učitelj?"
     },
     {
-      "id": "r38",
+      "id": "rk-038",
       "prompt": "Tko najbolje parkira?"
     },
     {
-      "id": "r39",
+      "id": "rk-039",
       "prompt": "Tko bi najdulje izdržao bez slatkiša?"
     },
     {
-      "id": "r40",
+      "id": "rk-040",
       "prompt": "Tko ima najbolji ukus za glazbu?"
     },
     {
-      "id": "r41",
+      "id": "rk-041",
       "prompt": "Tko bi najbrže složio namještaj iz kutije?"
     },
     {
-      "id": "r42",
+      "id": "rk-042",
       "prompt": "Tko smišlja najbolje izgovore?"
     },
     {
-      "id": "r43",
+      "id": "rk-043",
       "prompt": "Tko bi pobijedio u natjecanju u jedenju ćevapa?"
     },
     {
-      "id": "r44",
+      "id": "rk-044",
       "prompt": "Tko se najlakše prestraši?"
     },
     {
-      "id": "r45",
+      "id": "rk-045",
       "prompt": "Tko bi najbolje vodio kviz?"
     },
     {
-      "id": "r46",
+      "id": "rk-046",
       "prompt": "Tko najviše paničari pred put?"
     },
     {
-      "id": "r47",
+      "id": "rk-047",
       "prompt": "Tko bi bio najbolji turistički vodič po svom gradu?"
     },
     {
-      "id": "r48",
+      "id": "rk-048",
       "prompt": "Tko najviše fotografira hranu?"
     },
     {
-      "id": "r49",
+      "id": "rk-049",
       "prompt": "Tko bi najdulje izdržao bez priče?"
     },
     {
-      "id": "r50",
+      "id": "rk-050",
       "prompt": "Tko se najbolje snalazi bez navigacije?"
     },
     {
-      "id": "r51",
+      "id": "rk-051",
       "prompt": "Tko bi bio najbolji detektiv?"
     },
     {
-      "id": "r52",
+      "id": "rk-052",
       "prompt": "Tko najbrže odgovara na poruke?"
     },
     {
-      "id": "r53",
+      "id": "rk-053",
       "prompt": "Tko bi najbolje odglumio da mu se sviđa loš poklon?"
     },
     {
-      "id": "r54",
+      "id": "rk-054",
       "prompt": "Tko se najlakše budi rano ujutro?"
     },
     {
-      "id": "r55",
+      "id": "rk-055",
       "prompt": "Tko bi najbolje ispregovarao povišicu?"
     },
     {
-      "id": "r56",
+      "id": "rk-056",
       "prompt": "Tko zna najviše beskorisnih činjenica?"
     },
     {
-      "id": "r57",
+      "id": "rk-057",
       "prompt": "Tko ima najbolje pamćenje?"
     },
     {
-      "id": "r58",
+      "id": "rk-058",
       "prompt": "Tko najbolje bira poklone?"
     },
     {
-      "id": "r59",
+      "id": "rk-059",
       "prompt": "Tko je najveći optimist?"
     },
     {
-      "id": "r60",
+      "id": "rk-060",
       "prompt": "Tko bi najbolje popravio kvar u kući?"
     },
     {
-      "id": "r61",
+      "id": "rk-061",
       "prompt": "Tko najdulje priča na telefon?"
     },
     {
-      "id": "r62",
+      "id": "rk-062",
       "prompt": "Tko bi prvi kupio kartu u jednom smjeru i otputovao?"
     }
   ]

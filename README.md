@@ -23,6 +23,7 @@ Ostale naredbe:
 |---|---|
 | `npm run dev` | Isto kao `npm start`, ali s botovima: u lobbyju se pojavi gumb **+ Bot**. Botovi odgovaraju nasumično, unutar nekoliko sekundi. |
 | `npm test` | Unit testovi. |
+| `node paket/check-content.cjs` | Provjera pitanja: dupli id-jevi, ponovljena pitanja, razlike između hrvatske i engleske verzije. |
 | `npm --prefix web run dev` | Frontend s hot reloadom na portu 5173. Server mora već raditi na 5000. |
 
 ### Ako se mobiteli ne mogu spojiti
@@ -75,10 +76,12 @@ Party igre, a `"mode": "pairs"` među igre u parovima.
 Bodovi su uvijek vidljivi na TV-u, u popisu igrača. Uz njih (ako su uključene u postavkama):
 
 - **Supermoći:** svatko počinje s po jednom: 50:50 (makne dva kriva odgovora), Bodovi ×2 i Krađa (uzme 300 bodova
-  igraču kojeg odabereš). Koriste se na mobitelu dok sat teče, prije vlastitog odgovora.
+  igraču kojeg odabereš). Koriste se na mobitelu dok sat teče, prije vlastitog odgovora i samo u prvom koraku pitanja u kojem odgovaraš
+  (u igrama gdje se upisuje više odgovora, samo u prvoj polovici vremena), da se ne mogu odigrati kad je ishod već poznat.
 - **Oklada:** dok sat teče, na mobitelu se možeš kladiti da će drugi igrač odgovoriti točno ili krivo. Isplata ovisi
   o tome gdje taj igrač stoji: „točno” na vodećeg nosi 100, na zadnjeg 400, a za „krivo” obrnuto. Promašena oklada
-  stoji 200. Jedna oklada po pitanju.
+  stoji 200. Jedna oklada po pitanju. Oklada i finale s ulogom postoje samo u igrama u kojima se može pogriješiti
+  (kviz, procjena, karta); u nabrajanju i glasanjima ih nema.
 - **Niz:** od trećeg točnog odgovora zaredom, svaki donosi 200 više. Niz se vidi uz ime na TV-u. Računa se samo potpuno
   točan odgovor (kod redanja: sve na svom mjestu). Igre u kojima nema krivog odgovora (karta, procjena, nabrajanje,
   valna duljina, Poredaj ekipu, Najbolji crtež) niz ne povećavaju i ne prekidaju.
@@ -93,7 +96,7 @@ Bodovi su uvijek vidljivi na TV-u, u popisu igrača. Uz njih (ako su uključene 
   desnom kutu TV-a** i upiši **isto ime**. Dok je taj igrač odspojen, isto ime ga vraća u igru s njegovim bodovima.
   Ime igrača koji je spojen i dalje je zauzeto.
 - Mobitel usred igre pita prije zatvaranja stranice (gdje preglednik to dopušta; iPhone to uglavnom ne radi).
-- Ako se **poslužitelj** ugasi ili ponovno pokrene, soba nestaje i svi ulaze ispočetka.
+- Ako se **poslužitelj** ugasi ili ponovno pokrene, soba se vraća s bodovima (vidi „Da večer teče sama”).
 
 ## Pitanja koja se ne ponavljaju
 
@@ -121,6 +124,8 @@ Sve se uključuje i isključuje u **Postavkama**.
 
 - **Najbolji crtež** (`draw-best.json`): svi crtaju isti pojam na mobitelu, crteži vise na TV-u bez imena, glasa se za
   najbolji (ne za svoj). Svaki glas nosi 300 bodova. Treba barem troje.
+- **Foto-izazov** (`photo.json`): svatko mobitelom slika ono što se traži („najružniji predmet u sobi”), slike idu na TV bez
+  imena, glasa se za najbolju (ne za svoju).
 - **Poredaj ekipu** (`rank-us.json`): svatko poreda sve igrače („tko bi najdulje preživio na pustom otoku”). Poredak
   ekipe je prosjek svih; bodove nosi svako mjesto na kojem se slažeš s ekipom. Treba barem troje.
 
@@ -155,6 +160,11 @@ i izvorne datoteke igara čija su pitanja prelivena u druge: Tko je najdalje? (u
 i Godina pjesme (u Pogodi godinu), Više ili niže: priroda (u Više ili niže), Mit ili istina i Prava ili lažna vijest
 (u Točno ili netočno), Nabroji: sport (u Nabroji što više) te tri igre poretka (u novu igru Poredaj, `order.json`).
 
+Spojeno 7. 12. 2026. (iste igre s drugim pitanjima): Više ili niže: geografija u Više ili niže, Procjena: znanost u
+Procjenu, Google nastavak u Misli kao ekipa (pitanja počinju s „Dovrši pretragu:”), Karta svijeta u Kartu (pitanja o
+Europi nose svoj `bounds`). Stare datoteke su u `content/maknuto/` i `content/maknuto/en/`; ne vraćaj ih dok su im
+pitanja u spojenoj igri, jer bi se id-jevi ponovili (`node paket/check-content.cjs` to javlja).
+
 ## Lik, reakcije i publika
 
 - **Lik:** svatko u izborniku na mobitelu odabere jedno od dvanaest lica ili učita svoju sliku (iz galerije ili kamerom).
@@ -164,16 +174,63 @@ i Godina pjesme (u Pogodi godinu), Više ili niže: priroda (u Više ili niže),
 - **Publika:** kad je soba puna (osam igrača), sljedeći koji uđu postaju gledatelji (do trideset). Na svakom pitanju
   biraju za koga navijaju i dobivaju 100 bodova ako taj igrač osvoji bodove; mogu slati i reakcije.
 
+## Da večer teče sama
+
+- **Dalje samo od sebe** (Postavke, Tempo): otkrivanje odgovora, uvod u igru i tablica idu dalje bez klika nakon 5, 8
+  ili 12 sekundi. Na gumbu „Dalje” teče odbrojavanje; Pauza ga zaustavlja. Koraci u kojima ekipa razgovara ne idu sami.
+- **Svi mogu pritisnuti Dalje** (Postavke, Tijek partyja): inače to mogu samo kapetan i laptop. Kapetana biraš i sam:
+  slovo **K** uz igrača u izborniku.
+- **Pauza i +15 s** su i na kapetanovu mobitelu (uz „svi mogu” na svima), a na laptopu tipke P i T. Jedan korak može
+  dobiti najviše 60 sekundi dodatka.
+- **Korak završi čim nema koga čekati:** ako zadnji igrač koji nije odgovorio ispadne, igra nakon pet sekundi ide dalje.
+- **Povratak imenom:** tko je ispao, na upisu imena vidi „Vraćaš se u igru?” i svoje ime kao gumb.
+- **Wi-Fi** (Postavke): upiši ime mreže i lozinku i TV uz kod igre pokazuje i QR kod za spajanje na Wi-Fi.
+- **Upute:** uvod u svaku igru pokazuje dva do četiri kratka koraka, na TV-u i na mobitelu (polje `howTo` u datoteci igre).
+- **Tvoj red:** mobitel zavibrira i bljesne kad igra čeka baš tebe (crtaš, objašnjavaš, biraš sljedeću igru).
+- **Remix party** pazi na omjer: najviše pola kviza, najviše jedno crtanje i jedna igra u parovima na četiri igre, prvo
+  igre koje odgovaraju broju igrača (`bestMin`, `bestMax`; oznaka „4+” na pločici). Gotovi izbori: Brza večer, Samo
+  kviz, Za upoznavanje.
+- **Razigravanje:** ako na kraju partyja dvoje ili više dijeli prvo mjesto, odlučuje jedno dodatno pitanje.
+- **Slika rezultata:** „Spremi sliku” na TV-u i „Podijeli rezultat” na mobitelu.
+- **Postavke i soba preživljavaju gašenje:** postavke se pamte u `data/settings.json`, a soba (igrači, bodovi, party u
+  tijeku) u `data/rooms.json`. Nakon ponovnog pokretanja TV i mobiteli se sami vrate, a izbornik nudi „Nastavi party”;
+  igra koja je bila u tijeku igra se ispočetka. U tim datotekama su i lozinka za Wi-Fi i ključevi igrača, u čitljivom obliku.
+- **Vlastiti zvukovi:** stavi `menu.mp3`, `clock.mp3`, `reveal.mp3`, `board.mp3` ili `final.mp3` u `content/media/sound/`
+  i zamijenit će sintetizirani zvuk; koga nema, ostaje sintetiziran.
+
+## Dodaci koje sam uključuješ
+
+Sve je u Postavkama i isključeno dok ga ne uključiš.
+
+- **Foto-izazov** (igra na polici Party igre): TV zada što slikati, svatko slika mobitelom, slike idu na TV bez imena i
+  glasa se za najbolju tuđu. Slike ostaju samo u memoriji poslužitelja dok party traje. Zadaci su u `content/photo.json`.
+- **Preokreti između igara** (Tijek partyja): uz tablicu se izvuče karta za sljedeću igru: Dvostruki bodovi, Brzi sat
+  (svaki sat 30 % kraći), Robin Hood (vodeći daje 500 bodova zadnjem), Uteg za vodećeg (pola bodova) ili Naslijepo
+  (bodovi se ne vide do tablice).
+- **Zajednički cilj** (Bodovi): svaka igra ima cilj za cijelu ekipu, s trakom na TV-u. Tko ga skupi, svima donosi 300
+  bodova (`TeamGoalBonus` u `appsettings.json`). Cilj se računa iz broja igrača, broja pitanja i vrste igre.
+- **Težina pitanja** (Tempo): Miješano, Lakše ili Teže. Pitanja u kvizovima imaju oznaku `level` 1 do 3; postavka bira
+  prvo pitanja tražene težine, a ostala tek kad ponestane. Oznake su procjena, ne mjerenje.
+- **Igra bez TV-a** (Tijek partyja): pitanje se vidi i na mobitelu, a sve što je inače samo na TV-u (tko je što
+  odgovorio, karta, crteži) u umanjenom ekranu koji se dodirom povećava. Sobu i dalje treba otvoriti na `/host`.
+- **Moja pitanja** (Postavke): na laptopu upisuješ vlastita pitanja u igre koje imaju jednostavan oblik (izbor, upis,
+  broj, samo pitanje, riječ). Otvaraju igru u kojoj jesu i pitaju se prije ostalih. Spremaju se u `data/own/`, odvojeno
+  od `content/`, pa ih novi paket ne pregazi; najviše 200 po igri.
+
 ## Vođenje igre
 
 **Dalje na mobitelu.** Prvi igrač koji uđe u sobu je kapetan i vodi igru (u lobbyju na TV-u ima oznaku K). Na njegovu se
 mobitelu pojavljuje gumb **Pokreni igru**, a zatim **Dalje** kad god igra čeka voditelja, pa nitko ne mora do laptopa.
-Ako mu se mobitel odspoji, gumb prelazi na sljedećeg igrača. Kontrole na laptopu i dalje rade.
+Ako mu se mobitel odspoji, gumb prelazi na sljedećeg igrača. Kontrole na laptopu i dalje rade. Kapetan ima i
+**Prekini igru** (dva dodira): vraća sve u izbornik, kao „Resetiraj igru” na laptopu.
+
+Nakon poslanog odgovora mobitel pokazuje što si poslao („Tvoj odgovor: …”), i nakon osvježavanja stranice.
 
 Kontrole su na dnu host ekrana:
 
 - **Dalje / Završi korak:** sljedeći korak. Koraci s timerom završavaju i sami, kad vrijeme istekne ili kad svi odgovore.
-- **Pauza**, **Preskoči pitanje** (bez bodova) i **Bodovi ±** (ručna korekcija po igraču).
+- **Pauza**, **Preskoči pitanje** (bez bodova) i **Bodovi ±** (ručna korekcija po igraču). U istom prozoru je i
+  **Makni** uz igrača koji je ispao: radi između igara (uz tablicu, biranje i uvod sljedeće igre), ne usred pitanja.
 - **Resetiraj igru:** prekida igru u bilo kojem trenutku i vraća sve u lobby. Igrači ostaju u sobi, bodovi se brišu.
   Traži dva klika, da se ne dogodi slučajno.
 - **Klik na upisani odgovor** nakon otkrivanja: kod tekstualnih igara priznaje ili poništava odgovor,
@@ -215,6 +272,9 @@ popraviti i ne pokrene se.
   "category": "Film i serije",
   "title": "Loše opisan film",
   "intro": "Pogodi film iz najgoreg mogućeg opisa.",
+  "howTo": ["Pročitaj opis filma na TV-u.", "Upiši naslov filma; sitne tipfelere igra oprašta.", "Točan odgovor nosi bodove, a brži nosi više."],
+  "bestMin": 3,
+  "bestMax": 8,
   "timeLimitSeconds": 30,
   "questions": [
     {
@@ -238,13 +298,17 @@ Polja koja vrijede za svaku datoteku:
 | `id` | Jedinstvena oznaka igre, odnosno pitanja unutar datoteke. |
 | `category` | Kategorija u kojoj se igra pojavljuje. Nova kategorija nastaje čim je upišeš u neku datoteku. Bez ovog polja igra ide u "Razno". |
 | `title`, `intro` | Naslov i kratko objašnjenje na TV-u prije runde. |
+| `howTo` | Upute u 1 do 4 kratka koraka (svaki najviše 90 znakova): što igrač radi na mobitelu i što nosi bodove. Prikazuju se na TV-u i mobitelima u uvodu igre. |
+| `bestMin`, `bestMax` | Neobavezno: za koliko je igrača igra najbolja (nije strogo ograničenje; najmanji broj igrača određuje mehanika). Kvizovima koji rade s bilo koliko igrača ne treba. |
 | `timeLimitSeconds` | Vrijeme za jedan korak (odgovor, pisanje, glasanje). |
 | `defaultQuestions` | Neobavezno: koliko pitanja lobby predlaže (inače 5). |
 | `image` | Neobavezno: datoteka iz `content/media/`. Prikazuje se na TV-u u svim igrama. |
 | `funFact` | Neobavezno: prikazuje se nakon otkrivanja odgovora. |
-| `placeholder` | `true` označava probno pitanje koje treba zamijeniti. Vlastitim pitanjima to polje ne treba. |
+| `level` | Neobavezno, po pitanju: težina 1 (lako), 2 (srednje) ili 3 (teško). Postavka težine daje prednost pitanjima odabranih razina. Ako je označavaš, označi sva pitanja u igri. |
 
-**Sva pitanja koja dolaze s igrom su probna.** Zamijeni ih svojima i sam provjeri činjenice.
+Pitanja koja dolaze s igrom provjerena su prema izvorima na internetu (bilješke su u mapi `provjera/`), ali ih svejedno
+pročitaj prije igre: činjenice zastarijevaju, a dio odgovora ovisi o izvoru. `node paket/check-content.cjs` provjerava
+oblik datoteka (iste oznake u dvije igre, ponovljene odgovore, raspored točnih odgovora, razlike između hrvatskog i engleskog).
 
 ### Mehanike (`roundType`)
 
@@ -267,9 +331,24 @@ Polja koja vrijede za svaku datoteku:
 | `map` | Dodir mjesta na karti; bodove nose najbliži. | `prompt`, `answer` (naziv), `lat`, `lng`. Neobavezno `bounds` `[zapad, jug, istok, sjever]`, na pitanju ili na cijeloj igri. |
 | `draw` | Jedan igrač crta pojam, ostali pogađaju. Crtači se izmjenjuju. | `answer` (pojam), `accepted` |
 | `order` | Stavke treba poredati dodirom na mobitelu. Boduje se svaka stavka na pravom mjestu. | `prompt`, `items`: 3 do 6 stavki točnim redom. Neobavezno `values`: što se uz svaku stavku prikaže nakon otkrivanja (npr. godina). |
+| `claim` | Procjena broja, a zatim svatko kaže misli li da je baš on najbliže. | kao `estimate` |
+| `clues` | Tragovi dolaze jedan po jedan; svatko upisuje što ih povezuje. | `clues`: 3 do 6 tragova, od najtežeg prema najlakšem; `answer`, `accepted` |
+| `memory` | Polja zasvijetle jedno za drugim, a niz se ponavlja na mobitelu. | `length`: duljina niza, 3 do 12 |
+| `path` | Jednom crtom spoji brojeve redom kroz svako polje mreže. Zagonetku slaže poslužitelj. | `size`: stranica mreže, 3 do 7; `dots`: koliko je brojeva, 2 do 9 |
+| `letter` | Kategorija i nasumično slovo; svatko upiše svoju riječ. | `prompt` (kategorija) |
+| `majority` | Glasanje između ponuđenih opcija; boduje se slaganje s većinom. | `prompt`, `options` (barem dvije) |
+| `never` | Svatko potajno prizna je li to napravio, pa svi pogađaju koliko ih je. | `prompt` (tvrdnja) |
+| `scale` | Jedan igrač vidi metu na skali između dva pojma i daje trag, ostali klizačem pogađaju gdje je. | `left`, `right` (krajevi skale) |
+| `rank` | Svatko poreda sve igrače; boduje se slaganje s poretkom ekipe. | `prompt` |
+| `photo` | Svi mobitelom slikaju zadano, slike idu na TV bez imena, pa se glasa za najbolju tuđu. | `prompt` (što se slika; na TV-u piše „Slikaj: …”) |
+| `gallery` | Svi crtaju isto na mobitelu, pa se glasa za najbolji crtež. | `prompt` (što se crta) |
+| `impostor` | Svi vide tajni pojam osim varalice; svatko kaže jednu riječ, pa se glasa tko blefira. | `prompt` (kategorija pojma), `answer` (tajni pojam), `accepted` |
+| `explain` | U timovima: jedan objašnjava riječi s mobitela, suigrači upisuju što misle da jest. S `"verb": "glumi"` na razini igre to je pantomima. | `answer` (riječ), `accepted`. Svaki unos je jedna riječ. |
+| `codes` | U timovima: dvanaest riječi je na TV-u, a jedan suigrač jednom riječju navodi na tri riječi svog tima. | `answer` (riječ). Svaki unos je jedna riječ; za jednu ploču treba ih dvanaest. |
 
 Usporedba upisanog teksta ne gleda velika i mala slova, dijakritiku, interpunkciju ni razmake te
-oprašta sitne tipfelere. Sve što želiš dodatno priznati (kratice, prijevode) stavi u `accepted`.
+oprašta sitne tipfelere: jedno slovo u odgovorima od 5 do 8 slova, dva u duljima, a zamjena dvaju susjednih
+slova broji se kao jedno. Odgovori do 4 slova moraju biti točni. Engleski član na početku (the, a, an) se zanemaruje. Sve što želiš dodatno priznati (kratice, prijevode) stavi u `accepted`.
 
 ### Slike
 
@@ -281,19 +360,12 @@ oprašta sitne tipfelere. Sve što želiš dodatno priznati (kratice, prijevode)
 
 ## Izgled
 
-Ljubičasta podloga s razbacanim oblicima, bijele zaobljene kartice sa sjenom i jedna žuta boja za sat, vodećeg igrača
-i glavni gumb. Svaka igra ima svoju boju, znak i vlastiti lik; lik viri iznad pitanja, nervozan je
-zadnjih pet sekundi i poskoči kad se otkrije odgovor. Popis igrača desno uvijek pokazuje bodove.
-
-- Boje su na vrhu `web/src/styles.css` (`--bg`, `--accent` i ostale): cijela se paleta mijenja na tom jednom mjestu.
-- Boje, znakovi i likovi igara su u `web/src/art.tsx`. Lik je složen od tijela, očiju i pokrivala za glavu prema mjestu igre na popisu `GAMES`; novu igru dopiši na kraj tog popisa da dobije lik koji nitko drugi nema.
-- Pravila izgleda su u [DESIGN.md](DESIGN.md). Fontovi Rubik i Bagel Fat One dolaze s aplikacijom (paketi `@fontsource/rubik` i `@fontsource/bagel-fat-one`), pa rade i bez interneta.
+Pravila izgleda (boje, tipografija, likovi igara, pokret) su u [DESIGN.md](DESIGN.md). Opis izgleda se
+više ne vodi ovdje, da ne zastari.
 
 ## Bodovi
 
-Sve vrijednosti su u `server/appsettings.json`, u sekciji `Scoring`. Ondje su i:
-
-- `GamesPerCategory` i `RecommendedPlaylist`: više se ne koriste (ostale su iz vremena kad je kviz bio jedna igra s kolom).
+Sve vrijednosti su u `server/appsettings.json`, u sekciji `Scoring`.
 
 ## Struktura
 

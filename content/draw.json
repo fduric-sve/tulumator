@@ -5,6 +5,12 @@
   "category": "Slike",
   "title": "Crtanje",
   "intro": "Jedan crta na mobitelu, ostali pogađaju. Crtači se izmjenjuju.",
+  "howTo": [
+    "Kad si na redu, crtaj pojam s mobitela; crtež ide na TV.",
+    "Ostali upisuju što se crta, koliko god puta žele.",
+    "Bodove dobiva tko pogodi, a crtač za svaki pogodak."
+  ],
+  "bestMin": 3,
   "timeLimitSeconds": 40,
   "defaultQuestions": 3,
   "questions": [
@@ -17,8 +23,7 @@
         "kućica"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-002",
@@ -29,8 +34,7 @@
         "maca"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-003",
@@ -41,8 +45,7 @@
         "bicikla"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-004",
@@ -51,8 +54,7 @@
       "answer": "Sunce",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-005",
@@ -63,8 +65,7 @@
         "pica"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-006",
@@ -73,8 +74,7 @@
       "answer": "Svjetionik",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-007",
@@ -86,8 +86,7 @@
         "brod"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-008",
@@ -96,8 +95,7 @@
       "answer": "Sladoled",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-009",
@@ -106,8 +104,7 @@
       "answer": "Snjegović",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-010",
@@ -116,8 +113,7 @@
       "answer": "Kišobran",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-011",
@@ -126,8 +122,7 @@
       "answer": "Hobotnica",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-012",
@@ -136,8 +131,7 @@
       "answer": "Žirafa",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-013",
@@ -146,8 +140,7 @@
       "answer": "Puž",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-014",
@@ -156,8 +149,7 @@
       "answer": "Dvorac",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-015",
@@ -166,8 +158,7 @@
       "answer": "Raketa",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-016",
@@ -176,8 +167,7 @@
       "answer": "Gitara",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-017",
@@ -186,8 +176,7 @@
       "answer": "Naočale",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-018",
@@ -196,8 +185,7 @@
       "answer": "Tramvaj",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-019",
@@ -206,8 +194,7 @@
       "answer": "Roštilj",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-020",
@@ -216,8 +203,7 @@
       "answer": "Lubenica",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-021",
@@ -226,8 +212,7 @@
       "answer": "Kaktus",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-022",
@@ -236,8 +221,7 @@
       "answer": "Vulkan",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-023",
@@ -246,8 +230,7 @@
       "answer": "Duga",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-024",
@@ -259,8 +242,7 @@
         "pecanje"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-025",
@@ -269,8 +251,7 @@
       "answer": "Suncobran",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-026",
@@ -279,8 +260,7 @@
       "answer": "Zmaj",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-027",
@@ -289,8 +269,7 @@
       "answer": "Robot",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-028",
@@ -299,8 +278,7 @@
       "answer": "Kravata",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-029",
@@ -309,8 +287,7 @@
       "answer": "Semafor",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-030",
@@ -319,8 +296,7 @@
       "answer": "Leptir",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-031",
@@ -329,8 +305,7 @@
       "answer": "Slon",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-032",
@@ -339,8 +314,7 @@
       "answer": "Pingvin",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-033",
@@ -353,8 +327,7 @@
         "božićno drvo"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-034",
@@ -363,8 +336,7 @@
       "answer": "Vjetrenjača",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-035",
@@ -373,8 +345,7 @@
       "answer": "Helikopter",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-036",
@@ -383,8 +354,7 @@
       "answer": "Traktor",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-037",
@@ -393,8 +363,7 @@
       "answer": "Sidro",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-038",
@@ -403,8 +372,7 @@
       "answer": "Kornjača",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-039",
@@ -415,8 +383,7 @@
         "sat"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-040",
@@ -425,8 +392,7 @@
       "answer": "Šator",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-041",
@@ -437,8 +403,7 @@
         "psić"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-042",
@@ -449,8 +414,7 @@
         "ribica"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-043",
@@ -462,8 +426,7 @@
         "svinjica"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-044",
@@ -474,8 +437,7 @@
         "zeko"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-045",
@@ -484,8 +446,7 @@
       "answer": "Žaba",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-046",
@@ -494,8 +455,7 @@
       "answer": "Pčela",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-047",
@@ -504,8 +464,7 @@
       "answer": "Bubamara",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-048",
@@ -514,8 +473,7 @@
       "answer": "Sova",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-049",
@@ -524,8 +482,7 @@
       "answer": "Patka",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-050",
@@ -537,8 +494,7 @@
         "kokot"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-051",
@@ -547,8 +503,7 @@
       "answer": "Jež",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-052",
@@ -557,8 +512,7 @@
       "answer": "Morski pas",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-053",
@@ -567,8 +521,7 @@
       "answer": "Kit",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-054",
@@ -577,8 +530,7 @@
       "answer": "Krokodil",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-055",
@@ -587,8 +539,7 @@
       "answer": "Deva",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-056",
@@ -597,8 +548,7 @@
       "answer": "Dinosaur",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-057",
@@ -607,8 +557,7 @@
       "answer": "Jednorog",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-058",
@@ -617,8 +566,7 @@
       "answer": "Sirena",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-059",
@@ -627,8 +575,7 @@
       "answer": "Duh",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-060",
@@ -637,8 +584,7 @@
       "answer": "Vještica",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-061",
@@ -649,8 +595,7 @@
         "pirat"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-062",
@@ -659,8 +604,7 @@
       "answer": "Astronaut",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-063",
@@ -671,8 +615,7 @@
         "izvanzemaljac"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-064",
@@ -681,8 +624,7 @@
       "answer": "Klaun",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-065",
@@ -691,8 +633,7 @@
       "answer": "Avion",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-066",
@@ -701,8 +642,7 @@
       "answer": "Podmornica",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-067",
@@ -713,8 +653,7 @@
         "balon"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-068",
@@ -723,8 +662,7 @@
       "answer": "Sanjke",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-069",
@@ -733,8 +671,7 @@
       "answer": "Padobran",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-070",
@@ -743,8 +680,7 @@
       "answer": "Piramida",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-071",
@@ -753,8 +689,7 @@
       "answer": "Iglu",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-072",
@@ -763,8 +698,7 @@
       "answer": "Ljestve",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-073",
@@ -773,8 +707,7 @@
       "answer": "Tobogan",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-074",
@@ -783,8 +716,7 @@
       "answer": "Ljuljačka",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-075",
@@ -793,8 +725,7 @@
       "answer": "Fontana",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-076",
@@ -803,8 +734,7 @@
       "answer": "Palma",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-077",
@@ -813,8 +743,7 @@
       "answer": "Gljiva",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-078",
@@ -823,8 +752,7 @@
       "answer": "Suncokret",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-079",
@@ -833,8 +761,7 @@
       "answer": "Grožđe",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-080",
@@ -843,8 +770,7 @@
       "answer": "Ananas",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-081",
@@ -853,8 +779,7 @@
       "answer": "Kukuruz",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-082",
@@ -865,8 +790,7 @@
         "jaje"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-083",
@@ -875,8 +799,7 @@
       "answer": "Hamburger",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-084",
@@ -885,8 +808,7 @@
       "answer": "Krafna",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-085",
@@ -895,8 +817,7 @@
       "answer": "Lizalica",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-086",
@@ -905,8 +826,7 @@
       "answer": "Čajnik",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-087",
@@ -915,8 +835,7 @@
       "answer": "Škare",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-088",
@@ -925,8 +844,7 @@
       "answer": "Ključ",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-089",
@@ -935,8 +853,7 @@
       "answer": "Žarulja",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-090",
@@ -945,8 +862,7 @@
       "answer": "Svijeća",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-091",
@@ -957,8 +873,7 @@
         "tv"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-092",
@@ -967,8 +882,7 @@
       "answer": "Fotoaparat",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-093",
@@ -977,8 +891,7 @@
       "answer": "Slušalice",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-094",
@@ -987,8 +900,7 @@
       "answer": "Mikrofon",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-095",
@@ -999,8 +911,7 @@
         "bubnjevi"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-096",
@@ -1009,8 +920,7 @@
       "answer": "Klavir",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-097",
@@ -1019,8 +929,7 @@
       "answer": "Harmonika",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-098",
@@ -1031,8 +940,7 @@
         "kovčeg"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-099",
@@ -1041,8 +949,7 @@
       "answer": "Šešir",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-100",
@@ -1051,8 +958,7 @@
       "answer": "Kruna",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-101",
@@ -1061,8 +967,7 @@
       "answer": "Čizma",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-102",
@@ -1071,8 +976,7 @@
       "answer": "Rukavica",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-103",
@@ -1084,8 +988,7 @@
         "škrinja"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-104",
@@ -1094,8 +997,7 @@
       "answer": "Pehar",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-105",
@@ -1104,8 +1006,7 @@
       "answer": "Školjka",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-106",
@@ -1114,8 +1015,7 @@
       "answer": "Morska zvijezda",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-107",
@@ -1124,8 +1024,7 @@
       "answer": "Otok",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-108",
@@ -1136,8 +1035,7 @@
         "grom"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-109",
@@ -1148,8 +1046,7 @@
         "pahulja"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-110",
@@ -1158,8 +1055,7 @@
       "answer": "Saturn",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-111",
@@ -1170,8 +1066,7 @@
         "vatra"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-112",
@@ -1180,8 +1075,7 @@
       "answer": "Vatromet",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-113",
@@ -1190,8 +1084,7 @@
       "answer": "Poklon",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-114",
@@ -1200,8 +1093,7 @@
       "answer": "Strašilo",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-115",
@@ -1210,8 +1102,7 @@
       "answer": "Paukova mreža",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-116",
@@ -1220,8 +1111,7 @@
       "answer": "Kostur",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-117",
@@ -1232,8 +1122,7 @@
         "tikva"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-118",
@@ -1242,8 +1131,7 @@
       "answer": "Kada",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-119",
@@ -1254,8 +1142,7 @@
         "četkica"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-120",
@@ -1264,8 +1151,7 @@
       "answer": "Dimnjak",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-121",
@@ -1277,8 +1163,7 @@
         "medvjedić"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-122",
@@ -1287,8 +1172,7 @@
       "answer": "Kokoš",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-123",
@@ -1297,8 +1181,7 @@
       "answer": "Jagoda",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-124",
@@ -1307,8 +1190,7 @@
       "answer": "Mrav",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

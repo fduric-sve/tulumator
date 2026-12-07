@@ -4,6 +4,11 @@
   "category": "Internet & words",
   "title": "One-star review",
   "intro": "Someone is deeply disappointed. By what?",
+  "howTo": [
+    "Read the one-star review on the TV.",
+    "Type what the reviewer is rating.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 30,
   "questions": [
     {
@@ -24,7 +29,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "osr-002",
@@ -40,7 +45,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "osr-003",
@@ -56,7 +61,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "osr-004",
@@ -70,7 +75,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "osr-005",
@@ -87,7 +92,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "osr-006",
@@ -101,7 +106,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-007",
@@ -118,7 +123,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-008",
@@ -137,7 +142,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-009",
@@ -154,7 +159,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-010",
@@ -164,7 +169,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-011",
@@ -179,7 +184,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-012",
@@ -192,7 +197,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-013",
@@ -209,7 +214,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-014",
@@ -223,7 +228,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-015",
@@ -233,7 +238,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-016",
@@ -243,7 +248,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-017",
@@ -257,7 +262,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-018",
@@ -276,7 +281,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-019",
@@ -288,7 +293,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-020",
@@ -303,7 +308,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-021",
@@ -313,7 +318,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-022",
@@ -330,7 +335,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-023",
@@ -346,7 +351,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-024",
@@ -364,7 +369,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-025",
@@ -374,7 +379,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-026",
@@ -387,7 +392,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-027",
@@ -397,7 +402,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-028",
@@ -411,7 +416,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-029",
@@ -428,7 +433,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-030",
@@ -445,7 +450,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-031",
@@ -460,7 +465,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-032",
@@ -474,7 +479,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-033",
@@ -488,7 +493,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-034",
@@ -501,7 +506,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-035",
@@ -515,7 +520,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-036",
@@ -532,7 +537,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-037",
@@ -547,7 +552,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-038",
@@ -563,7 +568,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-039",
@@ -578,7 +583,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-040",
@@ -594,7 +599,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-041",
@@ -609,7 +614,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-042",
@@ -626,7 +631,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-043",
@@ -643,7 +648,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-044",
@@ -653,7 +658,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-045",
@@ -676,7 +681,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "osr-046",
@@ -693,7 +698,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-047",
@@ -712,7 +717,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-048",
@@ -734,7 +739,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-049",
@@ -750,7 +755,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-050",
@@ -769,7 +774,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-051",
@@ -788,7 +793,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "osr-052",
@@ -798,7 +803,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "osr-053",
@@ -818,7 +823,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }

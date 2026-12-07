@@ -4,6 +4,11 @@
   "category": "Glazba",
   "title": "Tko to pjeva",
   "intro": "Naslov pjesme je na ekranu. Tko je izvodi?",
+  "howTo": [
+    "Pročitaj naslov pjesme na TV-u.",
+    "Odaberi tko je izvodi.",
+    "Točan odgovor nosi bodove, a brži nosi više."
+  ],
   "timeLimitSeconds": 15,
   "defaultQuestions": 4,
   "questions": [
@@ -20,7 +25,7 @@
         "Nick Cave"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "sg-002",
@@ -35,7 +40,7 @@
         "Petar Grašo"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "sg-003",
@@ -50,7 +55,7 @@
         "Azra"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "sg-004",
@@ -65,7 +70,7 @@
         "Parni valjak"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "sg-005",
@@ -80,7 +85,7 @@
         "Film"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "sg-006",
@@ -95,7 +100,7 @@
         "Aretha Franklin"
       ],
       "funFact": "Pjesmu je napisao i prvi snimio Otis Redding.",
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "sg-007",
@@ -110,7 +115,7 @@
         "Kate Bush"
       ],
       "funFact": "Pjesmu je napisao Prince.",
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "sg-008",
@@ -125,7 +130,7 @@
         "Pink Floyd"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "sg-009",
@@ -140,7 +145,7 @@
         "Alanis Morissette"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "sg-010",
@@ -155,7 +160,7 @@
         "The Verve"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "sg-011",
@@ -170,7 +175,7 @@
         "Vanna"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-012",
@@ -185,7 +190,7 @@
         "Tomislav Ivčić"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-013",
@@ -200,7 +205,7 @@
         "Parni valjak"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-014",
@@ -215,7 +220,7 @@
         "Riva"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-015",
@@ -230,7 +235,7 @@
         "Crvena jabuka"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-016",
@@ -245,7 +250,7 @@
         "Đavoli"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-017",
@@ -260,7 +265,7 @@
         "Bajaga i Instruktori"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-018",
@@ -275,7 +280,7 @@
         "Hari Mata Hari"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-019",
@@ -290,7 +295,7 @@
         "Massimo"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-020",
@@ -305,7 +310,7 @@
         "Josipa Lisac"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-021",
@@ -320,7 +325,7 @@
         "Adele"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-022",
@@ -335,7 +340,7 @@
         "Kylie Minogue"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-023",
@@ -350,7 +355,7 @@
         "Stevie Wonder"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-024",
@@ -365,7 +370,7 @@
         "Metallica"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-025",
@@ -380,7 +385,7 @@
         "Backstreet Boys"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-026",
@@ -395,7 +400,7 @@
         "Kesha"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-027",
@@ -410,7 +415,7 @@
         "Jasmin Stavros"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-028",
@@ -425,7 +430,7 @@
         "Oliver Dragojević"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-029",
@@ -440,7 +445,7 @@
         "Josipa Lisac"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-030",
@@ -455,7 +460,7 @@
         "Film"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-031",
@@ -470,7 +475,7 @@
         "Azra"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-032",
@@ -485,7 +490,7 @@
         "Plavi orkestar"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-033",
@@ -500,7 +505,7 @@
         "Jacques Houdek"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-034",
@@ -515,7 +520,7 @@
         "ET"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-035",
@@ -530,7 +535,7 @@
         "Zlatko Pejaković"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-036",
@@ -545,7 +550,7 @@
         "Krunoslav Kićo Slabinac"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-037",
@@ -560,7 +565,7 @@
         "Maja Šuput"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-038",
@@ -575,7 +580,7 @@
         "Doris Dragović"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-039",
@@ -590,7 +595,7 @@
         "TBF"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-040",
@@ -605,7 +610,7 @@
         "Dubioza kolektiv"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-041",
@@ -620,7 +625,7 @@
         "Hladno pivo"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-042",
@@ -635,7 +640,7 @@
         "Petar Grašo"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-043",
@@ -650,7 +655,7 @@
         "Novi fosili"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-044",
@@ -665,7 +670,7 @@
         "Neda Ukraden"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-045",
@@ -680,7 +685,7 @@
         "Arsen Dedić"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-046",
@@ -695,7 +700,7 @@
         "Hari Mata Hari"
       ],
       "funFact": "Pobjednička pjesma Eurovizije 2007.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-047",
@@ -710,7 +715,7 @@
         "Lionel Richie"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-048",
@@ -725,7 +730,7 @@
         "Nirvana"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-049",
@@ -740,7 +745,7 @@
         "Baccara"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-050",
@@ -755,7 +760,7 @@
         "The Animals"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sg-051",
@@ -770,7 +775,7 @@
         "Bee Gees"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-052",
@@ -785,7 +790,7 @@
         "Bon Jovi"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-053",
@@ -800,7 +805,7 @@
         "Deep Purple"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-054",
@@ -815,7 +820,7 @@
         "Pearl Jam"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-055",
@@ -830,7 +835,7 @@
         "Shakira"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-056",
@@ -845,7 +850,7 @@
         "Rihanna"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-057",
@@ -860,7 +865,7 @@
         "Selena Gomez"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-058",
@@ -875,7 +880,7 @@
         "Muse"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-059",
@@ -890,7 +895,7 @@
         "Post Malone"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sg-060",
@@ -905,7 +910,7 @@
         "Miley Cyrus"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     }
   ]
 }

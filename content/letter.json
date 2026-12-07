@@ -4,6 +4,12 @@
   "mode": "solo",
   "title": "Kategorija i slovo",
   "intro": "Kategorija i slovo: svatko upiše svoju riječ. Što nitko drugi nije napisao, nosi pune bodove.",
+  "howTo": [
+    "Na TV-u su kategorija i slovo.",
+    "Upiši riječ iz te kategorije koja počinje tim slovom.",
+    "Riječ koju nema nitko drugi nosi više bodova."
+  ],
+  "bestMin": 3,
   "timeLimitSeconds": 25,
   "defaultQuestions": 5,
   "questions": [

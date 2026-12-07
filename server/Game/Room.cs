@@ -8,7 +8,6 @@ public static class Phases
 {
     public const string Lobby = "Lobby";
     public const string RoundPick = "RoundPick";
-    public const string Wheel = "Wheel";
     public const string RoundIntro = "RoundIntro";
     public const string Wager = "Wager";
     public const string Reveal = "Reveal";
@@ -17,7 +16,7 @@ public static class Phases
 
     /// <summary>Anything else is a step of the current game module.</summary>
     public static bool IsCore(string phase) =>
-        phase is Lobby or RoundPick or Wheel or RoundIntro or Wager or Reveal or Scoreboard or FinalResults;
+        phase is Lobby or RoundPick or RoundIntro or Wager or Reveal or Scoreboard or FinalResults;
 }
 
 public class Player
@@ -63,10 +62,10 @@ public record PartyResult(List<(string Name, int Score)> Standings);
 public record PlaylistItem(string Id, int Questions, int Multiplier = 1);
 
 /// <summary>
-/// What the host sets up: the default playlist and which game-wide mechanics are on.
-/// LastPicks and GamesPerCategory are no longer used: the player in last place always picks the next game.
+/// What the host sets up: which game-wide mechanics are on. Playlist is what <see cref="Room.Start"/> plays;
+/// the menu starts games through <see cref="Room.Play"/> instead.
 /// </summary>
-public record GameConfig(List<PlaylistItem>? Playlist, bool Jokers = true, bool LastPicks = false, bool FinalWager = false, int GamesPerCategory = 0)
+public record GameConfig(List<PlaylistItem>? Playlist, bool Jokers = true, bool FinalWager = false)
 {
     /// <summary>"hr" or "en": which games are played and which language the screens speak.</summary>
     public string Language { get; init; } = "hr";
@@ -91,6 +90,32 @@ public record GameConfig(List<PlaylistItem>? Playlist, bool Jokers = true, bool 
     public bool Mini { get; init; } = true;
     /// <summary>The host's own challenges for last place; empty = the built-in ones.</summary>
     public List<string>? Challenges { get; init; }
+    /// <summary>Seconds after which the game moves on by itself where it waits for "Dalje"; 0 = it waits.</summary>
+    public int AutoNext { get; init; }
+    /// <summary>Every player's phone may move the game on and pause it, not just the leader's.</summary>
+    public bool AnyoneNext { get; init; }
+    /// <summary>The house Wi-Fi, shown on the TV for guests. Only the host screen ever gets these.</summary>
+    public string? WifiName { get; init; }
+    public string? WifiPassword { get; init; }
+    /// <summary>In a party, a card drawn with every table changes the rules of the next game.</summary>
+    public bool Twists { get; init; }
+    /// <summary>No TV in the room: every phone also shows what the TV would.</summary>
+    public bool NoTv { get; init; }
+    /// <summary>Which questions are preferred: 0 any, 1 easier (levels 1 and 2), 2 harder (levels 2 and 3).</summary>
+    public int Difficulty { get; init; }
+    /// <summary>Everyone against the game: each game has a points goal for the whole group, with a bonus for all when it is reached.</summary>
+    public bool TeamGoal { get; init; }
+}
+
+public record PlayerCheckpoint(string Id, string Token, string Name, string Color, int Score, int? Team, int Avatar, int Streak, List<string> Jokers);
+
+/// <summary>
+/// What is kept of a room across a server restart: who is in it and their points as of the last game boundary,
+/// and for a party in progress the games still to play (Remaining; the one being played counts as not played).
+/// </summary>
+public record RoomCheckpoint(string Code, string HostToken, List<PlayerCheckpoint> Players, GameConfig Config, List<string>? Remaining, int RoundsEach, bool Party)
+{
+    public DateTime Saved { get; init; }
 }
 
 /// <summary>
@@ -99,7 +124,7 @@ public record GameConfig(List<PlaylistItem>? Playlist, bool Jokers = true, bool 
 /// → Scoreboard after the game's last question → … → FinalResults.
 /// Not thread-safe and has no clock of its own: callers lock the room and pass the current time.
 /// </summary>
-public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scoring, IReadOnlyList<string>? recommended = null, Random? random = null, int gamesPerCategory = 0, HashSet<string>? used = null, IReadOnlyList<Round>? english = null)
+public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scoring, Random? random = null, HashSet<string>? used = null, IReadOnlyList<Round>? english = null)
 {
     /// <summary>The games in the language the room is set to. The English ones share ids with the Croatian ones.</summary>
     IReadOnlyList<Round> library => Config?.Language == "en" && english is { Count: > 0 } ? english : croatian;
@@ -118,7 +143,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         "Napravi deset čučnjeva prije sljedeće igre.",
         "Do sljedeće tablice ne smiješ reći „ne”.",
     ];
-    const int MaxNameLength = 12, PickSeconds = 20, WheelSeconds = 9, WagerSeconds = 25, WagerStep = 50, MaxStrokes = 4000;
+    const int MaxNameLength = 12, PickSeconds = 20, WagerSeconds = 25, WagerStep = 50, MaxStrokes = 4000;
     const string Fifty = "fifty", Double = "double", Steal = "steal";
     /// <summary>What a used superpower costs to buy back between questions.</summary>
     static readonly Dictionary<string, int> Prices = new() { [Fifty] = 300, [Double] = 500, [Steal] = 400 };
@@ -161,7 +186,39 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         public double Boost { get; init; } = 1;
         public Dictionary<string, object> State { get; } = [];
         public IRoundType Type => Source.Type;
+        /// <summary>The card drawn for this game with the table before it, if any.</summary>
+        public Twist? Twist { get; init; }
+        /// <summary>Who led when the game started; with the "Uteg za vodećeg" card they score half in it.</summary>
+        public string? Anchored { get; init; }
+        /// <summary>What every point in this game is multiplied by: the playlist's multiplier, doubled by the "Dvostruki bodovi" card.</summary>
+        public int Factor => Multiplier * (Twist == Room.Twist.Double ? 2 : 1);
+        /// <summary>The team goal: what the whole group has to score in this game (0 = no goal), what it has from the questions done, and whether the bonus was won.</summary>
+        public int Target { get; init; }
+        public int Reached { get; set; }
+        public bool Done { get; set; }
     }
+
+    /// <summary>The cards drawn between the games of a party. Each changes one rule of the next game.</summary>
+    public enum Twist { Double, Fast, RobinHood, Anchor, Blind }
+
+    static readonly Dictionary<Twist, (string Title, string Text)> TwistCards = new()
+    {
+        [Twist.Double] = ("Dvostruki bodovi", "U sljedećoj igri svaki bod vrijedi dvostruko."),
+        [Twist.Fast] = ("Brzi sat", "U sljedećoj igri svaki sat traje 30 % kraće."),
+        [Twist.RobinHood] = ("Robin Hood", "Vodeći upravo daje 500 bodova zadnjem na tablici."),
+        [Twist.Anchor] = ("Uteg za vodećeg", "Tko vodi na početku sljedeće igre, u njoj osvaja upola manje bodova."),
+        [Twist.Blind] = ("Naslijepo", "U sljedećoj igri nitko ne vidi bodove sve do tablice."),
+    };
+    const int RobinHoodGift = 500, FastMinSeconds = 5;
+    const double FastFactor = 0.7;
+
+    /// <summary>The card drawn with the table that is on the TV, waiting for the next game to start.</summary>
+    Twist? twistNext;
+    /// <summary>What the question being revealed adds to the team goal.</summary>
+    int goalNow;
+    /// <summary>Pictures taken in the photo game, by the random id in their address. Kept for the party: the look back at the end shows them.</summary>
+    readonly Dictionary<string, byte[]> photos = [];
+    public const int MaxPhotoGameBytes = 200_000;
 
     readonly Random rng = random ?? Random.Shared;
     readonly List<ActiveRound> rounds = [];
@@ -173,6 +230,8 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     readonly Dictionary<string, int> wagers = [];
     readonly Dictionary<string, (string Target, bool Right, int Win)> bets = []; // bettor id → who they bet on, on what, and what it pays
     readonly Dictionary<string, string> steals = []; // thief id → who they steal from
+    readonly Dictionary<string, int> firstTurn = []; // player id → the first step of this question in which they had something to answer
+    readonly List<Spectator> cheered = [];           // spectators paid for their pick on this question, to take it back on a recount
     HashSet<string> hits = [];                 // who scored on the question being revealed
     bool single;                               // one game from the menu: ends at its table and goes back to the menu, points kept
     (Player Player, string Text)? challenge;   // what last place has to do, shown with the table
@@ -196,21 +255,32 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     Dictionary<string, int> categoryBase = []; // scores when the current game began
 
     public string Code => code;
-    public string HostToken { get; } = NewToken();
+    public string HostToken { get; private set; } = NewToken();
     public List<Player> Players { get; } = [];
     public HashSet<string> HostConnections { get; } = [];
     public string Phase { get; private set; } = Phases.Lobby;
     // A new room starts simple: last place picks, challenges and the finale. Superpowers, bets, the vote and the mini-game
     // are extras the host turns on in the settings.
-    public GameConfig Config { get; private set; } = new(Recommended(croatian, recommended), Jokers: false, GamesPerCategory: gamesPerCategory) { VoteNext = false, Mini = false };
+    public GameConfig Config { get; private set; } = new(EveryQuizGame(croatian), Jokers: false) { VoteNext = false, Mini = false };
 
     /// <summary>End of the current timed step; null when the host moves the game on. Frozen while paused.</summary>
     public DateTimeOffset? Deadline { get; private set; }
     public bool Paused => pausedAt != null;
 
+    /// <summary>
+    /// When the game moves on by itself from a screen that otherwise waits for "Dalje" (Config.AutoNext). Kept apart from
+    /// Deadline, which means "answers are open".
+    /// </summary>
+    DateTimeOffset? autoAt;
+    /// <summary>When to look whether a player who dropped out was the last one a step was waiting for.</summary>
+    DateTimeOffset? graceAt;
+    /// <summary>What "Još vremena" has added to the current step so far.</summary>
+    TimeSpan added;
+    const int AutoIntroExtra = 4, AutoAfterMini = 4, GraceSeconds = 5, MoreSeconds = 15, MostMoreSeconds = 60;
+
     /// <summary>When <see cref="Tick"/> next has something to do.</summary>
     public DateTimeOffset? NextWake =>
-        Deadline is { } deadline && !Paused ? botPlan.Select(b => b.At).Append(deadline).Min() : null;
+        Paused ? null : botPlan.Select(b => (DateTimeOffset?)b.At).Append(Deadline).Append(autoAt).Append(graceAt).Min();
 
     ActiveRound Current => rounds[roundIndex];
     bool InModuleStep => ctx != null && !Phases.IsCore(Phase);
@@ -218,8 +288,32 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     bool IsLastQuestion => IsLastInCategory && categories.Count == 0;
     Round Game(string id) => library.First(r => r.Def.Id == id);
 
-    /// <summary>The player whose phone can move the game on: the first human still connected.</summary>
-    Player? Leader => Players.FirstOrDefault(p => !p.IsBot && p.Connected);
+    /// <summary>The player whose phone runs the game: whoever the host named, while connected; otherwise the first human still connected.</summary>
+    Player? Leader => chosenLeader is { Connected: true } ? chosenLeader : Players.FirstOrDefault(p => !p.IsBot && p.Connected);
+    Player? chosenLeader;
+
+    /// <summary>The host hands the phone controls to a player.</summary>
+    public bool SetLeader(string playerId)
+    {
+        if (Players.FirstOrDefault(p => p.Id == playerId && !p.IsBot) is not { } player) return false;
+        chosenLeader = player;
+        return true;
+    }
+
+    /// <summary>Whether this phone may move the game on, pause it and add time.</summary>
+    bool HasControls(Player player) => player == Leader || (Config.AnyoneNext && !player.IsBot && player.Connected);
+
+    /// <summary>Names of the human players who are not connected right now, for somebody at the door wondering who they were.</summary>
+    public List<string> Away => [.. Players.Where(p => !p.Connected).Select(p => p.Name)];
+
+    // The tie-break: one extra question for those who share first place at the end of a party.
+    bool tiebreak, tiebreakDone;
+    readonly HashSet<string> tiebreakers = [];
+    const string TiebreakTitle = "Razigravanje";
+
+    // A party cut short by a server restart: the games it had left, offered again in the menu.
+    List<string>? resume;
+    int resumeEach;
 
     // ---- lobby ----
 
@@ -295,6 +389,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     {
         if (Phase != Phases.Lobby) return false;
         Players.ForEach(p => p.Score = 0);
+        resume = null;
         return true;
     }
 
@@ -302,11 +397,21 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     public bool AddBot() =>
         Join($"Bot {Enumerable.Range(1, MaxPlayers).First(n => Players.All(p => p.Name != $"Bot {n}"))}", isBot: true).Player != null;
 
-    /// <summary>Takes a player or a bot out of the room and returns them. Only in the menu: a game in progress counts on its players.</summary>
+    /// <summary>
+    /// Whether somebody can be taken out right now. In the menu anybody; during an evening only a player who has
+    /// dropped out, and only between games (a game in progress counts on its players).
+    /// </summary>
+    bool Removable(Player player) =>
+        Phase == Phases.Lobby
+        || (!player.Connected && player != picker && Phase is Phases.Scoreboard or Phases.RoundPick or Phases.RoundIntro);
+
+    /// <summary>Takes a player or a bot out of the room and returns them.</summary>
     public Player? Remove(string playerId)
     {
-        if (Phase != Phases.Lobby || Players.FirstOrDefault(p => p.Id == playerId) is not { } player) return null;
+        if (Players.FirstOrDefault(p => p.Id == playerId) is not { } player || !Removable(player)) return null;
         Players.Remove(player);
+        if (challenge?.Player == player) challenge = null;
+        if (chosenLeader == player) chosenLeader = null;
         return player;
     }
 
@@ -327,13 +432,62 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         {
             Playlist = playlist,
             Language = Config.Language,
-            GamesPerCategory = Math.Clamp(config.GamesPerCategory, 0, 20),
             Speed = Math.Clamp(config.Speed, 0, 2),
             Length = Math.Clamp(config.Length, 0, 2),
             Volume = Math.Clamp(config.Volume, 0, 100),
+            AutoNext = Math.Clamp(config.AutoNext, 0, 30),
+            Difficulty = Math.Clamp(config.Difficulty, 0, 2),
+            WifiName = Short(config.WifiName),
+            WifiPassword = Short(config.WifiPassword),
             Challenges = [.. (config.Challenges ?? []).Select(c => c?.Trim() ?? "").Where(c => c.Length is > 0 and <= 120).Take(30)],
         };
         return true;
+    }
+
+    /// <summary>Trimmed and at most 64 characters; nothing at all when empty.</summary>
+    static string? Short(string? text) => text?.Trim() is { Length: > 0 } trimmed ? trimmed[..Math.Min(trimmed.Length, 64)] : null;
+
+    // ---- surviving a restart ----
+
+    /// <summary>The room as it should come back after a restart. Meant to be taken at game boundaries (see <see cref="AtBoundary"/>).</summary>
+    public RoomCheckpoint Export()
+    {
+        // In the menu: the offer still standing. At a table: the games not started. Otherwise the game being played counts too.
+        var left = Phase == Phases.Lobby ? resume
+            : single || Phase == Phases.FinalResults ? null
+            : Phase == Phases.Scoreboard ? [.. categories]
+            : rounds.Skip(roundIndex).Where(r => !tiebreak).Select(r => r.Def.Id).Concat(categories).Distinct().ToList();
+        return new RoomCheckpoint(
+            Code, HostToken,
+            [.. Players.Where(p => !p.IsBot).Select(p => new PlayerCheckpoint(p.Id, p.Token, p.Name, p.Color, p.Score, p.Team, p.Avatar, p.Streak, [.. p.Jokers.Order()]))],
+            Config, left is { Count: > 0 } ? left : null, Phase == Phases.Lobby ? resumeEach : roundsEach, left is { Count: > 0 });
+    }
+
+    /// <summary>Whether now is a moment whose state is worth keeping: the menu, a table between games, the end.</summary>
+    public bool AtBoundary => Phase is Phases.Lobby or Phases.Scoreboard or Phases.FinalResults;
+
+    /// <summary>Brings a new room back to what a checkpoint holds: in the menu, everybody disconnected until their phone rejoins with its token.</summary>
+    public void Restore(RoomCheckpoint checkpoint)
+    {
+        HostToken = checkpoint.HostToken;
+        Configure(checkpoint.Config);
+        Players.Clear();
+        foreach (var saved in checkpoint.Players.Take(MaxPlayers))
+        {
+            var player = new Player { Id = saved.Id, Token = saved.Token, Name = saved.Name, Color = saved.Color, Score = saved.Score, Team = saved.Team, Avatar = saved.Avatar, Streak = saved.Streak };
+            player.Jokers.UnionWith(saved.Jokers ?? []);
+            Players.Add(player);
+        }
+        resume = checkpoint.Party && checkpoint.Remaining?.Where(id => library.Any(g => g.Def.Id == id)).ToList() is { Count: > 0 } left ? left : null;
+        resumeEach = checkpoint.RoundsEach;
+    }
+
+    /// <summary>Picks up a party that a restart cut short: the games it had left, with the points as they stood.</summary>
+    public bool Resume(DateTimeOffset now)
+    {
+        if (resume is not { } left) return false;
+        var playlist = left.Select(Game).Select(g => new PlaylistItem(g.Def.Id, DefaultQuestions(g), g.Def.IsFinale ? 2 : 1)).ToList();
+        return Begin(playlist, false, now, resumeEach, keepPoints: true);
     }
 
     /// <summary>The reflex mini-game: the first tap after the button opens wins; a tap before it is out.</summary>
@@ -384,16 +538,12 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
 
     static int DefaultQuestions(Round game) => Math.Clamp(game.Def.DefaultQuestions ?? 5, 1, game.Type.MaxQuestions(game.Def));
 
-    static List<PlaylistItem> Recommended(IReadOnlyList<Round> library, IReadOnlyList<string>? ids)
-    {
-        var games = (ids ?? []).Select(id => library.FirstOrDefault(r => r.Def.Id == id)).OfType<Round>().ToList();
-        if (games.Count == 0) games = [.. library.Where(r => r.Def.IsQuiz)];
-        return [.. games.Select(game => new PlaylistItem(game.Def.Id, DefaultQuestions(game)))];
-    }
+    static List<PlaylistItem> EveryQuizGame(IReadOnlyList<Round> library) =>
+        [.. library.Where(r => r.Def.IsQuiz).Select(game => new PlaylistItem(game.Def.Id, DefaultQuestions(game)))];
 
     // ---- host intents ----
 
-    /// <summary>Starts the quiz as set up in the settings.</summary>
+    /// <summary>Plays Config.Playlist as one party. The screens start games through Play; this is how the tests line games up.</summary>
     public bool Start(DateTimeOffset now) => Begin(Config.Playlist ?? [], false, now);
 
     /// <summary>Questions in every game of the party being played, when the host set that; 0 leaves each game its own length.</summary>
@@ -414,7 +564,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     string? PartyProblem => Config.Teams ? TeamsProblem() : null;
 
     /// <summary>A party starts everybody from zero; a single game adds to the points already on the board.</summary>
-    bool Begin(List<PlaylistItem> playlist, bool oneGame, DateTimeOffset now, int each = 0)
+    bool Begin(List<PlaylistItem> playlist, bool oneGame, DateTimeOffset now, int each = 0, bool keepPoints = false)
     {
         if (Phase != Phases.Lobby || Players.Count == 0 || playlist.Count == 0) return false;
         if (playlist.Any(item => Problem(Game(item.Id)) != null)) return false;
@@ -426,14 +576,18 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         miniAt = null;
         playing = playlist;
         single = oneGame;
-        if (!single) Players.ForEach(p => p.Score = 0);
-        Players.ForEach(p => p.Streak = 0);
+        resume = null;
+        tiebreak = tiebreakDone = false;
+        twistNext = null;
+        photos.Clear();
+        if (!single && !keepPoints) Players.ForEach(p => p.Score = 0);
+        if (!keepPoints) Players.ForEach(p => p.Streak = 0);
         challenge = null;
         rounds.Clear();
         categories.Clear();
         categories.AddRange(playlist.Select(item => item.Id).Distinct());
         categoryCount = categories.Count;
-        foreach (var player in Players)
+        foreach (var player in Players.Where(_ => !keepPoints)) // a resumed party keeps the superpowers as they were
         {
             player.Jokers.Clear();
             if (Config.Jokers) player.Jokers.UnionWith([Fifty, Double, Steal]);
@@ -442,12 +596,30 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         return true;
     }
 
-    /// <summary>"Dalje" on the leader's phone, so nobody has to walk to the laptop. Only where the game waits for the host.</summary>
+    /// <summary>"Dalje" on a phone, so nobody has to walk to the laptop. Only where the game waits for the host.</summary>
     public bool PlayerNext(Player player, DateTimeOffset now)
     {
-        if (player != Leader || Deadline != null || Phase == Phases.FinalResults) return false;
-        return Phase == Phases.Lobby ? Start(now) : Next(now);
+        if (!HasControls(player) || Deadline != null || Phase is Phases.FinalResults or Phases.Lobby) return false;
+        return Next(now);
     }
+
+    public bool PlayerPause(Player player, DateTimeOffset now) => HasControls(player) && TogglePause(now);
+    public bool PlayerAddTime(Player player, DateTimeOffset now) => HasControls(player) && AddTime(now);
+
+    /// <summary>More time for the step that is running: a quarter of a minute per press, up to a minute per step.</summary>
+    public bool AddTime(DateTimeOffset now)
+    {
+        if (Deadline is not { } deadline || Paused || now >= deadline || added.TotalSeconds + MoreSeconds > MostMoreSeconds) return false;
+        var more = TimeSpan.FromSeconds(MoreSeconds);
+        added += more;
+        Deadline = deadline + more;
+        stepDuration += more; // so the share of the clock left, which speed points go by, never passes 1
+        for (var i = 0; i < botPlan.Count; i++) botPlan[i] = (botPlan[i].At + more, botPlan[i].Bot);
+        return true;
+    }
+
+    /// <summary>The leader abandons the game from the phone, like "Resetiraj igru" on the laptop.</summary>
+    public bool PlayerReset(Player player) => player == Leader && Reset();
 
     /// <summary>The leader picks from the menu on the phone.</summary>
     public bool PlayerPlay(Player player, IReadOnlyList<string> ids, DateTimeOffset now) => player == Leader && Play(ids, now);
@@ -458,11 +630,16 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         string Key(QuestionDef q) => $"{def.Id}/{q.Id}";
         // Everything in this game has been asked: start it over.
         if (def.Questions.All(q => usedQuestions.Contains(Key(q)))) usedQuestions.ExceptWith(def.Questions.Select(Key));
+        // Not asked yet first; among those the host's own questions, then the level the host asked for (the finale takes any).
+        bool Preferred(QuestionDef q) => def.IsFinale || Config.Difficulty switch { 1 => (q.Level ?? 2) <= 2, 2 => (q.Level ?? 2) >= 2, _ => true };
         var picked = def.Questions
             .OrderBy(q => usedQuestions.Contains(Key(q)))
+            .ThenBy(q => !q.Own)
+            .ThenBy(q => !Preferred(q))
             .ThenBy(_ => rng.Next())
             .Take(count)
-            .OrderBy(q => def.Questions.IndexOf(q))
+            .OrderBy(q => !q.Own) // the host's own open the game; the rest keep file order
+            .ThenBy(q => def.Questions.IndexOf(q))
             .ToList();
         usedQuestions.UnionWith(picked.Select(Key));
         return picked;
@@ -546,11 +723,12 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
 
     public bool TogglePause(DateTimeOffset now)
     {
-        if (Deadline is not { } deadline) return false;
+        if (Deadline == null && autoAt == null) return false;
         if (pausedAt is { } at)
         {
             var pausedFor = now - at;
-            Deadline = deadline + pausedFor;
+            Deadline += pausedFor;
+            autoAt += pausedFor;
             for (var i = 0; i < botPlan.Count; i++) botPlan[i] = (botPlan[i].At + pausedFor, botPlan[i].Bot);
             pausedAt = null;
         }
@@ -566,10 +744,14 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     }
 
     /// <summary>A click on the host screen that the current game understands (accept an answer, merge two…).</summary>
-    public bool HostAction(JsonElement action)
+    public bool HostAction(JsonElement action, DateTimeOffset? now = null)
     {
         if (ctx == null || (!InModuleStep && Phase != Phases.Reveal) || !Current.Type.HostAction(ctx, action)) return false;
-        if (Phase == Phases.Reveal) ApplyGains();
+        if (Phase == Phases.Reveal)
+        {
+            ApplyGains();
+            if (now is { } at && !Paused) ArmAuto(at); // the host is still judging: the countdown starts over
+        }
         return true;
     }
 
@@ -611,15 +793,67 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         if (step.Multi) return null; // the module keeps its own record and the step runs until time is up
 
         answers[player.Id] = new Submission(value.Clone(), (deadline - now) / stepDuration);
-        if (Players.Where(p => p.Connected && type.Input(ctx, p) is { Passive: false }).All(p => answers.ContainsKey(p.Id)))
+        if (Players.Where(p => p.Connected && InputFor(p) is { Passive: false }).All(p => answers.ContainsKey(p.Id)))
             EndStep(now);
         return null;
     }
 
-    /// <summary>Plays a superpower on this question. "Krađa" takes a fixed amount from the chosen player (the leader when none is named).</summary>
-    public bool UseJoker(Player player, string kind, string? targetId = null)
+    /// <summary>
+    /// A picture taken in the photo game (it comes over HTTP: too big for the hub). Filed under a random address and handed
+    /// in as the player's answer for the step, so everything that follows an answer follows this too.
+    /// </summary>
+    public string? SubmitPhoto(Player player, byte[] jpeg, DateTimeOffset now)
     {
-        if (!Config.Jokers || !InModuleStep || Deadline == null || Paused || !player.Jokers.Contains(kind)) return false;
+        if (!InModuleStep || InputFor(player)?.Type != "photo" || Answered(player)) return "Sad se ne slika.";
+        var (id, question) = (NewToken(), ctx!);
+        var url = $"/photo/{Code}/{id}";
+        photos[id] = jpeg;
+        question.State[PhotoRound.PhotoKey(player)] = url;
+        var error = Submit(player, JsonSerializer.SerializeToElement(url), now);
+        if (error != null)
+        {
+            photos.Remove(id);
+            question.State.Remove(PhotoRound.PhotoKey(player));
+        }
+        return error;
+    }
+
+    public byte[]? Photo(string id) => photos.GetValueOrDefault(id);
+
+    /// <summary>A player's connection went. If they do not come back within a few seconds, the step stops waiting for them.</summary>
+    public void Dropped(DateTimeOffset now) => graceAt = now + TimeSpan.FromSeconds(GraceSeconds);
+
+    /// <summary>
+    /// Ends the running step when nobody connected is left to answer it, as the clock would. Not when no human is
+    /// connected at all: a room of sleeping phones should not race through the game.
+    /// </summary>
+    bool EndIfNobodyIsLeft(DateTimeOffset now)
+    {
+        if (Deadline == null || Players.All(p => p.IsBot || !p.Connected)) return false;
+        var waiting = Players.Where(p => p.Connected && InputFor(p) is { Passive: false });
+        if (Phase == Phases.RoundPick)
+        {
+            if (waiting.Any(p => !pickVotes.ContainsKey(p.Id))) return false;
+            ResolvePick(0, now);
+        }
+        else if (Phase == Phases.Wager)
+        {
+            if (waiting.Any(p => !wagers.ContainsKey(p.Id))) return false;
+            EnterStep(0, now);
+        }
+        else
+        {
+            if (!InModuleStep || steps[stepIndex].Multi || waiting.Any(p => !ctx!.For(Phase).ContainsKey(p.Id))) return false;
+            EndStep(now);
+        }
+        return true;
+    }
+
+    /// <summary>Plays a superpower on this question. "Krađa" takes a fixed amount from the chosen player (the leader when none is named).</summary>
+    public bool UseJoker(Player player, string kind, string? targetId = null, DateTimeOffset? now = null)
+    {
+        if (!Config.Jokers || tiebreak || !InModuleStep || Deadline == null || Paused || !player.Jokers.Contains(kind)) return false;
+        if (!JokerOpen(player, now ?? Deadline.Value - stepDuration)) return false;
         if (Current.Type.Input(ctx!, player) is not { Passive: false } || Answered(player)) return false;
         if (kind == Fifty && Current.Type.WrongOptions(ctx!) == null) return false;
         if (kind == Steal)
@@ -634,10 +868,21 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         return true;
     }
 
+    /// <summary>
+    /// Superpowers are for the start of a question, before anything is known about how it will go: a player's first step
+    /// with something to answer, and where that step takes many answers (a list, a turn of explaining), its first half.
+    /// </summary>
+    bool JokerOpen(Player player, DateTimeOffset now) =>
+        InModuleStep && Deadline is { } deadline && firstTurn.GetValueOrDefault(player.Id, -1) == stepIndex
+        && (!steps[stepIndex].Multi || (deadline - (pausedAt ?? now)) * 2 >= stepDuration);
+
+    /// <summary>Bets need a question somebody can get wrong; in games where everybody scores something they would be free points.</summary>
+    bool BetsOpen => Config.Jokers && !tiebreak && InModuleStep && Deadline != null && Current.Type.Bets;
+
     /// <summary>A bet that another player gets this question right, or wrong. One per question, placed while the clock runs.</summary>
     public bool Bet(Player player, string targetId, bool right)
     {
-        if (!Config.Jokers || !InModuleStep || Deadline == null || Paused || bets.ContainsKey(player.Id)) return false;
+        if (!BetsOpen || Paused || bets.ContainsKey(player.Id)) return false;
         if (Players.FirstOrDefault(p => p.Id == targetId) is not { } target || target == player) return false;
         if (Current.Type.Input(ctx!, target) is not { Passive: false }) return false; // only on somebody who is answering
         bets[player.Id] = (targetId, right, BetPays(target, right));
@@ -682,13 +927,25 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     /// <summary>Plays due bot answers and ends the step when its time is up. Returns whether anything changed.</summary>
     public bool Tick(DateTimeOffset now)
     {
-        if (Deadline is not { } deadline || Paused) return false;
+        if (Paused) return false;
         var changed = false;
+        if (graceAt <= now)
+        {
+            graceAt = null;
+            changed = EndIfNobodyIsLeft(now);
+        }
+        if (autoAt <= now) return Next(now);
+        if (Deadline is not { } deadline) return changed;
         foreach (var (_, bot) in botPlan.Where(b => b.At <= now).ToList())
         {
             if (Deadline != deadline) break; // a bot's answer ended the step
             botPlan.RemoveAll(b => b.Bot == bot);
             if (InputFor(bot) is not { } spec) continue;
+            if (spec.Type == "photo") // a bot has no camera
+            {
+                changed |= SubmitPhoto(bot, PhotoRound.Placeholder, now) == null;
+                continue;
+            }
             var answer = (InModuleStep ? Current.Type.BotAnswer(ctx!, bot, rng) : null) ?? RandomAnswer(spec);
             if (answer is { } value) changed |= Submit(bot, value, now) == null;
         }
@@ -761,11 +1018,22 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         {
             var game = Game(item.Id);
             var count = roundsEach > 0 && !game.Def.IsFinale ? Math.Clamp(roundsEach, 1, game.Type.MaxQuestions(game.Def)) : QuestionsIn(game, item.Questions);
-            rounds.Add(new ActiveRound(game, game.Def with { Questions = Sample(game.Def, count) }, item.Multiplier) { Booster = pickedBy?.Id, Boost = pickedBy == null ? 1 : BoostNow() });
+            var round = new ActiveRound(game, game.Def with { Questions = Sample(game.Def, count) }, item.Multiplier)
+            {
+                Booster = pickedBy?.Id,
+                Boost = pickedBy == null ? 1 : BoostNow(),
+                Twist = twistNext,
+                Anchored = twistNext == Twist.Anchor ? Players.MaxBy(p => p.Score)?.Id : null,
+            };
+            // The team goal: a good answer from everybody on every question, to the nearest hundred.
+            var target = (int)Math.Round(Players.Count * round.Def.Questions.Count * game.Type.Par * round.Factor / 100.0) * 100;
+            rounds.Add(Config.TeamGoal && Config.Scores ? round with { Target = target } : round);
         }
+        twistNext = null;
 
         StopTimer();
         Phase = Phases.RoundIntro;
+        ArmAuto(now);
     }
 
     /// <summary>Where a finished (or skipped) question leads: the scoreboard comes only at the end of a category.</summary>
@@ -777,10 +1045,13 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             if (streakHits != null)
                 foreach (var player in Players) player.Streak = streakHits.Contains(player.Id) ? player.Streak + 1 : 0;
             Count();
+            Current.Reached += goalNow;
         }
         if (IsLastQuestion && !Config.Scores) ToMenu(); // played for fun: straight back to the menu
+        else if (IsLastQuestion && !single && BeginTiebreak(now)) { }
         else if (IsLastQuestion && !single)
         {
+            tiebreak = false;
             Phase = Phases.FinalResults;
             Finished = new PartyResult(TeamParty
                 ? [.. TeamTable().Select(t => ($"{t.Name} ({string.Join(", ", t.Members)})", t.Score))]
@@ -797,8 +1068,75 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             miniAt = Config.Mini && !single && Players.Count > 1 ? now + TimeSpan.FromSeconds(4 + Random.Shared.NextDouble() * 5) : null;
             miniWinner = null;
             miniOut.Clear();
+            if (Config.Twists && !single) DrawTwist();
+            ArmAuto(now);
         }
         else Advance(now);
+    }
+
+    /// <summary>
+    /// When a party ends with first place shared, the tied players get one more question from the finale game; the fastest
+    /// right answer earns a single point, enough to settle the order. Once per party, and not in teams.
+    /// </summary>
+    bool BeginTiebreak(DateTimeOffset now)
+    {
+        if (tiebreakDone || TeamParty || library.FirstOrDefault(g => g.Def.IsFinale) is not { } finale) return false;
+        var top = Players.Max(p => p.Score);
+        var tied = Players.Where(p => p.Score == top).ToList();
+        if (tied.Count < 2) return false;
+        tiebreak = tiebreakDone = true;
+        tiebreakers.Clear();
+        tiebreakers.UnionWith(tied.Select(p => p.Id));
+        var def = finale.Def with
+        {
+            Title = TiebreakTitle,
+            Intro = $"Izjednačeno na vrhu: {string.Join(", ", tied.Select(p => p.Name))}. Odlučuje jedno pitanje: tko prvi točno odgovori.",
+            HowTo = null,
+            Questions = Sample(finale.Def, 1),
+        };
+        rounds.Add(new ActiveRound(finale, def, 1));
+        roundIndex = rounds.Count - 1;
+        questionIndex = 0;
+        gains = null;
+        ctx = null;
+        Phase = Phases.RoundIntro;
+        ArmAuto(now);
+        return true;
+    }
+
+    /// <summary>Draws the card for the next game, shown with the table. Robin Hood acts at once, and only when there is somebody to take from and give to.</summary>
+    void DrawTwist()
+    {
+        var leader = Players.MaxBy(p => p.Score)!;
+        var last = Players.OrderBy(p => p.Score).ThenByDescending(Players.IndexOf).First();
+        var cards = Enum.GetValues<Twist>().Where(t => t != Twist.RobinHood || (leader != last && leader.Score >= RobinHoodGift && leader.Score > last.Score)).ToList();
+        twistNext = cards[rng.Next(cards.Count)];
+        if (twistNext != Twist.RobinHood) return;
+        leader.Score -= RobinHoodGift;
+        last.Score += RobinHoodGift;
+        // The table keeps showing what each of them won in the game just played.
+        categoryBase[leader.Id] = categoryBase.GetValueOrDefault(leader.Id) - RobinHoodGift;
+        categoryBase[last.Id] = categoryBase.GetValueOrDefault(last.Id) + RobinHoodGift;
+    }
+
+    /// <summary>The card in force: the one just drawn with the table, or the one of the game being played (until its own table).</summary>
+    Twist? TwistNow => twistNext ?? (Phase is Phases.Lobby or Phases.FinalResults or Phases.Scoreboard or Phases.RoundPick || rounds.Count == 0 ? null : Current.Twist);
+
+    /// <summary>With the "Naslijepo" card nobody sees points while the game is played.</summary>
+    bool Blind => twistNext == null && TwistNow == Twist.Blind;
+
+    /// <summary>Starts the wait after which a screen that waits for "Dalje" moves on by itself, if the host turned that on.</summary>
+    void ArmAuto(DateTimeOffset now)
+    {
+        double? seconds = Config.AutoNext <= 0 ? null : Phase switch
+        {
+            Phases.Reveal => Config.AutoNext,
+            Phases.RoundIntro => Config.AutoNext + AutoIntroExtra,
+            // The table stays up long enough for the reflex mini-game to open and be won.
+            Phases.Scoreboard => Math.Max(2 * Config.AutoNext, miniAt is { } opens ? (opens - now).TotalSeconds + AutoAfterMini : 0),
+            _ => null,
+        };
+        autoAt = seconds is { } wait ? now + TimeSpan.FromSeconds(wait) : null;
     }
 
     /// <summary>Adds the question just played to everybody's tally for the awards.</summary>
@@ -863,15 +1201,19 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             RoundState = round.State,
         };
         gains = null;
+        goalNow = 0;
         activeJokers.Clear();
         wagers.Clear();
         bets.Clear();
         steals.Clear();
+        firstTurn.Clear();
+        cheered.Clear();
         Audience.ForEach(s => s.Pick = null);
         steps = round.Type.Steps(ctx);
 
-        if (steps.Count == 0) Reveal(); // nothing to play (e.g. a duel without two players)
-        else if (Config.FinalWager && IsLastQuestion && Players.Any(p => MaxWager(p) > 0))
+        if (steps.Count == 0) Reveal(now); // nothing to play (e.g. a duel without two players)
+        // The wager is on getting it right, so it needs a game with wrong answers.
+        else if (Config.FinalWager && !tiebreak && IsLastQuestion && round.Type.Bets && Players.Any(p => MaxWager(p) > 0))
         {
             Phase = Phases.Wager;
             StartTimer(TimeSpan.FromSeconds(WagerSeconds), now);
@@ -883,7 +1225,10 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     {
         stepIndex = index;
         Phase = ctx!.Step = steps[index].Key;
-        if (steps[index].Seconds > 0) StartTimer(TimeSpan.FromSeconds(steps[index].Seconds * SpeedFactor[Config.Speed]), now);
+        foreach (var player in Players.Where(p => InputFor(p) is { Passive: false })) firstTurn.TryAdd(player.Id, index);
+        var seconds = steps[index].Seconds * SpeedFactor[Config.Speed];
+        if (Current.Twist == Twist.Fast) seconds = Math.Max(FastMinSeconds, seconds * FastFactor);
+        if (steps[index].Seconds > 0) StartTimer(TimeSpan.FromSeconds(seconds), now);
         else StopTimer();
     }
 
@@ -891,17 +1236,16 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     {
         steps = Current.Type.Steps(ctx!); // later steps may depend on what was just submitted
         if (stepIndex + 1 < steps.Count) EnterStep(stepIndex + 1, now);
-        else Reveal();
+        else Reveal(now);
     }
 
-    void Reveal()
+    void Reveal(DateTimeOffset now)
     {
         StopTimer();
         Phase = ctx!.Step = Phases.Reveal;
         ctx.Revealed = true;
         ApplyGains();
-        foreach (var spectator in Audience.Where(s => s.Pick != null && gains!.GetValueOrDefault(s.Pick!) > 0))
-            spectator.Score += scoring.AudiencePick;
+        ArmAuto(now);
     }
 
     void Advance(DateTimeOffset now)
@@ -920,6 +1264,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             roundIndex++;
             questionIndex = 0;
             Phase = Phases.RoundIntro;
+            ArmAuto(now);
         }
         else if (categories.Count > 0) BeginCategory(now);
         else if (single) ToMenu(); // one game from the menu: its table was the end
@@ -930,6 +1275,8 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     {
         stepDuration = duration;
         Deadline = now + duration;
+        autoAt = null;
+        added = TimeSpan.Zero;
         pausedAt = null;
         botPlan.Clear();
         foreach (var bot in Players.Where(p => p.IsBot && InputFor(p) is { Passive: false }))
@@ -944,6 +1291,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     void StopTimer()
     {
         Deadline = null;
+        autoAt = null;
         pausedAt = null;
         botPlan.Clear();
     }
@@ -956,18 +1304,40 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         if (gains != null)
             foreach (var player in Players) player.Score -= gains.GetValueOrDefault(player.Id);
         gains = ComputeGains();
+        var scored = gains.Where(g => g.Value > 0).Select(g => g.Key).ToHashSet();
+        if (Current.Target > 0)
+        {
+            // The team goal counts what everybody won; on the game's last question it is settled, and reaching it pays everybody.
+            goalNow = gains.Values.Where(g => g > 0).Sum();
+            Current.Done = questionIndex + 1 == Current.Def.Questions.Count && Current.Reached + goalNow >= Current.Target;
+            if (Current.Done)
+                foreach (var player in Players) gains[player.Id] = gains.GetValueOrDefault(player.Id) + scoring.TeamGoalBonus;
+        }
         foreach (var player in Players) player.Score += gains.GetValueOrDefault(player.Id);
+        // Spectators score when the player they cheered for does, and that can change with a correction too.
+        cheered.ForEach(s => s.Score -= scoring.AudiencePick);
+        cheered.Clear();
+        cheered.AddRange(Audience.Where(s => s.Pick != null && scored.Contains(s.Pick)));
+        cheered.ForEach(s => s.Score += scoring.AudiencePick);
     }
 
     Dictionary<string, int> ComputeGains()
     {
         var raw = Current.Type.Score(ctx!);
+        if (tiebreak)
+        {
+            // The fastest right answer among the tied (the game's own points grow with speed) takes one point; nothing else moves.
+            var right = raw.Where(g => g.Value > 0 && tiebreakers.Contains(g.Key)).ToList();
+            streakHits = null;
+            hits = [.. right.Where(g => g.Value == right.Max(r => r.Value)).Select(g => g.Key)];
+            return hits.ToDictionary(id => id, _ => 1);
+        }
         hits = [.. raw.Where(g => g.Value > 0).Select(g => g.Key)];
         // The streak asks for a right answer, not just for points: half an order put right does not keep it going.
         streakHits = Current.Type.Streaks
             ? [.. Players.Where(p => hits.Contains(p.Id) && Current.Type.IsCorrect(ctx!, p, raw.GetValueOrDefault(p.Id))).Select(p => p.Id)]
             : null;
-        var result = raw.ToDictionary(g => g.Key, g => Math.Min(g.Value, scoring.MaxPerQuestion) * Current.Multiplier);
+        var result = raw.ToDictionary(g => g.Key, g => Math.Min(g.Value, scoring.MaxPerQuestion) * Current.Factor);
 
         // From the third question in a row a player scores on, each one brings a bonus.
         foreach (var player in Players.Where(p => streakHits?.Contains(p.Id) == true && p.Streak >= 2))
@@ -975,6 +1345,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
 
         // Whoever picked this game from last place plays it for more points.
         if (Current.Booster is { } booster && result.GetValueOrDefault(booster) > 0) result[booster] = (int)Math.Round(result[booster] * Current.Boost);
+        if (Current.Anchored is { } anchored && result.GetValueOrDefault(anchored) > 0) result[anchored] /= 2;
 
         foreach (var (playerId, jokers) in activeJokers.Where(j => j.Value.Contains(Double)))
             result[playerId] = result.GetValueOrDefault(playerId) * 2;
@@ -1013,12 +1384,13 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             return MaxWager(player) > 0
                 ? new InputSpec("slider") { Min = 0, Max = MaxWager(player), StepSize = WagerStep, Unit = "bodova", Label = "Koliko ulažeš?" }
                 : null;
-        if (!InModuleStep || Current.Type.Input(ctx!, player) is not { } spec) return null;
+        if (!InModuleStep || (tiebreak && !tiebreakers.Contains(player.Id)) || Current.Type.Input(ctx!, player) is not { } spec) return null;
 
         if (activeJokers.GetValueOrDefault(player.Id)?.Contains(Fifty) == true && Current.Type.WrongOptions(ctx!) is { } wrong)
         {
             var playerRng = new Random(ctx!.Seed ^ Players.IndexOf(player));
-            spec = spec with { Disabled = [.. wrong.OrderBy(_ => playerRng.Next()).Take(2)] };
+            // Two wrong answers go, but one always stays next to the right one.
+            spec = spec with { Disabled = [.. wrong.OrderBy(_ => playerRng.Next()).Take(Math.Min(2, wrong.Count - 1))] };
         }
         return spec;
     }
@@ -1088,6 +1460,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             // While paused the deadline keeps its distance from ServerNow, so clients show a frozen countdown.
             Deadline = Deadline is { } deadline ? serverNow + (long)(deadline - (pausedAt ?? now)).TotalMilliseconds : (long?)null,
             DurationMs = Deadline != null ? (long)stepDuration.TotalMilliseconds : (long?)null,
+            AutoAt = AutoAtMs(now),
             Players = Players.Select(p =>
             {
                 var answered = Answered(p);
@@ -1099,12 +1472,13 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
                     p.Score,
                     p.Connected,
                     p.IsBot,
+                    Removable = Removable(p),
                     Answered = answered,
                     // Somebody the game is waiting for; players with nothing to do in this step are neither.
                     Waiting = Deadline != null && !answered && InputFor(p) is { Passive: false },
                     // At Reveal: points from this question. On the boards: points from the whole game.
                     Gain = Phase is Phases.Scoreboard or Phases.FinalResults ? p.Score - categoryBase.GetValueOrDefault(p.Id)
-                        : Phase == Phases.Reveal && gains != null ? gains.GetValueOrDefault(p.Id)
+                        : Phase == Phases.Reveal && gains != null && !Blind ? gains.GetValueOrDefault(p.Id)
                         : (int?)null,
                     Leader = p == leader,
                     p.Team,
@@ -1139,17 +1513,24 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
                     QuestionCount = Current.Def.Questions.Count,
                     // The TV preloads these during the intro, before any timer starts.
                     Images = me == null ? Current.Def.Questions.Select(q => q.Image).OfType<string>().ToList() : null,
+                    // The rules in a few short lines, for the intro.
+                    Current.Def.HowTo,
+                    Tiebreak = tiebreak,
                 }
                 : null,
-            Question = me == null ? HostQuestionNow() : null,
+            // Without a TV in the room every phone shows what the TV would.
+            Question = me == null || Config.NoTv ? HostQuestionNow() : null,
+            NoTv = Config.NoTv,
+            Twist = TwistView(),
+            Goal = GoalView(),
             Lobby = me == null && Phase == Phases.Lobby
                 ? new
                 {
-                    Library = library.Where(g => g.Def.IsQuiz).Select(g => new { g.Def.Id, g.Def.Title, Category = g.Def.CategoryName, Max = g.Type.MaxQuestions(g.Def), Default = DefaultQuestions(g) }).ToList(),
                     Config,
-                    Recommended = Recommended(library, recommended),
                     Hall,
                     PartyProblem,
+                    // A party that a restart cut short can be picked up where it stopped.
+                    Resume = resume is { } left ? new { Games = left.Count } : null,
                 }
                 : null,
             // The main menu, for the TV and for the leader's phone. Games that need more players than are in the room are
@@ -1158,7 +1539,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             Menu = Phase == Phases.Lobby && (me == null || me == leader)
                 // Every game is its own card. The party shelves come first, then the quiz categories by name.
                 ? library.Where(g => !g.Def.IsFinale && (Players.Count == 0 || Players.Count >= g.Type.MinPlayers)).OrderBy(g => g.Def.IsQuiz).ThenBy(g => g.Def.IsPairs).ThenBy(g => g.Def.IsQuiz ? g.Def.Group : "", StringComparer.CurrentCulture)
-                    .Select(g => new { g.Def.Id, g.Def.Title, g.Def.Intro, Mode = g.Def.Mode ?? Quiz, g.Def.Group, Problem = Players.Count == 0 ? null : Problem(g), Questions = QuestionsIn(g, DefaultQuestions(g)), QuestionSeconds = QuestionSeconds(g) })
+                    .Select(g => new { g.Def.Id, g.Def.Title, g.Def.Intro, Mode = g.Def.Mode ?? Quiz, g.Def.Group, Problem = Players.Count == 0 ? null : Problem(g), Questions = QuestionsIn(g, DefaultQuestions(g)), QuestionSeconds = QuestionSeconds(g), g.Def.BestMin, g.Def.BestMax })
                     .ToList()
                 : null,
             // What last place has to do in the next game (with the table, in a party).
@@ -1176,10 +1557,12 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             Teams = TeamParty && Phase != Phases.Lobby ? TeamTable().Select(t => new { t.Team, t.Name, t.Score, t.Members }).ToList() : null,
             Config.Volume,
             // Whether this screen may show points right now: the TV always does when the game is played for points.
-            ShowPoints = Config.Scores && (me == null || Config.PhonePoints || Phase is Phases.Scoreboard or Phases.FinalResults),
+            ShowPoints = Config.Scores && !Blind && (me == null || Config.PhonePoints || Phase is Phases.Scoreboard or Phases.FinalResults),
             MeId = me?.Id,
-            // Label of the "move on" button on the leader's phone; null for everybody else and while a timer runs.
-            Next = me == null || me != leader || Deadline != null || Phase is Phases.FinalResults or Phases.Lobby ? null : "Dalje",
+            // Label of the "move on" button on a phone that may press it; null for everybody else and while a timer runs.
+            Next = me == null || !HasControls(me) || Deadline != null || Phase is Phases.FinalResults or Phases.Lobby ? null : "Dalje",
+            // Whether this phone may pause the game and add time.
+            Controls = me != null && HasControls(me),
             Input = me != null ? InputFor(me) : null,
             Reveal = me != null && Phase == Phases.Reveal ? Current.Type.PlayerView(ctx!, me) : null,
             Jokers = me != null && Config.Jokers && inGame
@@ -1187,18 +1570,21 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
                     activeJokers.GetValueOrDefault(me.Id)?.Contains(kind) == true ? "active"
                     : !me.Jokers.Contains(kind) ? "used"
                     : kind == Fifty && (!InModuleStep || Current.Type.WrongOptions(ctx!) == null) ? "unavailable"
+                    : tiebreak || (InModuleStep && !JokerOpen(me, now)) ? "unavailable"
                     : "ready")
                 : null,
             // Superpowers this player has used up and may buy back right now, with their prices.
             Shop = me != null && ShopOpen ? Prices.Where(p => !me.Jokers.Contains(p.Key)).ToDictionary(p => p.Key, p => p.Value) : null,
             // Betting on another player: open while the clock runs and this player has not bet yet; MyBet is the bet placed.
-            CanBet = me != null && Config.Jokers && InModuleStep && Deadline != null && !bets.ContainsKey(me.Id)
+            CanBet = me != null && BetsOpen && !bets.ContainsKey(me.Id)
                 ? Players.Where(p => p != me && Current.Type.Input(ctx!, p) is { Passive: false })
                     .Select(p => new { p.Id, Right = BetPays(p, true), Wrong = BetPays(p, false) }).ToList()
                 : null,
             MyBet = me != null && bets.TryGetValue(me.Id, out var bet) ? new { bet.Target, bet.Right, bet.Win } : null,
             BetStake = BetStake,
             StealAmount = scoring.StealAmount,
+            // What this player sent in the current step, so the phone can show it back (also after a refresh).
+            Sent = me != null && InModuleStep && !steps[stepIndex].Multi && ctx!.For(Phase).TryGetValue(me.Id, out var sent) ? sent.Value : (JsonElement?)null,
         };
     }
 
@@ -1216,15 +1602,29 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             ServerNow = serverNow,
             Deadline = Deadline is { } deadline ? serverNow + (long)(deadline - (pausedAt ?? now)).TotalMilliseconds : (long?)null,
             DurationMs = Deadline != null ? (long)stepDuration.TotalMilliseconds : (long?)null,
+            AutoAt = AutoAtMs(now),
             Players = Players.Select(p => new { p.Id, p.Name, p.Color, p.Score, p.Avatar, Photo = PhotoUrl(p) }).ToList(),
             Title = Phase is Phases.Lobby or Phases.FinalResults ? null : Current.Def.Title,
             me.Name,
             me.Score,
             me.Pick,
             CanPick = InModuleStep && Deadline != null && !Paused && me.Pick == null,
+            NoTv = Config.NoTv,
+            Twist = TwistView(),
+            Goal = GoalView(),
             Config.Volume,
         };
     }
+
+    object? TwistView() => TwistNow is { } twist ? new { TwistCards[twist].Title, TwistCards[twist].Text } : null;
+
+    /// <summary>The team goal of the game being played, from its intro to its table.</summary>
+    object? GoalView() =>
+        Phase is Phases.Lobby or Phases.FinalResults or Phases.RoundPick || rounds.Count == 0 || Current.Target == 0 ? null
+        : new { Current.Target, Reached = Current.Reached + (Phase == Phases.Reveal ? goalNow : 0), Bonus = scoring.TeamGoalBonus, Current.Done };
+
+    /// <summary>The auto-advance time on the server's clock, frozen while paused, like Deadline.</summary>
+    long? AutoAtMs(DateTimeOffset now) => autoAt is { } at ? now.ToUnixTimeMilliseconds() + (long)(at - (pausedAt ?? now)).TotalMilliseconds : null;
 
     static string NewToken() => Convert.ToHexString(RandomNumberGenerator.GetBytes(16)).ToLowerInvariant();
 }

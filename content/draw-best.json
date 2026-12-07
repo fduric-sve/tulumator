@@ -4,215 +4,221 @@
   "mode": "solo",
   "title": "Najbolji crtež",
   "intro": "Svi crtaju isto na mobitelu. Crteži se pokažu bez imena, a vi glasate za najbolji.",
+  "howTo": [
+    "Nacrtaj zadani pojam na mobitelu.",
+    "Crteži se pokažu na TV-u bez imena.",
+    "Glasaj za najbolji tuđi crtež; svaki glas nosi bodove."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 40,
   "defaultQuestions": 3,
   "questions": [
     {
-      "id": "g1",
+      "id": "nc-001",
       "prompt": "mačka koja vozi bicikl"
     },
     {
-      "id": "g2",
+      "id": "nc-002",
       "prompt": "tvoj šef na godišnjem"
     },
     {
-      "id": "g3",
+      "id": "nc-003",
       "prompt": "ponedjeljak ujutro"
     },
     {
-      "id": "g4",
+      "id": "nc-004",
       "prompt": "riba na skijanju"
     },
     {
-      "id": "g5",
+      "id": "nc-005",
       "prompt": "baka kao superjunak"
     },
     {
-      "id": "g6",
+      "id": "nc-006",
       "prompt": "pas koji kuha ručak"
     },
     {
-      "id": "g7",
+      "id": "nc-007",
       "prompt": "izvanzemaljac na moru"
     },
     {
-      "id": "g8",
+      "id": "nc-008",
       "prompt": "najgora frizura na svijetu"
     },
     {
-      "id": "g9",
+      "id": "nc-009",
       "prompt": "krava u svemiru"
     },
     {
-      "id": "g10",
+      "id": "nc-010",
       "prompt": "gužva u tramvaju"
     },
     {
-      "id": "g11",
+      "id": "nc-011",
       "prompt": "dinosaur na rođendanu"
     },
     {
-      "id": "g12",
+      "id": "nc-012",
       "prompt": "ćevapi koji bježe"
     },
     {
-      "id": "g13",
+      "id": "nc-013",
       "prompt": "vještica na romobilu"
     },
     {
-      "id": "g14",
+      "id": "nc-014",
       "prompt": "slon u dizalu"
     },
     {
-      "id": "g15",
+      "id": "nc-015",
       "prompt": "pingvin na plaži"
     },
     {
-      "id": "g16",
+      "id": "nc-016",
       "prompt": "robot koji pleše kolo"
     },
     {
-      "id": "g17",
+      "id": "nc-017",
       "prompt": "kralj bez krune"
     },
     {
-      "id": "g18",
+      "id": "nc-018",
       "prompt": "zmaj kod zubara"
     },
     {
-      "id": "g19",
+      "id": "nc-019",
       "prompt": "tata roštilja"
     },
     {
-      "id": "g20",
+      "id": "nc-020",
       "prompt": "duh koji se boji mraka"
     },
     {
-      "id": "g21",
+      "id": "nc-021",
       "prompt": "kokoš na motoru"
     },
     {
-      "id": "g22",
+      "id": "nc-022",
       "prompt": "Djed Mraz na ljetovanju"
     },
     {
-      "id": "g23",
+      "id": "nc-023",
       "prompt": "hobotnica koja svira bubnjeve"
     },
     {
-      "id": "g24",
+      "id": "nc-024",
       "prompt": "žirafa u malom autu"
     },
     {
-      "id": "g25",
+      "id": "nc-025",
       "prompt": "snjegović u sauni"
     },
     {
-      "id": "g26",
+      "id": "nc-026",
       "prompt": "galeb koji krade sendvič"
     },
     {
-      "id": "g27",
+      "id": "nc-027",
       "prompt": "medvjed na jogi"
     },
     {
-      "id": "g28",
+      "id": "nc-028",
       "prompt": "krokodil kod frizera"
     },
     {
-      "id": "g29",
+      "id": "nc-029",
       "prompt": "susjed koji buši nedjeljom"
     },
     {
-      "id": "g30",
+      "id": "nc-030",
       "prompt": "burek s nogama"
     },
     {
-      "id": "g31",
+      "id": "nc-031",
       "prompt": "magarac na skejtu"
     },
     {
-      "id": "g32",
+      "id": "nc-032",
       "prompt": "vampir na sunčanju"
     },
     {
-      "id": "g33",
+      "id": "nc-033",
       "prompt": "morski pas u kadi"
     },
     {
-      "id": "g34",
+      "id": "nc-034",
       "prompt": "puž na utrci Formule 1"
     },
     {
-      "id": "g35",
+      "id": "nc-035",
       "prompt": "kaktus koji grli balon"
     },
     {
-      "id": "g36",
+      "id": "nc-036",
       "prompt": "konobar s deset ruku"
     },
     {
-      "id": "g37",
+      "id": "nc-037",
       "prompt": "žaba kao DJ"
     },
     {
-      "id": "g38",
+      "id": "nc-038",
       "prompt": "ovca na modnoj pisti"
     },
     {
-      "id": "g39",
+      "id": "nc-039",
       "prompt": "mobitel s 1 % baterije"
     },
     {
-      "id": "g40",
+      "id": "nc-040",
       "prompt": "gusar na pedalini"
     },
     {
-      "id": "g41",
+      "id": "nc-041",
       "prompt": "vitez u tramvaju"
     },
     {
-      "id": "g42",
+      "id": "nc-042",
       "prompt": "baka na motoru"
     },
     {
-      "id": "g43",
+      "id": "nc-043",
       "prompt": "mačka koja vodi sastanak"
     },
     {
-      "id": "g44",
+      "id": "nc-044",
       "prompt": "pas na razgovoru za posao"
     },
     {
-      "id": "g45",
+      "id": "nc-045",
       "prompt": "jež u trgovini balonima"
     },
     {
-      "id": "g46",
+      "id": "nc-046",
       "prompt": "kit u dječjem bazenu"
     },
     {
-      "id": "g47",
+      "id": "nc-047",
       "prompt": "sarma na ljetovanju"
     },
     {
-      "id": "g48",
+      "id": "nc-048",
       "prompt": "lubenica s naočalama"
     },
     {
-      "id": "g49",
+      "id": "nc-049",
       "prompt": "noj u teretani"
     },
     {
-      "id": "g50",
+      "id": "nc-050",
       "prompt": "čudovište ispod kreveta koje se boji tebe"
     },
     {
-      "id": "g51",
+      "id": "nc-051",
       "prompt": "tata koji traži daljinski"
     },
     {
-      "id": "g52",
+      "id": "nc-052",
       "prompt": "komarac na dijeti"
     }
   ]

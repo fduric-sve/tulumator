@@ -4,6 +4,11 @@
   "category": "General knowledge",
   "title": "True or False",
   "intro": "Claims and bizarre headlines: what is true, and what only sounds good?",
+  "howTo": [
+    "Read the statement or headline on the TV.",
+    "Pick whether it is true or not.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 10,
   "defaultQuestions": 6,
   "questions": [
@@ -18,7 +23,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-002",
@@ -31,20 +36,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "tf-003",
-      "prompt": "A day on Venus is longer than its year.",
-      "image": null,
-      "answer": "True",
-      "accepted": null,
-      "options": [
-        "True",
-        "False"
-      ],
-      "funFact": "Venus rotates once in 243 Earth days and orbits the Sun in 225.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "tf-004",
@@ -57,7 +49,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-005",
@@ -70,7 +62,7 @@
         "False"
       ],
       "funFact": "It is the summit of Chimborazo in Ecuador, because the Earth bulges at the equator.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "tf-006",
@@ -83,7 +75,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-007",
@@ -96,20 +88,7 @@
         "False"
       ],
       "funFact": "Australia is about 4,000 km wide, while the Moon's diameter is 3,474 km.",
-      "placeholder": false
-    },
-    {
-      "id": "tf-008",
-      "prompt": "A polar bear has white skin under its fur.",
-      "image": null,
-      "answer": "False",
-      "accepted": null,
-      "options": [
-        "True",
-        "False"
-      ],
-      "funFact": "Its skin is black.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "tf-009",
@@ -122,20 +101,7 @@
         "False"
       ],
       "funFact": "The biggest desert is Antarctica.",
-      "placeholder": false
-    },
-    {
-      "id": "tf-010",
-      "prompt": "Properly stored, honey practically never goes off.",
-      "image": null,
-      "answer": "True",
-      "accepted": null,
-      "options": [
-        "True",
-        "False"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "tf-011",
@@ -148,7 +114,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-012",
@@ -161,7 +127,7 @@
         "False"
       ],
       "funFact": "The Empire State Building is hit about twenty times a year.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-013",
@@ -174,7 +140,7 @@
         "False"
       ],
       "funFact": "They are cartilaginous fish.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-014",
@@ -187,7 +153,7 @@
         "False"
       ],
       "funFact": "It remembers things for months.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-015",
@@ -200,7 +166,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-016",
@@ -213,7 +179,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-017",
@@ -226,7 +192,7 @@
         "False"
       ],
       "funFact": "Stegosaurus died out about 80 million years before Tyrannosaurus appeared.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "tf-018",
@@ -239,7 +205,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-019",
@@ -252,7 +218,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-020",
@@ -265,7 +231,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-021",
@@ -278,7 +244,7 @@
         "False"
       ],
       "funFact": "A baby has about 270, and many fuse together later.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-022",
@@ -291,7 +257,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-023",
@@ -304,20 +270,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "tf-024",
-      "prompt": "A peanut is a nut.",
-      "image": null,
-      "answer": "False",
-      "accepted": null,
-      "options": [
-        "True",
-        "False"
-      ],
-      "funFact": "A peanut is a legume, a relative of beans and peas.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-025",
@@ -330,7 +283,7 @@
         "False"
       ],
       "funFact": "It is hotter even than Mercury, which is closer to the Sun.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-026",
@@ -343,7 +296,7 @@
         "False"
       ],
       "funFact": "The humps contain fat.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-027",
@@ -356,7 +309,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-028",
@@ -369,7 +322,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-029",
@@ -382,7 +335,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-030",
@@ -395,7 +348,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-031",
@@ -408,7 +361,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-032",
@@ -421,7 +374,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-033",
@@ -434,7 +387,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-034",
@@ -447,7 +400,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-035",
@@ -460,7 +413,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-036",
@@ -473,7 +426,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-037",
@@ -486,7 +439,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-038",
@@ -499,7 +452,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-039",
@@ -512,7 +465,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-040",
@@ -525,7 +478,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-041",
@@ -538,7 +491,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-042",
@@ -551,7 +504,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-043",
@@ -564,7 +517,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-044",
@@ -577,7 +530,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-045",
@@ -590,7 +543,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-046",
@@ -603,7 +556,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-047",
@@ -616,7 +569,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-048",
@@ -629,7 +582,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-049",
@@ -642,7 +595,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-050",
@@ -655,7 +608,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "tf-051",
@@ -668,7 +621,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-052",
@@ -681,7 +634,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "tf-053",
@@ -694,7 +647,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hm-001",
@@ -707,7 +660,7 @@
         "False"
       ],
       "funFact": "He was about 169 cm tall, which was average back then.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-002",
@@ -720,7 +673,7 @@
         "False"
       ],
       "funFact": "The horns were added by costume designers in the 19th century.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-003",
@@ -733,7 +686,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-004",
@@ -746,7 +699,7 @@
         "False"
       ],
       "funFact": "Teaching at Oxford dates from the 11th century, while Tenochtitlán was founded in 1325.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-005",
@@ -759,7 +712,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-006",
@@ -772,7 +725,7 @@
         "False"
       ],
       "funFact": "It was in September 1977.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-007",
@@ -785,20 +738,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "hm-008",
-      "prompt": "Nintendo was founded before the Titanic sank.",
-      "image": null,
-      "answer": "True",
-      "accepted": null,
-      "options": [
-        "True",
-        "False"
-      ],
-      "funFact": "It was founded in 1889 as a playing-card manufacturer.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-009",
@@ -811,7 +751,7 @@
         "False"
       ],
       "funFact": "There is no evidence she ever said it.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-010",
@@ -824,7 +764,7 @@
         "False"
       ],
       "funFact": "They were hanged.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-011",
@@ -837,7 +777,7 @@
         "False"
       ],
       "funFact": "They were built by paid workers, who were fed and given medical care.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-012",
@@ -850,7 +790,7 @@
         "False"
       ],
       "funFact": "Alexander Bain patented it in 1843, and the telephone arrived in 1876.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-013",
@@ -863,7 +803,7 @@
         "False"
       ],
       "funFact": "On Wrangel Island they survived until about 2000 BC.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-014",
@@ -876,7 +816,7 @@
         "False"
       ],
       "funFact": "The violin was only invented about 1,500 years later.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-015",
@@ -889,7 +829,7 @@
         "False"
       ],
       "funFact": "The decision was made in 1416.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-016",
@@ -902,7 +842,7 @@
         "False"
       ],
       "funFact": "His dentures were made of ivory, metal and other people's teeth.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-017",
@@ -915,7 +855,7 @@
         "False"
       ],
       "funFact": "There was room for roughly half of the people on board.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hm-018",
@@ -928,7 +868,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-019",
@@ -941,7 +881,7 @@
         "False"
       ],
       "funFact": "By his own account, he only saw an apple fall.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-020",
@@ -954,7 +894,7 @@
         "False"
       ],
       "funFact": "Light bulbs existed before; Edison made the first practical, commercially viable one.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-021",
@@ -967,7 +907,7 @@
         "False"
       ],
       "funFact": "His \"Homo volans\" was published in the early 17th century.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-022",
@@ -979,8 +919,8 @@
         "True",
         "False"
       ],
-      "funFact": "The funicular has run since 1890, and the horse-drawn tram started in 1891.",
-      "placeholder": false
+      "funFact": "The funicular was built in 1890, and the horse-drawn tram started in 1891.",
+      "level": 3
     },
     {
       "id": "hm-023",
@@ -993,7 +933,7 @@
         "False"
       ],
       "funFact": "Constantinople fell in 1453, and Columbus set sail in 1492.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-024",
@@ -1006,7 +946,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-025",
@@ -1019,20 +959,7 @@
         "False"
       ],
       "funFact": "Battle armour weighed 20 to 25 kg, and a man could even run in it.",
-      "placeholder": false
-    },
-    {
-      "id": "hm-026",
-      "prompt": "The Hundred Years' War lasted exactly a hundred years.",
-      "image": null,
-      "answer": "False",
-      "accepted": null,
-      "options": [
-        "True",
-        "False"
-      ],
-      "funFact": "With breaks, it lasted 116 years: from 1337 to 1453.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-027",
@@ -1045,7 +972,7 @@
         "False"
       ],
       "funFact": "It was officially unveiled in 1886.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hm-028",
@@ -1058,7 +985,7 @@
         "False"
       ],
       "funFact": "No ancient source mentions it; the story only appeared in the 19th century.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-029",
@@ -1071,7 +998,7 @@
         "False"
       ],
       "funFact": "His mother Aurelia lived for decades more, which would have been impossible after such an operation back then.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-030",
@@ -1084,7 +1011,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-031",
@@ -1097,7 +1024,7 @@
         "False"
       ],
       "funFact": "Russia still used the Julian calendar then, which was 13 days behind.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-032",
@@ -1110,7 +1037,7 @@
         "False"
       ],
       "funFact": "It is known as the Christmas Truce.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-033",
@@ -1123,7 +1050,7 @@
         "False"
       ],
       "funFact": "Both were born on 12 February 1809.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-034",
@@ -1136,7 +1063,7 @@
         "False"
       ],
       "funFact": "She came from the Macedonian-Greek Ptolemaic dynasty.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-035",
@@ -1149,7 +1076,7 @@
         "False"
       ],
       "funFact": "Neutral Spain did not censor news of the disease, so it seemed to be worst there.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-036",
@@ -1162,7 +1089,7 @@
         "False"
       ],
       "funFact": "The decision was made in 1377 and is considered the first quarantine in the world.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-037",
@@ -1175,7 +1102,7 @@
         "False"
       ],
       "funFact": "The horse-drawn tram started in 1891 and the electric one in 1910.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hm-038",
@@ -1188,7 +1115,7 @@
         "False"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-039",
@@ -1201,7 +1128,7 @@
         "False"
       ],
       "funFact": "Ivan Vučetić developed his fingerprinting system in Argentina.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-040",
@@ -1214,7 +1141,7 @@
         "False"
       ],
       "funFact": "Pasta is mentioned in Italy even before his return.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-041",
@@ -1227,7 +1154,7 @@
         "False"
       ],
       "funFact": "The Dutch optician Hans Lippershey applied for a patent in 1608; Galileo improved it.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-042",
@@ -1240,7 +1167,7 @@
         "False"
       ],
       "funFact": "The Vikings sailed to North America around the year 1000.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hm-043",
@@ -1253,33 +1180,7 @@
         "False"
       ],
       "funFact": "There is no evidence it was used in the Middle Ages; the surviving examples were assembled centuries later.",
-      "placeholder": false
-    },
-    {
-      "id": "hm-044",
-      "prompt": "The shortest war in history lasted less than an hour.",
-      "image": null,
-      "answer": "True",
-      "accepted": null,
-      "options": [
-        "True",
-        "False"
-      ],
-      "funFact": "The Anglo-Zanzibar War of 1896 ended in about 40 minutes.",
-      "placeholder": false
-    },
-    {
-      "id": "hm-045",
-      "prompt": "The Eiffel Tower was meant to be a temporary structure.",
-      "image": null,
-      "answer": "True",
-      "accepted": null,
-      "options": [
-        "True",
-        "False"
-      ],
-      "funFact": "The permit was valid for 20 years, and its role as a radio antenna saved it.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-046",
@@ -1292,7 +1193,7 @@
         "False"
       ],
       "funFact": "There is no reliable medieval evidence; surviving examples are mostly from the 18th and 19th centuries.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-047",
@@ -1305,7 +1206,7 @@
         "False"
       ],
       "funFact": "Anyone who wanted to keep their beard in 1698 had to pay.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-048",
@@ -1318,7 +1219,7 @@
         "False"
       ],
       "funFact": "They paid 7.2 million dollars for it in 1867.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hm-049",
@@ -1331,7 +1232,7 @@
         "False"
       ],
       "funFact": "He was born in Braunau am Inn, in Austria.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hm-050",
@@ -1344,7 +1245,7 @@
         "False"
       ],
       "funFact": "He was a statesman, diplomat and inventor, but never president.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hm-051",
@@ -1357,7 +1258,7 @@
         "False"
       ],
       "funFact": "That was the name for the passages through which the audience left an amphitheatre.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hm-052",
@@ -1370,24 +1271,11 @@
         "False"
       ],
       "funFact": "Neither of them ever received one.",
-      "placeholder": false
-    },
-    {
-      "id": "rfn-001",
-      "prompt": "In 1932 the Australian army lost a \"war\" against emus.",
-      "image": null,
-      "answer": "Real news",
-      "accepted": null,
-      "options": [
-        "Real news",
-        "Made up"
-      ],
-      "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "rfn-002",
-      "prompt": "Finland introduced a four-day working week for all employees.",
+      "prompt": "In 2020 Finland introduced a four-day working week for all employees.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1396,7 +1284,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "rfn-003",
@@ -1409,7 +1297,7 @@
         "Made up"
       ],
       "funFact": "Mars Climate Orbiter, 1999.",
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "rfn-004",
@@ -1422,7 +1310,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "rfn-005",
@@ -1435,7 +1323,7 @@
         "Made up"
       ],
       "funFact": "Guinea pigs are social animals, so they must have company.",
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "rfn-006",
@@ -1448,11 +1336,11 @@
         "Made up"
       ],
       "funFact": "Balloonfest: the balloons closed an airport and hampered rescuers on the lake.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-007",
-      "prompt": "Italy banned pineapple on pizza by law.",
+      "prompt": "In Italy it is illegal to put pineapple on a pizza.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1461,7 +1349,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "rfn-008",
@@ -1474,11 +1362,11 @@
         "Made up"
       ],
       "funFact": "Tsutomu Yamaguchi lived to be 93.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-009",
-      "prompt": "Norway introduced a tax on selfies at the most famous viewpoints.",
+      "prompt": "Norway charges a tax on selfies taken at its most famous viewpoints.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1487,7 +1375,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-010",
@@ -1500,11 +1388,11 @@
         "Made up"
       ],
       "funFact": "Sir Nils Olav is the mascot of the Norwegian King's Guard.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-011",
-      "prompt": "France limited the length of a baguette to 65 centimetres by law.",
+      "prompt": "In France a baguette may by law be no longer than 65 centimetres.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1513,7 +1401,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-012",
@@ -1526,11 +1414,11 @@
         "Made up"
       ],
       "funFact": "Stubbs the cat, from Talkeetna.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-013",
-      "prompt": "Scientists confirmed: the Moon gets one metre closer to the Earth every year.",
+      "prompt": "The Moon gets one metre closer to the Earth every year.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1539,7 +1427,7 @@
         "Made up"
       ],
       "funFact": "In fact it is moving away, by about 3.8 centimetres a year.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-014",
@@ -1552,11 +1440,11 @@
         "Made up"
       ],
       "funFact": "Rjukan, 2013.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-015",
-      "prompt": "Sweden made a coffee break every two hours mandatory by law.",
+      "prompt": "Swedes are entitled by law to a coffee break every two hours.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1565,7 +1453,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-016",
@@ -1578,7 +1466,7 @@
         "Made up"
       ],
       "funFact": "The ship was named after David Attenborough after all, and the name went to a small submarine.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-017",
@@ -1591,7 +1479,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-018",
@@ -1604,7 +1492,7 @@
         "Made up"
       ],
       "funFact": "It was the emoji crying with laughter.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-019",
@@ -1617,7 +1505,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "rfn-020",
@@ -1630,11 +1518,11 @@
         "Made up"
       ],
       "funFact": "Art competitions were held from 1912 to 1948.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-021",
-      "prompt": "Greenland is changing its name to \"Lushland\" to attract tourists.",
+      "prompt": "Greenland changed its name to \"Lushland\" to attract tourists.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1643,7 +1531,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "rfn-022",
@@ -1656,11 +1544,11 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-023",
-      "prompt": "Denmark replaced all traffic lights in the country with roundabouts.",
+      "prompt": "Denmark replaced every traffic light in the country with a roundabout.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1669,7 +1557,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "rfn-024",
@@ -1682,7 +1570,7 @@
         "Made up"
       ],
       "funFact": "The theft in Quebec was discovered in 2012.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-025",
@@ -1695,7 +1583,7 @@
         "Made up"
       ],
       "funFact": "The Whanganui River, 2017.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-026",
@@ -1708,7 +1596,7 @@
         "Made up"
       ],
       "funFact": "Posthumous marriage exists in the French civil code.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-027",
@@ -1721,7 +1609,7 @@
         "Made up"
       ],
       "funFact": "Roy Sullivan made it into the Guinness Book of Records with this.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-028",
@@ -1734,20 +1622,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "rfn-029",
-      "prompt": "Wombat droppings are cube-shaped.",
-      "image": null,
-      "answer": "Real news",
-      "accepted": null,
-      "options": [
-        "Real news",
-        "Made up"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-030",
@@ -1760,7 +1635,7 @@
         "Made up"
       ],
       "funFact": "Larry Walters took an air gun with him to pop the balloons for the descent.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-031",
@@ -1773,7 +1648,7 @@
         "Made up"
       ],
       "funFact": "That day is known as Dagen H.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-032",
@@ -1786,7 +1661,7 @@
         "Made up"
       ],
       "funFact": "It moved to the other side of the International Date Line, so 30 December did not exist.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-033",
@@ -1799,7 +1674,7 @@
         "Made up"
       ],
       "funFact": "His name was Victor Lustig.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-035",
@@ -1812,7 +1687,7 @@
         "Made up"
       ],
       "funFact": "Mike from Colorado lived without a head from 1945 to 1947.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-036",
@@ -1825,7 +1700,7 @@
         "Made up"
       ],
       "funFact": "The artwork \"Comedian\" by Maurizio Cattelan, 2024.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-037",
@@ -1838,20 +1713,7 @@
         "Made up"
       ],
       "funFact": "It happened in 2017 on the Tsukuba Express line.",
-      "placeholder": false
-    },
-    {
-      "id": "rfn-038",
-      "prompt": "The national animal of Scotland is the unicorn.",
-      "image": null,
-      "answer": "Real news",
-      "accepted": null,
-      "options": [
-        "Real news",
-        "Made up"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-039",
@@ -1864,24 +1726,11 @@
         "Made up"
       ],
       "funFact": "It was in 2010 and 2011: 541 days passed between the election and the new government.",
-      "placeholder": false
-    },
-    {
-      "id": "rfn-040",
-      "prompt": "In 1911 the police questioned Pablo Picasso over the theft of the \"Mona Lisa\".",
-      "image": null,
-      "answer": "Real news",
-      "accepted": null,
-      "options": [
-        "Real news",
-        "Made up"
-      ],
-      "funFact": "The painting was actually stolen by a former Louvre worker, Vincenzo Peruggia.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-042",
-      "prompt": "Japan introduced compulsory afternoon naps in offices by law.",
+      "prompt": "In Japanese offices an afternoon nap is compulsory by law.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1890,7 +1739,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-043",
@@ -1903,11 +1752,11 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "rfn-044",
-      "prompt": "Amsterdam banned cycling in the city centre.",
+      "prompt": "Cycling is banned in the centre of Amsterdam.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1916,11 +1765,11 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "rfn-045",
-      "prompt": "Austria introduced a fine for yodelling after 10 p.m.",
+      "prompt": "Austria introduced a special fine for yodelling after 10 p.m.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1929,11 +1778,11 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-046",
-      "prompt": "Greece introduced a tax on plates smashed at weddings.",
+      "prompt": "Greece charges a tax on every plate smashed at a wedding.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1942,11 +1791,11 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-047",
-      "prompt": "Ireland banned picking four-leaf clovers.",
+      "prompt": "In Ireland it is illegal to pick a four-leaf clover.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1955,7 +1804,7 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-048",
@@ -1968,11 +1817,11 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-049",
-      "prompt": "NASA confirmed: the Great Wall of China is clearly visible to the naked eye from the Moon.",
+      "prompt": "NASA confirmed that the Great Wall of China is clearly visible to the naked eye from the Moon.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -1981,7 +1830,7 @@
         "Made up"
       ],
       "funFact": "That is a widespread myth; no man-made structure can be seen from the Moon.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-050",
@@ -1994,11 +1843,11 @@
         "Made up"
       ],
       "funFact": "She had no passport, because British passports were issued in her name.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "rfn-051",
-      "prompt": "Tokyo introduced underground train carriages where talking is banned by law.",
+      "prompt": "Tokyo has underground train carriages where talking is banned by law.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -2007,11 +1856,11 @@
         "Made up"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-052",
-      "prompt": "Rome introduced a 500-euro fine for throwing coins into the Trevi Fountain.",
+      "prompt": "Throwing a coin into the Trevi Fountain in Rome carries a 500-euro fine.",
       "image": null,
       "answer": "Made up",
       "accepted": null,
@@ -2020,7 +1869,7 @@
         "Made up"
       ],
       "funFact": "The coins are collected and given to charity.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "rfn-053",
@@ -2033,7 +1882,7 @@
         "Made up"
       ],
       "funFact": "The rumour was so widespread that the central bank had to deny it.",
-      "placeholder": false
+      "level": 3
     }
   ]
 }

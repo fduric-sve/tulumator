@@ -4,6 +4,11 @@
   "category": "General knowledge",
   "title": "Higher or lower",
   "intro": "Is the second one higher or lower than the first? Every correct guess in a row is worth more.",
+  "howTo": [
+    "Compare the two things on the TV.",
+    "Pick whether the second is higher or lower than the first.",
+    "Each hit in a row is worth more; a miss ends the streak."
+  ],
   "timeLimitSeconds": 15,
   "questions": [
     {
@@ -17,8 +22,7 @@
       "a": "Zagreb",
       "aValue": 767131,
       "b": "Split",
-      "bValue": 160577,
-      "placeholder": false
+      "bValue": 160577
     },
     {
       "id": "hl-002",
@@ -32,8 +36,7 @@
       "aValue": 330,
       "b": "Empire State Building",
       "bValue": 443,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-003",
@@ -44,11 +47,10 @@
       "options": null,
       "funFact": null,
       "a": "Sava",
-      "aValue": 990,
+      "aValue": 945,
       "b": "Danube",
       "bValue": 2850,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "hl-004",
@@ -61,8 +63,7 @@
       "a": "Titanic",
       "aValue": 1997,
       "b": "The Matrix",
-      "bValue": 1999,
-      "placeholder": false
+      "bValue": 1999
     },
     {
       "id": "hl-005",
@@ -76,38 +77,7 @@
       "aValue": 56594,
       "b": "Slovenia",
       "bValue": 20273,
-      "unit": "km²",
-      "placeholder": false
-    },
-    {
-      "id": "hl-006",
-      "prompt": "Peak height",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Mont Blanc",
-      "aValue": 4806,
-      "b": "Kilimanjaro",
-      "bValue": 5895,
-      "unit": "m",
-      "placeholder": false
-    },
-    {
-      "id": "hl-007",
-      "prompt": "Peak height",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Triglav",
-      "aValue": 2864,
-      "b": "Mount Olympus",
-      "bValue": 2917,
-      "unit": "m",
-      "placeholder": false
+      "unit": "km²"
     },
     {
       "id": "hl-008",
@@ -121,8 +91,7 @@
       "aValue": 1033,
       "b": "Učka",
       "bValue": 1396,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-009",
@@ -135,8 +104,7 @@
       "a": "Wolfgang Amadeus Mozart",
       "aValue": 1756,
       "b": "Ludwig van Beethoven",
-      "bValue": 1770,
-      "placeholder": false
+      "bValue": 1770
     },
     {
       "id": "hl-010",
@@ -149,8 +117,7 @@
       "a": "Nikola Tesla",
       "aValue": 1856,
       "b": "Albert Einstein",
-      "bValue": 1879,
-      "placeholder": false
+      "bValue": 1879
     },
     {
       "id": "hl-011",
@@ -163,8 +130,7 @@
       "a": "The Godfather",
       "aValue": 1972,
       "b": "Star Wars",
-      "bValue": 1977,
-      "placeholder": false
+      "bValue": 1977
     },
     {
       "id": "hl-012",
@@ -177,8 +143,7 @@
       "a": "The Lion King",
       "aValue": 1994,
       "b": "Toy Story",
-      "bValue": 1995,
-      "placeholder": false
+      "bValue": 1995
     },
     {
       "id": "hl-013",
@@ -191,8 +156,7 @@
       "a": "Harry Potter and the Philosopher's Stone",
       "aValue": 1997,
       "b": "The Lord of the Rings: The Fellowship of the Ring",
-      "bValue": 1954,
-      "placeholder": false
+      "bValue": 1954
     },
     {
       "id": "hl-014",
@@ -205,24 +169,8 @@
       "a": "Italy",
       "aValue": 301340,
       "b": "Germany",
-      "bValue": 357590,
-      "unit": "km²",
-      "placeholder": false
-    },
-    {
-      "id": "hl-015",
-      "prompt": "Island area",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Brač",
-      "aValue": 395,
-      "b": "Hvar",
-      "bValue": 297,
-      "unit": "km²",
-      "placeholder": false
+      "bValue": 357592,
+      "unit": "km²"
     },
     {
       "id": "hl-016",
@@ -236,8 +184,7 @@
       "aValue": 1064,
       "b": "Iron",
       "bValue": 1538,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "hl-017",
@@ -250,8 +197,7 @@
       "a": "Gold",
       "aValue": 79,
       "b": "Silver",
-      "bValue": 47,
-      "placeholder": false
+      "bValue": 47
     },
     {
       "id": "hl-018",
@@ -264,8 +210,7 @@
       "a": "Facebook",
       "aValue": 2004,
       "b": "YouTube",
-      "bValue": 2005,
-      "placeholder": false
+      "bValue": 2005
     },
     {
       "id": "hl-019",
@@ -278,8 +223,7 @@
       "a": "Apple",
       "aValue": 1976,
       "b": "Microsoft",
-      "bValue": 1975,
-      "placeholder": false
+      "bValue": 1975
     },
     {
       "id": "hl-020",
@@ -293,23 +237,7 @@
       "aValue": 6779,
       "b": "Venus",
       "bValue": 12104,
-      "unit": "km",
-      "placeholder": false
-    },
-    {
-      "id": "hl-021",
-      "prompt": "Maximum lake depth",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Lake Baikal",
-      "aValue": 1642,
-      "b": "Lake Tanganyika",
-      "bValue": 1470,
-      "unit": "m",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "hl-022",
@@ -323,8 +251,7 @@
       "aValue": 93,
       "b": "Big Ben",
       "bValue": 96,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-023",
@@ -337,8 +264,7 @@
       "a": "Eiffel Tower",
       "aValue": 1889,
       "b": "Statue of Liberty",
-      "bValue": 1886,
-      "placeholder": false
+      "bValue": 1886
     },
     {
       "id": "hl-024",
@@ -351,8 +277,7 @@
       "a": "Rijeka",
       "aValue": 107964,
       "b": "Osijek",
-      "bValue": 96313,
-      "placeholder": false
+      "bValue": 96313
     },
     {
       "id": "hl-025",
@@ -366,8 +291,7 @@
       "aValue": 2404,
       "b": "Golden Gate Bridge",
       "bValue": 2737,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-026",
@@ -380,8 +304,7 @@
       "a": "Croatia",
       "aValue": 5,
       "b": "Austria",
-      "bValue": 8,
-      "placeholder": false
+      "bValue": 8
     },
     {
       "id": "hl-027",
@@ -394,23 +317,7 @@
       "a": "Rugby",
       "aValue": 15,
       "b": "Football",
-      "bValue": 11,
-      "placeholder": false
-    },
-    {
-      "id": "hl-028",
-      "prompt": "River length",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Rhine",
-      "aValue": 1233,
-      "b": "Elbe",
-      "bValue": 1094,
-      "unit": "km",
-      "placeholder": false
+      "bValue": 11
     },
     {
       "id": "hl-029",
@@ -423,24 +330,8 @@
       "a": "Kupa",
       "aValue": 296,
       "b": "Drava",
-      "bValue": 749,
-      "unit": "km",
-      "placeholder": false
-    },
-    {
-      "id": "hl-030",
-      "prompt": "Peak elevation",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Aconcagua",
-      "aValue": 6961,
-      "b": "Denali",
-      "bValue": 6190,
-      "unit": "m",
-      "placeholder": false
+      "bValue": 710,
+      "unit": "km"
     },
     {
       "id": "hl-031",
@@ -454,8 +345,7 @@
       "aValue": 1757,
       "b": "Dinara",
       "bValue": 1831,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-032",
@@ -469,8 +359,7 @@
       "aValue": 5642,
       "b": "Mount Kenya",
       "bValue": 5199,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "hl-033",
@@ -483,8 +372,7 @@
       "a": "Leonardo da Vinci",
       "aValue": 1452,
       "b": "Michelangelo",
-      "bValue": 1475,
-      "placeholder": false
+      "bValue": 1475
     },
     {
       "id": "hl-034",
@@ -497,8 +385,7 @@
       "a": "Pablo Picasso",
       "aValue": 1881,
       "b": "Albert Einstein",
-      "bValue": 1879,
-      "placeholder": false
+      "bValue": 1879
     },
     {
       "id": "hl-035",
@@ -511,8 +398,7 @@
       "a": "Ivo Andrić",
       "aValue": 1892,
       "b": "Miroslav Krleža",
-      "bValue": 1893,
-      "placeholder": false
+      "bValue": 1893
     },
     {
       "id": "hl-036",
@@ -525,8 +411,7 @@
       "a": "Jaws",
       "aValue": 1975,
       "b": "Rocky",
-      "bValue": 1976,
-      "placeholder": false
+      "bValue": 1976
     },
     {
       "id": "hl-037",
@@ -539,8 +424,7 @@
       "a": "Top Gun",
       "aValue": 1986,
       "b": "Back to the Future",
-      "bValue": 1985,
-      "placeholder": false
+      "bValue": 1985
     },
     {
       "id": "hl-038",
@@ -553,38 +437,7 @@
       "a": "Gladiator",
       "aValue": 2000,
       "b": "Avatar",
-      "bValue": 2009,
-      "placeholder": false
-    },
-    {
-      "id": "hl-039",
-      "prompt": "Country area",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Austria",
-      "aValue": 83879,
-      "b": "Hungary",
-      "bValue": 93030,
-      "unit": "km²",
-      "placeholder": false
-    },
-    {
-      "id": "hl-040",
-      "prompt": "Country area",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Japan",
-      "aValue": 377975,
-      "b": "Germany",
-      "bValue": 357590,
-      "unit": "km²",
-      "placeholder": false
+      "bValue": 2009
     },
     {
       "id": "hl-041",
@@ -597,8 +450,7 @@
       "a": "Pula",
       "aValue": 52220,
       "b": "Zadar",
-      "bValue": 70779,
-      "placeholder": false
+      "bValue": 70779
     },
     {
       "id": "hl-042",
@@ -611,8 +463,7 @@
       "a": "Iron",
       "aValue": 26,
       "b": "Copper",
-      "bValue": 29,
-      "placeholder": false
+      "bValue": 29
     },
     {
       "id": "hl-043",
@@ -625,8 +476,7 @@
       "a": "Uranium",
       "aValue": 92,
       "b": "Lead",
-      "bValue": 82,
-      "placeholder": false
+      "bValue": 82
     },
     {
       "id": "hl-044",
@@ -640,8 +490,7 @@
       "aValue": 1085,
       "b": "Gold",
       "bValue": 1064,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "hl-045",
@@ -655,8 +504,7 @@
       "aValue": 232,
       "b": "Lead",
       "bValue": 327,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "hl-046",
@@ -670,8 +518,7 @@
       "aValue": 50724,
       "b": "Neptune",
       "bValue": 49244,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "hl-047",
@@ -684,8 +531,7 @@
       "a": "Netflix",
       "aValue": 1997,
       "b": "Google",
-      "bValue": 1998,
-      "placeholder": false
+      "bValue": 1998
     },
     {
       "id": "hl-048",
@@ -698,8 +544,7 @@
       "a": "Instagram",
       "aValue": 2010,
       "b": "Twitter",
-      "bValue": 2006,
-      "placeholder": false
+      "bValue": 2006
     },
     {
       "id": "hl-049",
@@ -712,23 +557,7 @@
       "a": "Suez Canal",
       "aValue": 1869,
       "b": "Panama Canal",
-      "bValue": 1914,
-      "placeholder": false
-    },
-    {
-      "id": "hl-050",
-      "prompt": "Island area",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Sardinia",
-      "aValue": 24090,
-      "b": "Sicily",
-      "bValue": 25711,
-      "unit": "km²",
-      "placeholder": false
+      "bValue": 1914
     },
     {
       "id": "hl-051",
@@ -742,8 +571,7 @@
       "aValue": 687,
       "b": "Venus",
       "bValue": 225,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "hl-052",
@@ -756,8 +584,7 @@
       "a": "The Little Prince",
       "aValue": 1943,
       "b": "1984",
-      "bValue": 1949,
-      "placeholder": false
+      "bValue": 1949
     },
     {
       "id": "hl-053",
@@ -770,8 +597,7 @@
       "a": "Croatian alphabet",
       "aValue": 30,
       "b": "English alphabet",
-      "bValue": 26,
-      "placeholder": false
+      "bValue": 26
     },
     {
       "id": "hl-054",
@@ -785,8 +611,7 @@
       "aValue": 78,
       "b": "Water",
       "bValue": 100,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "hl-055",
@@ -799,8 +624,7 @@
       "a": "Slovenia",
       "aValue": 2004,
       "b": "Bulgaria",
-      "bValue": 2007,
-      "placeholder": false
+      "bValue": 2007
     },
     {
       "id": "hl-056",
@@ -813,8 +637,7 @@
       "a": "Violin",
       "aValue": 4,
       "b": "Classical guitar",
-      "bValue": 6,
-      "placeholder": false
+      "bValue": 6
     },
     {
       "id": "sh-001",
@@ -828,8 +651,7 @@
       "aValue": 70,
       "b": "Greenland shark",
       "bValue": 272,
-      "unit": "years",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "sh-002",
@@ -843,8 +665,7 @@
       "aValue": 110,
       "b": "Peregrine falcon in a dive",
       "bValue": 390,
-      "unit": "km/h",
-      "placeholder": false
+      "unit": "km/h"
     },
     {
       "id": "sh-003",
@@ -858,23 +679,7 @@
       "aValue": 19.3,
       "b": "Lead",
       "bValue": 11.3,
-      "unit": "g/cm³",
-      "placeholder": false
-    },
-    {
-      "id": "sh-004",
-      "prompt": "Melting point",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Iron",
-      "aValue": 1538,
-      "b": "Gold",
-      "bValue": 1064,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-005",
@@ -888,8 +693,7 @@
       "aValue": 6779,
       "b": "Mercury",
       "bValue": 4879,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "sh-006",
@@ -903,8 +707,7 @@
       "aValue": 280,
       "b": "Horse",
       "bValue": 340,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "sh-007",
@@ -918,23 +721,7 @@
       "aValue": 44.7,
       "b": "Cheetah",
       "bValue": 110,
-      "unit": "km/h",
-      "placeholder": false
-    },
-    {
-      "id": "sh-008",
-      "prompt": "Boiling point",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Water",
-      "aValue": 100,
-      "b": "Ethanol",
-      "bValue": 78,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "km/h"
     },
     {
       "id": "sh-009",
@@ -948,8 +735,7 @@
       "aValue": 12104,
       "b": "Earth",
       "bValue": 12742,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "sh-010",
@@ -963,8 +749,7 @@
       "aValue": 225,
       "b": "Mercury",
       "bValue": 88,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "sh-011",
@@ -977,8 +762,7 @@
       "a": "Spider",
       "aValue": 8,
       "b": "Lobster",
-      "bValue": 10,
-      "placeholder": false
+      "bValue": 10
     },
     {
       "id": "sh-012",
@@ -991,36 +775,7 @@
       "a": "Adult human",
       "aValue": 206,
       "b": "Newborn baby",
-      "bValue": 270,
-      "placeholder": false
-    },
-    {
-      "id": "sh-013",
-      "prompt": "Atomic number",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Silver",
-      "aValue": 47,
-      "b": "Gold",
-      "bValue": 79,
-      "placeholder": false
-    },
-    {
-      "id": "sh-014",
-      "prompt": "Atomic number",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Copper",
-      "aValue": 29,
-      "b": "Iron",
-      "bValue": 26,
-      "placeholder": false
+      "bValue": 270
     },
     {
       "id": "sh-015",
@@ -1034,8 +789,7 @@
       "aValue": 660,
       "b": "Copper",
       "bValue": 1085,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-016",
@@ -1049,8 +803,7 @@
       "aValue": 1,
       "b": "Ice",
       "bValue": 0.92,
-      "unit": "g/cm³",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-017",
@@ -1064,8 +817,7 @@
       "aValue": 11.3,
       "b": "Mercury",
       "bValue": 13.5,
-      "unit": "g/cm³",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-018",
@@ -1079,8 +831,7 @@
       "aValue": 343,
       "b": "Water",
       "bValue": 1480,
-      "unit": "m/s",
-      "placeholder": false
+      "unit": "m/s"
     },
     {
       "id": "sh-019",
@@ -1093,8 +844,7 @@
       "a": "Human",
       "aValue": 46,
       "b": "Chimpanzee",
-      "bValue": 48,
-      "placeholder": false
+      "bValue": 48
     },
     {
       "id": "sh-020",
@@ -1108,8 +858,7 @@
       "aValue": 330,
       "b": "African elephant",
       "bValue": 645,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "sh-021",
@@ -1122,8 +871,7 @@
       "a": "Human",
       "aValue": 32,
       "b": "Dog",
-      "bValue": 42,
-      "placeholder": false
+      "bValue": 42
     },
     {
       "id": "sh-022",
@@ -1137,8 +885,7 @@
       "aValue": 100,
       "b": "Mercury",
       "bValue": 357,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-023",
@@ -1151,8 +898,7 @@
       "a": "Nikola Tesla",
       "aValue": 1856,
       "b": "Thomas Edison",
-      "bValue": 1847,
-      "placeholder": false
+      "bValue": 1847
     },
     {
       "id": "sh-024",
@@ -1165,8 +911,7 @@
       "a": "Bell's telephone",
       "aValue": 1876,
       "b": "Edison's light bulb",
-      "bValue": 1880,
-      "placeholder": false
+      "bValue": 1880
     },
     {
       "id": "sh-025",
@@ -1180,8 +925,7 @@
       "aValue": 1.62,
       "b": "Mars",
       "bValue": 3.71,
-      "unit": "m/s²",
-      "placeholder": false
+      "unit": "m/s²"
     },
     {
       "id": "sh-026",
@@ -1195,8 +939,7 @@
       "aValue": 167,
       "b": "Venus",
       "bValue": 464,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-027",
@@ -1209,8 +952,7 @@
       "a": "Lemon juice",
       "aValue": 2,
       "b": "Black coffee",
-      "bValue": 5,
-      "placeholder": false
+      "bValue": 5
     },
     {
       "id": "sh-028",
@@ -1224,8 +966,7 @@
       "aValue": 0.93,
       "b": "Carbon dioxide",
       "bValue": 0.04,
-      "unit": "%",
-      "placeholder": false
+      "unit": "%"
     },
     {
       "id": "sh-030",
@@ -1239,38 +980,7 @@
       "aValue": 8.96,
       "b": "Iron",
       "bValue": 7.87,
-      "unit": "g/cm³",
-      "placeholder": false
-    },
-    {
-      "id": "sh-031",
-      "prompt": "Melting point",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Tin",
-      "aValue": 232,
-      "b": "Lead",
-      "bValue": 327,
-      "unit": "°C",
-      "placeholder": false
-    },
-    {
-      "id": "sh-032",
-      "prompt": "Planet diameter",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Uranus",
-      "aValue": 50724,
-      "b": "Neptune",
-      "bValue": 49244,
-      "unit": "km",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-033",
@@ -1283,8 +993,7 @@
       "a": "Octopus",
       "aValue": 8,
       "b": "Squid",
-      "bValue": 10,
-      "placeholder": false
+      "bValue": 10
     },
     {
       "id": "sh-034",
@@ -1297,8 +1006,7 @@
       "a": "Human",
       "aValue": 46,
       "b": "Dog",
-      "bValue": 78,
-      "placeholder": false
+      "bValue": 78
     },
     {
       "id": "sh-035",
@@ -1311,8 +1019,7 @@
       "a": "Marie Curie",
       "aValue": 1867,
       "b": "Albert Einstein",
-      "bValue": 1879,
-      "placeholder": false
+      "bValue": 1879
     },
     {
       "id": "sh-036",
@@ -1326,8 +1033,7 @@
       "aValue": 4.5,
       "b": "Aluminium",
       "bValue": 2.7,
-      "unit": "g/cm³",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-037",
@@ -1341,8 +1047,7 @@
       "aValue": 150,
       "b": "Pig",
       "bValue": 114,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "sh-038",
@@ -1355,8 +1060,7 @@
       "a": "Sodium",
       "aValue": 11,
       "b": "Potassium",
-      "bValue": 19,
-      "placeholder": false
+      "bValue": 19
     },
     {
       "id": "sh-039",
@@ -1370,8 +1074,7 @@
       "aValue": 3474,
       "b": "Pluto",
       "bValue": 2377,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "sh-040",
@@ -1384,8 +1087,7 @@
       "a": "Cat",
       "aValue": 30,
       "b": "Human",
-      "bValue": 32,
-      "placeholder": false
+      "bValue": 32
     },
     {
       "id": "sh-041",
@@ -1399,8 +1101,7 @@
       "aValue": 9.81,
       "b": "Jupiter",
       "bValue": 24.79,
-      "unit": "m/s²",
-      "placeholder": false
+      "unit": "m/s²"
     },
     {
       "id": "sh-042",
@@ -1414,8 +1115,7 @@
       "aValue": 1064,
       "b": "Silver",
       "bValue": 962,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-043",
@@ -1428,8 +1128,7 @@
       "a": "Milk",
       "aValue": 6.5,
       "b": "Human blood",
-      "bValue": 7.4,
-      "placeholder": false
+      "bValue": 7.4
     },
     {
       "id": "sh-044",
@@ -1443,8 +1142,7 @@
       "aValue": 5900,
       "b": "Water",
       "bValue": 1480,
-      "unit": "m/s",
-      "placeholder": false
+      "unit": "m/s"
     },
     {
       "id": "sh-045",
@@ -1458,8 +1156,7 @@
       "aValue": 37,
       "b": "Chicken",
       "bValue": 41,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-046",
@@ -1472,8 +1169,7 @@
       "a": "Human",
       "aValue": 70,
       "b": "Elephant",
-      "bValue": 30,
-      "placeholder": false
+      "bValue": 30
     },
     {
       "id": "sh-047",
@@ -1486,8 +1182,7 @@
       "a": "Gregor Mendel",
       "aValue": 1822,
       "b": "Charles Darwin",
-      "bValue": 1809,
-      "placeholder": false
+      "bValue": 1809
     },
     {
       "id": "sh-048",
@@ -1501,8 +1196,7 @@
       "aValue": 7,
       "b": "Fat",
       "bValue": 9,
-      "unit": "kcal",
-      "placeholder": false
+      "unit": "kcal"
     },
     {
       "id": "sh-049",
@@ -1516,8 +1210,7 @@
       "aValue": 76,
       "b": "Saturn",
       "bValue": 29,
-      "unit": "years",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "sh-050",
@@ -1530,8 +1223,7 @@
       "a": "Bee",
       "aValue": 5,
       "b": "Most spiders",
-      "bValue": 8,
-      "placeholder": false
+      "bValue": 8
     },
     {
       "id": "sh-051",
@@ -1545,23 +1237,7 @@
       "aValue": -183,
       "b": "Liquid nitrogen",
       "bValue": -196,
-      "unit": "°C",
-      "placeholder": false
-    },
-    {
-      "id": "sh-052",
-      "prompt": "Mountain height",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "a": "Mount Everest",
-      "aValue": 8.8,
-      "b": "Olympus Mons on Mars",
-      "bValue": 21.9,
-      "unit": "km",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "sh-053",
@@ -1574,8 +1250,7 @@
       "a": "Nobel's dynamite patent",
       "aValue": 1867,
       "b": "Bell's telephone patent",
-      "bValue": 1876,
-      "placeholder": false
+      "bValue": 1876
     },
     {
       "id": "sh-054",
@@ -1589,8 +1264,7 @@
       "aValue": 21.45,
       "b": "Gold",
       "bValue": 19.3,
-      "unit": "g/cm³",
-      "placeholder": false
+      "unit": "g/cm³"
     },
     {
       "id": "sh-055",
@@ -1603,8 +1277,7 @@
       "a": "Lead",
       "aValue": 82,
       "b": "Mercury",
-      "bValue": 80,
-      "placeholder": false
+      "bValue": 80
     },
     {
       "id": "sh-056",
@@ -1618,8 +1291,7 @@
       "aValue": 24,
       "b": "Mars",
       "bValue": 24.6,
-      "unit": "hours",
-      "placeholder": false
+      "unit": "hours"
     },
     {
       "id": "sh-057",
@@ -1632,8 +1304,7 @@
       "a": "Wright brothers' first flight",
       "aValue": 1903,
       "b": "Einstein's special theory of relativity",
-      "bValue": 1905,
-      "placeholder": false
+      "bValue": 1905
     },
     {
       "id": "sh-058",
@@ -1646,8 +1317,918 @@
       "a": "Mars",
       "aValue": 2,
       "b": "Earth",
-      "bValue": 1,
-      "placeholder": false
+      "bValue": 1
+    },
+    {
+      "id": "gh-001",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Italy",
+      "aValue": 301340,
+      "b": "Poland",
+      "bValue": 312696,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-002",
+      "prompt": "Population (2023, UN estimate)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Nigeria",
+      "aValue": 228000000,
+      "b": "Russia",
+      "bValue": 145000000
+    },
+    {
+      "id": "gh-003",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Mont Blanc",
+      "aValue": 4806,
+      "b": "Kilimanjaro",
+      "bValue": 5895,
+      "unit": "m"
+    },
+    {
+      "id": "gh-004",
+      "prompt": "River length",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Danube",
+      "aValue": 2850,
+      "b": "Volga",
+      "bValue": 3530,
+      "unit": "km"
+    },
+    {
+      "id": "gh-005",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Greenland",
+      "aValue": 2166000,
+      "b": "Mexico",
+      "bValue": 1964000,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-006",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Croatia",
+      "aValue": 56594,
+      "b": "Bosnia and Herzegovina",
+      "bValue": 51197,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-007",
+      "prompt": "Maximum lake depth",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Lake Baikal",
+      "aValue": 1642,
+      "b": "Lake Tanganyika",
+      "bValue": 1470,
+      "unit": "m"
+    },
+    {
+      "id": "gh-008",
+      "prompt": "City elevation",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "La Paz",
+      "aValue": 3640,
+      "b": "Quito",
+      "bValue": 2850,
+      "unit": "m"
+    },
+    {
+      "id": "gh-009",
+      "prompt": "Island area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Brač",
+      "aValue": 395,
+      "b": "Hvar",
+      "bValue": 297,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-010",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Spain",
+      "aValue": 505990,
+      "b": "France (European part)",
+      "bValue": 551695,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-011",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Germany",
+      "aValue": 357592,
+      "b": "Japan",
+      "bValue": 377975,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-012",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Slovenia",
+      "aValue": 20273,
+      "b": "Montenegro",
+      "bValue": 13812,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-013",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Austria",
+      "aValue": 83879,
+      "b": "Hungary",
+      "bValue": 93030,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-014",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Argentina",
+      "aValue": 2780400,
+      "b": "Kazakhstan",
+      "bValue": 2724900,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-015",
+      "prompt": "Population (2023, UN estimate)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Japan",
+      "aValue": 124000000,
+      "b": "Mexico",
+      "bValue": 130000000
+    },
+    {
+      "id": "gh-016",
+      "prompt": "Population (2023, UN estimate)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Brazil",
+      "aValue": 211000000,
+      "b": "Indonesia",
+      "bValue": 281000000
+    },
+    {
+      "id": "gh-017",
+      "prompt": "Population (2023, UN estimate)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Germany",
+      "aValue": 85000000,
+      "b": "Egypt",
+      "bValue": 115000000
+    },
+    {
+      "id": "gh-018",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Triglav",
+      "aValue": 2864,
+      "b": "Mount Olympus",
+      "bValue": 2917,
+      "unit": "m"
+    },
+    {
+      "id": "gh-019",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Dinara (Sinjal)",
+      "aValue": 1831,
+      "b": "Biokovo (Sveti Jure)",
+      "bValue": 1762,
+      "unit": "m"
+    },
+    {
+      "id": "gh-020",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Mount Fuji",
+      "aValue": 3776,
+      "b": "Teide",
+      "bValue": 3715,
+      "unit": "m"
+    },
+    {
+      "id": "gh-021",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Kilimanjaro",
+      "aValue": 5895,
+      "b": "Denali",
+      "bValue": 6190,
+      "unit": "m"
+    },
+    {
+      "id": "gh-022",
+      "prompt": "River length",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Drava",
+      "aValue": 710,
+      "b": "Sava",
+      "bValue": 945,
+      "unit": "km"
+    },
+    {
+      "id": "gh-023",
+      "prompt": "River length",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Thames",
+      "aValue": 346,
+      "b": "Seine",
+      "bValue": 777,
+      "unit": "km"
+    },
+    {
+      "id": "gh-024",
+      "prompt": "River length",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Kupa",
+      "aValue": 296,
+      "b": "Neretva",
+      "bValue": 225,
+      "unit": "km"
+    },
+    {
+      "id": "gh-025",
+      "prompt": "Island area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Sardinia",
+      "aValue": 24090,
+      "b": "Sicily",
+      "bValue": 25711,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-026",
+      "prompt": "Island area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Madagascar",
+      "aValue": 587041,
+      "b": "Borneo",
+      "bValue": 743330,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-027",
+      "prompt": "Maximum sea depth",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Adriatic Sea",
+      "aValue": 1233,
+      "b": "Black Sea",
+      "bValue": 2212,
+      "unit": "m"
+    },
+    {
+      "id": "gh-028",
+      "prompt": "Lake area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Lake Garda",
+      "aValue": 370,
+      "b": "Lake Balaton",
+      "bValue": 592,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-029",
+      "prompt": "Number of neighbouring countries",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "France (European part)",
+      "aValue": 8,
+      "b": "Germany",
+      "bValue": 9
+    },
+    {
+      "id": "gh-030",
+      "prompt": "Number of neighbouring countries",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Croatia",
+      "aValue": 5,
+      "b": "Hungary",
+      "bValue": 7
+    },
+    {
+      "id": "gh-031",
+      "prompt": "Waterfall height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Victoria Falls",
+      "aValue": 108,
+      "b": "Niagara Falls",
+      "bValue": 51,
+      "unit": "m"
+    },
+    {
+      "id": "gh-032",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Finland",
+      "aValue": 338455,
+      "b": "Sweden",
+      "bValue": 450295,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-033",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Turkey",
+      "aValue": 783562,
+      "b": "Chile",
+      "bValue": 756102,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-034",
+      "prompt": "Population (2023, UN estimate)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Spain",
+      "aValue": 48000000,
+      "b": "Italy",
+      "bValue": 59000000
+    },
+    {
+      "id": "gh-035",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Elbrus",
+      "aValue": 5642,
+      "b": "Mont Blanc",
+      "bValue": 4806,
+      "unit": "m"
+    },
+    {
+      "id": "gh-036",
+      "prompt": "River length",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Elbe",
+      "aValue": 1094,
+      "b": "Rhine",
+      "bValue": 1233,
+      "unit": "km"
+    },
+    {
+      "id": "gh-037",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Iceland",
+      "aValue": 103000,
+      "b": "Portugal",
+      "bValue": 92212,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-038",
+      "prompt": "Island area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Crete",
+      "aValue": 8336,
+      "b": "Corsica",
+      "bValue": 8680,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-039",
+      "prompt": "Number of neighbouring countries",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Austria",
+      "aValue": 8,
+      "b": "Switzerland",
+      "bValue": 5
+    },
+    {
+      "id": "gh-040",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Romania",
+      "aValue": 238397,
+      "b": "United Kingdom",
+      "bValue": 243610,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-041",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Triglav",
+      "aValue": 2864,
+      "b": "Musala",
+      "bValue": 2925,
+      "unit": "m"
+    },
+    {
+      "id": "gh-042",
+      "prompt": "Population (2023, UN estimate)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Canada",
+      "aValue": 39000000,
+      "b": "Australia",
+      "bValue": 26000000
+    },
+    {
+      "id": "gh-043",
+      "prompt": "River length",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Dnieper",
+      "aValue": 2201,
+      "b": "Don",
+      "bValue": 1870,
+      "unit": "km"
+    },
+    {
+      "id": "gh-044",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "DR Congo",
+      "aValue": 2344858,
+      "b": "Algeria",
+      "bValue": 2381741,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-045",
+      "prompt": "Lake area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Lake Constance",
+      "aValue": 536,
+      "b": "Lake Garda",
+      "bValue": 370,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-046",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Vesuvius",
+      "aValue": 1281,
+      "b": "Medvednica (Sljeme)",
+      "bValue": 1033,
+      "unit": "m"
+    },
+    {
+      "id": "gh-047",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Mongolia",
+      "aValue": 1564116,
+      "b": "Iran",
+      "bValue": 1648195,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-048",
+      "prompt": "Number of neighbouring countries",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Italy",
+      "aValue": 6,
+      "b": "Poland",
+      "bValue": 7
+    },
+    {
+      "id": "gh-049",
+      "prompt": "River length",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Krka",
+      "aValue": 73,
+      "b": "Cetina",
+      "bValue": 101,
+      "unit": "km"
+    },
+    {
+      "id": "gh-050",
+      "prompt": "Population (2023, UN estimate)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Vietnam",
+      "aValue": 100000000,
+      "b": "Turkey",
+      "bValue": 87000000
+    },
+    {
+      "id": "gh-051",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Vatican City",
+      "aValue": 0.49,
+      "b": "Monaco",
+      "bValue": 2.02,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-052",
+      "prompt": "Island area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Honshu",
+      "aValue": 227960,
+      "b": "Great Britain",
+      "bValue": 209331,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-053",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Denali",
+      "aValue": 6190,
+      "b": "Aconcagua",
+      "bValue": 6961,
+      "unit": "m"
+    },
+    {
+      "id": "gh-054",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Ireland",
+      "aValue": 70273,
+      "b": "Croatia",
+      "bValue": 56594,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-055",
+      "prompt": "Maximum lake depth",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Lake Ohrid",
+      "aValue": 288,
+      "b": "Lake Garda",
+      "bValue": 346,
+      "unit": "m"
+    },
+    {
+      "id": "gh-056",
+      "prompt": "Population (2023, UN estimate)",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Japan",
+      "aValue": 124000000,
+      "b": "Bangladesh",
+      "bValue": 171000000
+    },
+    {
+      "id": "gh-057",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Sahara Desert",
+      "aValue": 9200000,
+      "b": "Australia",
+      "bValue": 7692000,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-058",
+      "prompt": "Number of neighbouring countries",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Brazil",
+      "aValue": 10,
+      "b": "China",
+      "bValue": 14
+    },
+    {
+      "id": "gh-059",
+      "prompt": "Island area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Mljet",
+      "aValue": 98,
+      "b": "Rab",
+      "bValue": 86,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-060",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Germany",
+      "aValue": 357592,
+      "b": "Caspian Sea",
+      "bValue": 371000,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-061",
+      "prompt": "City elevation",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Bogotá",
+      "aValue": 2640,
+      "b": "Mexico City",
+      "bValue": 2240,
+      "unit": "m"
+    },
+    {
+      "id": "gh-062",
+      "prompt": "Peak height",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Ben Nevis",
+      "aValue": 1345,
+      "b": "Biokovo (Sveti Jure)",
+      "bValue": 1762,
+      "unit": "m"
+    },
+    {
+      "id": "gh-063",
+      "prompt": "Area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Slovakia",
+      "aValue": 49035,
+      "b": "Denmark (excluding Greenland)",
+      "bValue": 42933,
+      "unit": "km²"
+    },
+    {
+      "id": "gh-064",
+      "prompt": "River length",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Drava",
+      "aValue": 710,
+      "b": "Tisza",
+      "bValue": 966,
+      "unit": "km"
+    },
+    {
+      "id": "gh-065",
+      "prompt": "Northern latitude of the city",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Rome",
+      "aValue": 41.9,
+      "b": "New York",
+      "bValue": 40.7,
+      "unit": "°"
+    },
+    {
+      "id": "gh-066",
+      "prompt": "Lake area",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "a": "Lake Victoria",
+      "aValue": 68800,
+      "b": "Lake Superior",
+      "bValue": 82100,
+      "unit": "km²"
     }
   ]
 }

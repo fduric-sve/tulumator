@@ -4,6 +4,12 @@
   "mode": "solo",
   "title": "Category and Letter",
   "intro": "Category and letter: everyone types their own word. Anything nobody else wrote earns full points.",
+  "howTo": [
+    "The TV shows a category and a letter.",
+    "Type a word from that category starting with that letter.",
+    "A word nobody else wrote scores more."
+  ],
+  "bestMin": 3,
   "timeLimitSeconds": 25,
   "defaultQuestions": 5,
   "questions": [

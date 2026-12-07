@@ -77,7 +77,7 @@ public class EliminationRound() : QuizRound("elimination", requireOptions: true)
 }
 
 /// <summary>
-/// Higher or lower: is B's value higher or lower than A's? Each correct answer in a row is worth more;
+/// Higher or lower: is B's value higher or lower than A's? Each correct answer in a row is worth more than the one before;
 /// a miss ends the streak. Question fields: a, aValue, b, bValue, optional unit; "prompt" names what is compared.
 /// </summary>
 public class HigherLowerRound : IRoundType
@@ -86,6 +86,7 @@ public class HigherLowerRound : IRoundType
     static readonly string[] Choices = ["Više", "Niže"];
 
     public string Id => "higher-lower";
+    public int Par => 250;
 
     public IEnumerable<string> Validate(QuestionDef q)
     {
@@ -120,7 +121,7 @@ public class HigherLowerRound : IRoundType
         foreach (var player in ctx.Players)
         {
             streaks[player.Id] = Correct(ctx, player.Id) ? before.GetValueOrDefault(player.Id) + 1 : 0;
-            if (streaks[player.Id] > 0) result[player.Id] = streaks[player.Id] * ctx.Scoring.StreakStep;
+            if (streaks[player.Id] > 0) result[player.Id] = ctx.Scoring.StreakFirst + (streaks[player.Id] - 1) * ctx.Scoring.StreakStep;
         }
         return result;
     }
@@ -147,26 +148,34 @@ public class HigherLowerRound : IRoundType
 }
 
 /// <summary>
-/// Duel: the two leaders answer a short series of questions while everyone else bets on the winner first.
-/// Uses several entries of its file per question.
+/// Duel: the two leaders answer a short series of questions while everyone else bets on the winner first
+/// and then answers along for small points. Uses several entries of its file per question.
 /// </summary>
 public class DuelRound : IRoundType
 {
     const string Betting = "Betting";
-    const int QuestionsPerDuel = 3, BettingSeconds = 20;
+    const int QuestionsPerDuel = 3, BettingSeconds = 20, WatcherCorrect = 100;
+    const string WatcherLabel = "Odgovaraj i ti: svaki točan odgovor nosi 100 bodova.";
     static readonly QuizRound Quiz = new("duel", requireOptions: true);
 
     public string Id => "duel";
+    public int Par => 250; // two play for the prize, the rest for small points
+    public int MinPlayers => 2;
 
     public IEnumerable<string> Validate(QuestionDef q) => Quiz.Validate(q);
 
     public int MaxQuestions(RoundDef round) => Math.Max(1, round.Questions.Count / QuestionsPerDuel);
 
-    /// <summary>The two players with the most points when the duel starts.</summary>
+    /// <summary>The two connected players with the most points when the duel starts; none when there are not two.</summary>
     static List<string> Duelists(QuestionContext ctx) => ctx.Once("duelists", () =>
-        ctx.Players.Count < 2 ? [] : ctx.Players.OrderByDescending(p => p.Score).Take(2).Select(p => p.Id).ToList());
+        ctx.Players.Where(p => p.Connected).OrderByDescending(p => p.Score).Take(2).Select(p => p.Id).ToList() is { Count: 2 } two ? two : []);
 
-    static List<QuestionDef> Questions(QuestionContext ctx) => ctx.Once("questions", () => ctx.Shuffle(ctx.Pool).Take(QuestionsPerDuel).ToList());
+    /// <summary>This duel's questions, dealt from one shuffled deck for the whole game so no duel repeats another's.</summary>
+    static List<QuestionDef> Questions(QuestionContext ctx) => ctx.Once("questions", () =>
+    {
+        var deck = ctx.RoundOnce("deck", () => ctx.Shuffle(ctx.Pool));
+        return Enumerable.Range(0, Math.Min(QuestionsPerDuel, deck.Count)).Select(i => deck[(ctx.QuestionIndex * QuestionsPerDuel + i) % deck.Count]).ToList();
+    });
 
     static (string Kind, int Index) Current(QuestionContext ctx) =>
         ctx.Step.Split('#') is [var kind, var index] ? (kind, int.Parse(index)) : (ctx.Step, -1);
@@ -195,7 +204,7 @@ public class DuelRound : IRoundType
                 Colors = [.. Duelists(ctx).Select(id => ctx.Player(id)?.Color ?? "#fff")],
                 Label = "Tko pobjeđuje u dvoboju?",
             },
-            ("Q", var i) when isDuelist => new InputSpec("choice") { Options = Questions(ctx)[i].Options },
+            ("Q", var i) => new InputSpec("choice") { Options = Questions(ctx)[i].Options, Label = isDuelist ? null : WatcherLabel },
             _ => null,
         };
     }
@@ -235,14 +244,19 @@ public class DuelRound : IRoundType
         var result = new Dictionary<string, int>();
         var duelists = Duelists(ctx);
         if (duelists.Count < 2) return result;
+        // Everybody else answers along: a flat amount per right answer, no speed bonus.
+        foreach (var watcher in ctx.Players.Where(p => !duelists.Contains(p.Id)))
+            if (Tally(ctx, watcher.Id, QuestionsPerDuel).Points is > 0 and var right) result[watcher.Id] = right * WatcherCorrect;
         if (Winner(ctx) is not { } winner)
         {
-            foreach (var duelist in duelists) result[duelist] = ctx.Scoring.DuelWin / 2;
+            // Level shares the prize, but a duel in which neither got anything right pays neither.
+            if (Tally(ctx, duelists[0], QuestionsPerDuel).Points > 0)
+                foreach (var duelist in duelists) result[duelist] = ctx.Scoring.DuelWin / 2;
             return result;
         }
         result[winner] = ctx.Scoring.DuelWin;
         foreach (var bet in ctx.For(Betting).Where(b => duelists[b.Value.Value.GetInt32()] == winner))
-            result[bet.Key] = ctx.Scoring.DuelBet;
+            result[bet.Key] = result.GetValueOrDefault(bet.Key) + ctx.Scoring.DuelBet;
         return result;
     }
 

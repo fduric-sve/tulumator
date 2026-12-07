@@ -6,6 +6,7 @@ namespace Trivia.Game;
 /// <summary>
 /// Shape shared by games where everyone first writes something and then the group goes through the
 /// entries one by one: Collecting → for each entry (Guess#i → Show#i) → Reveal with a summary.
+/// A game may leave the Show steps out and keep everything for the summary.
 /// The author of an entry sits out its guess. Entries of players who wrote nothing are simply skipped.
 /// </summary>
 public abstract class GuessEachRound : IRoundType
@@ -22,6 +23,10 @@ public abstract class GuessEachRound : IRoundType
 
     public virtual int MaxQuestions(RoundDef round) => round.Questions.Count;
     public virtual int MinPlayers => 1;
+    public virtual string? OwnForm => null;
+    public int Par => 600; // several guesses per question
+    /// <summary>Whether each entry is resolved on the TV right after its guesses; otherwise all of them wait for the summary.</summary>
+    protected virtual bool ShowEach => true;
 
     public IReadOnlyList<Step> Steps(QuestionContext ctx)
     {
@@ -30,7 +35,7 @@ public abstract class GuessEachRound : IRoundType
         for (var i = 0; i < Authors(ctx).Count; i++)
         {
             steps.Add(new($"Guess#{i}", GuessSeconds));
-            steps.Add(new($"Show#{i}"));
+            if (ShowEach) steps.Add(new($"Show#{i}"));
         }
         return steps;
     }
@@ -95,6 +100,10 @@ public abstract class GuessEachRound : IRoundType
 public class WhoseAnswerRound : GuessEachRound
 {
     public override string Id => "whose-answer";
+    public override string? OwnForm => "prompt";
+    public override int MinPlayers => 3;
+    // Naming each author straight away would give the later entries away by elimination.
+    protected override bool ShowEach => false;
 
     static List<Player> Candidates(QuestionContext ctx, string guesserId) =>
         ctx.Once($"candidates:{guesserId}", () => ctx.Players.Where(p => p.Id != guesserId).ToList());
@@ -140,7 +149,11 @@ public class WhoseAnswerRound : GuessEachRound
     protected override HostQuestion SummaryView(QuestionContext ctx) => new()
     {
         Title = ctx.Question.Prompt,
-        Answers = [.. Authors(ctx).Select(a => new AnswerView(Entry(ctx, a).GetString()!, [a]))],
+        Answers = [.. Authors(ctx).Select((a, i) =>
+        {
+            var right = ctx.For($"Guess#{i}").Where(g => IsRight(ctx, i, g.Key, g.Value)).Select(g => ctx.Name(g.Key)).ToList();
+            return new AnswerView(Entry(ctx, a).GetString()!, [a], Note: right.Count > 0 ? $"pogodili: {string.Join(", ", right)}" : "nitko nije pogodio");
+        })],
         Note = Authors(ctx).Count == 0 ? "Nitko nije ništa napisao." : null,
     };
 }
@@ -208,6 +221,8 @@ public class TwoTruthsRound : GuessEachRound
 public class DescribeRound : GuessEachRound
 {
     public override string Id => "describe-badly";
+    public override string? OwnForm => "word";
+    public override int MinPlayers => 3; // with one guesser the author could never earn
 
     public override IEnumerable<string> Validate(QuestionDef q)
     {
@@ -219,15 +234,28 @@ public class DescribeRound : GuessEachRound
 
     /// <summary>Which title each player got. Players who join mid-question get none and only guess.</summary>
     static Dictionary<string, QuestionDef> Titles(QuestionContext ctx) => ctx.Once("titles", () =>
-        ctx.Players.Zip(ctx.Shuffle(ctx.Pool)).ToDictionary(pair => pair.First.Id, pair => pair.Second));
+    {
+        // One shuffled deck for the whole game, a fresh handful of it per question, so no title comes up twice.
+        var deck = ctx.RoundOnce("deck", () => ctx.Shuffle(ctx.Pool));
+        return ctx.Players.Take(deck.Count).Select((player, i) => (player.Id, Title: deck[(ctx.QuestionIndex * Room.MaxPlayers + i) % deck.Count]))
+            .ToDictionary(deal => deal.Id, deal => deal.Title);
+    });
 
     static QuestionDef Title(QuestionContext ctx, int index) => Titles(ctx)[Authors(ctx)[index]];
 
     protected override InputSpec? CollectInput(QuestionContext ctx, Player player) =>
         Titles(ctx).TryGetValue(player.Id, out var title) ? new InputSpec("text") { Label = $"Opiši što lošije: {title.Answer}" } : null;
 
-    protected override string? RejectEntry(QuestionContext ctx, Player player, JsonElement value) =>
-        value.AsText() is { Length: <= 100 } ? null : "Upiši opis.";
+    protected override string? RejectEntry(QuestionContext ctx, Player player, JsonElement value)
+    {
+        if (value.AsText() is not { Length: <= 100 } text) return "Upiši opis.";
+        // The title itself (or a spelling of it) as whole words in the description would be no description at all.
+        var words = $" {TextMatch.Normalize(text)} ";
+        return Titles(ctx).TryGetValue(player.Id, out var title)
+            && ((string[])[title.Answer ?? "", .. title.Accepted ?? []]).Select(TextMatch.Normalize).Any(spelling => spelling.Length > 0 && words.Contains($" {spelling} "))
+            ? "Opis ne smije sadržavati naslov."
+            : null;
+    }
 
     protected override InputSpec GuessInput(QuestionContext ctx, int index, Player player) => new InputSpec("text") { Label = "Koji je to film?" };
 
@@ -238,7 +266,8 @@ public class DescribeRound : GuessEachRound
         ctx.State.TryGetValue($"judge:{index}:{guesserId}", out var judged) ? (bool)judged : TextMatch.Matches(guess.Value.GetString()!, Title(ctx, index));
 
     protected override int GuesserPoints(QuestionContext ctx, Submission guess) => Scoring.Speed(ctx.Scoring, guess.RemainingFraction);
-    protected override int AuthorPoints(QuestionContext ctx, int right, int wrong) => right * ctx.Scoring.Vote;
+    // A description everybody gets was too plain and one nobody gets was no help: only the ones in between pay.
+    protected override int AuthorPoints(QuestionContext ctx, int right, int wrong) => right > 0 && wrong > 0 ? right * ctx.Scoring.Vote : 0;
 
     protected override HostQuestion CollectView(QuestionContext ctx) => new()
     {

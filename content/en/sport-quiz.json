@@ -4,6 +4,11 @@
   "category": "Sport",
   "title": "Sports quiz",
   "intro": "Four answers, one correct.",
+  "howTo": [
+    "Read the sports question on the TV.",
+    "Pick one of the four answers on your phone.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
@@ -14,28 +19,13 @@
       "answer": "6",
       "accepted": null,
       "options": [
-        "5",
         "6",
+        "5",
         "7",
         "8"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sp-002",
-      "prompt": "How many minutes does one quarter last in the NBA?",
-      "image": null,
-      "answer": "12",
-      "accepted": null,
-      "options": [
-        "10",
-        "15",
-        "12",
-        "20"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-003",
@@ -45,12 +35,12 @@
       "accepted": null,
       "options": [
         "1998",
-        "2001",
+        "2003",
         "2000",
-        "2003"
+        "2001"
       ],
       "funFact": "He entered the tournament on a wildcard, as the world number 125.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-004",
@@ -65,7 +55,7 @@
         "43.2 km"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-005",
@@ -80,7 +70,7 @@
         "8"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sp-006",
@@ -95,7 +85,7 @@
         "3.25 m"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-007",
@@ -105,12 +95,12 @@
       "accepted": null,
       "options": [
         "Javelin throw",
-        "Discus throw",
+        "Hammer throw",
         "Shot put",
-        "Hammer throw"
+        "Discus throw"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-008",
@@ -125,7 +115,7 @@
         "Beijing"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-009",
@@ -134,13 +124,13 @@
       "answer": "12",
       "accepted": null,
       "options": [
-        "12",
-        "10",
         "15",
+        "10",
+        "12",
         "9"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-010",
@@ -155,7 +145,7 @@
         "Golf"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-011",
@@ -170,7 +160,7 @@
         "9"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-012",
@@ -180,12 +170,12 @@
       "accepted": null,
       "options": [
         "40",
-        "50",
         "60",
+        "50",
         "70"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-013",
@@ -200,7 +190,7 @@
         "Clay"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-014",
@@ -209,13 +199,13 @@
       "answer": "Zadar",
       "accepted": null,
       "options": [
-        "Split",
-        "Šibenik",
         "Zadar",
+        "Šibenik",
+        "Split",
         "Zagreb"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-015",
@@ -225,12 +215,12 @@
       "accepted": null,
       "options": [
         "Otto Barić",
-        "Miroslav Blažević",
+        "Zlatko Kranjčar",
         "Tomislav Ivić",
-        "Zlatko Kranjčar"
+        "Miroslav Blažević"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-016",
@@ -239,13 +229,13 @@
       "answer": "Davor Šuker",
       "accepted": null,
       "options": [
-        "Ronaldo",
+        "Davor Šuker",
         "Gabriel Batistuta",
         "Zinédine Zidane",
-        "Davor Šuker"
+        "Ronaldo"
       ],
       "funFact": "Šuker scored six goals and won the Golden Boot.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-017",
@@ -255,12 +245,12 @@
       "accepted": null,
       "options": [
         "2",
-        "3",
         "4",
+        "3",
         "5"
       ],
       "funFact": "Three in Salt Lake City in 2002 and one in Turin in 2006.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-018",
@@ -275,7 +265,7 @@
         "Field hockey"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-019",
@@ -284,13 +274,13 @@
       "answer": "18",
       "accepted": null,
       "options": [
-        "9",
-        "12",
         "18",
+        "12",
+        "9",
         "21"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-020",
@@ -300,12 +290,12 @@
       "accepted": null,
       "options": [
         "150",
-        "160",
         "180",
+        "160",
         "200"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-021",
@@ -314,13 +304,13 @@
       "answer": "Yellow",
       "accepted": null,
       "options": [
-        "Yellow",
-        "Pink",
         "Green",
+        "Pink",
+        "Yellow",
         "Red"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-022",
@@ -330,12 +320,12 @@
       "accepted": null,
       "options": [
         "25 m",
-        "50 m",
+        "100 m",
         "75 m",
-        "100 m"
+        "50 m"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-023",
@@ -346,11 +336,11 @@
       "options": [
         "China",
         "South Korea",
-        "Japan",
-        "Thailand"
+        "Thailand",
+        "Japan"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-024",
@@ -365,7 +355,7 @@
         "1912"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-025",
@@ -375,12 +365,12 @@
       "accepted": null,
       "options": [
         "Long jump",
-        "Triple jump",
+        "High jump",
         "Pole vault",
-        "High jump"
+        "Triple jump"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-026",
@@ -390,12 +380,12 @@
       "accepted": null,
       "options": [
         "Lithuania",
-        "USA",
+        "Australia",
         "Spain",
-        "Australia"
+        "USA"
       ],
       "funFact": "It was the first American \"Dream Team\", with Jordan, Bird and Magic Johnson.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-027",
@@ -410,7 +400,7 @@
         "Knocked out in the quarter-finals"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-028",
@@ -420,12 +410,12 @@
       "accepted": null,
       "options": [
         "US Open",
-        "Australian Open",
         "Wimbledon",
+        "Australian Open",
         "Roland Garros"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-029",
@@ -434,13 +424,13 @@
       "answer": "3",
       "accepted": null,
       "options": [
-        "3",
-        "4",
         "10",
+        "4",
+        "3",
         "44"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-030",
@@ -455,7 +445,7 @@
         "Weightlifting"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-031",
@@ -465,12 +455,12 @@
       "accepted": null,
       "options": [
         "9",
-        "11",
         "12",
+        "11",
         "16"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-032",
@@ -479,13 +469,13 @@
       "answer": "3",
       "accepted": null,
       "options": [
-        "2",
         "3",
+        "2",
         "4",
         "5"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-033",
@@ -494,13 +484,13 @@
       "answer": "Birdie",
       "accepted": null,
       "options": [
-        "Eagle",
-        "Bogey",
         "Birdie",
+        "Bogey",
+        "Eagle",
         "Albatross"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sp-034",
@@ -509,13 +499,13 @@
       "answer": "Anfield",
       "accepted": null,
       "options": [
-        "Anfield",
-        "Old Trafford",
         "Stamford Bridge",
+        "Old Trafford",
+        "Anfield",
         "Goodison Park"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-035",
@@ -530,7 +520,7 @@
         "400 m"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-036",
@@ -540,12 +530,12 @@
       "accepted": null,
       "options": [
         "Filip Zubčić",
-        "Ivica Kostelić",
+        "Samuel Kolega",
         "Natko Zrnčić-Dim",
-        "Samuel Kolega"
+        "Ivica Kostelić"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-037",
@@ -554,13 +544,13 @@
       "answer": "Rowing",
       "accepted": null,
       "options": [
-        "Sailing",
-        "Kayaking",
         "Rowing",
+        "Kayaking",
+        "Sailing",
         "Swimming"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-038",
@@ -575,7 +565,7 @@
         "RK Nexe"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-039",
@@ -590,7 +580,7 @@
         "Dražen Petrović"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-040",
@@ -600,12 +590,12 @@
       "accepted": null,
       "options": [
         "Los Angeles Lakers",
-        "Chicago Bulls",
         "Boston Celtics",
+        "Chicago Bulls",
         "Detroit Pistons"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-041",
@@ -620,7 +610,7 @@
         "7"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sp-042",
@@ -631,11 +621,11 @@
       "options": [
         "Geneva",
         "Zürich",
-        "Paris",
-        "Lausanne"
+        "Lausanne",
+        "Paris"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sp-043",
@@ -650,22 +640,7 @@
         "Argentina"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sp-044",
-      "prompt": "How many squares does a chessboard have?",
-      "image": null,
-      "answer": "64",
-      "accepted": null,
-      "options": [
-        "36",
-        "49",
-        "64",
-        "81"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-045",
@@ -680,22 +655,7 @@
         "8"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sp-046",
-      "prompt": "How high is a football goal?",
-      "image": null,
-      "answer": "2.44 m",
-      "accepted": null,
-      "options": [
-        "2.00 m",
-        "2.24 m",
-        "2.64 m",
-        "2.44 m"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-047",
@@ -705,12 +665,12 @@
       "accepted": null,
       "options": [
         "Usain Bolt",
-        "Michael Phelps",
+        "Mark Spitz",
         "Carl Lewis",
-        "Mark Spitz"
+        "Michael Phelps"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-048",
@@ -725,7 +685,7 @@
         "Tennis"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-049",
@@ -740,7 +700,7 @@
         "Zadar"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-050",
@@ -750,12 +710,12 @@
       "accepted": null,
       "options": [
         "Reims",
-        "Le Mans",
         "Nice",
+        "Le Mans",
         "Lyon"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-051",
@@ -764,13 +724,13 @@
       "answer": "20",
       "accepted": null,
       "options": [
-        "15",
-        "25",
         "20",
+        "25",
+        "15",
         "30"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-052",
@@ -785,7 +745,7 @@
         "Roger Bannister"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sp-053",
@@ -794,13 +754,13 @@
       "answer": "Zlatko Dalić",
       "accepted": null,
       "options": [
-        "Slaven Bilić",
         "Zlatko Dalić",
+        "Slaven Bilić",
         "Niko Kovač",
         "Ante Čačić"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-054",
@@ -815,7 +775,7 @@
         "Javelin throw"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-055",
@@ -824,13 +784,13 @@
       "answer": "Rafael Nadal",
       "accepted": null,
       "options": [
-        "Rafael Nadal",
         "Björn Borg",
+        "Rafael Nadal",
         "Novak Đoković",
         "Roger Federer"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sp-056",
@@ -845,7 +805,7 @@
         "12"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sp-057",
@@ -856,11 +816,11 @@
       "options": [
         "Vuelta a España",
         "Tour de France",
-        "Giro d'Italia",
-        "Tour de Suisse"
+        "Tour de Suisse",
+        "Giro d'Italia"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sp-058",
@@ -870,12 +830,12 @@
       "accepted": null,
       "options": [
         "Tin Srbić",
-        "Marijo Možnik",
+        "Filip Ude",
         "Robert Seligman",
-        "Filip Ude"
+        "Marijo Možnik"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }

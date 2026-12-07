@@ -14,6 +14,7 @@ public class ListRound : IRoundType
     const string Listing = "Listing";
 
     public string Id => "list";
+    public int Par => 500;
     public bool Streaks => false;
 
     public IEnumerable<string> Validate(QuestionDef q)
@@ -47,7 +48,10 @@ public class ListRound : IRoundType
     public string? Reject(QuestionContext ctx, Player player, JsonElement value)
     {
         if (value.AsText() is not { Length: <= 100 } text) return "Upiši odgovor.";
-        var index = Items(ctx.Question).FindIndex(spellings => TextMatch.Matches(text, spellings));
+        // An exact spelling wins over a near one, so "Austrija" is not taken for a typo of "Australija".
+        var (items, key) = (Items(ctx.Question), TextMatch.Key(text));
+        var index = items.FindIndex(spellings => spellings.Any(s => TextMatch.Key(s) == key));
+        if (index < 0) index = items.FindIndex(spellings => TextMatch.Matches(text, spellings));
         if (index < 0) return "Nije na popisu.";
         if (!Found(ctx).TryGetValue(player.Id, out var mine)) Found(ctx)[player.Id] = mine = [];
         if (mine.Contains(index)) return "To već imaš.";
@@ -93,7 +97,9 @@ public class MapRound : IRoundType
     const string Question = "Question";
 
     public string Id => "map";
+    public int Par => 450;
     public bool Streaks => false;
+    public bool Bets => true; // "closest" can be bet on
 
     public IEnumerable<string> Validate(QuestionDef q)
     {
@@ -191,6 +197,8 @@ public class DrawRound : IRoundType
     const string Drawing = "Drawing";
 
     public string Id => "draw";
+    public string? OwnForm => "word";
+    public int MinPlayers => 2;
 
     public IEnumerable<string> Validate(QuestionDef q)
     {

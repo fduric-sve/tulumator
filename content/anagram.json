@@ -4,6 +4,11 @@
   "category": "Logika",
   "title": "Anagram",
   "intro": "Slova su izmiješana. Koja je to riječ?",
+  "howTo": [
+    "Pogledaj izmiješana slova na TV-u.",
+    "Upiši riječ koja se od njih može složiti.",
+    "Točan odgovor nosi bodove, a brži nosi više."
+  ],
   "timeLimitSeconds": 30,
   "defaultQuestions": 5,
   "questions": [
@@ -15,17 +20,19 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-002",
       "prompt": "R T V A A",
       "image": null,
       "answer": "trava",
-      "accepted": null,
+      "accepted": [
+        "vrata"
+      ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-003",
@@ -35,7 +42,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-004",
@@ -45,7 +52,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-005",
@@ -55,7 +62,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-006",
@@ -65,7 +72,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-007",
@@ -75,7 +82,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-008",
@@ -85,7 +92,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-009",
@@ -95,7 +102,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-010",
@@ -105,7 +112,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-011",
@@ -115,7 +122,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-012",
@@ -125,7 +132,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-013",
@@ -135,7 +142,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-014",
@@ -145,17 +152,19 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-015",
       "prompt": "T A L O P",
       "image": null,
       "answer": "lopta",
-      "accepted": null,
+      "accepted": [
+        "plato"
+      ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-016",
@@ -165,7 +174,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-017",
@@ -175,7 +184,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-018",
@@ -185,7 +194,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-019",
@@ -195,17 +204,19 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-020",
       "prompt": "R B O D",
       "image": null,
       "answer": "brod",
-      "accepted": null,
+      "accepted": [
+        "drob"
+      ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-021",
@@ -215,7 +226,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-022",
@@ -225,7 +236,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-023",
@@ -235,7 +246,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-024",
@@ -245,7 +256,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-025",
@@ -255,7 +266,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-026",
@@ -265,7 +276,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-027",
@@ -275,7 +286,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-028",
@@ -285,7 +296,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-029",
@@ -295,7 +306,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-030",
@@ -305,7 +316,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-031",
@@ -315,7 +326,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-032",
@@ -325,7 +336,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-033",
@@ -335,7 +346,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-034",
@@ -345,7 +356,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-035",
@@ -355,7 +366,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-036",
@@ -365,7 +376,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-037",
@@ -375,7 +386,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-038",
@@ -385,7 +396,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-039",
@@ -395,7 +406,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-040",
@@ -405,7 +416,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-041",
@@ -415,7 +426,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-042",
@@ -425,7 +436,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-043",
@@ -435,7 +446,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-044",
@@ -445,7 +456,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-045",
@@ -455,7 +466,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-046",
@@ -465,7 +476,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-047",
@@ -475,7 +486,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-048",
@@ -485,7 +496,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-049",
@@ -495,7 +506,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-050",
@@ -505,17 +516,19 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-051",
       "prompt": "A E K J I R",
       "image": null,
       "answer": "rijeka",
-      "accepted": null,
+      "accepted": [
+        "rakije"
+      ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-052",
@@ -525,7 +538,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-053",
@@ -535,7 +548,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-054",
@@ -545,7 +558,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-055",
@@ -555,17 +568,17 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-056",
       "prompt": "O L B K A",
       "image": null,
       "answer": "oblak",
-      "accepted": null,
+      "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-057",
@@ -575,7 +588,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-058",
@@ -585,7 +598,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-059",
@@ -595,7 +608,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-060",
@@ -605,7 +618,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-061",
@@ -615,17 +628,17 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-062",
       "prompt": "L P Č E A",
       "image": null,
       "answer": "pčela",
-      "accepted": null,
+      "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-063",
@@ -635,7 +648,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-064",
@@ -645,7 +658,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-065",
@@ -655,7 +668,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-066",
@@ -665,7 +678,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-067",
@@ -675,7 +688,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-068",
@@ -685,7 +698,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-069",
@@ -695,17 +708,17 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-070",
       "prompt": "P I P A G A",
       "image": null,
       "answer": "papiga",
-      "accepted": null,
+      "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-071",
@@ -715,7 +728,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-072",
@@ -725,17 +738,19 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-073",
       "prompt": "V R K A A",
       "image": null,
       "answer": "krava",
-      "accepted": null,
+      "accepted": [
+        "varka"
+      ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-074",
@@ -745,7 +760,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-075",
@@ -755,7 +770,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-076",
@@ -765,17 +780,17 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-077",
       "prompt": "E U T L I J Č",
       "image": null,
       "answer": "učitelj",
-      "accepted": null,
+      "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-078",
@@ -785,7 +800,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-079",
@@ -795,7 +810,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-080",
@@ -805,17 +820,17 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-081",
       "prompt": "M U C L A G",
       "image": null,
       "answer": "glumac",
-      "accepted": null,
+      "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-082",
@@ -825,7 +840,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-083",
@@ -835,7 +850,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-084",
@@ -845,7 +860,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-085",
@@ -855,7 +870,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-086",
@@ -865,7 +880,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-087",
@@ -875,7 +890,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-088",
@@ -885,7 +900,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-089",
@@ -895,7 +910,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-090",
@@ -905,7 +920,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-091",
@@ -915,7 +930,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-092",
@@ -925,7 +940,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-093",
@@ -935,7 +950,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-094",
@@ -945,7 +960,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-095",
@@ -955,7 +970,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-096",
@@ -965,7 +980,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-097",
@@ -975,7 +990,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-098",
@@ -985,7 +1000,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-099",
@@ -995,7 +1010,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-100",
@@ -1005,7 +1020,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-101",
@@ -1015,7 +1030,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-102",
@@ -1025,7 +1040,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-103",
@@ -1035,7 +1050,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-104",
@@ -1045,7 +1060,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-105",
@@ -1055,7 +1070,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-106",
@@ -1065,7 +1080,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-107",
@@ -1075,7 +1090,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "an-108",
@@ -1085,7 +1100,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "an-109",
@@ -1095,17 +1110,19 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-110",
       "prompt": "R A T K A",
       "image": null,
       "answer": "karta",
-      "accepted": null,
+      "accepted": [
+        "Katar"
+      ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "an-111",
@@ -1115,7 +1132,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }

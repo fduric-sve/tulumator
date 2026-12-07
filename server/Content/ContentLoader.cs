@@ -28,6 +28,12 @@ public record RoundDef(
     /// <summary>The shelf of the main menu this game sits on: its quiz category, or one of the two party shelves.</summary>
     [JsonIgnore] public string Group => IsFinale ? "Finale" : IsPairs ? "U parovima" : !IsQuiz ? "Party igre" : CategoryName;
 
+    /// <summary>The rules in one to four short lines, shown with the intro.</summary>
+    public List<string>? HowTo { get; init; }
+    /// <summary>How many players the game is at its best with, for the menu.</summary>
+    public int? BestMin { get; init; }
+    public int? BestMax { get; init; }
+
     /// <summary>Fields only some games use (e.g. "effect", "bounds").</summary>
     [JsonExtensionData] public Dictionary<string, JsonElement>? Extra { get; init; }
 
@@ -45,6 +51,11 @@ public record QuestionDef(
     string? FunFact,
     bool Placeholder = false)
 {
+    /// <summary>How hard it is: 1 easy, 2 medium (also when not given), 3 hard.</summary>
+    public int? Level { get; init; }
+    /// <summary>A question the host wrote themselves (data/own); those are asked before the ones that came with the game.</summary>
+    [JsonIgnore] public bool Own => Id?.StartsWith("own-") == true;
+
     /// <summary>Fields only some games use (e.g. "min", "max", "cover", "lat").</summary>
     [JsonExtensionData] public Dictionary<string, JsonElement>? Extra { get; init; }
 
@@ -98,6 +109,10 @@ public static class ContentLoader
             if (string.IsNullOrWhiteSpace(def.Title)) Err("nedostaje \"title\"");
             if (def.TimeLimitSeconds <= 0) Err("\"timeLimitSeconds\" mora biti veći od 0");
             if (def.Questions is not { Count: > 0 }) Err("nedostaje \"questions\" ili je popis prazan");
+            if (def.HowTo is { } howTo && (howTo.Count is < 1 or > 4 || howTo.Any(line => string.IsNullOrWhiteSpace(line) || line.Length > 90)))
+                Err("\"howTo\" mora imati 1 do 4 retka, svaki do 90 znakova");
+            if (def.BestMin < 1 || def.BestMax < 1 || def.BestMin > def.BestMax)
+                Err("\"bestMin\" i \"bestMax\" moraju biti barem 1, a \"bestMin\" ne veći od \"bestMax\"");
 
             var seen = new HashSet<string>();
             foreach (var (i, q) in (def.Questions ?? []).Index())
@@ -106,6 +121,7 @@ public static class ContentLoader
                 if (q == null) { Err($"{where}: prazno"); continue; }
                 if (string.IsNullOrWhiteSpace(q.Id)) Err($"{where}: nedostaje \"id\"");
                 else if (!seen.Add(q.Id)) Err($"{where}: \"id\" se ponavlja");
+                if (q.Level is < 1 or > 3) Err($"{where}: \"level\" mora biti 1, 2 ili 3");
                 if (q.Image != null && !File.Exists(Path.Combine(mediaDir ?? Path.Combine(dir, "media"), q.Image)))
                     Err($"{where}: slika \"{q.Image}\" ne postoji u mapi media");
                 foreach (var problem in type?.Validate(q) ?? [])

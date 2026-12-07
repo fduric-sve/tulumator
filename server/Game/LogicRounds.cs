@@ -10,7 +10,8 @@ namespace Trivia.Game;
 public class ClaimRound : EstimateRound, IRoundType
 {
     const string Claim = "Claim";
-    const int ClaimSeconds = 15, ClaimBonus = 300;
+    // Saying "no" is right most of the time in a big group, so it pays little; a "yes" that holds is the brave call.
+    const int ClaimSeconds = 15, YesBonus = 500, NoBonus = 100;
     static readonly string[] Choices = ["Da, ja sam najbliže", "Ne, netko je bliže"];
 
     public override string Id => "claim";
@@ -27,13 +28,14 @@ public class ClaimRound : EstimateRound, IRoundType
         ctx.Step != Claim ? base.Reject(ctx, player, value) : value.AsIndex(2) == null ? "Neispravan odgovor." : null;
 
     /// <summary>Players who judged their own guess right: said yes and are closest, or said no and are not.</summary>
-    static List<string> JudgedRight(QuestionContext ctx) =>
-        [.. ctx.For(Claim).Where(c => ctx.Player(c.Key) is { } player && (c.Value.Value.GetInt32() == 0) == Closest(ctx, player)).Select(c => c.Key)];
+    static List<(string Id, int Bonus)> JudgedRight(QuestionContext ctx) =>
+        [.. ctx.For(Claim).Where(c => ctx.Player(c.Key) is { } player && (c.Value.Value.GetInt32() == 0) == Closest(ctx, player))
+            .Select(c => (c.Key, c.Value.Value.GetInt32() == 0 ? YesBonus : NoBonus))];
 
     public override Dictionary<string, int> Score(QuestionContext ctx)
     {
         var result = base.Score(ctx);
-        foreach (var id in JudgedRight(ctx)) result[id] = result.GetValueOrDefault(id) + ClaimBonus;
+        foreach (var (id, bonus) in JudgedRight(ctx)) result[id] = result.GetValueOrDefault(id) + bonus;
         return result;
     }
 
@@ -46,7 +48,7 @@ public class ClaimRound : EstimateRound, IRoundType
             view.Note = "Tko je najbliže? Svatko na mobitelu kaže misli li da je to baš on.";
         }
         else if (ctx.Revealed && JudgedRight(ctx) is { Count: > 0 } right)
-            view.Note = $"Sebe su dobro procijenili (+{ClaimBonus}): {string.Join(", ", right.Select(ctx.Name))}";
+            view.Note = $"Sebe su dobro procijenili: {string.Join(", ", right.Select(r => $"{ctx.Name(r.Id)} (+{r.Bonus})"))}";
         return view;
     }
 }
@@ -131,6 +133,7 @@ public class LetterRound : IRoundType
     const string Letters = "ABCDGIJKLMNOPRSTVZ";
 
     public string Id => "letter";
+    public string? OwnForm => "prompt";
     public int MinPlayers => 2;
 
     public IEnumerable<string> Validate(QuestionDef q)
@@ -160,7 +163,7 @@ public class LetterRound : IRoundType
         var result = new Dictionary<string, int>();
         foreach (var word in Words(ctx).Where(w => !Struck(ctx).Contains(w.Key)))
             foreach (var (playerId, submission) in word)
-                result[playerId] = Scoring.Speed(ctx.Scoring, submission.RemainingFraction) / (word.Count() > 1 ? 2 : 1);
+                result[playerId] = Scoring.Speed(ctx.Scoring, submission.RemainingFraction, typed: true) / (word.Count() > 1 ? 2 : 1);
         return result;
     }
 

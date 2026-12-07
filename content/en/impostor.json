@@ -4,6 +4,13 @@
   "mode": "solo",
   "title": "Impostor",
   "intro": "Everyone sees the same secret word on their phone, except the impostor. Take turns saying one word linked to it, then vote on who is bluffing.",
+  "howTo": [
+    "On your phone, all see the secret word, the impostor only a category.",
+    "In turn, everyone says one word linked to it out loud.",
+    "Vote for the impostor; if they get away, they take the points.",
+    "A caught impostor can still guess the word and save some points."
+  ],
+  "bestMin": 5,
   "timeLimitSeconds": 30,
   "defaultQuestions": 3,
   "questions": [

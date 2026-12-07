@@ -71,7 +71,7 @@ export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Sn
         <div className="gallery" style={{ '--n': Math.min(4, q.gallery.length) } as CSSProperties}>
           {q.gallery.map(item => (
             <figure key={item.label} className={item.state ?? ''}>
-              <Still strokes={item.strokes} />
+              {item.image ? <img className="sketch" src={item.image} alt="" /> : <Still strokes={item.strokes ?? []} />}
               <figcaption>
                 <b>{item.label}</b>
                 {item.name && <span>{item.name}</span>}
@@ -145,7 +145,7 @@ function Picture({ q, snap }: { q: HostQuestion; snap: Snapshot }) {
   return (
     <div className="picture">
       <div className="frame">
-        <img src={`/media/${q.image}`} alt="" style={blur ? { filter: `blur(${blur}vh)` } : undefined} />
+        <img src={`/media/${q.image}`} alt="" style={blur ? { filter: `blur(${blur}cqh)` } : undefined} />
         {q.cover && (
           <i className="cover" style={{ left: `${q.cover.x}%`, top: `${q.cover.y}%`, width: `${q.cover.w}%`, height: `${q.cover.h}%` }} />
         )}

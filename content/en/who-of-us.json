@@ -5,6 +5,12 @@
   "category": "The gang",
   "title": "Who of us",
   "intro": "Vote for a person in the room. Every vote you get earns points.",
+  "howTo": [
+    "Read the question on the TV.",
+    "Vote for the player it fits best; you cannot pick yourself.",
+    "Every vote you receive scores for you."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 20,
   "questions": [
     {
@@ -14,8 +20,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-002",
@@ -24,8 +29,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-003",
@@ -34,8 +38,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-004",
@@ -44,8 +47,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-005",
@@ -54,8 +56,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-006",
@@ -64,8 +65,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-007",
@@ -74,8 +74,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-008",
@@ -84,8 +83,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-009",
@@ -94,8 +92,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-010",
@@ -104,8 +101,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-011",
@@ -114,8 +110,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-012",
@@ -124,8 +119,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-013",
@@ -134,8 +128,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-014",
@@ -144,8 +137,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-015",
@@ -154,8 +146,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-016",
@@ -164,8 +155,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-017",
@@ -174,8 +164,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-018",
@@ -184,8 +173,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-019",
@@ -194,8 +182,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-020",
@@ -204,8 +191,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-021",
@@ -214,8 +200,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-022",
@@ -224,8 +209,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-023",
@@ -234,8 +218,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-024",
@@ -244,8 +227,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-025",
@@ -254,8 +236,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-026",
@@ -264,8 +245,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-027",
@@ -274,8 +254,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-028",
@@ -284,8 +263,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-029",
@@ -294,8 +272,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-030",
@@ -304,8 +281,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-031",
@@ -314,8 +290,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-032",
@@ -324,8 +299,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-033",
@@ -334,8 +308,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-034",
@@ -344,8 +317,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-035",
@@ -354,8 +326,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-036",
@@ -364,8 +335,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-037",
@@ -374,8 +344,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-038",
@@ -384,8 +353,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-039",
@@ -394,8 +362,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-040",
@@ -404,8 +371,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-041",
@@ -414,8 +380,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-042",
@@ -424,8 +389,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-043",
@@ -434,8 +398,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-044",
@@ -444,8 +407,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-045",
@@ -454,8 +416,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-046",
@@ -464,8 +425,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-047",
@@ -474,8 +434,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-048",
@@ -484,8 +443,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-049",
@@ -494,8 +452,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-050",
@@ -504,8 +461,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-051",
@@ -514,8 +470,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-052",
@@ -524,8 +479,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-053",
@@ -534,8 +488,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-054",
@@ -544,8 +497,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-055",
@@ -554,8 +506,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-056",
@@ -564,8 +515,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-057",
@@ -574,8 +524,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-058",
@@ -584,8 +533,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-059",
@@ -594,8 +542,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-060",
@@ -604,8 +551,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-061",
@@ -614,8 +560,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "wou-062",
@@ -624,8 +569,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

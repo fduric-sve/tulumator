@@ -1,0 +1,467 @@
+{
+  "roundType": "photo",
+  "id": "photo",
+  "mode": "solo",
+  "title": "Photo challenge",
+  "intro": "Everyone takes the photo the TV asks for. The pictures go up on the screen and you pick the best.",
+  "howTo": [
+    "Take the picture with your phone before time runs out.",
+    "The pictures go up on the TV without names.",
+    "Vote for the best one that is not yours."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "ph-001",
+      "prompt": "the ugliest object in the room",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-002",
+      "prompt": "a selfie with your most serious face",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-003",
+      "prompt": "someone from the group as the Statue of Liberty",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-004",
+      "prompt": "your band's album cover",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-005",
+      "prompt": "something shot so close up that nobody can tell what it is",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-006",
+      "prompt": "three blue things in one shot",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-007",
+      "prompt": "the oldest thing you have on you",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-008",
+      "prompt": "your socks from their most flattering angle",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-009",
+      "prompt": "something that looks like a face but is not one",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-010",
+      "prompt": "a still life made of the snacks on the table",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-011",
+      "prompt": "a selfie of you pretending you just won the lottery",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-012",
+      "prompt": "the comfiest spot in the room",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-013",
+      "prompt": "something round, something square and something triangular together",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-014",
+      "prompt": "your hand as if in an advert for an expensive watch",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-015",
+      "prompt": "the object you would take to a desert island",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-016",
+      "prompt": "the most dramatic scene starring the remote control",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-017",
+      "prompt": "a group selfie in which nobody is smiling",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-018",
+      "prompt": "something red that fits in your palm",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-019",
+      "prompt": "the room from an ant's point of view",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-020",
+      "prompt": "a portrait of you wearing an object as a hat",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-021",
+      "prompt": "the poster for a horror film shot in this room",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-022",
+      "prompt": "the best shadow you can make with your hands",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-023",
+      "prompt": "an object that is clearly in the wrong place",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-024",
+      "prompt": "a glass or mug photographed like a monument",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-025",
+      "prompt": "two of the group as a famous film couple",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-026",
+      "prompt": "something soft next to something hard",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-027",
+      "prompt": "a selfie from the worst possible angle",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-028",
+      "prompt": "an advert for something that is on the table right now",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-029",
+      "prompt": "your phone in a reflection, without your face",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-030",
+      "prompt": "the smallest thing you can find",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-031",
+      "prompt": "something yellow that is not food",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-032",
+      "prompt": "the group as a family photo from 1985",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-033",
+      "prompt": "your shoe as a museum exhibit",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-034",
+      "prompt": "someone from the group as a thinker facing a hard question",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-035",
+      "prompt": "a pattern or texture the others have to guess",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-036",
+      "prompt": "something that starts with the same letter as your name",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-037",
+      "prompt": "a selfie showing only one of your eyes",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-038",
+      "prompt": "the tallest tower built from things within reach",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-039",
+      "prompt": "the object that best sums up tonight's mood",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-040",
+      "prompt": "someone from the group in the middle of a victory celebration",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-041",
+      "prompt": "five fingers and five different objects",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-042",
+      "prompt": "something green, the bigger the better",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-043",
+      "prompt": "your face as an emoji of your choice",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-044",
+      "prompt": "the ceiling or the lamp from an arty angle",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-045",
+      "prompt": "the title on a book, box or wrapper that describes this group",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-046",
+      "prompt": "someone taking a picture of someone else",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-047",
+      "prompt": "something shiny",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-048",
+      "prompt": "the whole group's hands in one shot",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-049",
+      "prompt": "the most boring object in the room, shot as if it were thrilling",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-050",
+      "prompt": "a piece of \"evidence\" at the scene, as in a crime series",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    }
+  ]
+}

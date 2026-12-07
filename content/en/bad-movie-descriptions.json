@@ -4,6 +4,11 @@
   "category": "Film & TV",
   "title": "Badly Described Film",
   "intro": "Guess the film from the worst possible description.",
+  "howTo": [
+    "Read the film description on the TV.",
+    "Type the title; small typos are forgiven.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 30,
   "defaultQuestions": 4,
   "questions": [
@@ -15,7 +20,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "bmd-002",
@@ -25,7 +30,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "bmd-003",
@@ -35,7 +40,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "bmd-004",
@@ -48,7 +53,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "bmd-005",
@@ -58,7 +63,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "bmd-006",
@@ -70,7 +75,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "bmd-007",
@@ -80,7 +85,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "bmd-008",
@@ -92,7 +97,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "bmd-009",
@@ -102,7 +107,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "bmd-010",
@@ -112,7 +117,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-011",
@@ -124,7 +129,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-012",
@@ -139,7 +144,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-013",
@@ -149,7 +154,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-014",
@@ -159,7 +164,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-015",
@@ -171,7 +176,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-016",
@@ -181,7 +186,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-017",
@@ -194,7 +199,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-018",
@@ -208,7 +213,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-019",
@@ -220,7 +225,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-020",
@@ -232,7 +237,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-021",
@@ -242,7 +247,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-022",
@@ -254,7 +259,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-023",
@@ -264,7 +269,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-024",
@@ -276,7 +281,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-025",
@@ -288,7 +293,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-026",
@@ -302,7 +307,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-027",
@@ -314,7 +319,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-028",
@@ -327,7 +332,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-029",
@@ -340,7 +345,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-030",
@@ -350,7 +355,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-031",
@@ -360,7 +365,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-032",
@@ -370,7 +375,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-033",
@@ -382,7 +387,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-034",
@@ -392,7 +397,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-035",
@@ -404,7 +409,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-036",
@@ -416,7 +421,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-037",
@@ -426,7 +431,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-038",
@@ -436,7 +441,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-039",
@@ -449,7 +454,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-040",
@@ -459,7 +464,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-041",
@@ -469,7 +474,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-042",
@@ -479,7 +484,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-043",
@@ -489,7 +494,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-044",
@@ -501,7 +506,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-045",
@@ -513,7 +518,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-046",
@@ -523,7 +528,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-047",
@@ -533,7 +538,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-048",
@@ -546,7 +551,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-049",
@@ -556,7 +561,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bmd-050",
@@ -570,7 +575,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bmd-051",
@@ -580,7 +585,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     }
   ]
 }

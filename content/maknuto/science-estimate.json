@@ -4,6 +4,10 @@
   "category": "Znanost i priroda",
   "title": "Procjena: znanost",
   "intro": "Upiši broj. Bodove nose najbliži odgovori.",
+  "howTo": [
+    "Pročitaj pitanje iz znanosti i upiši broj.",
+    "Ne moraš pogoditi točno: bodove nose najbliži odgovori."
+  ],
   "timeLimitSeconds": 25,
   "defaultQuestions": 4,
   "questions": [
@@ -15,18 +19,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "°C",
-      "placeholder": false
-    },
-    {
-      "id": "se-002",
-      "prompt": "Koliko zubi ima odrastao čovjek, s umnjacima?",
-      "image": null,
-      "answer": "32",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "se-003",
@@ -36,8 +29,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "se-004",
@@ -47,8 +39,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "se-005",
@@ -57,8 +48,7 @@
       "answer": "100000",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-006",
@@ -68,8 +58,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "godina",
-      "placeholder": false
+      "unit": "godina"
     },
     {
       "id": "se-007",
@@ -79,8 +68,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m/s",
-      "placeholder": false
+      "unit": "m/s"
     },
     {
       "id": "se-008",
@@ -89,18 +77,7 @@
       "answer": "79",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "se-009",
-      "prompt": "Koliko kostiju ima odrastao čovjek?",
-      "image": null,
-      "answer": "206",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-010",
@@ -109,8 +86,7 @@
       "answer": "118",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-011",
@@ -120,8 +96,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km/s",
-      "placeholder": false
+      "unit": "km/s"
     },
     {
       "id": "se-012",
@@ -131,8 +106,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "min",
-      "placeholder": false
+      "unit": "min"
     },
     {
       "id": "se-013",
@@ -142,19 +116,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "dana",
-      "placeholder": false
-    },
-    {
-      "id": "se-014",
-      "prompt": "Kolika je prosječna udaljenost Mjeseca od Zemlje, u kilometrima?",
-      "image": null,
-      "answer": "384400",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "unit": "km",
-      "placeholder": false
+      "unit": "dana"
     },
     {
       "id": "se-015",
@@ -164,8 +126,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "%",
-      "placeholder": false
+      "unit": "%"
     },
     {
       "id": "se-016",
@@ -175,18 +136,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "%",
-      "placeholder": false
-    },
-    {
-      "id": "se-017",
-      "prompt": "Koliko srca ima hobotnica?",
-      "image": null,
-      "answer": "3",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "placeholder": false
+      "unit": "%"
     },
     {
       "id": "se-018",
@@ -195,8 +145,7 @@
       "answer": "7",
       "accepted": null,
       "options": null,
-      "funFact": "Jednako kao čovjek i gotovo svi ostali sisavci.",
-      "placeholder": false
+      "funFact": "Jednako kao čovjek i gotovo svi ostali sisavci."
     },
     {
       "id": "se-019",
@@ -205,8 +154,7 @@
       "answer": "1969",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-020",
@@ -215,8 +163,7 @@
       "answer": "1859",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-021",
@@ -225,8 +172,7 @@
       "answer": "1856",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-022",
@@ -235,8 +181,7 @@
       "answer": "12",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-023",
@@ -246,8 +191,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "°C",
-      "placeholder": false
+      "unit": "°C"
     },
     {
       "id": "se-024",
@@ -257,18 +201,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "mil. godina",
-      "placeholder": false
-    },
-    {
-      "id": "se-025",
-      "prompt": "Koliko zubi ima odrastao pas?",
-      "image": null,
-      "answer": "42",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "placeholder": false
+      "unit": "mil. godina"
     },
     {
       "id": "se-026",
@@ -277,8 +210,7 @@
       "answer": "92",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-027",
@@ -287,8 +219,7 @@
       "answer": "1928",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-028",
@@ -298,8 +229,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "l",
-      "placeholder": false
+      "unit": "l"
     },
     {
       "id": "se-029",
@@ -308,8 +238,7 @@
       "answer": "24",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-030",
@@ -318,8 +247,7 @@
       "answer": "82",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-031",
@@ -329,8 +257,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "godina",
-      "placeholder": false
+      "unit": "godina"
     },
     {
       "id": "se-032",
@@ -339,8 +266,7 @@
       "answer": "109",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-033",
@@ -350,8 +276,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "se-034",
@@ -360,8 +285,7 @@
       "answer": "20",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-035",
@@ -371,8 +295,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "%",
-      "placeholder": false
+      "unit": "%"
     },
     {
       "id": "se-036",
@@ -382,8 +305,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "%",
-      "placeholder": false
+      "unit": "%"
     },
     {
       "id": "se-037",
@@ -392,8 +314,7 @@
       "answer": "4",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-038",
@@ -402,8 +323,7 @@
       "answer": "1869",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-039",
@@ -412,8 +332,7 @@
       "answer": "1915",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-040",
@@ -422,8 +341,7 @@
       "answer": "1953",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-041",
@@ -432,8 +350,7 @@
       "answer": "1961",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-042",
@@ -442,8 +359,7 @@
       "answer": "1967",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-043",
@@ -452,8 +368,7 @@
       "answer": "1996",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-044",
@@ -462,8 +377,7 @@
       "answer": "1930",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-045",
@@ -472,8 +386,7 @@
       "answer": "1895",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-046",
@@ -482,8 +395,7 @@
       "answer": "2012",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-047",
@@ -493,8 +405,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "°F",
-      "placeholder": false
+      "unit": "°F"
     },
     {
       "id": "se-048",
@@ -503,8 +414,7 @@
       "answer": "24",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-049",
@@ -513,8 +423,7 @@
       "answer": "7",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-050",
@@ -524,8 +433,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "g",
-      "placeholder": false
+      "unit": "g"
     },
     {
       "id": "se-051",
@@ -534,19 +442,7 @@
       "answer": "27",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "se-052",
-      "prompt": "Koliko kilometara iznosi opseg Zemlje na ekvatoru?",
-      "image": null,
-      "answer": "40075",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "unit": "km",
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "se-053",
@@ -556,8 +452,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "min",
-      "placeholder": false
+      "unit": "min"
     },
     {
       "id": "se-054",
@@ -566,18 +461,7 @@
       "answer": "8",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "se-055",
-      "prompt": "Koliko bitova ima jedan bajt?",
-      "image": null,
-      "answer": "8",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

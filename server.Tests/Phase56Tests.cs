@@ -139,9 +139,11 @@ public class Phase56Tests
     [Fact]
     public void Draw_needs_two_players()
     {
-        var (room, _) = Play(new DrawRound(), Words(), players: 1);
-        Assert.Equal(Phases.Reveal, room.Phase);
-        Assert.Contains("barem dva", Question(room, 1).GetProperty("Prompt").GetString());
+        var room = new Room("TEST", [GameOf(new DrawRound(), "g", Words())], new ScoringConfig());
+        room.Join("Ana");
+        Assert.False(room.Start(At(0))); // one player cannot start it
+        room.Join("Ivo");
+        Assert.True(room.Start(At(0)));
     }
 
     [Fact]
@@ -156,7 +158,7 @@ public class Phase56Tests
 
         var room = new Room("TEST", library, new ScoringConfig(), random: new Random(3));
         for (var i = 0; i < 6; i++) room.AddBot(); // an even number: bots pair up for the games in teams
-        room.Configure(new GameConfig([.. library.Select(g => new PlaylistItem(g.Def.Id, 1))], Jokers: true, LastPicks: true, FinalWager: true));
+        room.Configure(new GameConfig([.. library.Select(g => new PlaylistItem(g.Def.Id, 1))], Jokers: true, FinalWager: true));
         Assert.True(room.Start(At(0)));
 
         var now = At(0);

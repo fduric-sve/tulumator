@@ -4,6 +4,11 @@
   "category": "General knowledge",
   "title": "Name as many as you can",
   "intro": "Type your answers one at a time. Every correct one scores points.",
+  "howTo": [
+    "Read what you have to name.",
+    "Type answers one at a time until the clock runs out.",
+    "Every right answer scores."
+  ],
   "timeLimitSeconds": 40,
   "defaultQuestions": 2,
   "questions": [
@@ -15,6 +20,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Denmark",
         "Poland",
@@ -32,8 +38,7 @@
           "Holland",
           "The Netherlands"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-002",
@@ -43,6 +48,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "USA",
@@ -63,8 +69,7 @@
         "Germany",
         "Italy",
         "Japan"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-003",
@@ -74,6 +79,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Helium",
         "Neon",
@@ -82,8 +88,7 @@
         "Xenon",
         "Radon",
         "Oganesson"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-004",
@@ -93,6 +98,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "Zagreb County",
@@ -196,8 +202,7 @@
           "Međimurje",
           "Medjimurje"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-005",
@@ -207,6 +212,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Mercury",
         "Venus",
@@ -216,8 +222,7 @@
         "Saturn",
         "Uranus",
         "Neptune"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-006",
@@ -227,6 +232,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Slovenia",
         "Croatia",
@@ -242,8 +248,7 @@
           "North Macedonia",
           "Macedonia"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-007",
@@ -253,6 +258,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         [
           "Aries",
@@ -299,8 +305,7 @@
           "Pisces",
           "Fish"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-008",
@@ -310,6 +315,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Germany",
         "Austria",
@@ -321,8 +327,7 @@
         "Bulgaria",
         "Moldova",
         "Ukraine"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-009",
@@ -332,6 +337,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "Plitvice Lakes",
@@ -348,8 +354,7 @@
           "Northern Velebit",
           "Velebit"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-010",
@@ -359,6 +364,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Italy",
         "Slovenia",
@@ -371,8 +377,7 @@
         ],
         "Montenegro",
         "Albania"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-011",
@@ -382,6 +387,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "USA",
@@ -403,8 +409,7 @@
           "Great Britain",
           "England"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-012",
@@ -414,6 +419,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "January",
         "March",
@@ -422,8 +428,7 @@
         "August",
         "October",
         "December"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-013",
@@ -433,6 +438,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Europe",
         "Asia",
@@ -448,8 +454,7 @@
           "Antarctica",
           "Antarctic"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-014",
@@ -459,6 +464,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Slovenia",
         "Hungary",
@@ -470,8 +476,7 @@
           "Bosnia & Herzegovina"
         ],
         "Montenegro"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-015",
@@ -481,6 +486,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Red",
         "Orange",
@@ -495,8 +501,7 @@
           "Violet",
           "Purple"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-016",
@@ -506,14 +511,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Denmark",
         "Sweden",
         "Norway",
         "Finland",
         "Iceland"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-017",
@@ -523,6 +528,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "John Lennon",
@@ -544,8 +550,7 @@
           "Ringo",
           "Starr"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-018",
@@ -555,6 +560,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "France",
         "Switzerland",
@@ -566,8 +572,7 @@
           "Vatican",
           "The Vatican"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-019",
@@ -577,6 +582,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         [
           "Pacific",
@@ -600,8 +606,7 @@
           "Antarctic",
           "Antarctic Ocean"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-020",
@@ -611,6 +616,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Germany",
         [
@@ -623,8 +629,7 @@
         "Italy",
         "Switzerland",
         "Liechtenstein"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-021",
@@ -634,6 +639,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         [
           "Sight",
@@ -646,8 +652,7 @@
         "Smell",
         "Taste",
         "Touch"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-022",
@@ -657,6 +662,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "Australian Open",
@@ -672,8 +678,7 @@
           "US Open",
           "USA"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-023",
@@ -683,6 +688,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Cres",
         "Krk",
@@ -694,8 +700,7 @@
           "Dugi Otok",
           "Dugi"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-024",
@@ -705,6 +710,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Argentina",
         "Bolivia",
@@ -718,8 +724,7 @@
         "Suriname",
         "Uruguay",
         "Venezuela"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "li-025",
@@ -729,6 +734,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "King",
         "Queen",
@@ -742,8 +748,7 @@
           "Horse"
         ],
         "Pawn"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-001",
@@ -753,6 +758,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Brazil",
         "Germany",
@@ -762,8 +768,7 @@
         "Uruguay",
         "England",
         "Spain"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-002",
@@ -773,6 +778,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Barcelona",
         "Atlanta",
@@ -795,8 +801,7 @@
           "Tokio"
         ],
         "Paris"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-003",
@@ -806,6 +811,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         [
           "100 m",
@@ -847,8 +853,7 @@
           "1500 meters",
           "1500m"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-004",
@@ -858,40 +863,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Blue",
         "Yellow",
         "Black",
         "Green",
         "Red"
-      ],
-      "placeholder": false
-    },
-    {
-      "id": "sl-005",
-      "prompt": "Name the four tennis Grand Slam tournaments.",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "items": [
-        [
-          "Australian Open",
-          "Melbourne"
-        ],
-        [
-          "Roland Garros",
-          "French Open",
-          "Paris"
-        ],
-        "Wimbledon",
-        [
-          "US Open",
-          "New York"
-        ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-006",
@@ -901,6 +880,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "Dinamo",
@@ -920,8 +900,7 @@
           "NK Zagreb",
           "Zagreb"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-007",
@@ -931,6 +910,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Italy",
         [
@@ -951,8 +931,7 @@
         "Brazil",
         "Russia",
         "Qatar"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-008",
@@ -962,6 +941,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         [
           "Freestyle",
@@ -980,32 +960,7 @@
           "Butterfly",
           "Fly"
         ]
-      ],
-      "placeholder": false
-    },
-    {
-      "id": "sl-009",
-      "prompt": "Name the chess pieces.",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "items": [
-        "King",
-        "Queen",
-        [
-          "Rook",
-          "Castle"
-        ],
-        "Bishop",
-        [
-          "Knight",
-          "Horse"
-        ],
-        "Pawn"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-010",
@@ -1015,6 +970,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "Goran Ivanišević",
@@ -1031,8 +987,7 @@
           "Cilic",
           "Marin"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-011",
@@ -1042,6 +997,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Liverpool",
         [
@@ -1065,8 +1021,7 @@
           "Man City",
           "City"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-012",
@@ -1076,6 +1031,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Sarajevo",
         "Calgary",
@@ -1100,8 +1056,7 @@
           "Beijing",
           "Peking"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-013",
@@ -1111,6 +1066,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Nigeria",
         "Argentina",
@@ -1119,8 +1075,7 @@
         "Russia",
         "England",
         "France"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-014",
@@ -1130,6 +1085,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         [
           "Soviet Union",
@@ -1152,8 +1108,7 @@
         "Denmark",
         "Greece",
         "Portugal"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-015",
@@ -1163,6 +1118,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "Real Madrid",
@@ -1184,8 +1140,7 @@
           "Barca",
           "Barça"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-016",
@@ -1195,6 +1150,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Downhill",
         [
@@ -1205,8 +1161,7 @@
         ],
         "Giant slalom",
         "Slalom"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-017",
@@ -1216,6 +1171,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         [
           "Point guard",
@@ -1244,8 +1200,7 @@
           "C",
           "5"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-018",
@@ -1255,6 +1210,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Morocco",
         "Canada",
@@ -1262,8 +1218,7 @@
         "Japan",
         "Brazil",
         "Argentina"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-019",
@@ -1273,6 +1228,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Jamaica",
         "Japan",
@@ -1285,8 +1241,7 @@
           "Holland",
           "The Netherlands"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-020",
@@ -1296,6 +1251,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Argentina",
         [
@@ -1313,8 +1269,7 @@
         "Yugoslavia",
         "Spain",
         "Germany"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-021",
@@ -1324,14 +1279,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "England",
         "Spain",
         "Italy",
         "Germany",
         "France"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-022",
@@ -1341,6 +1296,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         [
           "Michael Schumacher",
@@ -1366,8 +1322,7 @@
           "Max Verstappen",
           "Verstappen"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-023",
@@ -1377,6 +1332,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         [
           "Floor",
@@ -1396,8 +1352,7 @@
           "High bar",
           "Horizontal bar"
         ]
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "sl-024",
@@ -1407,6 +1362,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "England",
         "Belgium",
@@ -1421,8 +1377,7 @@
         "Poland",
         "Ukraine",
         "France"
-      ],
-      "placeholder": false
+      ]
     }
   ]
 }

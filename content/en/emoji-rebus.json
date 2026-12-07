@@ -4,6 +4,11 @@
   "category": "Film & TV",
   "title": "Emoji rebus",
   "intro": "Which film or TV series is hiding behind the emojis?",
+  "howTo": [
+    "Look at the emojis on the TV.",
+    "Type the film or series they stand for.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 30,
   "defaultQuestions": 4,
   "questions": [
@@ -15,7 +20,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "er-002",
@@ -25,7 +30,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "er-003",
@@ -37,7 +42,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "er-004",
@@ -49,7 +54,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "er-005",
@@ -59,7 +64,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "er-006",
@@ -71,7 +76,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "er-007",
@@ -81,7 +86,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "er-008",
@@ -91,7 +96,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "er-009",
@@ -103,7 +108,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "er-010",
@@ -113,7 +118,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-011",
@@ -125,7 +130,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-012",
@@ -138,7 +143,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-013",
@@ -148,7 +153,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-014",
@@ -158,7 +163,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-015",
@@ -168,7 +173,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-016",
@@ -178,7 +183,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-017",
@@ -190,7 +195,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-018",
@@ -200,7 +205,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-019",
@@ -210,7 +215,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-020",
@@ -220,7 +225,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-021",
@@ -230,7 +235,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-022",
@@ -242,7 +247,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-023",
@@ -252,7 +257,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-024",
@@ -262,7 +267,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-025",
@@ -274,7 +279,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-026",
@@ -286,7 +291,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-027",
@@ -299,7 +304,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-028",
@@ -311,7 +316,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-029",
@@ -321,7 +326,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-030",
@@ -331,7 +336,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-031",
@@ -341,7 +346,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-032",
@@ -354,7 +359,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-033",
@@ -366,7 +371,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-034",
@@ -376,7 +381,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-035",
@@ -386,7 +391,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-036",
@@ -396,7 +401,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-037",
@@ -408,7 +413,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-038",
@@ -418,7 +423,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-039",
@@ -430,7 +435,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-040",
@@ -440,7 +445,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-041",
@@ -450,7 +455,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-042",
@@ -460,7 +465,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-043",
@@ -470,7 +475,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-044",
@@ -480,7 +485,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-045",
@@ -492,7 +497,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-046",
@@ -504,7 +509,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-047",
@@ -516,7 +521,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-048",
@@ -526,7 +531,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-049",
@@ -536,7 +541,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "er-050",
@@ -546,7 +551,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-051",
@@ -556,7 +561,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-052",
@@ -569,17 +574,19 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "er-053",
       "prompt": "💍💍💍💍⚰️",
       "image": null,
       "answer": "Four Weddings and a Funeral",
-      "accepted": [],
+      "accepted": [
+        "4 Weddings and a Funeral"
+      ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }

@@ -4,6 +4,11 @@
   "category": "Logika",
   "title": "Zapamti niz",
   "intro": "Polja zasvijetle jedno za drugim. Zapamti redoslijed i ponovi ga na mobitelu. Svaki je niz dulji.",
+  "howTo": [
+    "Gledaj TV: polja u boji zasvijetle jedno za drugim.",
+    "Ponovi isti niz dodirima na mobitelu.",
+    "Cijeli točan niz nosi najviše; boduje se i točan početak."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 5,
   "questions": [

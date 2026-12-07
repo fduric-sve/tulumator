@@ -41,11 +41,11 @@ public class Phase3Tests
 
         Assert.Equal("Voting", room.Phase);
         Assert.Equal(2, View(room, 21).GetProperty("Question").GetProperty("Options").GetArrayLength()); // merged lie + truth
-        Assert.Equal([Hard.Answer!], Options(room, p[0], 21));                              // own lie is not offered
+        Assert.Equal([Hard.Answer!.ToUpperInvariant()], Options(room, p[0], 21));           // own lie is not offered; everything is in capitals
         Assert.Equal(2, Options(room, p[2], 21).Count);
 
-        Pick(room, p[0], Hard.Answer!, 21);
-        Pick(room, p[2], "Dugofobija", 22);
+        Pick(room, p[0], Hard.Answer!.ToUpperInvariant(), 21);
+        Pick(room, p[2], "DUGOFOBIJA", 22);
         room.Tick(At(40));
 
         Assert.Equal(Phases.Reveal, room.Phase);
@@ -203,7 +203,7 @@ public class Phase3Tests
         room.Next(At(23));
 
         Assert.Equal(Phases.Reveal, room.Phase);
-        Assert.Equal(600, p[0].Score);  // two right guesses
+        Assert.Equal(0, p[0].Score);    // everybody got it: too plain a description pays its author nothing
         Assert.Equal(1000, p[1].Score);
         Assert.True(p[2].Score is > 900 and < 1000);
     }

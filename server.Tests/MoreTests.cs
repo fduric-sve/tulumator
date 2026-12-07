@@ -294,7 +294,7 @@ public class MoreTests
         room.Submit(p[1], J(0), At(2)); // Ivo: yes, but he is not
         room.Submit(p[2], J(1), At(2)); // Mia: no, and she is not
         Assert.Equal(Phases.Reveal, room.Phase);
-        Assert.Equal([1300, 500, 1000], p.Select(x => x.Score));
+        Assert.Equal([1000 + 500, 500, 700 + 100], p.Select(x => x.Score)); // a "yes" that holds pays 500, a right "no" 100
     }
 
     [Fact]
@@ -325,13 +325,13 @@ public class MoreTests
         Assert.Null(room.Submit(p[1], J($"{char.ToLower(letter)}AAA"), At(0))); // the same word
         Assert.Null(room.Submit(p[2], J($"{letter}bbb"), At(0)));
         Assert.Equal(Phases.Reveal, room.Phase);
-        Assert.Equal([500, 500, 1000], p.Select(x => x.Score));
+        Assert.Equal([375, 375, 750], p.Select(x => x.Score)); // typed: half the speed bonus
 
         var strike = View(room, 1).GetProperty("Question").GetProperty("Answers").EnumerateArray().Last().GetProperty("Action");
         Assert.True(room.HostAction(strike));
         Assert.Equal(0, p[2].Score);
         Assert.True(room.HostAction(strike)); // and back
-        Assert.Equal(1000, p[2].Score);
+        Assert.Equal(750, p[2].Score);
     }
 
     [Fact]
@@ -490,7 +490,7 @@ public class MoreTests
         var content = Path.Combine(root.FullName, "content");
         var (library, errors) = ContentLoader.Load(Path.Combine(content, "en"), RoundTypes.All, Path.Combine(content, "media"));
         Assert.Empty(errors);
-        Assert.True(library.Count >= 50);
+        Assert.True(library.Count >= 45);
 
         var room = new Room("TEST", library, new ScoringConfig(), random: new Random(3));
         for (var i = 0; i < 6; i++) room.AddBot();

@@ -4,6 +4,11 @@
   "category": "Logic",
   "title": "What connects them?",
   "intro": "Clues arrive one at a time. Whoever guesses what connects them earlier scores more points.",
+  "howTo": [
+    "The clues appear one at a time.",
+    "Type what connects them; you can keep trying.",
+    "The earlier the clue, the more points."
+  ],
   "timeLimitSeconds": 12,
   "defaultQuestions": 4,
   "questions": [
@@ -18,14 +23,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "1911",
         "The Whites",
         "Stari plac",
         "Torcida",
         "Football club from Split"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-002",
@@ -38,14 +43,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "The Whites",
         "Kantrida",
         "Armada",
         "Rujevica",
         "Club from Kvarner"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-003",
@@ -58,14 +63,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "The Republic",
         "St Blaise",
         "Lovrijenac",
         "Stradun",
         "Walls in the south"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-004",
@@ -78,14 +83,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Sljeme",
         "Funicular",
         "Dolac",
         "Ban Jelačić Square",
         "Croatia's metropolis"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-005",
@@ -98,14 +103,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Riva",
         "Marjan",
         "Peristyle",
         "Diocletian's Palace",
         "Largest Dalmatian city"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-006",
@@ -118,14 +123,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Sunset",
         "Kalelarga",
         "St Donatus",
         "Greeting to the Sun",
         "Sea Organ"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-007",
@@ -138,14 +143,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Film festival",
         "Uljanik",
         "Temple of Augustus",
         "Arena",
         "Largest city in Istria"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-008",
@@ -159,14 +164,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Plains",
         "Tamburica",
         "Bećarac",
         "Kulen",
         "Osijek, Vinkovci, Požega"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-009",
@@ -180,14 +185,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Peninsula",
         "Boškarin",
         "Truffles",
         "Motovun",
         "Pula, Rovinj, Poreč"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-010",
@@ -201,14 +206,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Zadar",
         "Number 10",
         "Tottenham",
         "Ballon d'Or 2018",
         "Captain of the Vatreni"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-011",
@@ -221,14 +226,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Pigeons",
         "Smiljan",
         "Edison's rival",
         "Alternating current",
         "Elon Musk's cars"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-012",
@@ -242,14 +247,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Split",
         "Left-hander",
         "Wild card",
         "Djokovic's former coach",
         "Wimbledon 2001"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-013",
@@ -263,14 +268,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Salt Lake City",
         "Dad Ante",
         "Four Olympic golds",
         "Snow Queen",
         "Croatia's best skier"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-014",
@@ -283,14 +288,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "1959",
         "Zlata Bartl",
         "Blue packet",
         "Koprivnica",
         "Podravka's food seasoning"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-015",
@@ -304,14 +309,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Ki-Ki",
         "Domaćica",
         "Animal Kingdom",
         "Bajadera",
         "Zagreb confectionery factory"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-016",
@@ -324,14 +329,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Nine vitamins",
         "Pliva",
         "Basketball club",
         "Orange powder",
         "Vitamin drink"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-017",
@@ -344,14 +349,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Green, white and red",
         "Vespa",
         "Serie A",
         "The Boot",
         "Rome, Milan, Naples"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-018",
@@ -364,14 +369,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Island nation",
         "Cherry blossom",
         "Sumo",
         "Fuji",
         "Tokyo"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-019",
@@ -384,14 +389,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Green and yellow",
         "Five-time champions",
         "Samba",
         "Amazon",
         "Rio de Janeiro"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-020",
@@ -404,14 +409,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Seine",
         "Olympic Games 2024",
         "Montmartre",
         "Louvre",
         "Eiffel Tower"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-021",
@@ -424,14 +429,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Thames",
         "Red buses",
         "Arsenal and Chelsea",
         "Big Ben",
         "Capital of England"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-022",
@@ -447,14 +452,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Yellow taxis",
         "Hudson",
         "Broadway",
         "Manhattan",
         "Statue of Liberty"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-023",
@@ -467,14 +472,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Owl",
         "Scar",
         "Platform 9¾",
         "Hogwarts",
         "Boy wizard"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-024",
@@ -488,14 +493,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "New Zealand",
         "Trilogy",
         "Tolkien",
         "Gandalf",
         "Frodo and Gollum"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-025",
@@ -508,14 +513,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "1912",
         "Southampton",
         "Céline Dion",
         "Jack and Rose",
         "Iceberg"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-026",
@@ -528,14 +533,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "The Wall",
         "Dragons",
         "Winter is coming",
         "Jon Snow",
         "Starks and Lannisters"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-027",
@@ -547,14 +552,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Coffee house",
         "Orange couch",
         "Central Perk",
         "Ross and Rachel",
         "Chandler, Joey, Monica"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-028",
@@ -567,14 +572,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Yellow",
         "Springfield",
         "Doughnuts",
         "Bart",
         "Homer and Marge"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-029",
@@ -587,14 +592,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Foursome",
         "Liverpool",
         "Abbey Road",
         "Yesterday",
         "John, Paul, George, Ringo"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-030",
@@ -607,14 +612,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "1970",
         "Wembley 1985",
         "We Will Rock You",
         "Bohemian Rhapsody",
         "Freddie Mercury"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-031",
@@ -628,14 +633,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Vela Luka",
         "Skalinada",
         "Galeb i ja",
         "Cesarica",
         "Legendary Dalmatian singer"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-032",
@@ -649,14 +654,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "May",
         "Douze points",
         "ABBA 1974",
         "Baby Lasagna",
         "European song contest"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-033",
@@ -669,14 +674,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Card",
         "Corner",
         "Offside",
         "Penalty kick",
         "Messi and Ronaldo"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-034",
@@ -689,14 +694,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Jump",
         "Block",
         "Three-pointer",
         "Slam dunk",
         "NBA"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-035",
@@ -709,14 +714,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Net",
         "Ace",
         "Tie-break",
         "Roland Garros",
         "Wimbledon"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-036",
@@ -731,14 +736,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Every four years",
         "Gold, silver, bronze",
         "Torch",
         "Athens 1896",
         "Five rings"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-037",
@@ -752,14 +757,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Monaco",
         "Pit stops",
         "Pole position",
         "Ferrari",
         "Verstappen and Hamilton"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-038",
@@ -772,14 +777,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Pool",
         "Caps",
         "Penalty shot",
         "Jug and Mladost",
         "Goals and swimming"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-039",
@@ -793,14 +798,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Bean",
         "Ethiopia",
         "Cezve",
         "Caffeine",
         "Espresso"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-040",
@@ -813,14 +818,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Dough",
         "Wood-fired oven",
         "Naples",
         "Margherita",
         "Capricciosa and mixed"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-041",
@@ -834,14 +839,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Bar",
         "Cacao tree",
         "Milk or dark",
         "Milka and Dorina",
         "Sweet made from cocoa"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-042",
@@ -855,14 +860,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Foam",
         "Barley",
         "Hops",
         "Tankard",
         "Ožujsko and Karlovačko"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-043",
@@ -876,14 +881,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Scoop",
         "Cone",
         "Ledo",
         "Vanilla or strawberry",
         "Cold summer treat"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-044",
@@ -898,14 +903,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Onion",
         "Grill",
         "Kajmak",
         "Lepinja bread",
         "Banja Luka and Sarajevo style"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-045",
@@ -918,14 +923,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Craters",
         "Phases",
         "Tides",
         "Apollo 11",
         "Earth's natural satellite"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-046",
@@ -939,14 +944,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Chocolate bar",
         "God of war",
         "Phobos and Deimos",
         "Rovers",
         "Fourth from the Sun"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-047",
@@ -959,14 +964,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "79",
         "Au",
         "Carats",
         "Bars",
         "Winner's medal"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-048",
@@ -979,14 +984,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "71% of Earth's surface",
         "Three states of matter",
         "Freezing point 0 °C",
         "Formula H2O",
         "Flows from the tap"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-049",
@@ -1001,14 +1006,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Snout",
         "Wolf's relative",
         "Leash",
         "Dalmatian and Labrador",
         "Man's best friend"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-050",
@@ -1022,14 +1027,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Queen",
         "Swarm",
         "Sting",
         "Hive",
         "Honey"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-051",
@@ -1043,14 +1048,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Bora",
         "Nature park",
         "Degenia",
         "Zavižan",
         "Longest mountain in Croatia"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-052",
@@ -1064,14 +1069,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Sixteen",
         "Tufa",
         "UNESCO 1979",
         "Great Waterfall",
         "Oldest national park"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-053",
@@ -1085,14 +1090,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Maestral",
         "Ferries",
         "More than a thousand islands",
         "Hvar, Brač, Krk",
         "The sea along Croatia's coast"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-054",
@@ -1105,14 +1110,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Wheat",
         "Fir tree",
         "Midnight Mass",
         "Nativity scene",
         "25 December"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-055",
@@ -1124,14 +1129,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Spring",
         "Sunday",
         "Ham and horseradish",
         "Bunny",
         "Painted eggs"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-056",
@@ -1146,14 +1151,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Midnight",
         "Countdown",
         "Fireworks",
         "Champagne",
         "1 January"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-057",
@@ -1167,14 +1172,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "February",
         "Doughnuts",
         "Bell ringers",
         "Masks",
         "Rijeka, Venice, Rio"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-058",
@@ -1190,14 +1195,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Charger",
         "Screen",
         "SIM card",
         "Apps",
         "iPhone and Samsung"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-059",
@@ -1210,14 +1215,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Handle",
         "Foldable",
         "Never open it indoors",
         "Mary Poppins",
         "You open it when it pours"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-060",
@@ -1231,14 +1236,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Chain",
         "Bell",
         "Pedals",
         "Tour de France",
         "Two wheels, no engine"
-      ],
-      "placeholder": false
+      ]
     }
   ]
 }

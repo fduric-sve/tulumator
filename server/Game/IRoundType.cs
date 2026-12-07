@@ -55,6 +55,9 @@ public interface IRoundType
     /// </summary>
     bool Streaks => true;
 
+    /// <summary>Whether the others may bet on a player here and the final wager applies: there must be a way to get it wrong.</summary>
+    bool Bets => Streaks;
+
     /// <summary>Whether a player "got it right", for the final wager and the streak.</summary>
     bool IsCorrect(QuestionContext ctx, Player player, int gain) => gain > 0;
 
@@ -63,6 +66,16 @@ public interface IRoundType
 
     /// <summary>A dev-mode bot's answer; null = a generic random one for the input type.</summary>
     JsonElement? BotAnswer(QuestionContext ctx, Player bot, Random rng) => null;
+
+    /// <summary>
+    /// Which form the host fills in to add a question of their own: "choice" (prompt, options, answer), "text" (prompt, answer,
+    /// accepted), "number" (prompt, numeric answer, unit), "prompt" (prompt only) or "word" (answer only). Null = this game
+    /// takes none (its questions need fields no form has).
+    /// </summary>
+    string? OwnForm => null;
+
+    /// <summary>What a typical good answer pays per player and question, for the team goal.</summary>
+    int Par => 400;
 }
 
 public static class RoundTypes
@@ -101,11 +114,12 @@ public static class RoundTypes
         new CluesRound(),
         new WordsRound(),
         new MemoryRound(),
+        new PhotoRound(),
     ];
 }
 
 /// <summary>One entry in the look back at the end: what it answered, who made it, the text or the drawing, and how many it won over.</summary>
-public record Highlight(string Title, string Player, string? Text, object? Strokes, int Votes);
+public record Highlight(string Title, string Player, string? Text, object? Strokes, int Votes, string? Image = null);
 
 /// <summary>A game loaded from a content file, with its mechanic.</summary>
 public record Round(RoundDef Def, IRoundType Type);
@@ -130,6 +144,8 @@ public record InputSpec(string Type)
     [JsonIgnore(Condition = IfSet)] public string? Text { get; init; }
     /// <summary>What this player has already entered, for inputs that take several answers.</summary>
     [JsonIgnore(Condition = IfSet)] public IReadOnlyList<string>? Entries { get; init; }
+    /// <summary>A thumbnail url per option, where the options are pictures.</summary>
+    [JsonIgnore(Condition = IfSet)] public IReadOnlyList<string>? Images { get; init; }
     [JsonIgnore(Condition = IfSet)] public double? Min { get; init; }
     [JsonIgnore(Condition = IfSet)] public double? Max { get; init; }
     [JsonIgnore(Condition = IfSet), JsonPropertyName("step")] public double? StepSize { get; init; }

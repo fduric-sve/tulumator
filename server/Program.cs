@@ -16,7 +16,7 @@ if (errors.Count > 0)
 }
 Console.WriteLine($"Učitano igara: {rounds.Count} ({string.Join(", ", rounds.Select(r => $"{r.Def.Title}: {r.Def.Questions.Count} pitanja"))})");
 
-builder.Services.Configure<ScoringConfig>(builder.Configuration.GetSection("Scoring"));
+builder.Services.AddSingleton(Microsoft.Extensions.Options.Options.Create(ScoringConfig.From(builder.Configuration.GetSection("Scoring"))));
 builder.Services.AddSingleton<IReadOnlyList<Round>>(rounds);
 // The English games live in content/en and use the same pictures. A faulty file there is skipped, not fatal.
 var englishPath = Path.Combine(contentPath, "en");
@@ -25,9 +25,17 @@ foreach (var error in english.Errors) Console.Error.WriteLine($"  content/en: {e
 if (english.Rounds.Count > 0) Console.WriteLine($"Games in English: {english.Rounds.Count}");
 builder.Services.AddSingleton(new EnglishContent(english.Rounds));
 builder.Services.AddSingleton<GameService>();
-builder.Services.AddSignalR();
+// A phone that fell asleep leaves a dead socket behind: short keep-alives so both sides notice within seconds
+// (web/src/hub.ts sets the matching client values).
+builder.Services.AddSignalR(o =>
+{
+    o.KeepAliveInterval = TimeSpan.FromSeconds(3);
+    o.ClientTimeoutInterval = TimeSpan.FromSeconds(10);
+});
+builder.Services.AddResponseCompression(); // the map alone is 760 kB of JavaScript
 
 var app = builder.Build();
+app.UseResponseCompression();
 app.UseDefaultFiles();
 app.UseStaticFiles();
 var mediaPath = Path.Combine(contentPath, "media");
@@ -44,9 +52,26 @@ app.MapGet("/avatar/{code}/{id}", (string code, string id, GameService game, Htt
     http.Response.Headers.CacheControl = "private, max-age=86400";
     return Results.File(photo, "image/jpeg");
 });
+// The photo game: a phone posts its picture here (too big for the hub), and screens fetch pictures by their random id.
+app.MapPost("/photo/{code}", async (string code, HttpRequest request, GameService game) =>
+{
+    var jpeg = new byte[Room.MaxPhotoGameBytes + 1];
+    var length = 0;
+    for (int read; length < jpeg.Length && (read = await request.Body.ReadAsync(jpeg.AsMemory(length))) > 0;) length += read;
+    return Results.StatusCode(game.Photo(code, request.Headers["X-Player-Token"], jpeg[..length]));
+});
+app.MapGet("/photo/{code}/{id}", (string code, string id, GameService game, HttpContext http) =>
+{
+    if (game.Photo(code, id) is not { } photo) return Results.NotFound();
+    http.Response.Headers.CacheControl = "private, max-age=86400";
+    return Results.File(photo, "image/jpeg");
+});
 app.MapFallbackToFile("index.html"); // /host and /play are client-side routes
 
-if (app.Services.GetRequiredService<GameService>().DevMode) Console.WriteLine("Razvojni način: botovi su uključeni.");
+var games = app.Services.GetRequiredService<GameService>();
+games.LoadOwnQuestions(); // the host's own questions join the games they were written for
+games.RestoreRooms(); // rooms from before a restart come back in the menu, with their points
+if (games.DevMode) Console.WriteLine("Razvojni način: botovi su uključeni.");
 // The packaged game (Tulumator.exe, started by a double click) opens the TV screen by itself and says how to stop.
 var packaged = app.Configuration.GetValue("OpenBrowser", false);
 if (packaged)

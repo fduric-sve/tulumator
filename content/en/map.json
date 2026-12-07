@@ -2,15 +2,14 @@
   "roundType": "map",
   "id": "map",
   "category": "Geography",
-  "title": "Map of Europe",
-  "intro": "Tap a spot on the map. The closest tap scores the points.",
-  "timeLimitSeconds": 25,
-  "bounds": [
-    -12,
-    34,
-    42,
-    62
+  "title": "Map",
+  "intro": "Tap the spot on the map: sometimes Europe, sometimes the whole world. The closest tap scores the points.",
+  "howTo": [
+    "Read which place you are looking for.",
+    "Tap the map on your phone where you think it is.",
+    "The closest taps score."
   ],
+  "timeLimitSeconds": 25,
   "defaultQuestions": 4,
   "questions": [
     {
@@ -23,7 +22,12 @@
       "funFact": null,
       "lat": 48.15,
       "lng": 17.11,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-002",
@@ -35,7 +39,12 @@
       "funFact": null,
       "lat": 54.69,
       "lng": 25.28,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-003",
@@ -47,7 +56,12 @@
       "funFact": null,
       "lat": 41.15,
       "lng": -8.61,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-004",
@@ -59,7 +73,12 @@
       "funFact": null,
       "lat": 50.06,
       "lng": 19.94,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-005",
@@ -71,7 +90,12 @@
       "funFact": null,
       "lat": 40.64,
       "lng": 22.94,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-006",
@@ -83,7 +107,12 @@
       "funFact": null,
       "lat": 53.55,
       "lng": 9.99,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-007",
@@ -95,7 +124,12 @@
       "funFact": null,
       "lat": 47.01,
       "lng": 28.86,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-008",
@@ -107,7 +141,12 @@
       "funFact": null,
       "lat": 55.95,
       "lng": -3.19,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-009",
@@ -119,7 +158,12 @@
       "funFact": null,
       "lat": 37.75,
       "lng": 14.99,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-010",
@@ -131,7 +175,12 @@
       "funFact": null,
       "lat": 42.65,
       "lng": 18.09,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-011",
@@ -143,7 +192,12 @@
       "funFact": null,
       "lat": 45.35,
       "lng": 19,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-012",
@@ -155,7 +209,12 @@
       "funFact": null,
       "lat": 43.34,
       "lng": 17.81,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-013",
@@ -167,7 +226,12 @@
       "funFact": null,
       "lat": 44.88,
       "lng": 15.62,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-014",
@@ -179,7 +243,12 @@
       "funFact": null,
       "lat": 38.72,
       "lng": -9.14,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-015",
@@ -191,7 +260,12 @@
       "funFact": null,
       "lat": 37.39,
       "lng": -5.98,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-016",
@@ -203,7 +277,12 @@
       "funFact": null,
       "lat": 36.14,
       "lng": -5.35,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-017",
@@ -215,7 +294,12 @@
       "funFact": null,
       "lat": 43.3,
       "lng": 5.37,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-018",
@@ -227,7 +311,12 @@
       "funFact": null,
       "lat": 45.83,
       "lng": 6.86,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-019",
@@ -239,7 +328,12 @@
       "funFact": null,
       "lat": 48.14,
       "lng": 11.58,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-020",
@@ -251,7 +345,12 @@
       "funFact": null,
       "lat": 45.44,
       "lng": 12.33,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-021",
@@ -263,7 +362,12 @@
       "funFact": null,
       "lat": 40.85,
       "lng": 14.27,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-022",
@@ -275,7 +379,12 @@
       "funFact": null,
       "lat": 35.9,
       "lng": 14.51,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-023",
@@ -287,7 +396,12 @@
       "funFact": null,
       "lat": 52.37,
       "lng": 4.9,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-024",
@@ -299,7 +413,12 @@
       "funFact": null,
       "lat": 55.68,
       "lng": 12.57,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-025",
@@ -311,7 +430,12 @@
       "funFact": null,
       "lat": 59.33,
       "lng": 18.07,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-026",
@@ -323,7 +447,12 @@
       "funFact": null,
       "lat": 53.35,
       "lng": -6.26,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-027",
@@ -335,7 +464,12 @@
       "funFact": null,
       "lat": 56.95,
       "lng": 24.11,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-028",
@@ -347,7 +481,12 @@
       "funFact": null,
       "lat": 50.45,
       "lng": 30.52,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-029",
@@ -359,7 +498,12 @@
       "funFact": null,
       "lat": 44.43,
       "lng": 26.1,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-030",
@@ -371,7 +515,12 @@
       "funFact": null,
       "lat": 41.01,
       "lng": 28.98,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-031",
@@ -383,7 +532,12 @@
       "funFact": null,
       "lat": 36.39,
       "lng": 25.46,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-032",
@@ -395,7 +549,12 @@
       "funFact": null,
       "lat": 43.51,
       "lng": 16.44,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-033",
@@ -407,7 +566,12 @@
       "funFact": null,
       "lat": 45.33,
       "lng": 14.44,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-034",
@@ -419,7 +583,12 @@
       "funFact": null,
       "lat": 45.55,
       "lng": 18.69,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-035",
@@ -431,7 +600,12 @@
       "funFact": null,
       "lat": 44.12,
       "lng": 15.23,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-036",
@@ -443,7 +617,12 @@
       "funFact": null,
       "lat": 44.87,
       "lng": 13.85,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-037",
@@ -455,7 +634,12 @@
       "funFact": null,
       "lat": 43.86,
       "lng": 18.41,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-038",
@@ -467,7 +651,12 @@
       "funFact": null,
       "lat": 44.79,
       "lng": 20.45,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-039",
@@ -479,7 +668,12 @@
       "funFact": null,
       "lat": 46.05,
       "lng": 14.51,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-040",
@@ -491,7 +685,12 @@
       "funFact": null,
       "lat": 48.21,
       "lng": 16.37,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-041",
@@ -503,7 +702,12 @@
       "funFact": null,
       "lat": 47.5,
       "lng": 19.04,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-042",
@@ -515,7 +719,12 @@
       "funFact": null,
       "lat": 50.08,
       "lng": 14.44,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-043",
@@ -527,7 +736,12 @@
       "funFact": null,
       "lat": 52.52,
       "lng": 13.4,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-044",
@@ -539,7 +753,12 @@
       "funFact": null,
       "lat": 52.23,
       "lng": 21.01,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-045",
@@ -551,7 +770,12 @@
       "funFact": null,
       "lat": 48.86,
       "lng": 2.35,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-046",
@@ -563,7 +787,12 @@
       "funFact": null,
       "lat": 51.51,
       "lng": -0.13,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-047",
@@ -575,7 +804,12 @@
       "funFact": null,
       "lat": 40.42,
       "lng": -3.7,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-048",
@@ -587,7 +821,12 @@
       "funFact": null,
       "lat": 41.39,
       "lng": 2.17,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-049",
@@ -599,7 +838,12 @@
       "funFact": null,
       "lat": 41.9,
       "lng": 12.5,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-050",
@@ -611,7 +855,12 @@
       "funFact": null,
       "lat": 37.98,
       "lng": 23.73,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-051",
@@ -623,7 +872,12 @@
       "funFact": null,
       "lat": 42.7,
       "lng": 23.32,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-052",
@@ -635,7 +889,12 @@
       "funFact": null,
       "lat": 50.85,
       "lng": 4.35,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-053",
@@ -647,7 +906,12 @@
       "funFact": null,
       "lat": 47.38,
       "lng": 8.54,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-054",
@@ -659,7 +923,12 @@
       "funFact": null,
       "lat": 59.91,
       "lng": 10.75,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-055",
@@ -671,7 +940,12 @@
       "funFact": null,
       "lat": 60.17,
       "lng": 24.94,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-056",
@@ -683,7 +957,12 @@
       "funFact": null,
       "lat": 59.94,
       "lng": 30.31,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-057",
@@ -695,7 +974,12 @@
       "funFact": null,
       "lat": 42.42,
       "lng": 18.77,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-058",
@@ -707,7 +991,12 @@
       "funFact": null,
       "lat": 43.05,
       "lng": 16.15,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-059",
@@ -719,7 +1008,12 @@
       "funFact": null,
       "lat": 46.38,
       "lng": 13.84,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-060",
@@ -731,7 +1025,12 @@
       "funFact": null,
       "lat": 40.82,
       "lng": 14.43,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
     },
     {
       "id": "mp-061",
@@ -743,7 +1042,771 @@
       "funFact": null,
       "lat": 39.57,
       "lng": 2.65,
-      "placeholder": false
+      "bounds": [
+        -12,
+        34,
+        42,
+        62
+      ]
+    },
+    {
+      "id": "mw-001",
+      "prompt": "Where is Ulaanbaatar?",
+      "image": null,
+      "answer": "Ulaanbaatar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 47.89,
+      "lng": 106.91
+    },
+    {
+      "id": "mw-002",
+      "prompt": "Where is Lima?",
+      "image": null,
+      "answer": "Lima",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -12.05,
+      "lng": -77.04
+    },
+    {
+      "id": "mw-003",
+      "prompt": "Where is Nairobi?",
+      "image": null,
+      "answer": "Nairobi",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -1.29,
+      "lng": 36.82
+    },
+    {
+      "id": "mw-004",
+      "prompt": "Where is Auckland?",
+      "image": null,
+      "answer": "Auckland",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -36.85,
+      "lng": 174.76
+    },
+    {
+      "id": "mw-005",
+      "prompt": "Where is Vancouver?",
+      "image": null,
+      "answer": "Vancouver",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 49.28,
+      "lng": -123.12
+    },
+    {
+      "id": "mw-006",
+      "prompt": "Where is Mumbai?",
+      "image": null,
+      "answer": "Mumbai",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 19.08,
+      "lng": 72.88
+    },
+    {
+      "id": "mw-007",
+      "prompt": "Where is Cairo?",
+      "image": null,
+      "answer": "Cairo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 30.04,
+      "lng": 31.24
+    },
+    {
+      "id": "mw-008",
+      "prompt": "Where is Buenos Aires?",
+      "image": null,
+      "answer": "Buenos Aires",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -34.6,
+      "lng": -58.38
+    },
+    {
+      "id": "mw-009",
+      "prompt": "Where is Tokyo?",
+      "image": null,
+      "answer": "Tokyo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 35.68,
+      "lng": 139.69
+    },
+    {
+      "id": "mw-010",
+      "prompt": "Where is Sydney?",
+      "image": null,
+      "answer": "Sydney",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -33.87,
+      "lng": 151.21
+    },
+    {
+      "id": "mw-011",
+      "prompt": "Where is Perth?",
+      "image": null,
+      "answer": "Perth",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -31.95,
+      "lng": 115.86
+    },
+    {
+      "id": "mw-012",
+      "prompt": "Where is Cape Town?",
+      "image": null,
+      "answer": "Cape Town",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -33.92,
+      "lng": 18.42
+    },
+    {
+      "id": "mw-013",
+      "prompt": "Where is Rio de Janeiro?",
+      "image": null,
+      "answer": "Rio de Janeiro",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -22.91,
+      "lng": -43.17
+    },
+    {
+      "id": "mw-014",
+      "prompt": "Where is New York?",
+      "image": null,
+      "answer": "New York",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 40.71,
+      "lng": -74.01
+    },
+    {
+      "id": "mw-015",
+      "prompt": "Where is Los Angeles?",
+      "image": null,
+      "answer": "Los Angeles",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 34.05,
+      "lng": -118.24
+    },
+    {
+      "id": "mw-016",
+      "prompt": "Where is Mexico City?",
+      "image": null,
+      "answer": "Mexico City",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 19.43,
+      "lng": -99.13
+    },
+    {
+      "id": "mw-017",
+      "prompt": "Where is Havana?",
+      "image": null,
+      "answer": "Havana",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 23.11,
+      "lng": -82.37
+    },
+    {
+      "id": "mw-018",
+      "prompt": "Where is Reykjavik?",
+      "image": null,
+      "answer": "Reykjavik",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 64.15,
+      "lng": -21.94
+    },
+    {
+      "id": "mw-019",
+      "prompt": "Where is Moscow?",
+      "image": null,
+      "answer": "Moscow",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 55.76,
+      "lng": 37.62
+    },
+    {
+      "id": "mw-020",
+      "prompt": "Where is Dubai?",
+      "image": null,
+      "answer": "Dubai",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 25.2,
+      "lng": 55.27
+    },
+    {
+      "id": "mw-021",
+      "prompt": "Where is Tehran?",
+      "image": null,
+      "answer": "Tehran",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 35.69,
+      "lng": 51.39
+    },
+    {
+      "id": "mw-022",
+      "prompt": "Where is Singapore?",
+      "image": null,
+      "answer": "Singapore",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 1.35,
+      "lng": 103.82
+    },
+    {
+      "id": "mw-023",
+      "prompt": "Where is Bangkok?",
+      "image": null,
+      "answer": "Bangkok",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 13.76,
+      "lng": 100.5
+    },
+    {
+      "id": "mw-024",
+      "prompt": "Where is Beijing?",
+      "image": null,
+      "answer": "Beijing",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 39.9,
+      "lng": 116.41
+    },
+    {
+      "id": "mw-025",
+      "prompt": "Where is Lagos?",
+      "image": null,
+      "answer": "Lagos",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 6.52,
+      "lng": 3.38
+    },
+    {
+      "id": "mw-026",
+      "prompt": "Where is Dakar?",
+      "image": null,
+      "answer": "Dakar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 14.72,
+      "lng": -17.47
+    },
+    {
+      "id": "mw-027",
+      "prompt": "Where is Timbuktu?",
+      "image": null,
+      "answer": "Timbuktu",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 16.77,
+      "lng": -3.01
+    },
+    {
+      "id": "mw-028",
+      "prompt": "Where is Anchorage?",
+      "image": null,
+      "answer": "Anchorage",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 61.22,
+      "lng": -149.9
+    },
+    {
+      "id": "mw-029",
+      "prompt": "Where is Ushuaia?",
+      "image": null,
+      "answer": "Ushuaia",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -54.8,
+      "lng": -68.3
+    },
+    {
+      "id": "mw-030",
+      "prompt": "Where is Honolulu?",
+      "image": null,
+      "answer": "Honolulu",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 21.31,
+      "lng": -157.86
+    },
+    {
+      "id": "mw-031",
+      "prompt": "Where is Mount Everest?",
+      "image": null,
+      "answer": "Mount Everest",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 27.99,
+      "lng": 86.93
+    },
+    {
+      "id": "mw-032",
+      "prompt": "Where is Kilimanjaro?",
+      "image": null,
+      "answer": "Kilimanjaro",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -3.07,
+      "lng": 37.35
+    },
+    {
+      "id": "mw-033",
+      "prompt": "Where is Machu Picchu?",
+      "image": null,
+      "answer": "Machu Picchu",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -13.16,
+      "lng": -72.55
+    },
+    {
+      "id": "mw-034",
+      "prompt": "Where is Easter Island?",
+      "image": null,
+      "answer": "Easter Island",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -27.11,
+      "lng": -109.35
+    },
+    {
+      "id": "mw-035",
+      "prompt": "Where is the Panama Canal?",
+      "image": null,
+      "answer": "Panama Canal",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 9.08,
+      "lng": -79.68
+    },
+    {
+      "id": "mw-036",
+      "prompt": "Where are Niagara Falls?",
+      "image": null,
+      "answer": "Niagara Falls",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 43.08,
+      "lng": -79.07
+    },
+    {
+      "id": "mw-037",
+      "prompt": "Where are Victoria Falls?",
+      "image": null,
+      "answer": "Victoria Falls",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -17.92,
+      "lng": 25.86
+    },
+    {
+      "id": "mw-038",
+      "prompt": "Where is Antananarivo?",
+      "image": null,
+      "answer": "Antananarivo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -18.88,
+      "lng": 47.51
+    },
+    {
+      "id": "mw-039",
+      "prompt": "Where is Toronto?",
+      "image": null,
+      "answer": "Toronto",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 43.65,
+      "lng": -79.38
+    },
+    {
+      "id": "mw-040",
+      "prompt": "Where is Chicago?",
+      "image": null,
+      "answer": "Chicago",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 41.88,
+      "lng": -87.63
+    },
+    {
+      "id": "mw-041",
+      "prompt": "Where is Miami?",
+      "image": null,
+      "answer": "Miami",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 25.76,
+      "lng": -80.19
+    },
+    {
+      "id": "mw-042",
+      "prompt": "Where is San Francisco?",
+      "image": null,
+      "answer": "San Francisco",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 37.77,
+      "lng": -122.42
+    },
+    {
+      "id": "mw-043",
+      "prompt": "Where is Bogota?",
+      "image": null,
+      "answer": "Bogota",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 4.71,
+      "lng": -74.07
+    },
+    {
+      "id": "mw-044",
+      "prompt": "Where is Santiago?",
+      "image": null,
+      "answer": "Santiago",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -33.45,
+      "lng": -70.67
+    },
+    {
+      "id": "mw-045",
+      "prompt": "Where is São Paulo?",
+      "image": null,
+      "answer": "São Paulo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -23.55,
+      "lng": -46.63
+    },
+    {
+      "id": "mw-046",
+      "prompt": "Where is Casablanca?",
+      "image": null,
+      "answer": "Casablanca",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 33.57,
+      "lng": -7.59
+    },
+    {
+      "id": "mw-047",
+      "prompt": "Where is Addis Ababa?",
+      "image": null,
+      "answer": "Addis Ababa",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 9.03,
+      "lng": 38.74
+    },
+    {
+      "id": "mw-048",
+      "prompt": "Where is Johannesburg?",
+      "image": null,
+      "answer": "Johannesburg",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -26.2,
+      "lng": 28.05
+    },
+    {
+      "id": "mw-049",
+      "prompt": "Where is Kinshasa?",
+      "image": null,
+      "answer": "Kinshasa",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -4.32,
+      "lng": 15.31
+    },
+    {
+      "id": "mw-050",
+      "prompt": "Where is Jerusalem?",
+      "image": null,
+      "answer": "Jerusalem",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 31.78,
+      "lng": 35.22
+    },
+    {
+      "id": "mw-051",
+      "prompt": "Where is Riyadh?",
+      "image": null,
+      "answer": "Riyadh",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 24.71,
+      "lng": 46.68
+    },
+    {
+      "id": "mw-052",
+      "prompt": "Where is New Delhi?",
+      "image": null,
+      "answer": "New Delhi",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 28.61,
+      "lng": 77.21
+    },
+    {
+      "id": "mw-053",
+      "prompt": "Where is Kathmandu?",
+      "image": null,
+      "answer": "Kathmandu",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 27.72,
+      "lng": 85.32
+    },
+    {
+      "id": "mw-054",
+      "prompt": "Where is Hanoi?",
+      "image": null,
+      "answer": "Hanoi",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 21.03,
+      "lng": 105.85
+    },
+    {
+      "id": "mw-055",
+      "prompt": "Where is Hong Kong?",
+      "image": null,
+      "answer": "Hong Kong",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 22.32,
+      "lng": 114.17
+    },
+    {
+      "id": "mw-056",
+      "prompt": "Where is Shanghai?",
+      "image": null,
+      "answer": "Shanghai",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 31.23,
+      "lng": 121.47
+    },
+    {
+      "id": "mw-057",
+      "prompt": "Where is Seoul?",
+      "image": null,
+      "answer": "Seoul",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 37.57,
+      "lng": 126.98
+    },
+    {
+      "id": "mw-058",
+      "prompt": "Where is Manila?",
+      "image": null,
+      "answer": "Manila",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 14.6,
+      "lng": 120.98
+    },
+    {
+      "id": "mw-059",
+      "prompt": "Where is Jakarta?",
+      "image": null,
+      "answer": "Jakarta",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -6.21,
+      "lng": 106.85
+    },
+    {
+      "id": "mw-060",
+      "prompt": "Where is Melbourne?",
+      "image": null,
+      "answer": "Melbourne",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -37.81,
+      "lng": 144.96
+    },
+    {
+      "id": "mw-061",
+      "prompt": "Where is Wellington?",
+      "image": null,
+      "answer": "Wellington",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -41.29,
+      "lng": 174.78
+    },
+    {
+      "id": "mw-062",
+      "prompt": "Where is Vladivostok?",
+      "image": null,
+      "answer": "Vladivostok",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 43.12,
+      "lng": 131.89
+    },
+    {
+      "id": "mw-063",
+      "prompt": "Where are the Galápagos Islands?",
+      "image": null,
+      "answer": "Galápagos Islands",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -0.6,
+      "lng": -90.5
+    },
+    {
+      "id": "mw-064",
+      "prompt": "Where is Nuuk?",
+      "image": null,
+      "answer": "Nuuk",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 64.18,
+      "lng": -51.72
+    },
+    {
+      "id": "mw-065",
+      "prompt": "Where is Taj Mahal?",
+      "image": null,
+      "answer": "Taj Mahal",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 27.17,
+      "lng": 78.04
+    },
+    {
+      "id": "mw-066",
+      "prompt": "Where is the Grand Canyon?",
+      "image": null,
+      "answer": "Grand Canyon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 36.1,
+      "lng": -112.1
+    },
+    {
+      "id": "mw-067",
+      "prompt": "Where is Bali?",
+      "image": null,
+      "answer": "Bali",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -8.4,
+      "lng": 115.2
+    },
+    {
+      "id": "mw-068",
+      "prompt": "Where is Tahiti?",
+      "image": null,
+      "answer": "Tahiti",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": -17.65,
+      "lng": -149.43
+    },
+    {
+      "id": "mw-069",
+      "prompt": "Where is Tenerife?",
+      "image": null,
+      "answer": "Tenerife",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "lat": 28.29,
+      "lng": -16.63
     }
   ]
 }

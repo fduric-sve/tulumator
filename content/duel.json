@@ -4,6 +4,12 @@
   "category": "Opće znanje",
   "title": "Dvoboj",
   "intro": "Dvoje vodećih odgovara na tri pitanja. Ostali se klade na pobjednika.",
+  "howTo": [
+    "Dvoje vodećih igra dvoboj od tri pitanja.",
+    "Ostali se prvo klade na pobjednika.",
+    "Zatim svi odgovaraju; točni odgovori i dobra oklada nose bodove."
+  ],
+  "bestMax": 5,
   "timeLimitSeconds": 12,
   "defaultQuestions": 1,
   "questions": [
@@ -20,7 +26,7 @@
         "Zl"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-002",
@@ -35,7 +41,7 @@
         "40"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-003",
@@ -44,13 +50,13 @@
       "answer": "Ottawa",
       "accepted": null,
       "options": [
-        "Ottawa",
+        "Vancouver",
         "Toronto",
         "Montreal",
-        "Vancouver"
+        "Ottawa"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-004",
@@ -59,13 +65,13 @@
       "answer": "8",
       "accepted": null,
       "options": [
-        "8",
-        "6",
         "10",
+        "6",
+        "8",
         "12"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-005",
@@ -74,13 +80,13 @@
       "answer": "Vivaldi",
       "accepted": null,
       "options": [
-        "Bach",
-        "Mozart",
         "Vivaldi",
+        "Mozart",
+        "Bach",
         "Verdi"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-006",
@@ -90,27 +96,12 @@
       "accepted": null,
       "options": [
         "Drava",
-        "Sava",
         "Kupa",
+        "Sava",
         "Dunav"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "du-007",
-      "prompt": "Koji vitamin tijelo stvara na suncu?",
-      "image": null,
-      "answer": "D",
-      "accepted": null,
-      "options": [
-        "A",
-        "D",
-        "C",
-        "B12"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-008",
@@ -119,13 +110,13 @@
       "answer": "7",
       "accepted": null,
       "options": [
-        "6",
-        "5",
         "7",
+        "5",
+        "6",
         "8"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-009",
@@ -140,7 +131,7 @@
         "Zemlja"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-010",
@@ -150,12 +141,12 @@
       "accepted": null,
       "options": [
         "Bolivija",
-        "Čile",
         "Peru",
+        "Čile",
         "Ekvador"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-011",
@@ -170,7 +161,7 @@
         "Nova Gvineja"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-012",
@@ -180,12 +171,12 @@
       "accepted": null,
       "options": [
         "Atlantski",
-        "Tihi",
+        "Arktički",
         "Indijski",
-        "Arktički"
+        "Tihi"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-013",
@@ -196,11 +187,11 @@
       "options": [
         "4",
         "5",
-        "6",
-        "7"
+        "7",
+        "6"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-014",
@@ -209,13 +200,13 @@
       "answer": "Lisabon",
       "accepted": null,
       "options": [
-        "Porto",
         "Lisabon",
+        "Porto",
         "Madrid",
         "Coimbra"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-015",
@@ -225,12 +216,12 @@
       "accepted": null,
       "options": [
         "Lav",
-        "Gepard",
+        "Antilopa",
         "Leopard",
-        "Antilopa"
+        "Gepard"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-016",
@@ -240,12 +231,12 @@
       "accepted": null,
       "options": [
         "Saturn",
-        "Jupiter",
         "Neptun",
+        "Jupiter",
         "Uran"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-017",
@@ -260,7 +251,7 @@
         "Botticelli"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-018",
@@ -271,11 +262,11 @@
       "options": [
         "Hvar",
         "Vis",
-        "Brač",
-        "Korčula"
+        "Korčula",
+        "Brač"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-019",
@@ -290,7 +281,7 @@
         "Fr"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-020",
@@ -299,13 +290,13 @@
       "answer": "Ankara",
       "accepted": null,
       "options": [
-        "Ankara",
+        "Antalya",
         "Istanbul",
         "Izmir",
-        "Antalya"
+        "Ankara"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-021",
@@ -314,13 +305,13 @@
       "answer": "7",
       "accepted": null,
       "options": [
-        "7",
-        "5",
         "6",
+        "5",
+        "7",
         "8"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-022",
@@ -329,13 +320,13 @@
       "answer": "Istra",
       "accepted": null,
       "options": [
-        "Istra",
         "Pelješac",
+        "Istra",
         "Prevlaka",
         "Čiovo"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-023",
@@ -346,11 +337,11 @@
       "options": [
         "Molière",
         "Dante Alighieri",
-        "William Shakespeare",
-        "Victor Hugo"
+        "Victor Hugo",
+        "William Shakespeare"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-024",
@@ -365,7 +356,7 @@
         "367"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-025",
@@ -380,7 +371,7 @@
         "Rim"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-026",
@@ -389,13 +380,13 @@
       "answer": "6",
       "accepted": null,
       "options": [
-        "4",
         "6",
+        "4",
         "8",
         "12"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-027",
@@ -404,13 +395,13 @@
       "answer": "Atena",
       "accepted": null,
       "options": [
-        "Atena",
         "Solun",
+        "Atena",
         "Sparta",
         "Patras"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-028",
@@ -425,7 +416,7 @@
         "Rusija"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-029",
@@ -436,11 +427,11 @@
       "options": [
         "Ka",
         "Kl",
-        "K",
-        "P"
+        "P",
+        "K"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-030",
@@ -450,12 +441,12 @@
       "accepted": null,
       "options": [
         "80",
-        "90",
         "100",
+        "90",
         "120"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-031",
@@ -464,28 +455,28 @@
       "answer": "Oslo",
       "accepted": null,
       "options": [
-        "Oslo",
         "Bergen",
+        "Oslo",
         "Stockholm",
         "Helsinki"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-032",
       "prompt": "Koja je najveća životinja na svijetu?",
       "image": null,
-      "answer": "Plavi kit",
+      "answer": "Plavetni kit",
       "accepted": null,
       "options": [
         "Afrički slon",
         "Ulješura",
         "Kitopsina",
-        "Plavi kit"
+        "Plavetni kit"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-033",
@@ -494,13 +485,13 @@
       "answer": "168",
       "accepted": null,
       "options": [
-        "144",
-        "156",
         "168",
+        "156",
+        "144",
         "172"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-034",
@@ -509,13 +500,13 @@
       "answer": "Miguel de Cervantes",
       "accepted": null,
       "options": [
-        "Lope de Vega",
         "Miguel de Cervantes",
+        "Lope de Vega",
         "Dante Alighieri",
         "Molière"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-035",
@@ -524,13 +515,13 @@
       "answer": "Indija",
       "accepted": null,
       "options": [
-        "Indija",
-        "Pakistan",
         "Iran",
+        "Pakistan",
+        "Indija",
         "Nepal"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-036",
@@ -539,13 +530,13 @@
       "answer": "Split",
       "accepted": null,
       "options": [
-        "Rijeka",
+        "Split",
         "Osijek",
         "Zadar",
-        "Split"
+        "Rijeka"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-037",
@@ -555,12 +546,12 @@
       "accepted": null,
       "options": [
         "Narančasta",
-        "Ljubičasta",
         "Zelena",
+        "Ljubičasta",
         "Smeđa"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-038",
@@ -570,12 +561,12 @@
       "accepted": null,
       "options": [
         "6",
-        "5",
         "7",
+        "5",
         "4"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-039",
@@ -584,13 +575,13 @@
       "answer": "Dublin",
       "accepted": null,
       "options": [
-        "Dublin",
-        "Belfast",
         "Cork",
+        "Belfast",
+        "Dublin",
         "Edinburgh"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-040",
@@ -600,12 +591,12 @@
       "accepted": null,
       "options": [
         "Krka",
-        "Neretva",
+        "Cetina",
         "Zrmanja",
-        "Cetina"
+        "Neretva"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-041",
@@ -615,27 +606,12 @@
       "accepted": null,
       "options": [
         "Mount Kenya",
-        "Atlas",
         "Kilimandžaro",
+        "Atlas",
         "Ruwenzori"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "du-042",
-      "prompt": "Koliko šupljina (klijetki i pretklijetki) ima ljudsko srce?",
-      "image": null,
-      "answer": "4",
-      "accepted": null,
-      "options": [
-        "2",
-        "4",
-        "3",
-        "6"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-043",
@@ -644,13 +620,13 @@
       "answer": "Mozart",
       "accepted": null,
       "options": [
-        "Mozart",
         "Beethoven",
+        "Mozart",
         "Haydn",
         "Schubert"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-044",
@@ -661,11 +637,11 @@
       "options": [
         "Brač",
         "Pag",
-        "Dugi otok",
-        "Hvar"
+        "Hvar",
+        "Dugi otok"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "du-045",
@@ -674,13 +650,13 @@
       "answer": "Varšava",
       "accepted": null,
       "options": [
-        "Krakov",
-        "Gdanjsk",
         "Varšava",
+        "Gdanjsk",
+        "Krakov",
         "Prag"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-046",
@@ -690,12 +666,12 @@
       "accepted": null,
       "options": [
         "Euro",
-        "Funta",
+        "Kruna",
         "Dolar",
-        "Kruna"
+        "Funta"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-047",
@@ -710,7 +686,7 @@
         "9"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-048",
@@ -719,13 +695,13 @@
       "answer": "Afrika",
       "accepted": null,
       "options": [
-        "Azija",
+        "Afrika",
         "Australija",
         "Južna Amerika",
-        "Afrika"
+        "Azija"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-049",
@@ -735,12 +711,12 @@
       "accepted": null,
       "options": [
         "Rukometom",
-        "Nogometom",
         "Košarkom",
+        "Nogometom",
         "Vaterpolom"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "du-050",
@@ -755,7 +731,7 @@
         "H2O2"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     }
   ]
 }

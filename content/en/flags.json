@@ -4,6 +4,11 @@
   "category": "Geography",
   "title": "Flags",
   "intro": "Whose flag is on the screen?",
+  "howTo": [
+    "Look at the flag on the TV.",
+    "Pick the country it belongs to.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 15,
   "defaultQuestions": 5,
   "questions": [
@@ -20,7 +25,7 @@
         "Finland"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-002",
@@ -35,7 +40,7 @@
         "Myanmar"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-003",
@@ -50,7 +55,7 @@
         "Armenia"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-004",
@@ -65,7 +70,7 @@
         "India"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-005",
@@ -80,7 +85,7 @@
         "Tanzania"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-006",
@@ -95,7 +100,7 @@
         "Russia"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-007",
@@ -110,7 +115,7 @@
         "Mauritius"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-008",
@@ -125,7 +130,7 @@
         "Argentina"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-009",
@@ -140,7 +145,7 @@
         "Finland"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-010",
@@ -155,7 +160,7 @@
         "Benin"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-011",
@@ -170,7 +175,7 @@
         "Netherlands"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-012",
@@ -185,7 +190,7 @@
         "Cameroon"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-013",
@@ -200,7 +205,7 @@
         "Laos"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-014",
@@ -215,7 +220,7 @@
         "Czechia"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-015",
@@ -230,7 +235,7 @@
         "Iran"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-016",
@@ -245,7 +250,7 @@
         "Russia"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-017",
@@ -260,7 +265,7 @@
         "Hungary"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-018",
@@ -275,7 +280,7 @@
         "Belgium"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-019",
@@ -290,7 +295,7 @@
         "Belgium"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-020",
@@ -305,7 +310,7 @@
         "Slovakia"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-021",
@@ -320,7 +325,7 @@
         "Slovenia"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-022",
@@ -335,7 +340,7 @@
         "Hungary"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-023",
@@ -350,7 +355,7 @@
         "Romania"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-024",
@@ -365,7 +370,7 @@
         "Denmark"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-025",
@@ -380,7 +385,7 @@
         "Monaco"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-026",
@@ -395,7 +400,7 @@
         "Sweden"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-027",
@@ -410,7 +415,7 @@
         "Sweden"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-028",
@@ -425,7 +430,7 @@
         "Greece"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-029",
@@ -440,7 +445,7 @@
         "Switzerland"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-030",
@@ -455,7 +460,7 @@
         "Iceland"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-031",
@@ -470,7 +475,7 @@
         "Switzerland"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-032",
@@ -485,7 +490,7 @@
         "Palau"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-033",
@@ -500,7 +505,7 @@
         "Austria"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-034",
@@ -515,7 +520,7 @@
         "Ireland"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-035",
@@ -530,7 +535,7 @@
         "Colombia"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-036",
@@ -545,7 +550,7 @@
         "Iraq"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-037",
@@ -560,7 +565,7 @@
         "Lesotho"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-038",
@@ -575,7 +580,7 @@
         "Austria"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-039",
@@ -590,7 +595,7 @@
         "Peru"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-040",
@@ -605,7 +610,7 @@
         "Oman"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-041",
@@ -620,7 +625,7 @@
         "Jordan"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "fl-042",
@@ -635,7 +640,7 @@
         "Uruguay"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "fl-043",
@@ -650,7 +655,7 @@
         "Guinea"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-044",
@@ -665,7 +670,7 @@
         "Niger"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-045",
@@ -680,7 +685,7 @@
         "North Korea"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-046",
@@ -695,7 +700,7 @@
         "Kenya"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-047",
@@ -710,7 +715,7 @@
         "Laos"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "fl-048",
@@ -725,7 +730,7 @@
         "Kazakhstan"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 3
     }
   ]
 }

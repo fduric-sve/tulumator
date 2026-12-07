@@ -1,6 +1,6 @@
 # Stanje razvoja
 
-Zadnje ažuriranje: 13. 11. 2026. Svih šest faza je implementirano, a nakon njih i nadogradnja s kategorijama.
+Zadnje ažuriranje: 7. 12. 2026. Svih šest faza je implementirano, a nakon njih i nadogradnja s kategorijama.
 
 ## Sažetak
 
@@ -14,6 +14,87 @@ Zadnje ažuriranje: 13. 11. 2026. Svih šest faza je implementirano, a nakon nji
 | 6. Dodaci | gotovo | prolaze |
 
 `npm test`: 96 od 96. Sadržaj: 50 igara (17 mehanika) u 10 kategorija, 25 testnih slika, 15 zastava i 12 obrisa država.
+
+## Ispravci nakon pregleda cijele aplikacije (7. 12. 2026.)
+
+Vlasnik je nakon pregleda tražio „ispravi sve”. Projekt je od sada u gitu; stanje prije ispravaka je commit `aeee9e7`.
+
+- **Bodovanje:** ljestvica bodova po blizini više se ne udvostručuje pri učitavanju postavki (7. i 8. najbliži dobivali su
+  kao 1. i 2.); Radije bih ne plaća neriješeno; Asocijacije broje različite pogođene riječi tima; Dvoboj 0:0 ne plaća
+  nikoga, a ostali igrači odgovaraju za 100 bodova; Blef, Tko od nas, Čiji je odgovor i Loše opiši sam traže troje.
+- **Pravila:** supermoći samo u prvom koraku pitanja; oklade i ulog samo gdje se može pogriješiti; Jesam li najbliže?
+  („Da” 500, „Ne” 100); Više ili niže kreće od 300; Ispadanje daje 250 ispalima; Varalica se izmjenjuje; Čiji je odgovor
+  otkriva sve autore na kraju; Loše opiši sam plaća autora samo kad pogodi dio igrača; Objasni riječ i Asocijacije
+  preskaču odspojene.
+- **Upis teksta:** zamjena susjednih slova je jedna greška, kratki odgovori moraju biti točni, Nabroji prvo traži točan pojam.
+- **Mobitel:** provjera veze nakon buđenja, kraći rokovi veze (3 s / 10 s), vidljivo „ne mogu se spojiti”, tipkovnica ne
+  prekriva „Pošalji”, nema osvježavanja povlačenjem, Spoji put prati brze poteze, crtanje prati jedan prst, potvrda prije
+  pokretanja igre s kapetanova mobitela.
+- **TV:** „Klikni za zvuk” dok je zvuk zaključan, osam igrača stane iznad malog QR koda, upute su krem umjesto žute,
+  riječi se ne lome usred riječi, prečaci Razmak/Enter i P, stranica za grešku s „Osvježi”.
+- **Sadržaj:** 106 ponovljenih pitanja maknuto (HR; ista u EN), izmišljene vijesti prepisane u pune rečenice, položaj
+  točnog odgovora izjednačen u šest kvizova, anagrami s dva rješenja, Pogodi godinu (rasponi klizača, polica Opće znanje),
+  Google nastavak je sada igra tipa „Misli kao ekipa” među Party igrama, oznaka `placeholder` je maknuta.
+- **Ostalo:** fontovi samo latinični (CSS 170 → 50 kB), sažimanje odgovora poslužitelja, karta se učitava za uvoda igre.
+
+Provjereno: testovi 162/162, `node paket/check-content.cjs` (0 grešaka), `node paket/check-en.cjs`, provjera engleskog
+sučelja; u pregledniku Blef s osam igrača, Dvoboj i Čiji je odgovor do kraja, čip za zvuk, prečaci. Nije provjereno:
+ništa na pravom mobitelu ni TV-u (tipkovnica, buđenje, zvuk na iPhoneu, povlačenje na Androidu, crtanje, Spoji put).
+
+Naknadno, isti dan, na zahtjev vlasnika: mobitel pokazuje poslani odgovor (`Sent` u stanju); kapetan može prekinuti
+igru s mobitela (`PlayerReset`); odspojeni igrač može se maknuti između igara („Makni” u prozoru Bodovi ±, `Removable`);
+iz starog kviz-rasporeda maknuto je sve što nitko ne koristi (`GamesPerCategory`, `RecommendedPlaylist`, `LastPicks`,
+`StartGame`, kolo). `Room.Start` i `Config.Playlist` ostaju kao način na koji testovi slažu igre. Mehanike `caption`,
+`words` i `worst` ostaju jer se njihove igre vraćaju premještanjem datoteke iz `content/maknuto`. Testovi 165/165;
+sva tri dodatka provjerena u pregledniku. Paket `dist/Tulumator` je ponovno složen.
+
+## Šest dodataka (7. 12. 2026.)
+
+Vlasnik je s popisa prijedloga odabrao: Foto-izazov, preokrete, uređivač vlastitih pitanja, igru bez TV-a, težinu
+pitanja i „svi protiv igre”. Opis je u README-u, odjeljak „Dodaci koje sam uključuješ”. Sve što mijenja tijek večeri
+je isključeno dok se ne uključi.
+
+- Poslužitelj: `PhotoRound` (slika stiže preko `POST /photo/{soba}`, ne kroz hub), preokreti vezani uz igru koja se
+  igra, `IRoundType.OwnForm` i `Par`, vlastita pitanja u `data/own` (`OwnPath`), `question` u stanju mobitela kad je
+  `NoTv`, `level` na pitanjima, zajednički cilj.
+- Stranice: `web/src/own.tsx` (uređivač), unos „photo”, umanjeni TV na mobitelu.
+- Sadržaj: `photo.json` (50 zadataka, HR i EN), `level` na 1460 pitanja u 25 kvizova.
+
+Odluke koje sam donio sam: „svi protiv igre” je zajednički cilj uz svaku igru, ne posebna igra; vlastita pitanja nemaju
+težinu; cilj i par po vrsti igre su procjena; uređivač ne podržava igre čija pitanja traže više od pet jednostavnih
+polja (karta, poredaj, više ili niže, nabroji…); dok je uređivač otvoren, QR stupac se sklanja da forma ima mjesta.
+
+Provjereno: testovi 183/183, provjere sadržaja i engleskog sučelja; u pregledniku uređivač (spremanje, brisanje),
+Foto-izazov od slikanja do tablice, karta preokreta i zajednički cilj na tablici, igra bez TV-a na mobitelu 360×640.
+Nije provjereno: kamera na pravom mobitelu, učinak svakog preokreta na ekranu (samo testovi), težina u igri, crtanje
+uživo bez TV-a, tablica s osam igrača uz izazov, preokret, cilj i Brze prste odjednom (tekst je tada vjerojatno presitan).
+
+## Četiri para igara spojena: 54 → 50 (7. 12. 2026.)
+
+Na zahtjev vlasnika: Više ili niže + geografija, Procjena + znanost, Misli kao ekipa + Google nastavak, Karta Europe +
+svijeta (sada „Karta”). Nijedno pitanje nije izgubljeno (3957 HR, 3840 EN). Popis je u README-u. Polica Geografija ima
+četiri igre, Znanost i priroda jednu (Znanstveni kviz), Internet i riječi dvije. Testovi 175/175, obje provjere sadržaja
+prolaze. Nije odigrano u pregledniku: Karta s pitanjima iz oba područja.
+
+## Da večer teče sama (7. 12. 2026.)
+
+Vlasnik je tražio svih petnaest prijedloga za lakše igranje. Popis je u README-u, odjeljak „Da večer teče sama”.
+
+- Poslužitelj: `autoAt` (automatsko Dalje, odvojeno od `Deadline`), `Room.Dropped` i pet sekundi počeka, `AnyoneNext`,
+  `SetLeader`, `AddTime`, `Who`, postavke i sobe na disku (`SettingsPath`, `RoomsPath`; `Room.Export/Restore/Resume`),
+  `howTo`/`bestMin`/`bestMax` u datotekama igara, razigravanje (jedno pitanje iz finala, +1 bod).
+- Stranice: `web/src/party.ts` (jedno dijeljenje igara za TV i mobitel), `web/src/picture.ts` (slika rezultata),
+  vlastiti zvukovi u `sound.ts`.
+- Sadržaj: upute za sve 54 igre (HR) i 52 (EN); preporučeni broj igrača za 21 igru.
+
+Odluke koje sam donio sam: pravu glazbu nisam dodavao (datoteke bira vlasnik), samo podršku za nju; botovi se ne
+spremaju u sobu na disku; bodovi igre koja je bila u tijeku kad se poslužitelj ugasio se gube i igra kreće ispočetka;
+probnog pitanja prije igre nema, samo upute.
+
+Provjereno: testovi 175/175, provjere sadržaja i engleskog sučelja; u pregledniku postavke, vrata s Wi-Fi kodom, Remix
+s gotovim izborima, oznake broja igrača, uvod s uputama na TV-u i mobitelu, automatsko Dalje, gašenje poslužitelja
+usred partyja i povratak, povratak imenom, nepostojeća soba. Nije provjereno: ništa na pravom mobitelu (vibracija,
+dijeljenje slike, skeniranje Wi-Fi koda), vlastiti zvukovi (nema datoteka), razigravanje na ekranu (samo test).
 
 ## Dorade za glatku večer (3. 12. 2026.)
 

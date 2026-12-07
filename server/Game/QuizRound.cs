@@ -13,6 +13,7 @@ public class QuizRound(string id, bool requireOptions = false) : IRoundType
     protected const string Question = "Question";
 
     public string Id => id;
+    public string? OwnForm => requireOptions ? "choice" : "text";
 
     public virtual IEnumerable<string> Validate(QuestionDef q)
     {
@@ -48,6 +49,9 @@ public class QuizRound(string id, bool requireOptions = false) : IRoundType
             ? submission.Value.GetInt32() == options.IndexOf(ctx.Question.Answer!)
             : TextMatch.Matches(submission.Value.GetString()!, ctx.Question);
     }
+
+    /// <summary>Right means a right answer, whatever else a game built on this one pays for (a survivor's bonus).</summary>
+    public bool IsCorrect(QuestionContext ctx, Player player, int gain) => Correct(ctx, player.Id);
 
     public virtual Dictionary<string, int> Score(QuestionContext ctx) =>
         ctx.For(Question)

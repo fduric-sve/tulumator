@@ -47,7 +47,7 @@ The owner's own game with the owner's own questions: content lives in plain JSON
 
 ## Evidence on Hand
 
-- 50 games in 10 categories under `content/`, all questions marked as placeholders.
+- 54 games under `content/` (Croatian, with an English mirror in `content/en/`); the questions were fact-checked against online sources (notes in `provjera/`) but the owner should still read them through.
 - Flags and country outlines in `content/media/` are drawn by script; the other images there are test cards the owner will replace.
 - No photography, illustration or brand artwork exists.
 

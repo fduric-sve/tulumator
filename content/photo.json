@@ -1,0 +1,467 @@
+{
+  "roundType": "photo",
+  "id": "photo",
+  "mode": "solo",
+  "title": "Foto-izazov",
+  "intro": "Svatko mobitelom slika ono što TV traži. Slike idu na ekran, a vi birate najbolju.",
+  "howTo": [
+    "Slikaj zadano mobitelom prije isteka vremena.",
+    "Slike se pokažu na TV-u bez imena.",
+    "Glasaj za najbolju sliku koja nije tvoja."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "ph-001",
+      "prompt": "najružniji predmet u sobi",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-002",
+      "prompt": "selfie s najozbiljnijom facom",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-003",
+      "prompt": "netko iz ekipe kao Kip slobode",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-004",
+      "prompt": "naslovnica albuma vašeg benda",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-005",
+      "prompt": "nešto snimljeno toliko izbliza da nitko ne prepozna što je",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-006",
+      "prompt": "tri plave stvari u jednom kadru",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-007",
+      "prompt": "najstarija stvar koju imaš kod sebe",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-008",
+      "prompt": "tvoje čarape iz najbolje moguće perspektive",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-009",
+      "prompt": "nešto što izgleda kao lice, a nije",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-010",
+      "prompt": "mrtva priroda od grickalica sa stola",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-011",
+      "prompt": "selfie na kojem glumiš da si upravo dobio na lotu",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-012",
+      "prompt": "najudobnije mjesto u sobi",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-013",
+      "prompt": "nešto okruglo, nešto četvrtasto i nešto trokutasto zajedno",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-014",
+      "prompt": "tvoja ruka kao u reklami za skupi sat",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-015",
+      "prompt": "predmet koji bi ponio na pusti otok",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-016",
+      "prompt": "najdramatičniji prizor s daljinskim upravljačem",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-017",
+      "prompt": "grupni selfie na kojem se nitko ne smije",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-018",
+      "prompt": "nešto crveno što stane u dlan",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-019",
+      "prompt": "soba iz perspektive mrava",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-020",
+      "prompt": "tvoj portret s predmetom umjesto šešira",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-021",
+      "prompt": "plakat za horor film snimljen u ovoj sobi",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-022",
+      "prompt": "najbolja sjena koju možeš napraviti rukama",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-023",
+      "prompt": "predmet koji je očito na krivom mjestu",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-024",
+      "prompt": "čaša ili šalica snimljena kao spomenik",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-025",
+      "prompt": "dvoje iz ekipe kao poznati filmski par",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-026",
+      "prompt": "nešto mekano i nešto tvrdo jedno do drugoga",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-027",
+      "prompt": "selfie iz najgoreg mogućeg kuta",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-028",
+      "prompt": "reklama za nešto što je upravo na stolu",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-029",
+      "prompt": "tvoj mobitel u odrazu, bez tvog lica",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-030",
+      "prompt": "najmanja stvar koju možeš pronaći",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-031",
+      "prompt": "nešto žuto što nije hrana",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-032",
+      "prompt": "ekipa kao obiteljska fotografija iz 1985.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-033",
+      "prompt": "tvoja cipela kao muzejski izložak",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-034",
+      "prompt": "netko iz ekipe kao mislilac nad teškim pitanjem",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-035",
+      "prompt": "uzorak ili tekstura koju ostali moraju pogoditi",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-036",
+      "prompt": "nešto što počinje istim slovom kao tvoje ime",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-037",
+      "prompt": "selfie na kojem ti se vidi samo jedno oko",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-038",
+      "prompt": "najviši toranj od stvari na dohvat ruke",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-039",
+      "prompt": "predmet koji najbolje opisuje večerašnje raspoloženje",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-040",
+      "prompt": "netko iz ekipe usred pobjedničkog slavlja",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-041",
+      "prompt": "pet prstiju i pet različitih predmeta",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-042",
+      "prompt": "nešto zeleno, što veće to bolje",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-043",
+      "prompt": "tvoje lice kao emoji po izboru",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-044",
+      "prompt": "strop ili luster iz umjetničkog kuta",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-045",
+      "prompt": "naslov knjige, kutije ili omota koji opisuje ovu ekipu",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-046",
+      "prompt": "netko tko upravo slika nekoga drugog",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-047",
+      "prompt": "nešto što se sjaji",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-048",
+      "prompt": "ruke cijele ekipe u jednom kadru",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-049",
+      "prompt": "najdosadniji predmet u sobi, snimljen kao da je uzbudljiv",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ph-050",
+      "prompt": "„dokaz” s mjesta događaja, kao u kriminalističkoj seriji",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null
+    }
+  ]
+}

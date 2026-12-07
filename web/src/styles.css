@@ -35,6 +35,8 @@
 
 * { box-sizing: border-box; scrollbar-color: var(--line) transparent; }
 html, body, #root { height: 100%; margin: 0; }
+/* No pull-to-refresh and no rubber band: a swipe on a controller must never reload the page. */
+html, body { overscroll-behavior: none; }
 /*
  * The TV is always a 16:9 picture, whatever the shape of the window: the stage is the largest 16:9 box that fits, in the
  * middle, and everything on it is measured in cqh and cqw (hundredths of the stage, not of the window). The phone has
@@ -52,6 +54,8 @@ body:has(.lobby, form.phone) { --room: #e8412c; }
 h1, h2, h3, p { margin: 0; }
 button, input { font: inherit; color: inherit; border: 0; border-radius: 0; }
 button { cursor: pointer; background: none; }
+/* Controls are pressed, not read: a long press must not select their text or open the callout. */
+button, .upload, .form a { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 button:disabled { opacity: 0.45; cursor: default; }
 input { caret-color: var(--bg); }
 input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
@@ -65,13 +69,14 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 @keyframes fly { to { transform: translateY(-115cqh) rotate(10deg); } }
 @keyframes hop { 0% { translate: 0; } 40% { translate: 0 -5cqh; } 100% { translate: 0; } }
 
-.splash { height: 100%; display: grid; place-items: center; font-size: 2rem; font-weight: 900; color: var(--card); }
+.splash { height: 100%; display: grid; place-items: center; align-content: center; gap: 18px; padding: 24px; text-align: center; font-size: 2rem; font-weight: 900; color: var(--card); }
 .overlay { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; background: #17130fd9; color: var(--card); font-size: 14cqh; font-weight: 900; }
 .toast {
-  position: fixed; top: 12px; left: 50%; transform: translateX(-50%); z-index: 20; white-space: nowrap;
-  padding: 8px 20px; border-radius: 999px; background: var(--bad); color: var(--card); font-size: 18px;
+  position: fixed; top: max(12px, env(safe-area-inset-top)); left: 12px; right: 12px; z-index: 20; width: fit-content; margin: 0 auto;
+  padding: 8px 20px; border-radius: 18px; background: var(--bad); color: var(--card); font-size: 18px; text-align: center;
 }
 .error { color: var(--bad); }
+.abort { flex: none; align-self: center; min-height: 44px; padding: 8px 16px; background: none; color: var(--muted); font-size: 0.9rem; font-weight: 700; text-decoration: underline; }
 
 /* The shared surfaces: a white card with a soft shadow, and the character of the game on air. */
 .sheet { border-radius: 2.4cqh; background: var(--card); box-shadow: var(--pop); }
@@ -105,7 +110,7 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 .bug span { display: grid; place-items: center; height: 6cqh; padding: 0 1.6cqw; border-radius: 999px; background: var(--ink); color: var(--card); }
 .bug span:first-child { background: var(--card); color: var(--ink); font-weight: 900; box-shadow: var(--pop-s); }
 .bug .hot { background: var(--accent); color: var(--ink); font-weight: 900; box-shadow: var(--pop-s); }
-.bug .clock { height: 8cqh; min-width: 8.5cqw; background: var(--accent); color: var(--ink); font-size: 4.6cqh; font-weight: 900; font-variant-numeric: tabular-nums; box-shadow: var(--pop-s); }
+.bug .clock { position: relative; z-index: 2; height: 8cqh; min-width: 8.5cqw; background: var(--accent); color: var(--ink); font-size: 4.6cqh; font-weight: 900; font-variant-numeric: tabular-nums; box-shadow: var(--pop-s); }
 .bug .clock.low { background: var(--bad); color: var(--card); }
 
 /* The players: always on air, with their points; the dot fills when the answer is in. */
@@ -113,15 +118,18 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 .lineup p { display: flex; justify-content: space-between; align-items: baseline; padding: 0 0.6cqw 0.6cqh; font-size: 2.4cqh; color: var(--muted); }
 .lineup div {
   display: grid; grid-template-columns: 3.4cqh minmax(0, 1fr) auto 2.8cqh; align-items: center; gap: 0.8cqw;
-  height: min(8.6cqh, calc(70cqh / var(--n, 8))); margin-top: 1cqh; padding: 0 1cqw; border-radius: 2.2cqh; background: var(--soft);
+  height: min(8.6cqh, calc(62cqh / var(--n, 8))); /* eight rows end above the small QR code in the corner */ margin-top: 1cqh; padding: 0 1cqw; border-radius: 2.2cqh; background: var(--soft);
   font-size: 3.3cqh; font-weight: 900; transition: background-color 0.2s;
 }
 .lineup div.lead { background: var(--accent); }
 .lineup .face { width: 4.6cqh; height: 4.6cqh; margin: 0 -0.6cqh; }
 .lineup em.hot { background: var(--bad); }
 .lineup em.fans { background: var(--bg); }
-.lineup span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.lineup em { margin-left: 0.4em; padding: 0.1em 0.5em; border-radius: 999px; background: var(--ink); color: var(--card); font-size: 0.5em; font-style: normal; vertical-align: middle; }
+/* The name on its own line, the badges (superpowers, streak, fans) on a second one under it. */
+.lineup span { min-width: 0; display: grid; gap: 0.2cqh; line-height: 1.05; }
+.lineup span i { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-style: normal; }
+.lineup span small { display: flex; gap: 0.3cqw; overflow: hidden; white-space: nowrap; font-size: 2.2cqh; }
+.lineup em { flex: none; padding: 0.05em 0.5em; border-radius: 999px; background: var(--ink); color: var(--card); font-style: normal; }
 .lineup u { display: flex; align-items: baseline; gap: 0.5cqw; text-decoration: none; font-variant-numeric: tabular-nums; }
 .lineup u small { font-size: 0.62em; color: #0a7a52; }
 .lineup .lead u small { color: var(--ink); }
@@ -156,8 +164,10 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 .option:nth-child(4) { animation-delay: 0.15s; }
 .option:nth-child(n + 5) { animation-delay: 0.2s; }
 .option .letter { flex: none; display: grid; place-items: center; width: 9cqh; height: 9cqh; border-radius: 50%; background: var(--c); color: var(--ink); box-shadow: 0 0 0 0.45cqh var(--ink); }
-.option .text { flex: 1; min-width: 0; display: flex; flex-direction: column; overflow-wrap: anywhere; }
-.option small { margin-top: 0.3cqh; font-size: 2.3cqh; font-weight: 700; color: var(--muted); }
+/* The text keeps the width of its longest word, so the names that arrive at the reveal wrap instead of splitting a word. */
+.option { overflow: hidden; }
+.option .text { flex: 1; min-width: min-content; display: flex; flex-direction: column; overflow-wrap: break-word; }
+.option small { margin-top: 0.3cqh; font-size: 2.5cqh; font-weight: 700; color: var(--muted); }
 .options.compact .option { min-height: 8.4cqh; padding-block: 0.9cqh; font-size: 3.1cqh; }
 .options.compact .letter { width: 6cqh; height: 6cqh; }
 .option.correct { background: var(--good); }
@@ -166,7 +176,7 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 .option.wrong { background: #dccfae; box-shadow: none; color: var(--muted); }
 .option.wrong .letter { background: #c4b693; color: var(--muted); }
 .picks { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.4cqw; max-width: 45%; }
-.pick { padding: 0.15em 0.7em; border-radius: 999px; color: var(--ink); font-size: 2.2cqh; font-weight: 900; }
+.pick { padding: 0.15em 0.7em; border-radius: 999px; color: var(--ink); font-size: 2.4cqh; font-weight: 900; }
 
 .stage { flex: 1; min-height: 0; display: flex; gap: 2cqw; }
 .picture { flex: 0 1 auto; min-width: 0; height: 100%; display: flex; }
@@ -187,9 +197,9 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 .ans.good { box-shadow: inset 0 0 0 0.5cqh var(--good), var(--pop-s); }
 .ans.bad { color: var(--muted); }
 .ans.bad > span:first-child { text-decoration: line-through; }
-.ans small { font-size: 2.2cqh; color: var(--muted); }
+.ans small { font-size: 2.4cqh; color: var(--muted); }
 .answers.many .ans { font-size: 2.5cqh; }
-.note { font-size: 3cqh; font-weight: 900; color: var(--accent); }
+.note { font-size: 3cqh; font-weight: 900; color: var(--card); text-shadow: 0.3cqh 0.3cqh 0 var(--ink); }
 .funfact { min-height: 2.5em; max-width: 70ch; font-size: 2.7cqh; font-weight: 500; line-height: 1.25; color: var(--card); }
 
 /* The main menu: the games on the left, the way in (QR code and room code) as a full column on the right. */
@@ -329,15 +339,15 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 .teamrow .win { background: var(--accent); }
 .teamrow b { font-weight: 900; }
 .teamrow u { font-size: 3.6cqh; font-weight: 900; text-decoration: none; font-variant-numeric: tabular-nums; }
-.teamrow small { font-size: 2.2cqh; font-weight: 500; color: var(--muted); }
+.teamrow small { font-size: 2.4cqh; font-weight: 500; color: var(--muted); }
 .teamrow .win small { color: var(--ink); }
 .teamrow .crown { position: absolute; left: -1cqw; top: -3.4cqh; width: 6cqh; rotate: -14deg; }
 /* The titles handed out with the final table. */
 .awards { display: flex; flex-wrap: wrap; gap: 1.4cqh 1cqw; width: min(100%, 150cqh); }
 .awards div { flex: 1 1 0; min-width: 22cqh; display: grid; gap: 0.3cqh; padding: 1.6cqh 1.2cqw; border-radius: 2cqh; background: var(--card); border-bottom: 1cqh solid var(--c); box-shadow: var(--pop); animation: rise 0.45s var(--spring) backwards; }
-.awards b { font-size: 2.1cqh; font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em; color: var(--bg); }
+.awards b { font-size: 2.4cqh; font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em; color: var(--bg); }
 .awards span { font-size: 3.4cqh; font-weight: 900; line-height: 1; }
-.awards small { font-size: 2cqh; font-weight: 500; color: var(--muted); }
+.awards small { font-size: 2.4cqh; font-weight: 500; color: var(--muted); }
 /* The memory game: four pads on the TV, lit one at a time; on the phone, four big pads to tap. */
 .flash { align-self: flex-start; display: grid; grid-template-columns: repeat(2, 21cqh); gap: 2cqh; }
 .flash i { height: 21cqh; border-radius: 2.4cqh; background: color-mix(in srgb, var(--c) 28%, #17130f); box-shadow: var(--pop); }
@@ -369,18 +379,19 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 .gallery figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6cqh 0.5cqw; font-size: 2.6cqh; }
 .gallery figcaption b { display: grid; place-items: center; width: 4.4cqh; height: 4.4cqh; border-radius: 50%; background: var(--bg); color: var(--card); font-weight: 900; }
 .gallery figcaption span:not(.pick) { font-weight: 900; }
-.board .face { width: 5.4cqh; height: 5.4cqh; margin: 0 0.4cqw 0 -0.6cqw; }
+/* Rows get lower when strips share the screen with the table (--row): faces and text shrink with them instead of being cut. */
+.board .face { width: min(5.4cqh, calc(var(--row) - 1.4cqh)); height: min(5.4cqh, calc(var(--row) - 1.4cqh)); margin: 0 0.4cqw 0 -0.6cqw; }
 /* The table after a game, and the final one with the crown. */
 .board { --row: 8.6cqh; width: min(100%, 150cqh); padding: 3cqh 2cqw; border-radius: 2.4cqh; background: var(--card); box-shadow: var(--pop); }
 .board h1 { margin-bottom: 2cqh; font-size: 4.6cqh; font-weight: 900; letter-spacing: -0.02em; }
 .board ol { --row: min(8.6cqh, calc(58cqh / var(--n, 8))); position: relative; margin: 0; padding: 0; list-style: none; }
 .board li {
   position: absolute; top: 0; left: 0; right: 0; height: calc(var(--row) - 1cqh); overflow: hidden;
-  display: grid; grid-template-columns: 3ch 1fr 5ch 5ch; align-items: center; gap: 1.2cqw; padding-right: 1.5cqw;
-  border-radius: 2.2cqh; background: var(--soft); font-size: 3.8cqh; font-weight: 900; transition: transform 0.5s var(--out);
+  display: grid; grid-template-columns: 3ch 1fr 7ch 6ch; align-items: center; gap: 1.2cqw; padding-right: 1.5cqw;
+  border-radius: 2.2cqh; background: var(--soft); font-size: min(3.8cqh, calc(var(--row) - 1.9cqh)); font-weight: 900; transition: transform 0.5s var(--out);
 }
 .board .rank { text-align: center; color: var(--muted); }
-.board .lane { align-self: stretch; display: flex; padding: 0.8cqh 0; }
+.board .lane { align-self: stretch; display: flex; padding: min(0.8cqh, calc((var(--row) - 1cqh) * 0.1)) 0; }
 .board .bar { position: relative; display: flex; align-items: center; padding: 0 1.2cqw; border-radius: 999px; color: var(--ink); white-space: nowrap; transition: width 0.5s var(--out); }
 .board .gain { text-align: right; color: #0f8f61; font-variant-numeric: tabular-nums; }
 .board .gain.loss { color: var(--bad); }
@@ -459,7 +470,7 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 
 /* ---------- Phone (player): one hand, big targets, no scrolling ---------- */
 
-.phone { height: 100dvh; display: flex; flex-direction: column; gap: 12px; padding: 14px; padding-top: max(14px, env(safe-area-inset-top)); padding-bottom: max(18px, env(safe-area-inset-bottom)); font-size: 20px; }
+.phone { height: 100vh; height: 100dvh; display: flex; flex-direction: column; gap: 12px; padding: 14px; padding-top: max(14px, env(safe-area-inset-top)); padding-bottom: max(18px, env(safe-area-inset-bottom)); font-size: 20px; }
 .phone header { flex: none; display: flex; align-items: center; gap: 10px; padding: 0 4px; color: var(--card); font-size: 1.5rem; font-weight: 900; }
 .phone header .face { width: 40px; height: 40px; margin: -6px 0; }
 .phone header b { margin-left: auto; padding: 2px 16px; border-radius: 999px; background: var(--accent); color: var(--ink); font-size: 1.25rem; font-variant-numeric: tabular-nums; box-shadow: 0 0 0 3px var(--ink); }
@@ -467,6 +478,8 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
   position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 16px;
   border-radius: 20px; background: var(--card); box-shadow: var(--pop-px);
 }
+/* No connection: the screen is still there to look at, but nothing on it can be pressed into the void. */
+.phone.off .body { opacity: 0.5; pointer-events: none; }
 .phone .label { font-size: 1.3rem; font-weight: 900; line-height: 1.1; }
 .phone .overlay { font-size: 4rem; }
 .track { flex: none; height: 10px; border-radius: 999px; background: var(--soft); overflow: hidden; }
@@ -508,6 +521,7 @@ form.phone { justify-content: center; gap: 18px; padding: 24px; color: var(--car
 .form input { background: var(--card); box-shadow: var(--pop-px); }
 .form input.code { text-align: center; text-transform: uppercase; letter-spacing: 0.25em; }
 .form .error { padding: 6px 14px; border-radius: 12px; background: var(--card); }
+.form a { padding: 12px; color: var(--card); font-size: 1.1rem; font-weight: 500; text-align: center; }
 .big { flex: none; padding: 16px; border-radius: 16px; background: var(--accent); color: var(--ink); font-size: 1.5rem; font-weight: 900; box-shadow: var(--pop-px); }
 .big.quiet, .big:disabled { opacity: 1; background: var(--soft); box-shadow: inset 0 0 0 3px var(--ink); }
 .big:disabled { color: var(--muted); }
@@ -515,6 +529,9 @@ form.phone { justify-content: center; gap: 18px; padding: 24px; color: var(--car
 
 /* Phone inputs beyond the big buttons. */
 .entry { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+/* Something to type into: everything sits at the top, so the keyboard does not cover the button that sends it. */
+form.entry { justify-content: flex-start; }
+form.truths { gap: 8px; }
 .with-unit { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; color: var(--muted); }
 .slider-value { font-size: 4rem; font-weight: 900; line-height: 1; text-align: center; font-variant-numeric: tabular-nums; }
 .slider-row { display: flex; align-items: center; gap: 10px; }
@@ -551,7 +568,11 @@ form.phone { justify-content: center; gap: 18px; padding: 24px; color: var(--car
 .shop span { flex: 1 0 100%; color: var(--muted); }
 .shop button { flex: 1; display: grid; gap: 2px; min-height: 48px; padding: 6px 4px; border-radius: 14px; background: var(--card); font-size: 0.95rem; line-height: 1.1; }
 .shop b { font-size: 1.1rem; font-weight: 900; color: var(--bg); }
-.big.bet { padding: 10px; font-size: 1.1rem; }
+.big.bet { min-height: 44px; padding: 10px; font-size: 1.1rem; }
+/* The captain's "start this game?". */
+.ask { justify-content: center; }
+.ask .label { color: var(--ink); text-align: center; text-wrap: balance; }
+.bets.ask .big { margin-top: 0; }
 .bets { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 20px; background: var(--card); overflow-y: auto; }
 .bets p { font-size: 1.05rem; font-weight: 500; color: var(--muted); }
 .bets div { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 8px; padding: 8px 8px 8px 14px; border-radius: 18px; background: var(--soft); }
@@ -569,8 +590,8 @@ form.phone { justify-content: center; gap: 18px; padding: 24px; color: var(--car
 .react button:active { transform: scale(0.9); }
 .choice .face { flex: none; width: 52px; height: 52px; }
 .bets div span { color: var(--muted); font-variant-numeric: tabular-nums; }
-.pens { flex: none; display: flex; gap: 8px; justify-content: space-between; }
-.pens button { flex: 1; max-width: 44px; aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 2.5px var(--line); }
+.pens { flex: none; display: grid; grid-template-columns: repeat(4, 1fr); justify-items: center; gap: 8px; }
+.pens button { width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 0 0 2.5px var(--line); }
 .pens .on { box-shadow: inset 0 0 0 2.5px var(--line), 0 0 0 3px var(--card), 0 0 0 6px var(--bg); }
 .jokers { flex: none; display: flex; gap: 8px; }
 .jokers button { flex: 1; min-height: 44px; padding: 10px 4px; border-radius: 999px; background: var(--soft); font-size: 1rem; }
@@ -602,7 +623,9 @@ form.phone { justify-content: center; gap: 18px; padding: 24px; color: var(--car
 .picture .sketch { height: 100%; width: auto; box-shadow: var(--pop); }
 .map-entry, .draw-entry { justify-content: flex-start; }
 .map-entry .map { flex: 1; min-height: 0; }
-.draw-entry .sketch { width: 100%; }
+/* The paper is as big as fits the room left for it, and keeps its 4:3 shape whatever that room is. */
+.easel { flex: 1; min-height: 0; container-type: size; display: grid; place-items: center; }
+.draw-entry .sketch { width: 100%; width: min(100cqw, 100cqh * 4 / 3); height: auto; }
 
 /* ---------- Motion: things arrive like stickers being slapped on, and what waits never stands quite still ---------- */
 @keyframes spin { to { rotate: 1turn; } }
@@ -651,10 +674,12 @@ body::before {
 
 /* Headlines in the fat display face. It has one weight, so never fake a bolder one; the fallback keeps its 900. */
 .hero h1, .subhead h1, .intro h1, .prompt:not(.tiny), .board h1, .info h2, .door .code, .status h1, .form h1, .mode b,
-.setup h2, .splash, .overlay, .word > p:first-child { font-family: var(--display); font-synthesis: none; letter-spacing: 0.01em; }
+.splash, .overlay, .word > p:first-child { font-family: var(--display); font-synthesis: none; letter-spacing: 0.01em; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
+  /* Without the flight a reaction would stay below the edge: it simply shows for its three seconds. */
+  .reactions span { bottom: 12cqh; }
 }
 
 /* ---- Later additions: door help, time estimate, the look back, extras ---- */
@@ -668,3 +693,101 @@ body::before {
 .hits blockquote { align-self: center; margin: 0; font-family: var(--display); font-synthesis: none; font-size: clamp(3cqh, 26cqw / var(--n, 4), 6cqh); line-height: 1.1; text-align: center; overflow-wrap: anywhere; }
 .hits figcaption { flex-direction: column; align-items: flex-start; }
 .hits figcaption small { font-size: 2cqh; font-weight: 500; line-height: 1.2; color: var(--muted); }
+/* The TV has no sound until somebody clicks or presses a key on its page. */
+.mute { position: fixed; left: 1.6cqw; bottom: 2cqh; z-index: 11; padding: 0.8cqh 1.4cqw; border-radius: 999px; background: var(--ink); color: var(--card); font-size: 2.2cqh; pointer-events: none; }
+
+/* ---- A smoother evening: the wait before the game moves on, Wi-Fi at the door, presets, how to play, your turn ---- */
+/* The game is about to move on by itself: a thin line along the bottom edge of the TV runs out. */
+.autobar { position: fixed; left: 0; bottom: 0; z-index: 9; height: 0.9cqh; background: var(--accent); box-shadow: 0 0 0 0.3cqh var(--ink); transition: width 0.1s linear; pointer-events: none; }
+/* A party to pick up again, above the four choices. With five bars in the column each is a little lower. */
+.mode.resume { --c: var(--accent); --on: var(--ink); }
+.modes:has(.resume) .mode { padding-block: 0.4cqh 0.9cqh; }
+.modes:has(.resume) .mark { width: 6cqh; height: 6cqh; }
+.modes:has(.resume) .mode b { font-size: 4.6cqh; }
+/* Making somebody the captain, next to the button that takes them out. */
+.crew .cap { font-size: 1.7cqh; }
+.crew .cap:hover { background: var(--bg); }
+/* Remix party: the presets in a row of their own above the two dials; the tiles give up a little height for it. */
+.presets { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 1cqw; }
+.presets button { padding: 0.9cqh 1.4cqw; border-radius: 999px; background: var(--card); font-size: 2.4cqh; white-space: nowrap; box-shadow: 0 0 0 0.35cqh var(--ink); }
+.presets .on { background: var(--accent); font-weight: 900; box-shadow: var(--pop-s); }
+.deck:not(.picker) .tiles { grid-auto-rows: 14.4cqh; }
+/* What a tile says in its bottom corner: how many players it is best with (red when tonight is not that), "in pairs". */
+.tile .tags { position: absolute; left: 0.9cqw; bottom: 1cqh; display: flex; gap: 0.4cqw; }
+.tile .tags em { position: static; }
+.tile .tags u { padding: 0.2cqh 0.7cqw; border-radius: 999px; background: var(--card); color: var(--ink); font-size: 1.6cqh; text-decoration: none; }
+.tile .tags u.warn { background: var(--bad); color: var(--card); box-shadow: 0 0 0 0.25cqh var(--card); }
+/* The door with the home network: a small code for the Wi-Fi first, then the game's, a little smaller than alone. */
+.door .net { display: flex; align-items: center; gap: 1cqw; text-align: left; }
+.door .net p { min-width: 0; display: grid; gap: 0.4cqh; overflow-wrap: anywhere; }
+.door .net span { font-size: 2.6cqh; font-weight: 900; color: var(--ink); }
+.door b { font-weight: 900; color: var(--ink); }
+.door.wifi > .qr { width: 33cqh; align-self: center; }
+.door .net .qr { flex: none; width: 14cqh; border-radius: 1.4cqh; }
+.door.wifi .code { font-size: 8cqh; }
+/* Settings: a line of text (the Wi-Fi name and password). */
+.settings .row input[type='text'] { height: auto; padding: 1.2cqh 1.2cqw; border-radius: 1.6cqh; background: var(--card); box-shadow: inset 0 0 0 0.35cqh var(--ink); font-size: 2.6cqh; font-weight: 700; }
+.settings nav button:nth-child(8) { animation-delay: 0.28s; }
+/* How a game is played, under its intro: on the TV and, the same steps, on the phone. */
+.intro .how { margin: 1.6cqh 0 0; padding-left: 1.3em; max-width: 46ch; font-size: 3.2cqh; font-weight: 700; line-height: 1.2; }
+.status .how { margin: 8px 0 0; padding-left: 1.3em; display: grid; gap: 8px; text-align: left; font-size: 1.2rem; font-weight: 500; line-height: 1.2; }
+/* The door on the phone: the names of those who dropped out, and the way to another room when this one is gone. */
+.back { display: grid; gap: 8px; }
+.form a.big { color: var(--ink); font-size: 1.5rem; font-weight: 900; text-decoration: none; }
+/* Pause and more time on a phone that may: small, at the bottom, and above the curtain so that "Nastavi" can be reached. */
+.ctl { position: relative; z-index: 6; }
+.ctl button { box-shadow: inset 0 0 0 2.5px var(--ink); touch-action: manipulation; }
+/* Your turn: the frame of the phone flashes once. Without motion it stays as it is: invisible. */
+.turn { position: fixed; inset: 0; z-index: 30; pointer-events: none; opacity: 0; box-shadow: inset 0 0 0 14px var(--accent); animation: turn 1.2s ease-out; }
+@keyframes turn { 0%, 30%, 60% { opacity: 1; } 15%, 45% { opacity: 0.2; } 100% { opacity: 0; } }
+
+/* ---- Photos, twists, own questions, the evening without a TV, the common goal ---- */
+/* A photo in the gallery fills its frame like a print; on the phone, the shot before it is sent and the thumbnails to vote on. */
+.gallery img.sketch { width: 100%; min-height: 0; object-fit: contain; background: none; }
+.hits img.sketch { object-fit: contain; }
+.photo-entry { justify-content: flex-end; }
+.shot { flex: 1; min-height: 0; width: 100%; object-fit: contain; border-radius: 18px; }
+.upload.shoot { padding: 28px; font-size: 1.8rem; }
+.choice .thumb { flex: none; align-self: stretch; min-height: 0; max-height: 72px; aspect-ratio: 1; border-radius: 12px; object-fit: cover; box-shadow: 0 0 0 3px var(--ink); }
+/* A twist and the common goal as strips with the table: with another strip beside them the rows get lower still. */
+.dare.twist { background: var(--card); }
+.dare.goalstrip.done { background: var(--good); }
+.strips { display: flex; align-items: stretch; gap: 1.2cqw; }
+.strips .dare { animation-delay: 0.9s; }
+.host main:has(.strips):has(> .dare, .teamrow) .board ol { --row: min(8.6cqh, calc(34cqh / var(--n, 8))); }
+.host main:has(.strips):has(> .dare ~ .dare) .board ol, .host main:has(.strips):has(> .dare):has(.teamrow) .board ol { --row: min(8.6cqh, calc(26cqh / var(--n, 8))); }
+/* The common goal at the top of the players' list; the rows give up a little height so that eight still end above the QR code. */
+.lineup:has(.goal) div { height: min(8.6cqh, calc(55cqh / var(--n, 8))); }
+.lineup .goal { padding-bottom: 0.4cqh; color: var(--ink); font-weight: 900; }
+.lineup .goal strong { font-variant-numeric: tabular-nums; }
+.lineup .goal.done { justify-content: center; color: #0a7a52; }
+.goalbar { display: block; height: 1.8cqh; margin: 0 0.6cqw 0.4cqh; border-radius: 999px; background: var(--soft); box-shadow: inset 0 0 0 0.3cqh var(--ink); overflow: hidden; }
+.goalbar i { display: block; height: 100%; background: var(--good); transition: width 0.5s var(--out); }
+/* Settings → own questions: the games on the left, the form and the questions of the open game on the right. Both may scroll. */
+.own { flex: 1; min-height: 0; display: grid; grid-template-columns: 17cqw minmax(0, 1fr); gap: 1.6cqw; }
+.own .shelves, .own .desk { min-height: 0; overflow-y: auto; align-content: start; padding: 0.6cqh 1.2cqw 0.6cqh 0.4cqw; }
+.own .shelves small { margin-top: 0.8cqh; }
+.own .desk, .own form { display: grid; grid-auto-rows: max-content; gap: 1.2cqh; }
+.own .row { flex: none; max-height: none; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5cqh; padding: 1cqh 1.2cqw; }
+.own .row:has(input[type='radio']) { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1cqw; }
+.own .row input[type='text'] { width: 100%; min-width: 0; box-sizing: border-box; }
+.own .shelves, .own .desk { overflow-x: hidden; min-width: 0; }
+.own .shelves button { min-width: 0; transform: none; rotate: none; }
+.own .lead { white-space: normal; }
+.own input[type='radio'] { flex: none; width: 3.4cqh; height: 3.4cqh; accent-color: var(--bg); }
+.own .seg { justify-self: start; }
+.own .error { font-size: 2.4cqh; }
+/* No TV: the question as text on the phone, and the TV's own view in a pocket-sized 16:9 frame (cq units scale with it). */
+.asked { flex: none; max-height: 30%; overflow-y: auto; font-size: 1.15rem; font-weight: 700; line-height: 1.2; white-space: pre-line; }
+.asked-image { flex: 0 1 auto; min-height: 0; max-height: 28vh; object-fit: contain; border-radius: 14px; }
+.pocket { flex: none; width: 100%; aspect-ratio: 16 / 9; container-type: size; overflow: hidden; border-radius: 14px; background: #0f8b8d; box-shadow: inset 0 0 0 3px var(--ink); cursor: pointer; }
+.pocket main { height: 100%; min-height: 0; display: flex; flex-direction: column; gap: 2.4cqh; padding: 5cqh 3cqw; font-size: 2.8cqh; pointer-events: none; }
+/* Opened: over the whole screen, turned on its side while the phone is held upright. */
+.pocket.full { position: fixed; top: 50%; left: 50%; z-index: 40; width: 100vh; width: 100dvh; height: 100vw; aspect-ratio: auto; border-radius: 0; transform: translate(-50%, -50%) rotate(90deg); }
+@media (orientation: landscape) { .pocket.full { width: 100vw; height: 100vh; height: 100dvh; transform: translate(-50%, -50%); } }
+.top3 { flex: none; margin: 0; padding: 0 0 0 1.6em; font-size: 1.2rem; font-weight: 500; }
+.top3 b { font-weight: 900; }
+.settings nav button:nth-child(9) { animation-delay: 0.32s; }
+/* Writing questions needs the width: the door steps aside while "Moja pitanja" is open. */
+.host main.lobby:has(.own) { grid-template-columns: minmax(0, 1fr); }
+.host main.lobby:has(.own) > .door { display: none; }

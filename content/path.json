@@ -4,77 +4,82 @@
   "category": "Logika",
   "title": "Spoji put",
   "intro": "Jednom crtom spoji brojeve redom, od 1 do zadnjeg, tako da prođeš kroz svako polje.",
+  "howTo": [
+    "Na mobitelu je mreža s brojevima.",
+    "Povuci prstom jednu crtu od 1 do zadnjeg broja, redom.",
+    "Crta mora proći kroz svako polje; krivu možeš ponoviti."
+  ],
   "timeLimitSeconds": 75,
   "defaultQuestions": 3,
   "questions": [
     {
-      "id": "sp-001",
+      "id": "pt-001",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 4,
       "dots": 4
     },
     {
-      "id": "sp-002",
+      "id": "pt-002",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 5,
       "dots": 5
     },
     {
-      "id": "sp-003",
+      "id": "pt-003",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 5,
       "dots": 6
     },
     {
-      "id": "sp-004",
+      "id": "pt-004",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 5,
       "dots": 4
     },
     {
-      "id": "sp-005",
+      "id": "pt-005",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 6,
       "dots": 6
     },
     {
-      "id": "sp-006",
+      "id": "pt-006",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 6,
       "dots": 7
     },
     {
-      "id": "sp-007",
+      "id": "pt-007",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 4,
       "dots": 3
     },
     {
-      "id": "sp-008",
+      "id": "pt-008",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 5,
       "dots": 5
     },
     {
-      "id": "sp-009",
+      "id": "pt-009",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 6,
       "dots": 5
     },
     {
-      "id": "sp-010",
+      "id": "pt-010",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 5,
       "dots": 7
     },
     {
-      "id": "sp-011",
+      "id": "pt-011",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 6,
       "dots": 8
     },
     {
-      "id": "sp-012",
+      "id": "pt-012",
       "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
       "size": 4,
       "dots": 5

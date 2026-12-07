@@ -4,6 +4,12 @@
   "mode": "solo",
   "title": "Radije bih",
   "intro": "Dvije opcije, nijedna dobra. Bodove dobiva tko odabere isto što i većina.",
+  "howTo": [
+    "Odaberi jednu od ponuđenih opcija na mobitelu.",
+    "Bodove dobiva samo strana koju odabere većina.",
+    "Ako je neriješeno, nitko ne dobiva ništa."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 20,
   "defaultQuestions": 5,
   "questions": [
@@ -16,7 +22,6 @@
         "uvijek dolazio dva sata ranije"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-001",
       "prompt": "Radije bih…"
     },
@@ -29,7 +34,6 @@
         "godinu dana bez kave"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-002",
       "prompt": "Radije bih…"
     },
@@ -42,7 +46,6 @@
         "zimovao samo u planinama"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-003",
       "prompt": "Radije bih…"
     },
@@ -55,7 +58,6 @@
         "znao svirati svaki instrument"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-004",
       "prompt": "Radije bih…"
     },
@@ -68,7 +70,6 @@
         "jeo samo ćevape do kraja života"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-005",
       "prompt": "Radije bih…"
     },
@@ -81,7 +82,6 @@
         "da mi svi vide povijest pretraživanja"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-006",
       "prompt": "Radije bih…"
     },
@@ -94,7 +94,6 @@
         "živio bez filmova i serija"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-007",
       "prompt": "Radije bih…"
     },
@@ -107,7 +106,6 @@
         "nikad više ne smio govoriti o sebi"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-008",
       "prompt": "Radije bih…"
     },
@@ -120,7 +118,6 @@
         "imao šefa koji ne odgovara na poruke"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-009",
       "prompt": "Radije bih…"
     },
@@ -133,7 +130,6 @@
         "putovao u budućnost"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-010",
       "prompt": "Radije bih…"
     },
@@ -146,7 +142,6 @@
         "držao govor na svadbi nepoznatih"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-011",
       "prompt": "Radije bih…"
     },
@@ -159,7 +154,6 @@
         "stanovao u predgrađu bez tramvaja"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-012",
       "prompt": "Radije bih…"
     },
@@ -172,7 +166,6 @@
         "uvijek imao kamenčić u cipeli"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-013",
       "prompt": "Radije bih…"
     },
@@ -185,7 +178,6 @@
         "bio nevidljiv"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-014",
       "prompt": "Radije bih…"
     },
@@ -198,7 +190,6 @@
         "nikad više ne jeo isto jelo dvaput"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-015",
       "prompt": "Radije bih…"
     },
@@ -211,7 +202,6 @@
         "živio u stanu iznad vrtića"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-016",
       "prompt": "Radije bih…"
     },
@@ -224,7 +214,6 @@
         "cijeli život imao osjećaj da ću kihnuti"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-017",
       "prompt": "Radije bih…"
     },
@@ -237,7 +226,6 @@
         "cijelu zimu bio bez grijanja"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-018",
       "prompt": "Radije bih…"
     },
@@ -250,7 +238,6 @@
         "plesao kad god nekamo hodam"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-019",
       "prompt": "Radije bih…"
     },
@@ -263,7 +250,6 @@
         "na svakoj snimci imao piskutav glas"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-020",
       "prompt": "Radije bih…"
     },
@@ -276,7 +262,6 @@
         "cijelo ljeto ostao doma i radio"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-021",
       "prompt": "Radije bih…"
     },
@@ -289,7 +274,6 @@
         "imao osobnog vozača"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-022",
       "prompt": "Radije bih…"
     },
@@ -302,7 +286,6 @@
         "sat vremena pješačio po kiši"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-023",
       "prompt": "Radije bih…"
     },
@@ -315,7 +298,6 @@
         "da mi šef čita privatne poruke"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-024",
       "prompt": "Radije bih…"
     },
@@ -328,7 +310,6 @@
         "uvijek samo šaptao"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-025",
       "prompt": "Radije bih…"
     },
@@ -341,7 +322,6 @@
         "nikad više ne jeo pizzu"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-026",
       "prompt": "Radije bih…"
     },
@@ -354,7 +334,6 @@
         "bio najsmješniji u ekipi"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-027",
       "prompt": "Radije bih…"
     },
@@ -367,7 +346,6 @@
         "cijeli život pio toplo pivo"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-028",
       "prompt": "Radije bih…"
     },
@@ -380,7 +358,6 @@
         "imao susjeda koji svira harmoniku do ponoći"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-029",
       "prompt": "Radije bih…"
     },
@@ -393,7 +370,6 @@
         "svaku večer udario mali prst o krevet"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-030",
       "prompt": "Radije bih…"
     },
@@ -406,7 +382,6 @@
         "godinu dana živio bez soli"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-031",
       "prompt": "Radije bih…"
     },
@@ -419,7 +394,6 @@
         "svaki dan nosio pidžamu"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-032",
       "prompt": "Radije bih…"
     },
@@ -432,7 +406,6 @@
         "nikad više ne smio prigovarati"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-033",
       "prompt": "Radije bih…"
     },
@@ -445,7 +418,6 @@
         "imao besplatnu kavu do kraja života"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-034",
       "prompt": "Radije bih…"
     },
@@ -458,7 +430,6 @@
         "živio u gradu sto kilometara od mora"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-035",
       "prompt": "Radije bih…"
     },
@@ -471,7 +442,6 @@
         "imao rogove"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-036",
       "prompt": "Radije bih…"
     },
@@ -484,7 +454,6 @@
         "cijeli život tražio parking"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-037",
       "prompt": "Radije bih…"
     },
@@ -497,7 +466,6 @@
         "razumio što bebe žele"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-038",
       "prompt": "Radije bih…"
     },
@@ -510,7 +478,6 @@
         "da mi svi plješću kad god izađem iz prostorije"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-039",
       "prompt": "Radije bih…"
     },
@@ -523,7 +490,6 @@
         "jeo špagete žlicom"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-040",
       "prompt": "Radije bih…"
     },
@@ -536,7 +502,6 @@
         "spavao bez pokrivača"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-041",
       "prompt": "Radije bih…"
     },
@@ -549,7 +514,6 @@
         "imao mobitel kojem baterija traje sat vremena"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-042",
       "prompt": "Radije bih…"
     },
@@ -562,7 +526,6 @@
         "bio bogat, a da nitko ne zna za mene"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-043",
       "prompt": "Radije bih…"
     },
@@ -575,7 +538,6 @@
         "svaku večer išao spavati u osam"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-044",
       "prompt": "Radije bih…"
     },
@@ -588,7 +550,6 @@
         "uvijek imao mokar rukav"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-045",
       "prompt": "Radije bih…"
     },
@@ -601,7 +562,6 @@
         "gledao samo vremensku prognozu"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-046",
       "prompt": "Radije bih…"
     },
@@ -614,7 +574,6 @@
         "svaki dan morao ispričati vic strancu"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-047",
       "prompt": "Radije bih…"
     },
@@ -627,7 +586,6 @@
         "imao strica koji mi objašnjava politiku"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-048",
       "prompt": "Radije bih…"
     },
@@ -640,7 +598,6 @@
         "zimi nosio japanke"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-049",
       "prompt": "Radije bih…"
     },
@@ -653,7 +610,6 @@
         "još jednom polagao vozački ispit pred cijelom ekipom"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-050",
       "prompt": "Radije bih…"
     },
@@ -666,7 +622,6 @@
         "imao smijeh kao magarac"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-051",
       "prompt": "Radije bih…"
     },
@@ -679,7 +634,6 @@
         "jeo samo slatko"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-052",
       "prompt": "Radije bih…"
     },
@@ -692,7 +646,6 @@
         "plakao gazirani sok"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-053",
       "prompt": "Radije bih…"
     },
@@ -705,7 +658,6 @@
         "u autobusu uvijek stajao"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-054",
       "prompt": "Radije bih…"
     },
@@ -718,7 +670,6 @@
         "imao televizor koji se sam prebacuje na vijesti"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-055",
       "prompt": "Radije bih…"
     },
@@ -731,7 +682,6 @@
         "zaboravio sve rođendane"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-056",
       "prompt": "Radije bih…"
     },
@@ -744,7 +694,6 @@
         "mogao vratiti zadnjih deset sekundi"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-057",
       "prompt": "Radije bih…"
     },
@@ -757,7 +706,6 @@
         "svaki dan prao suđe za desetero ljudi"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-058",
       "prompt": "Radije bih…"
     },
@@ -770,7 +718,6 @@
         "imao cimera koji nikad ne prestaje pričati"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-059",
       "prompt": "Radije bih…"
     },
@@ -783,7 +730,6 @@
         "zaglavio u dizalu sa susjedom koji se žali na buku"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-060",
       "prompt": "Radije bih…"
     },
@@ -796,7 +742,6 @@
         "održao zdravicu na svakoj svadbi"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-061",
       "prompt": "Radije bih…"
     },
@@ -809,7 +754,6 @@
         "svuda išao na dječjem romobilu"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-062",
       "prompt": "Radije bih…"
     },
@@ -822,7 +766,6 @@
         "svaki e-mail potpisivao nadimkom iz osnovne škole"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-063",
       "prompt": "Radije bih…"
     }

@@ -4,6 +4,11 @@
   "category": "Geografija",
   "title": "Karta svijeta",
   "intro": "Cijeli svijet na dlanu. Dodirni što bliže.",
+  "howTo": [
+    "Pročitaj koje se mjesto traži.",
+    "Dodirni kartu svijeta na mobitelu ondje gdje misliš da jest.",
+    "Bodove nose najbliži dodiri."
+  ],
   "timeLimitSeconds": 25,
   "defaultQuestions": 3,
   "questions": [
@@ -16,8 +21,7 @@
       "options": null,
       "funFact": null,
       "lat": 47.89,
-      "lng": 106.91,
-      "placeholder": false
+      "lng": 106.91
     },
     {
       "id": "mw-002",
@@ -28,8 +32,7 @@
       "options": null,
       "funFact": null,
       "lat": -12.05,
-      "lng": -77.04,
-      "placeholder": false
+      "lng": -77.04
     },
     {
       "id": "mw-003",
@@ -40,8 +43,7 @@
       "options": null,
       "funFact": null,
       "lat": -1.29,
-      "lng": 36.82,
-      "placeholder": false
+      "lng": 36.82
     },
     {
       "id": "mw-004",
@@ -52,8 +54,7 @@
       "options": null,
       "funFact": null,
       "lat": -36.85,
-      "lng": 174.76,
-      "placeholder": false
+      "lng": 174.76
     },
     {
       "id": "mw-005",
@@ -64,8 +65,7 @@
       "options": null,
       "funFact": null,
       "lat": 49.28,
-      "lng": -123.12,
-      "placeholder": false
+      "lng": -123.12
     },
     {
       "id": "mw-006",
@@ -76,8 +76,7 @@
       "options": null,
       "funFact": null,
       "lat": 19.08,
-      "lng": 72.88,
-      "placeholder": false
+      "lng": 72.88
     },
     {
       "id": "mw-007",
@@ -88,8 +87,7 @@
       "options": null,
       "funFact": null,
       "lat": 30.04,
-      "lng": 31.24,
-      "placeholder": false
+      "lng": 31.24
     },
     {
       "id": "mw-008",
@@ -100,8 +98,7 @@
       "options": null,
       "funFact": null,
       "lat": -34.6,
-      "lng": -58.38,
-      "placeholder": false
+      "lng": -58.38
     },
     {
       "id": "mw-009",
@@ -112,8 +109,7 @@
       "options": null,
       "funFact": null,
       "lat": 35.68,
-      "lng": 139.69,
-      "placeholder": false
+      "lng": 139.69
     },
     {
       "id": "mw-010",
@@ -124,8 +120,7 @@
       "options": null,
       "funFact": null,
       "lat": -33.87,
-      "lng": 151.21,
-      "placeholder": false
+      "lng": 151.21
     },
     {
       "id": "mw-011",
@@ -136,8 +131,7 @@
       "options": null,
       "funFact": null,
       "lat": -31.95,
-      "lng": 115.86,
-      "placeholder": false
+      "lng": 115.86
     },
     {
       "id": "mw-012",
@@ -148,8 +142,7 @@
       "options": null,
       "funFact": null,
       "lat": -33.92,
-      "lng": 18.42,
-      "placeholder": false
+      "lng": 18.42
     },
     {
       "id": "mw-013",
@@ -160,8 +153,7 @@
       "options": null,
       "funFact": null,
       "lat": -22.91,
-      "lng": -43.17,
-      "placeholder": false
+      "lng": -43.17
     },
     {
       "id": "mw-014",
@@ -172,8 +164,7 @@
       "options": null,
       "funFact": null,
       "lat": 40.71,
-      "lng": -74.01,
-      "placeholder": false
+      "lng": -74.01
     },
     {
       "id": "mw-015",
@@ -184,8 +175,7 @@
       "options": null,
       "funFact": null,
       "lat": 34.05,
-      "lng": -118.24,
-      "placeholder": false
+      "lng": -118.24
     },
     {
       "id": "mw-016",
@@ -196,8 +186,7 @@
       "options": null,
       "funFact": null,
       "lat": 19.43,
-      "lng": -99.13,
-      "placeholder": false
+      "lng": -99.13
     },
     {
       "id": "mw-017",
@@ -208,8 +197,7 @@
       "options": null,
       "funFact": null,
       "lat": 23.11,
-      "lng": -82.37,
-      "placeholder": false
+      "lng": -82.37
     },
     {
       "id": "mw-018",
@@ -220,8 +208,7 @@
       "options": null,
       "funFact": null,
       "lat": 64.15,
-      "lng": -21.94,
-      "placeholder": false
+      "lng": -21.94
     },
     {
       "id": "mw-019",
@@ -232,8 +219,7 @@
       "options": null,
       "funFact": null,
       "lat": 55.76,
-      "lng": 37.62,
-      "placeholder": false
+      "lng": 37.62
     },
     {
       "id": "mw-020",
@@ -244,8 +230,7 @@
       "options": null,
       "funFact": null,
       "lat": 25.2,
-      "lng": 55.27,
-      "placeholder": false
+      "lng": 55.27
     },
     {
       "id": "mw-021",
@@ -256,8 +241,7 @@
       "options": null,
       "funFact": null,
       "lat": 35.69,
-      "lng": 51.39,
-      "placeholder": false
+      "lng": 51.39
     },
     {
       "id": "mw-022",
@@ -268,8 +252,7 @@
       "options": null,
       "funFact": null,
       "lat": 1.35,
-      "lng": 103.82,
-      "placeholder": false
+      "lng": 103.82
     },
     {
       "id": "mw-023",
@@ -280,8 +263,7 @@
       "options": null,
       "funFact": null,
       "lat": 13.76,
-      "lng": 100.5,
-      "placeholder": false
+      "lng": 100.5
     },
     {
       "id": "mw-024",
@@ -292,8 +274,7 @@
       "options": null,
       "funFact": null,
       "lat": 39.9,
-      "lng": 116.41,
-      "placeholder": false
+      "lng": 116.41
     },
     {
       "id": "mw-025",
@@ -304,8 +285,7 @@
       "options": null,
       "funFact": null,
       "lat": 6.52,
-      "lng": 3.38,
-      "placeholder": false
+      "lng": 3.38
     },
     {
       "id": "mw-026",
@@ -316,8 +296,7 @@
       "options": null,
       "funFact": null,
       "lat": 14.72,
-      "lng": -17.47,
-      "placeholder": false
+      "lng": -17.47
     },
     {
       "id": "mw-027",
@@ -328,8 +307,7 @@
       "options": null,
       "funFact": null,
       "lat": 16.77,
-      "lng": -3.01,
-      "placeholder": false
+      "lng": -3.01
     },
     {
       "id": "mw-028",
@@ -340,8 +318,7 @@
       "options": null,
       "funFact": null,
       "lat": 61.22,
-      "lng": -149.9,
-      "placeholder": false
+      "lng": -149.9
     },
     {
       "id": "mw-029",
@@ -352,8 +329,7 @@
       "options": null,
       "funFact": null,
       "lat": -54.8,
-      "lng": -68.3,
-      "placeholder": false
+      "lng": -68.3
     },
     {
       "id": "mw-030",
@@ -364,8 +340,7 @@
       "options": null,
       "funFact": null,
       "lat": 21.31,
-      "lng": -157.86,
-      "placeholder": false
+      "lng": -157.86
     },
     {
       "id": "mw-031",
@@ -376,8 +351,7 @@
       "options": null,
       "funFact": null,
       "lat": 27.99,
-      "lng": 86.93,
-      "placeholder": false
+      "lng": 86.93
     },
     {
       "id": "mw-032",
@@ -388,8 +362,7 @@
       "options": null,
       "funFact": null,
       "lat": -3.07,
-      "lng": 37.35,
-      "placeholder": false
+      "lng": 37.35
     },
     {
       "id": "mw-033",
@@ -400,8 +373,7 @@
       "options": null,
       "funFact": null,
       "lat": -13.16,
-      "lng": -72.55,
-      "placeholder": false
+      "lng": -72.55
     },
     {
       "id": "mw-034",
@@ -412,8 +384,7 @@
       "options": null,
       "funFact": null,
       "lat": -27.11,
-      "lng": -109.35,
-      "placeholder": false
+      "lng": -109.35
     },
     {
       "id": "mw-035",
@@ -424,8 +395,7 @@
       "options": null,
       "funFact": null,
       "lat": 9.08,
-      "lng": -79.68,
-      "placeholder": false
+      "lng": -79.68
     },
     {
       "id": "mw-036",
@@ -436,8 +406,7 @@
       "options": null,
       "funFact": null,
       "lat": 43.08,
-      "lng": -79.07,
-      "placeholder": false
+      "lng": -79.07
     },
     {
       "id": "mw-037",
@@ -448,8 +417,7 @@
       "options": null,
       "funFact": null,
       "lat": -17.92,
-      "lng": 25.86,
-      "placeholder": false
+      "lng": 25.86
     },
     {
       "id": "mw-038",
@@ -460,8 +428,7 @@
       "options": null,
       "funFact": null,
       "lat": -18.88,
-      "lng": 47.51,
-      "placeholder": false
+      "lng": 47.51
     },
     {
       "id": "mw-039",
@@ -472,8 +439,7 @@
       "options": null,
       "funFact": null,
       "lat": 43.65,
-      "lng": -79.38,
-      "placeholder": false
+      "lng": -79.38
     },
     {
       "id": "mw-040",
@@ -484,8 +450,7 @@
       "options": null,
       "funFact": null,
       "lat": 41.88,
-      "lng": -87.63,
-      "placeholder": false
+      "lng": -87.63
     },
     {
       "id": "mw-041",
@@ -496,8 +461,7 @@
       "options": null,
       "funFact": null,
       "lat": 25.76,
-      "lng": -80.19,
-      "placeholder": false
+      "lng": -80.19
     },
     {
       "id": "mw-042",
@@ -508,8 +472,7 @@
       "options": null,
       "funFact": null,
       "lat": 37.77,
-      "lng": -122.42,
-      "placeholder": false
+      "lng": -122.42
     },
     {
       "id": "mw-043",
@@ -520,8 +483,7 @@
       "options": null,
       "funFact": null,
       "lat": 4.71,
-      "lng": -74.07,
-      "placeholder": false
+      "lng": -74.07
     },
     {
       "id": "mw-044",
@@ -532,8 +494,7 @@
       "options": null,
       "funFact": null,
       "lat": -33.45,
-      "lng": -70.67,
-      "placeholder": false
+      "lng": -70.67
     },
     {
       "id": "mw-045",
@@ -544,8 +505,7 @@
       "options": null,
       "funFact": null,
       "lat": -23.55,
-      "lng": -46.63,
-      "placeholder": false
+      "lng": -46.63
     },
     {
       "id": "mw-046",
@@ -556,8 +516,7 @@
       "options": null,
       "funFact": null,
       "lat": 33.57,
-      "lng": -7.59,
-      "placeholder": false
+      "lng": -7.59
     },
     {
       "id": "mw-047",
@@ -568,8 +527,7 @@
       "options": null,
       "funFact": null,
       "lat": 9.03,
-      "lng": 38.74,
-      "placeholder": false
+      "lng": 38.74
     },
     {
       "id": "mw-048",
@@ -580,8 +538,7 @@
       "options": null,
       "funFact": null,
       "lat": -26.2,
-      "lng": 28.05,
-      "placeholder": false
+      "lng": 28.05
     },
     {
       "id": "mw-049",
@@ -592,8 +549,7 @@
       "options": null,
       "funFact": null,
       "lat": -4.32,
-      "lng": 15.31,
-      "placeholder": false
+      "lng": 15.31
     },
     {
       "id": "mw-050",
@@ -604,8 +560,7 @@
       "options": null,
       "funFact": null,
       "lat": 31.78,
-      "lng": 35.22,
-      "placeholder": false
+      "lng": 35.22
     },
     {
       "id": "mw-051",
@@ -616,8 +571,7 @@
       "options": null,
       "funFact": null,
       "lat": 24.71,
-      "lng": 46.68,
-      "placeholder": false
+      "lng": 46.68
     },
     {
       "id": "mw-052",
@@ -628,8 +582,7 @@
       "options": null,
       "funFact": null,
       "lat": 28.61,
-      "lng": 77.21,
-      "placeholder": false
+      "lng": 77.21
     },
     {
       "id": "mw-053",
@@ -640,8 +593,7 @@
       "options": null,
       "funFact": null,
       "lat": 27.72,
-      "lng": 85.32,
-      "placeholder": false
+      "lng": 85.32
     },
     {
       "id": "mw-054",
@@ -652,8 +604,7 @@
       "options": null,
       "funFact": null,
       "lat": 21.03,
-      "lng": 105.85,
-      "placeholder": false
+      "lng": 105.85
     },
     {
       "id": "mw-055",
@@ -664,8 +615,7 @@
       "options": null,
       "funFact": null,
       "lat": 22.32,
-      "lng": 114.17,
-      "placeholder": false
+      "lng": 114.17
     },
     {
       "id": "mw-056",
@@ -676,8 +626,7 @@
       "options": null,
       "funFact": null,
       "lat": 31.23,
-      "lng": 121.47,
-      "placeholder": false
+      "lng": 121.47
     },
     {
       "id": "mw-057",
@@ -688,8 +637,7 @@
       "options": null,
       "funFact": null,
       "lat": 37.57,
-      "lng": 126.98,
-      "placeholder": false
+      "lng": 126.98
     },
     {
       "id": "mw-058",
@@ -700,8 +648,7 @@
       "options": null,
       "funFact": null,
       "lat": 14.6,
-      "lng": 120.98,
-      "placeholder": false
+      "lng": 120.98
     },
     {
       "id": "mw-059",
@@ -712,8 +659,7 @@
       "options": null,
       "funFact": null,
       "lat": -6.21,
-      "lng": 106.85,
-      "placeholder": false
+      "lng": 106.85
     },
     {
       "id": "mw-060",
@@ -724,8 +670,7 @@
       "options": null,
       "funFact": null,
       "lat": -37.81,
-      "lng": 144.96,
-      "placeholder": false
+      "lng": 144.96
     },
     {
       "id": "mw-061",
@@ -736,8 +681,7 @@
       "options": null,
       "funFact": null,
       "lat": -41.29,
-      "lng": 174.78,
-      "placeholder": false
+      "lng": 174.78
     },
     {
       "id": "mw-062",
@@ -748,8 +692,7 @@
       "options": null,
       "funFact": null,
       "lat": 43.12,
-      "lng": 131.89,
-      "placeholder": false
+      "lng": 131.89
     },
     {
       "id": "mw-063",
@@ -760,8 +703,7 @@
       "options": null,
       "funFact": null,
       "lat": -0.6,
-      "lng": -90.5,
-      "placeholder": false
+      "lng": -90.5
     },
     {
       "id": "mw-064",
@@ -772,8 +714,7 @@
       "options": null,
       "funFact": null,
       "lat": 64.18,
-      "lng": -51.72,
-      "placeholder": false
+      "lng": -51.72
     },
     {
       "id": "mw-065",
@@ -784,8 +725,7 @@
       "options": null,
       "funFact": null,
       "lat": 27.17,
-      "lng": 78.04,
-      "placeholder": false
+      "lng": 78.04
     },
     {
       "id": "mw-066",
@@ -796,8 +736,7 @@
       "options": null,
       "funFact": null,
       "lat": 36.1,
-      "lng": -112.1,
-      "placeholder": false
+      "lng": -112.1
     },
     {
       "id": "mw-067",
@@ -808,8 +747,7 @@
       "options": null,
       "funFact": null,
       "lat": -8.4,
-      "lng": 115.2,
-      "placeholder": false
+      "lng": 115.2
     },
     {
       "id": "mw-068",
@@ -820,8 +758,7 @@
       "options": null,
       "funFact": null,
       "lat": -17.65,
-      "lng": -149.43,
-      "placeholder": false
+      "lng": -149.43
     },
     {
       "id": "mw-069",
@@ -832,8 +769,7 @@
       "options": null,
       "funFact": null,
       "lat": 28.29,
-      "lng": -16.63,
-      "placeholder": false
+      "lng": -16.63
     }
   ]
 }

@@ -4,6 +4,11 @@
   "category": "Geografija",
   "title": "Obris države",
   "intro": "Prepoznaj državu po obrisu.",
+  "howTo": [
+    "Pogledaj obris države na TV-u.",
+    "Upiši koja je to država; sitne tipfelere igra oprašta.",
+    "Točan odgovor nosi bodove, a brži nosi više."
+  ],
   "timeLimitSeconds": 25,
   "defaultQuestions": 4,
   "questions": [
@@ -15,7 +20,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "ou-002",
@@ -25,7 +30,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-003",
@@ -35,7 +40,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "ou-004",
@@ -45,7 +50,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "ou-005",
@@ -55,7 +60,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-006",
@@ -65,7 +70,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-007",
@@ -75,7 +80,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-008",
@@ -85,7 +90,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-009",
@@ -95,7 +100,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-010",
@@ -107,7 +112,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-011",
@@ -117,7 +122,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-012",
@@ -127,7 +132,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-013",
@@ -137,7 +142,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-014",
@@ -147,7 +152,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-015",
@@ -157,7 +162,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-016",
@@ -167,7 +172,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-017",
@@ -177,7 +182,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-018",
@@ -187,7 +192,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-019",
@@ -201,7 +206,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-020",
@@ -211,7 +216,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-021",
@@ -221,7 +226,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-022",
@@ -231,7 +236,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-023",
@@ -241,7 +246,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-024",
@@ -251,7 +256,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ou-025",
@@ -261,7 +266,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-026",
@@ -271,7 +276,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-027",
@@ -281,7 +286,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-028",
@@ -291,7 +296,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-029",
@@ -301,7 +306,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-030",
@@ -311,7 +316,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-031",
@@ -321,7 +326,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "ou-032",
@@ -331,7 +336,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-033",
@@ -345,7 +350,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "ou-034",
@@ -355,7 +360,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ou-035",
@@ -365,7 +370,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "ou-036",
@@ -375,7 +380,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     }
   ]
 }

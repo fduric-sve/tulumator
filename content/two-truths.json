@@ -5,6 +5,13 @@
   "category": "Ekipa",
   "title": "Dvije istine i laž",
   "intro": "Napiši tri tvrdnje i označi lažnu. Ostali je traže.",
+  "howTo": [
+    "Napiši tri tvrdnje o sebi i označi koja je laž.",
+    "Zatim u tuđim tvrdnjama traži laž.",
+    "Bodove nosi pronađena laž i svatko koga tvoja prevari."
+  ],
+  "bestMin": 3,
+  "bestMax": 6,
   "timeLimitSeconds": 90,
   "defaultQuestions": 1,
   "questions": [
@@ -15,8 +22,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-002",
@@ -25,8 +31,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-003",
@@ -35,8 +40,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-004",
@@ -45,8 +49,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-005",
@@ -55,8 +58,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-006",
@@ -65,8 +67,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-007",
@@ -75,8 +76,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-008",
@@ -85,8 +85,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-009",
@@ -95,8 +94,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-010",
@@ -105,8 +103,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-011",
@@ -115,8 +112,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-012",
@@ -125,8 +121,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-013",
@@ -135,8 +130,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-014",
@@ -145,8 +139,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-015",
@@ -155,8 +148,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-016",
@@ -165,8 +157,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-017",
@@ -175,8 +166,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-018",
@@ -185,8 +175,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-019",
@@ -195,8 +184,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-020",
@@ -205,8 +193,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-021",
@@ -215,8 +202,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-022",
@@ -225,8 +211,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-023",
@@ -235,8 +220,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-024",
@@ -245,8 +229,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-025",
@@ -255,8 +238,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-026",
@@ -265,8 +247,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-027",
@@ -275,8 +256,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-028",
@@ -285,8 +265,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-029",
@@ -295,8 +274,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-030",
@@ -305,8 +283,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-031",
@@ -315,8 +292,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-032",
@@ -325,8 +301,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-033",
@@ -335,8 +310,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-034",
@@ -345,8 +319,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-035",
@@ -355,8 +328,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-036",
@@ -365,8 +337,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-037",
@@ -375,8 +346,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-038",
@@ -385,8 +355,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-039",
@@ -395,8 +364,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-040",
@@ -405,8 +373,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-041",
@@ -415,8 +382,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-042",
@@ -425,8 +391,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-043",
@@ -435,8 +400,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-044",
@@ -445,8 +409,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-045",
@@ -455,8 +418,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-046",
@@ -465,8 +427,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-047",
@@ -475,8 +436,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-048",
@@ -485,8 +445,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-049",
@@ -495,8 +454,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-050",
@@ -505,8 +463,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-051",
@@ -515,8 +472,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-052",
@@ -525,8 +481,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-053",
@@ -535,8 +490,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-054",
@@ -545,8 +499,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-055",
@@ -555,8 +508,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-056",
@@ -565,8 +517,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-057",
@@ -575,8 +526,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-058",
@@ -585,8 +535,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-059",
@@ -595,8 +544,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-060",
@@ -605,8 +553,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-061",
@@ -615,8 +562,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "tt-062",
@@ -625,8 +571,7 @@
       "answer": null,
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

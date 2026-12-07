@@ -4,6 +4,11 @@
   "category": "Opće znanje",
   "title": "Poredaj",
   "intro": "Dodiruj redom na mobitelu: gradovi, događaji, planeti… Svaka stavka na pravom mjestu nosi bodove.",
+  "howTo": [
+    "Pročitaj po čemu treba poredati stavke.",
+    "Dodiruj stavke na mobitelu redom, od prve do zadnje.",
+    "Boduje se svaka stavka na pravom mjestu, a brzina nosi više."
+  ],
   "timeLimitSeconds": 30,
   "defaultQuestions": 3,
   "questions": [
@@ -15,14 +20,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "London",
         "Prag",
         "Pariz",
         "Budimpešta",
         "Zagreb"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-002",
@@ -32,6 +37,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Rusija",
         "Kanada",
@@ -45,8 +51,7 @@
         "8,5 mil. km²",
         "7,7 mil. km²",
         "3,3 mil. km²"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-003",
@@ -56,14 +61,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Indija",
         "Kina",
         "SAD",
         "Indonezija",
         "Pakistan"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-004",
@@ -73,6 +78,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Jangce",
         "Volga",
@@ -86,8 +92,7 @@
         "2850 km",
         "1230 km",
         "945 km"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-005",
@@ -97,6 +102,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Brač",
         "Hvar",
@@ -108,8 +114,7 @@
         "297 km²",
         "284 km²",
         "271 km²"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-006",
@@ -119,6 +124,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Mount Everest",
         "K2",
@@ -132,8 +138,7 @@
         "6961 m",
         "5895 m",
         "4806 m"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-007",
@@ -143,14 +148,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Pula",
         "Rijeka",
         "Zagreb",
         "Split",
         "Osijek"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-008",
@@ -160,6 +165,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Zagreb",
         "Split",
@@ -173,8 +179,7 @@
         "108 tis.",
         "96 tis.",
         "71 tis."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-009",
@@ -184,14 +189,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Tihi ocean",
         "Atlantski ocean",
         "Indijski ocean",
         "Južni ocean",
         "Arktički ocean"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-010",
@@ -201,6 +206,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Azija",
         "Afrika",
@@ -216,8 +222,7 @@
         "17,8 mil. km²",
         "14,2 mil. km²",
         "10,2 mil. km²"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-011",
@@ -227,14 +232,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Helsinki",
         "Berlin",
         "Beč",
         "Rim",
         "Atena"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-012",
@@ -244,6 +249,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Dinara",
         "Biokovo",
@@ -257,8 +263,7 @@
         "1757 m",
         "1396 m",
         "1033 m"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-013",
@@ -268,6 +273,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Njemačka",
         "Francuska",
@@ -281,8 +287,7 @@
         "oko 59 mil.",
         "oko 48 mil.",
         "oko 37 mil."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-014",
@@ -292,6 +297,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Ljubljana",
         "Beč",
@@ -305,8 +311,7 @@
         "oko 520 km",
         "oko 1080 km",
         "oko 1700 km"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-015",
@@ -316,6 +321,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Kaspijsko jezero",
         "Gornje jezero",
@@ -329,8 +335,7 @@
         "oko 60–69 tis. km²",
         "31 700 km²",
         "592 km²"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-016",
@@ -340,6 +345,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Sahara",
         "Arapska pustinja",
@@ -353,8 +359,7 @@
         "oko 1,3 mil. km²",
         "oko 0,9 mil. km²",
         "oko 0,1 mil. km²"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-017",
@@ -364,6 +369,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Lisabon",
         "Madrid",
@@ -371,8 +377,7 @@
         "Rim",
         "Beograd",
         "Moskva"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-018",
@@ -382,6 +387,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Sava",
         "Drava",
@@ -395,8 +401,7 @@
         "296 km",
         "225 km",
         "101 km"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-019",
@@ -406,6 +411,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Varaždin",
         "Zagreb",
@@ -413,8 +419,7 @@
         "Zadar",
         "Split",
         "Dubrovnik"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-020",
@@ -424,6 +429,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Kina",
         "Brazil",
@@ -439,8 +445,7 @@
         "7",
         "5",
         "1"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-021",
@@ -450,6 +455,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Grenland",
         "Nova Gvineja",
@@ -463,8 +469,7 @@
         "743 000 km²",
         "587 000 km²",
         "209 000 km²"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-022",
@@ -474,6 +479,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Elbrus",
         "Mont Blanc",
@@ -487,8 +493,7 @@
         "4478 m",
         "3798 m",
         "2864 m"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-023",
@@ -498,6 +503,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Vatikan",
         "Monako",
@@ -513,8 +519,7 @@
         "160 km²",
         "316 km²",
         "468 km²"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-024",
@@ -524,6 +529,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "La Paz",
         "Quito",
@@ -537,8 +543,7 @@
         "oko 2640 m",
         "oko 2240 m",
         "oko 650 m"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-025",
@@ -548,6 +553,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Oslo",
         "Tokio",
@@ -555,8 +561,7 @@
         "Nairobi",
         "Canberra",
         "Wellington"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "go-026",
@@ -566,6 +571,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Angelov slap",
         "Viktorijini slapovi",
@@ -577,8 +583,7 @@
         "108 m",
         "78 m",
         "51 m"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-001",
@@ -588,6 +593,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Tiskarski stroj",
         "Wattov parni stroj",
@@ -601,8 +607,7 @@
         "1876.",
         "1920-e",
         "1989."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-002",
@@ -612,6 +617,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Pad Zapadnog Rimskog Carstva",
         "Krunidba Karla Velikog",
@@ -625,8 +631,7 @@
         "1096.",
         "1492.",
         "1789."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-003",
@@ -636,6 +641,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Potonuće Titanica",
         "Oktobarska revolucija",
@@ -649,8 +655,7 @@
         "1929.",
         "1941.",
         "1969."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-004",
@@ -660,6 +665,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Krunidba kralja Tomislava",
         "Zlatna bula Bele IV.",
@@ -673,8 +679,7 @@
         "1566.",
         "1835.",
         "1992."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-005",
@@ -684,6 +689,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Keopsova piramida",
         "Partenon",
@@ -697,8 +703,7 @@
         "80.",
         "537.",
         "1653."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-006",
@@ -708,6 +713,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Prvi e-mail",
         "Prvi poziv mobitelom",
@@ -721,8 +727,7 @@
         "1989.",
         "1998.",
         "2007."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-007",
@@ -732,6 +737,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Peloponeski rat",
         "Prvi punski rat",
@@ -745,8 +751,7 @@
         "1337.",
         "1618.",
         "1853."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-008",
@@ -756,6 +761,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Mona Lisa",
         "Noćna straža",
@@ -769,8 +775,7 @@
         "1889.",
         "1937.",
         "1962."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-009",
@@ -780,6 +785,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Aristotel",
         "Julije Cezar",
@@ -793,8 +799,7 @@
         "1452.",
         "1564.",
         "1769."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-010",
@@ -804,6 +809,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Bitka na Krbavskom polju",
         "Bitka kod Siska",
@@ -817,8 +823,7 @@
         "1868.",
         "1971.",
         "2013."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-011",
@@ -828,6 +833,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Marco Polo kreće u Kinu",
         "Vasco da Gama stiže u Indiju",
@@ -841,32 +847,7 @@
         "1519.",
         "1770.",
         "1911."
-      ],
-      "placeholder": false
-    },
-    {
-      "id": "ho-012",
-      "prompt": "Poredaj svemirske pothvate od najstarijeg.",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "items": [
-        "Sputnik 1",
-        "Gagarinov let",
-        "Apollo 11 na Mjesecu",
-        "Prvi let Space Shuttlea",
-        "Lansiranje teleskopa Hubble"
-      ],
-      "values": [
-        "1957.",
-        "1961.",
-        "1969.",
-        "1981.",
-        "1990."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-013",
@@ -876,6 +857,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Aleksandar Veliki",
         "August",
@@ -889,8 +871,7 @@
         "768.",
         "1643.",
         "1837."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-014",
@@ -900,6 +881,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Bašćanska ploča",
         "Tiskana Marulićeva „Judita”",
@@ -913,8 +895,7 @@
         "1669.",
         "1847.",
         "1895."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-015",
@@ -924,6 +905,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Kopernikov heliocentrični sustav",
         "Newtonova „Principia”",
@@ -937,8 +919,7 @@
         "1859.",
         "1869.",
         "1915."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-016",
@@ -948,6 +929,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Dagerotipija",
         "Edisonova žarulja",
@@ -961,8 +943,7 @@
         "1886.",
         "1895.",
         "1928."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-017",
@@ -972,6 +953,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Osnutak NATO-a",
         "Početak Korejskog rata",
@@ -985,8 +967,7 @@
         "1961.",
         "1962.",
         "1989."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-018",
@@ -996,6 +977,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Atentat na Stjepana Radića",
         "Osnutak Banovine Hrvatske",
@@ -1009,8 +991,7 @@
         "1987.",
         "1990.",
         "1995."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-019",
@@ -1020,6 +1001,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Božanstvena komedija",
         "Don Quijote",
@@ -1033,8 +1015,7 @@
         "1719.",
         "1866.",
         "1949."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-020",
@@ -1044,6 +1025,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Hamurabijev zakonik",
         "Prve antičke olimpijske igre",
@@ -1057,8 +1039,7 @@
         "490. pr. Kr.",
         "323. pr. Kr.",
         "44. pr. Kr."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-021",
@@ -1068,6 +1049,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Prve moderne Olimpijske igre",
         "Prvo svjetsko nogometno prvenstvo",
@@ -1081,8 +1063,7 @@
         "1984.",
         "2001.",
         "2018."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-022",
@@ -1092,6 +1073,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Prvi album Beatlesa",
         "Festival Woodstock",
@@ -1105,8 +1087,7 @@
         "1981.",
         "1985.",
         "2008."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "ho-023",
@@ -1116,6 +1097,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Muhamedova hidžra",
         "Veliki crkveni raskol",
@@ -1129,8 +1111,7 @@
         "1215.",
         "1347.",
         "1453."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-001",
@@ -1140,14 +1121,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Jupiter",
         "Saturn",
         "Uran",
         "Neptun",
         "Zemlja"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-002",
@@ -1157,6 +1138,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Vodik",
         "Ugljik",
@@ -1170,8 +1152,7 @@
         "8",
         "26",
         "79"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-003",
@@ -1181,6 +1162,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Kućni miš",
         "Pas",
@@ -1194,8 +1176,7 @@
         "oko 28 g.",
         "oko 70 g.",
         "više od 150 g."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-004",
@@ -1205,38 +1186,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Kilobajt",
         "Megabajt",
         "Gigabajt",
         "Terabajt",
         "Petabajt"
-      ],
-      "placeholder": false
-    },
-    {
-      "id": "so-005",
-      "prompt": "Poredaj znanstvenike po godini rođenja, od najstarijeg.",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "items": [
-        "Nikola Kopernik",
-        "Galileo Galilei",
-        "Isaac Newton",
-        "Charles Darwin",
-        "Albert Einstein"
-      ],
-      "values": [
-        "1473.",
-        "1564.",
-        "1643.",
-        "1809.",
-        "1879."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-006",
@@ -1246,14 +1203,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Mjesec",
         "Sunce",
         "Neptun",
         "Proxima Centauri",
         "Galaktika Andromeda"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-007",
@@ -1263,6 +1220,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Merkur",
         "Venera",
@@ -1270,8 +1228,7 @@
         "Mars",
         "Jupiter",
         "Saturn"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-008",
@@ -1281,6 +1238,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Gama-zrake",
         "Rendgenske zrake",
@@ -1288,8 +1246,7 @@
         "Vidljiva svjetlost",
         "Infracrveno zračenje",
         "Radiovalovi"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-009",
@@ -1299,6 +1256,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Crvena",
         "Narančasta",
@@ -1306,34 +1264,7 @@
         "Zelena",
         "Plava",
         "Ljubičasta"
-      ],
-      "placeholder": false
-    },
-    {
-      "id": "so-010",
-      "prompt": "Poredaj izume i otkrića po vremenu nastanka, od najstarijeg.",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "items": [
-        "Gutenbergov tiskarski stroj",
-        "Teleskop",
-        "Wattov parni stroj",
-        "Telefon",
-        "Penicilin",
-        "World Wide Web"
-      ],
-      "values": [
-        "oko 1450.",
-        "1608.",
-        "1769.",
-        "1876.",
-        "1928.",
-        "1989."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-011",
@@ -1343,6 +1274,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Aluminij",
         "Željezo",
@@ -1356,8 +1288,7 @@
         "10,5 g/cm³",
         "11,3 g/cm³",
         "19,3 g/cm³"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-012",
@@ -1367,6 +1298,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Talk",
         "Gips",
@@ -1380,8 +1312,7 @@
         "7",
         "8",
         "10"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-013",
@@ -1391,6 +1322,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Lansiranje Sputnika 1",
         "Gagarinov let u svemir",
@@ -1404,8 +1336,7 @@
         "1969.",
         "1990.",
         "2021."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-014",
@@ -1415,14 +1346,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Atom",
         "Virus",
         "Bakterija",
         "Crvena krvna stanica",
         "Debljina ljudske vlasi"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-015",
@@ -1432,6 +1363,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Jupiter",
         "Saturn",
@@ -1445,8 +1377,7 @@
         "17 Zemljinih masa",
         "14,5 Zemljinih masa",
         "1 Zemljina masa"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-016",
@@ -1456,6 +1387,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Živa",
         "Led",
@@ -1471,8 +1403,7 @@
         "327 °C",
         "1064 °C",
         "1538 °C"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-017",
@@ -1482,6 +1413,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Sivi sokol u obrušavanju",
         "Gepard",
@@ -1495,8 +1427,7 @@
         "oko 74 km/h",
         "44,7 km/h",
         "oko 0,05 km/h"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-018",
@@ -1506,6 +1437,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Inč",
         "Stopa",
@@ -1521,8 +1453,7 @@
         "1000 m",
         "1609 m",
         "1852 m"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-019",
@@ -1532,6 +1463,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Prve bakterije",
         "Prve ribe",
@@ -1545,8 +1477,7 @@
         "prije oko 400 mil. godina",
         "prije oko 230 mil. godina",
         "prije oko 300 000 godina"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-020",
@@ -1556,6 +1487,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Arhimed",
         "Leonardo da Vinci",
@@ -1571,8 +1503,7 @@
         "1856.",
         "1867.",
         "1942."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-021",
@@ -1582,6 +1513,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Nobelov patent dinamita",
         "Otkriće rendgenskih zraka",
@@ -1597,8 +1529,7 @@
         "1953.",
         "1967.",
         "1996."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-022",
@@ -1608,6 +1539,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 2,
       "items": [
         "Dušik",
         "Kisik",
@@ -1619,8 +1551,7 @@
         "21 %",
         "0,93 %",
         "0,04 %"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-023",
@@ -1630,6 +1561,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Kućni miš",
         "Mačka",
@@ -1643,8 +1575,7 @@
         "oko 280 dana",
         "oko 340 dana",
         "oko 645 dana"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-024",
@@ -1654,6 +1585,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Plavetni kit",
         "Afrički slon",
@@ -1667,8 +1599,7 @@
         "oko 1,2 t",
         "oko 450 kg",
         "oko 190 kg"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-025",
@@ -1678,14 +1609,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 1,
       "items": [
         "Usta",
         "Jednjak",
         "Želudac",
         "Tanko crijevo",
         "Debelo crijevo"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "so-026",
@@ -1695,14 +1626,14 @@
       "accepted": null,
       "options": null,
       "funFact": null,
+      "level": 3,
       "items": [
         "Troposfera",
         "Stratosfera",
         "Mezosfera",
         "Termosfera",
         "Egzosfera"
-      ],
-      "placeholder": false
+      ]
     }
   ]
 }

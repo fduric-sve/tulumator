@@ -1,7 +1,12 @@
+import type { HubConnection } from '@microsoft/signalr'
 import { Fragment, useEffect, useState, type FormEvent, type ReactNode } from 'react'
 import { AVATARS, Face, Mark, tint } from './art'
-import { useHub, useMiniOpen, useRemaining } from './hub'
+import { store, useAutoLeft, useHub, useMiniOpen, useRemaining } from './hub'
+import { bodovi } from './i18n'
 import { inputs } from './inputs'
+import { deal, PRESETS } from './party'
+import { keepResult, photoCanvas } from './picture'
+import { QuestionView } from './QuestionView'
 import { setVolume, sounds } from './sound'
 import { REACTIONS, type AudienceSnapshot, type Snapshot, type SubmitResult } from './types'
 
@@ -48,25 +53,30 @@ function Room({ code }: { code: string }) {
   const storageKey = `trivia:player:${code}`
   const [name, setName] = useState('')
   const [error, setError] = useState('')
-  const { conn, snap, online } = useHub(async c => {
-    const token = localStorage.getItem(storageKey)
+  const { conn, snap, online, trouble } = useHub(async c => {
+    const token = store.get(storageKey)
     if (!token) return false
     if (await c.invoke<boolean>('Rejoin', code, token)) return true
-    localStorage.removeItem(storageKey) // room is gone (e.g. the server restarted)
+    store.remove(storageKey) // room is gone (e.g. the server restarted)
     return false
   })
   useWakeLock()
   const volume = snap?.volume
   useEffect(() => setVolume((volume ?? 100) / 100), [volume])
 
-  // A sound and a buzz when the answer is revealed. (The join tap is what lets the browser play audio.)
+  // A sound and a buzz when the answer is revealed: for those who scored or got it wrong, not for a spectator or
+  // somebody who had nothing to answer. (The first touch is what lets the browser play audio: see sound.ts.)
   const revealed = snap?.phase === 'Reveal'
   useEffect(() => {
-    if (!revealed || !snap) return
+    if (!revealed || !snap || snap.role === 'audience') return
     const gain = snap.players.find(p => p.id === snap.meId)?.gain ?? 0
-    if (gain > 0) sounds.good()
-    else if (snap.reveal?.tone === 'bad' || gain < 0) sounds.bad()
-    navigator.vibrate?.(gain > 0 ? 80 : [60, 60, 60])
+    if (gain > 0) {
+      sounds.good()
+      navigator.vibrate?.(80)
+    } else if (snap.reveal?.tone === 'bad' || gain < 0) {
+      sounds.bad()
+      navigator.vibrate?.([60, 60, 60])
+    }
   }, [revealed])
 
   // Leaving the page in the middle of a game asks first (where the browser allows a page to ask).
@@ -78,22 +88,74 @@ function Room({ code }: { code: string }) {
     return () => window.removeEventListener('beforeunload', ask)
   }, [playing])
 
-  const join = async (e: FormEvent) => {
-    e.preventDefault()
+  const enter = async (as: string) => {
     try {
-      const result = await conn!.invoke<{ token?: string; error?: string }>('Join', code, name)
-      if (result.token) localStorage.setItem(storageKey, result.token)
+      const result = await conn!.invoke<{ token?: string; error?: string }>('Join', code, as)
+      if (result.token) store.set(storageKey, result.token)
       else setError(result.error ?? 'Nešto je pošlo po zlu.')
     } catch {
       setError('Nema veze sa serverom.')
     }
   }
+  const join = (e: FormEvent) => {
+    e.preventDefault()
+    void enter(name)
+  }
+
+  // At the door: is there such a room, and is anybody missing from it? Somebody who dropped out comes back with one
+  // tap on their name. Asked again every time the door is shown (so also after a rejoin that failed).
+  const [who, setWho] = useState<{ exists: boolean; away: string[] } | null>(null)
+  const atDoor = online && !snap
+  useEffect(() => {
+    if (!atDoor || !conn) return
+    let live = true
+    conn.invoke<{ exists: boolean; away: string[] }>('Who', code).then(
+      answer => live && setWho(answer),
+      () => {}, // a server that cannot say: the door is the plain name form
+    )
+    return () => {
+      live = false
+    }
+  }, [atDoor, conn])
+
+  // My turn while the others wait (I describe, I draw, I pick the next game): a buzz and a flash, because by then
+  // nobody is looking at their phone. Not on a question that everybody answers.
+  const step = `${snap?.round?.index}-${snap?.round?.questionIndex}-${snap?.phase}`
+  const asked = !!snap?.input && !snap.input.passive && !!snap.players.find(p => p.id === snap.meId)?.waiting
+  const [flash, setFlash] = useState(0)
+  useEffect(() => {
+    if (!asked || !snap?.players.some(p => p.id !== snap.meId && p.connected && !p.waiting)) return
+    navigator.vibrate?.([120, 60, 120])
+    setFlash(n => n + 1)
+  }, [asked, step])
 
   if (!snap) {
-    if (!online) return <div className="splash">Spajanje…</div>
+    if (!online) return <div className="splash">{trouble ? 'Ne mogu se spojiti. Pokušavam ponovno…' : 'Spajanje…'}</div>
+    if (who && !who.exists)
+      return (
+        <form className="phone form" onSubmit={e => e.preventDefault()}>
+          <h1>Soba {code}</h1>
+          <p className="error" role="alert">
+            Soba ne postoji.
+          </p>
+          <a className="big" href="/play">
+            Drugi kod sobe
+          </a>
+        </form>
+      )
     return (
       <form className="phone form" onSubmit={join}>
         <h1>Soba {code}</h1>
+        {!!who?.away.length && (
+          <div className="back">
+            Vraćaš se u igru?
+            {who.away.map(away => (
+              <button key={away} type="button" className="big quiet" onClick={() => void enter(away)}>
+                {away}
+              </button>
+            ))}
+          </div>
+        )}
         <label>
           Tvoje ime
           <input
@@ -115,17 +177,34 @@ function Room({ code }: { code: string }) {
         <button className="big" disabled={!name.trim()}>
           Uđi u igru
         </button>
+        {/* The way out of a room that is gone, or of a mistyped code. */}
+        <a href="/play">Drugi kod sobe</a>
       </form>
     )
   }
 
   const send = (method: string, ...args: unknown[]) => void conn!.invoke(method, ...args).catch(console.error)
+  // A photo is too big for the hub: it goes up over HTTP, with the player's token to say whose it is.
+  const photo = async (jpeg: Blob): Promise<SubmitResult> => {
+    try {
+      const answer = await fetch(`/photo/${code}`, { method: 'POST', headers: { 'X-Player-Token': store.get(storageKey) ?? '', 'Content-Type': 'image/jpeg' }, body: jpeg })
+      if (answer.ok) return { ok: true }
+      const why = (await answer.text().catch(() => '')).trim()
+      return { ok: false, error: why && why.length < 120 && !/^[<{]/.test(why) ? why : null }
+    } catch {
+      return { ok: false, error: 'Nema veze sa serverom.' }
+    }
+  }
+  // Whether the screen has room for the small TV next to what is being asked: yes with a field to type into or up
+  // to three buttons, no with anything taller (then the small TV folds into a button that opens it full screen).
+  const asking = !!snap.input && !snap.players.find(p => p.id === snap.meId)?.answered
+  const roomy = !asking || ['text', 'number', 'slider', 'word'].includes(snap.input!.type) || (['choice', 'vote'].includes(snap.input!.type) && (snap.input!.options?.length ?? 0) <= 3)
   if (snap.role === 'audience') return <Watching snap={snap as unknown as AudienceSnapshot} send={send} online={online} />
   const me = snap.players.find(p => p.id === snap.meId)!
   const rank = 1 + snap.players.filter(p => p.score > me.score).length // equal points share a place
 
   return (
-    <div className="phone">
+    <div className={online ? 'phone' : 'phone off'}>
       <header>
         <Face avatar={me.avatar} color={me.color} photo={me.photo} />
         <span>{me.name}</span>
@@ -133,12 +212,15 @@ function Room({ code }: { code: string }) {
       </header>
       <div className="body">
         {snap.phase === 'Lobby' && <PhoneMenu snap={snap} send={send} />}
+        {/* No TV in the room: the question, and what the TV would show for it, are on the phone. */}
+        {snap.noTv && snap.question && <PocketTv key={`${snap.round?.index}-${snap.round?.questionIndex}`} snap={snap} conn={conn} folded={!roomy} />}
         {screen(
           snap,
           rank,
           value => conn!.invoke<SubmitResult>('SubmitAnswer', value),
           stroke => void conn!.send('Stroke', stroke).catch(console.error),
           send,
+          photo,
         )}
         {snap.shop && Object.keys(snap.shop).length > 0 && (
           <div className="shop">
@@ -156,12 +238,22 @@ function Room({ code }: { code: string }) {
           <NextButton
             key={`${snap.phase}-${snap.round?.index}-${snap.round?.questionIndex}`}
             label={snap.next}
+            snap={snap}
             go={() => void conn!.invoke('PlayerNext').catch(console.error)}
           />
         )}
+        {/* A phone that may: stop the clock, or give everybody a little longer. Above the "Pauza" curtain, to end it. */}
+        {snap.controls && (snap.deadline != null || snap.autoAt != null || snap.paused) && (
+          <div className="jokers ctl">
+            <button onClick={() => send('PlayerPause')}>{snap.paused ? 'Nastavi' : 'Pauza'}</button>
+            {!snap.paused && snap.deadline != null && <button onClick={() => send('PlayerAddTime')}>+15 s</button>}
+          </div>
+        )}
+        {me.leader && snap.phase !== 'Lobby' && snap.phase !== 'FinalResults' && <AbortButton go={() => send('PlayerReset')} />}
       </div>
       {snap.paused && <div className="overlay">Pauza</div>}
       {!online && <div className="toast">Veza je prekinuta, spajam se ponovno…</div>}
+      {flash > 0 && <i key={flash} className="turn" />}
     </div>
   )
 }
@@ -172,8 +264,10 @@ function screen(
   submit: (value: unknown) => Promise<SubmitResult>,
   stroke: (batch: unknown) => void,
   send: (method: string, ...args: unknown[]) => void,
+  photo: (jpeg: Blob) => Promise<SubmitResult>,
 ): ReactNode {
-  const { round, reveal, input } = snap
+  const { round, reveal, input, twist, goal } = snap
+  const twisted = twist && <p className="hint">Preokret: {twist.title}</p>
   const me = snap.players.find(p => p.id === snap.meId)!
   const gain = me.gain ?? 0
 
@@ -184,10 +278,10 @@ function screen(
   if (input && Input && (!me.answered || kept)) {
     return (
       <div className={`asking ${kept ? 'kept' : ''}`}>
-        <div className="label">{kept ? 'Odgovor zaprimljen. Čekamo ostale…' : (input.label ?? (round ? `Pitanje ${round.questionIndex + 1}/${round.questionCount}` : ''))}</div>
+        <div className="label">{kept ? 'Odgovor zaprimljen. Čekamo ostale…' : (input.label ?? (round?.tiebreak ? 'Razigravanje' : round ? `Pitanje ${round.questionIndex + 1}/${round.questionCount}` : ''))}</div>
         {snap.deadline != null && <TimeBar snap={snap} />}
         {/* Keyed per question and step so local input state never leaks into the next one. */}
-        <Input key={`${round?.index}-${round?.questionIndex}-${snap.phase}`} spec={input} submit={submit} stroke={stroke} />
+        <Input key={`${round?.index}-${round?.questionIndex}-${snap.phase}`} spec={input} submit={submit} stroke={stroke} photo={photo} sent={snap.sent} />
         {snap.jokers && !input.passive && !kept && <JokerBar snap={snap} send={send} />}
         {!input.passive && <Bets snap={snap} send={send} />}
       </div>
@@ -197,37 +291,137 @@ function screen(
   switch (snap.phase) {
     case 'Lobby':
       return null // the menu: see PhoneMenu
-    case 'RoundIntro':
-      return <Status title={round!.title} text={round!.booster === me.name ? `Ti si birao: u ovoj igri tvoji bodovi vrijede ×${round!.boost.toLocaleString('hr')}!` : `${round!.category} · pripremi se…`} />
+    case 'RoundIntro': {
+      const boosted = round!.booster === me.name ? `Ti si birao: u ovoj igri tvoji bodovi vrijede ×${round!.boost.toLocaleString('hr')}!` : null
+      if (!round!.howTo?.length)
+        return (
+          <>
+            <Status title={round!.title} text={boosted ?? (round!.tiebreak ? 'Razigravanje' : `${round!.category} · pripremi se…`)} />
+            {twisted}
+          </>
+        )
+      // How the game is played, the same steps as on the TV.
+      return (
+        <div className="status">
+          <h1>{round!.title}</h1>
+          {boosted && <p>{boosted}</p>}
+          <ol className="how">
+            {round!.howTo.slice(0, 4).map(line => (
+              <li key={line}>{line}</li>
+            ))}
+          </ol>
+          {twisted}
+        </div>
+      )
+    }
     case 'Reveal': {
-      const points = !snap.showPoints ? null : gain > 0 ? `+${gain} bodova` : gain < 0 ? `${gain} bodova` : null
+      const points = !snap.showPoints || !gain ? null : (gain > 0 ? '+' : '') + bodovi(gain)
+      // Each part is a text of its own, so each is translated by itself.
+      const parts = [reveal?.text, points, me.streak >= 3 && `niz ${me.streak}`].filter(Boolean) as string[]
       const tone = (reveal?.tone as 'good' | 'bad' | null) ?? (gain > 0 ? 'good' : gain < 0 ? 'bad' : undefined)
       return (
-        <Status
-          tone={tone ?? undefined}
-         
-          title={reveal?.title ?? (gain > 0 ? 'Bravo!' : 'Ovaj put ništa')}
-          text={[reveal?.text, points, me.streak >= 3 && `niz ${me.streak}`].filter(Boolean).join(' · ') || undefined}
-        />
+        <>
+          <Status
+            tone={tone ?? undefined}
+            title={reveal?.title ?? (gain > 0 ? 'Bravo!' : 'Ovaj put ništa')}
+            text={parts.length ? parts.flatMap((part, i) => (i ? [' · ', part] : [part])) : undefined}
+          />
+          {/* What the whole company is playing for together in this game. */}
+          {goal && <p className="hint">{goal.done ? `Cilj ispunjen! +${goal.bonus} svima` : `Cilj: ${goal.reached} / ${goal.target}`}</p>}
+        </>
       )
     }
     case 'Scoreboard':
       return (
         <>
-          {snap.challenge?.mine ? <Status title="Izazov za tebe" text={snap.challenge.text} /> : <Status title={`${rank}. mjesto`} text={`${me.score} bodova`} />}
+          {snap.challenge?.mine ? <Status title="Izazov za tebe" text={snap.challenge.text} /> : <Status title={`${rank}. mjesto`} text={bodovi(me.score)} />}
+          {/* Without a TV there is no table to look at: the top three, here. */}
+          {snap.noTv && (
+            <ol className="top3">
+              {[...snap.players]
+                .sort((a, b) => b.score - a.score)
+                .slice(0, 3)
+                .map(p => (
+                  <li key={p.id}>
+                    {p.name} <b>{bodovi(p.score)}</b>
+                  </li>
+                ))}
+            </ol>
+          )}
+          {twisted}
           {snap.mini && <Tapper snap={snap} send={send} />}
         </>
       )
     case 'FinalResults':
-      return <Status title={`${rank}. mjesto`} text={`Kraj igre · ${me.score} bodova`} />
+      return (
+        <>
+          <Status title={`${rank}. mjesto`} text={`Kraj igre · ${bodovi(me.score)}`} />
+          <button className="big quiet" onClick={() => void keepResult(snap, true)}>
+            Podijeli rezultat
+          </button>
+        </>
+      )
   }
-  if (me.answered) return <Status title="Odgovor zaprimljen" text="Čekamo ostale…" />
-  return <Status title="Gledaj TV" />
+  if (me.answered) {
+    const own = typeof snap.sent === 'string' || typeof snap.sent === 'number' ? `Tvoj odgovor: ${snap.sent}` : 'Čekamo ostale…'
+    return <Status title="Odgovor zaprimljen" text={own} />
+  }
+  return <Status title={round?.tiebreak ? 'Razigravanje: gledaj TV' : 'Gledaj TV'} />
+}
+
+/**
+ * The evening without a TV: the question as text, and whenever there is something to look at (a picture that is
+ * still hidden, a map, a drawing, the answers at the reveal) the TV's own view of it in a small 16:9 frame.
+ * A tap opens the frame over the whole screen, turned on its side; another tap closes it.
+ */
+function PocketTv({ snap, conn, folded }: { snap: Snapshot; conn: HubConnection | null; folded: boolean }) {
+  const q = snap.question!
+  const [full, setFull] = useState(false)
+  const rich = !!(q.map || q.strokes || q.gallery || q.flash || q.grid || q.answers || q.answer || q.funFact || (q.image && (q.effect || q.cover)) || (snap.phase === 'Reveal' && q.options))
+  return (
+    <>
+      {q.prompt && <p className="asked">{q.prompt}</p>}
+      {q.note && <p className="hint">{q.note}</p>}
+      {q.image && !rich && <img className="asked-image" src={`/media/${q.image}`} alt="" />}
+      {rich &&
+        (folded && !full ? (
+          <button className="big quiet bet" onClick={() => setFull(true)}>
+            Prikaži ekran
+          </button>
+        ) : (
+          <div className={full ? 'pocket full' : 'pocket'} role="button" aria-label="Prikaži ekran" onClick={() => setFull(!full)}>
+            <main>
+              <QuestionView q={q} snap={snap} conn={conn} act={() => {}} />
+            </main>
+          </div>
+        ))}
+    </>
+  )
 }
 
 /** The menu on a phone: everybody picks a team for the games in pairs, and the leader can start a game. */
 function PhoneMenu({ snap, send }: { snap: Snapshot; send: (method: string, ...args: unknown[]) => void }) {
   const me = snap.players.find(p => p.id === snap.meId)!
+  // A tap in a long list is easily a slip, and a game that has started cannot be called off from the phone: ask first.
+  const [ask, setAsk] = useState<{ title: string; ids: string[] } | null>(null)
+  if (ask)
+    return (
+      <div className="bets ask">
+        <p className="label">{`Pokreni ${ask.title}?`}</p>
+        <button
+          className="big"
+          onClick={() => {
+            send('PlayerPlay', ask.ids)
+            setAsk(null)
+          }}
+        >
+          Pokreni
+        </button>
+        <button className="big quiet" onClick={() => setAsk(null)}>
+          Odustani
+        </button>
+      </div>
+    )
   return (
     <div className="pmenu">
       <div className="label">Tvoj lik</div>
@@ -260,14 +454,7 @@ function PhoneMenu({ snap, send }: { snap: Snapshot; send: (method: string, ...a
             <button
               className="mix"
               style={tint('mode-mix')}
-              onClick={() => {
-                const ready = snap.menu!.filter(g => !g.problem).map(g => g.id)
-                for (let i = ready.length - 1; i > 0; i--) {
-                  const j = Math.floor(Math.random() * (i + 1))
-                  ;[ready[i], ready[j]] = [ready[j], ready[i]]
-                }
-                send('PlayerPlay', ready.slice(0, 6))
-              }}
+              onClick={() => setAsk({ title: 'Remix party', ids: deal(snap.menu!, PRESETS.mix.games, snap.players.length) })}
             >
               <Mark of="mode-mix" />
               <b>Remix party</b>
@@ -276,7 +463,7 @@ function PhoneMenu({ snap, send }: { snap: Snapshot; send: (method: string, ...a
             {snap.menu.map((g, i) => (
               <Fragment key={g.id}>
                 {g.group !== snap.menu![i - 1]?.group && <h2>{g.group}</h2>}
-                <button disabled={!!g.problem} style={tint(g.id, g.group)} onClick={() => send('PlayerPlay', [g.id])}>
+                <button disabled={!!g.problem} style={tint(g.id, g.group)} onClick={() => setAsk({ title: g.title, ids: [g.id] })}>
                   <Mark of={g.id} group={g.group} />
                   <b>{g.title}</b>
                   {g.problem && <span>{g.problem}</span>}
@@ -311,7 +498,7 @@ function JokerBar({ snap, send }: { snap: Snapshot; send: (method: string, ...ar
   if (stealing)
     return (
       <div className="bets">
-        <p>Od koga uzimaš {snap.stealAmount} bodova?</p>
+        <p>{`Od koga uzimaš ${bodovi(snap.stealAmount)}?`}</p>
         {snap.players
           .filter(p => p.id !== snap.meId)
           .map(p => (
@@ -390,12 +577,7 @@ function PhotoButton({ worn, send }: { worn: boolean; send: (method: string, ...
     if (!file) return
     setError('')
     try {
-      const image = await createImageBitmap(file)
-      const side = Math.min(image.width, image.height)
-      const canvas = document.createElement('canvas')
-      canvas.width = canvas.height = 160
-      canvas.getContext('2d')!.drawImage(image, (image.width - side) / 2, (image.height - side) / 2, side, side, 0, 0, 160, 160)
-      send('SetPhoto', canvas.toDataURL('image/jpeg', 0.8))
+      send('SetPhoto', (await photoCanvas(file, 160, true)).toDataURL('image/jpeg', 0.8))
     } catch {
       setError('Ta se slika ne može učitati. Probaj drugu.')
     }
@@ -435,7 +617,7 @@ function ReactBar({ send }: { send: (method: string, ...args: unknown[]) => void
 function Watching({ snap, send, online }: { snap: AudienceSnapshot; send: (method: string, ...args: unknown[]) => void; online: boolean }) {
   const picked = snap.players.find(p => p.id === snap.pick)
   return (
-    <div className="phone">
+    <div className={online ? 'phone' : 'phone off'}>
       <header>
         <span>{snap.name} · publika</span>
         <b>{snap.score}</b>
@@ -467,7 +649,7 @@ function Watching({ snap, send, online }: { snap: AudienceSnapshot; send: (metho
   )
 }
 
-function Status({ title, text, tone }: { title: string; text?: string; tone?: 'good' | 'bad' }) {
+function Status({ title, text, tone }: { title: string; text?: ReactNode; tone?: 'good' | 'bad' }) {
   return (
     <div className={`status ${tone ?? ''}`}>
       <h1>{title}</h1>
@@ -476,9 +658,26 @@ function Status({ title, text, tone }: { title: string; text?: string; tone?: 'g
   )
 }
 
-/** The leader's "Dalje". Armed a moment after it appears, so a double tap cannot skip two screens. */
-function NextButton({ label, go }: { label: string; go: () => void }) {
+/** The leader's way out of a game without walking to the laptop. Two taps, so a stray thumb does not end the evening. */
+function AbortButton({ go }: { go: () => void }) {
   const [armed, setArmed] = useState(false)
+  useEffect(() => {
+    if (!armed) return
+    const id = setTimeout(() => setArmed(false), 4000)
+    return () => clearTimeout(id)
+  }, [armed])
+  return (
+    <button className="abort" onClick={() => (armed ? go() : setArmed(true))}>
+      {armed ? 'Sigurno? Dodirni opet' : 'Prekini igru'}
+    </button>
+  )
+}
+
+/** "Dalje", on a phone that may press it. Armed a moment after it appears, so a double tap cannot skip two screens. */
+function NextButton({ label, snap, go }: { label: string; snap: Snapshot; go: () => void }) {
+  const [armed, setArmed] = useState(false)
+  // When the game is about to move on by itself, the button counts the seconds down.
+  const auto = useAutoLeft(snap)
   useEffect(() => {
     const id = setTimeout(() => setArmed(true), 700)
     return () => clearTimeout(id)
@@ -486,6 +685,7 @@ function NextButton({ label, go }: { label: string; go: () => void }) {
   return (
     <button className="big next" disabled={!armed} onClick={go}>
       {label}
+      {auto != null && ` (${Math.ceil(auto / 1000)})`}
     </button>
   )
 }

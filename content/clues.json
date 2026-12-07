@@ -4,6 +4,11 @@
   "category": "Logika",
   "title": "Što ih povezuje?",
   "intro": "Tragovi dolaze jedan po jedan. Tko ranije pogodi što ih povezuje, dobiva više bodova.",
+  "howTo": [
+    "Tragovi se otkrivaju jedan po jedan.",
+    "Upiši što ih povezuje; možeš pokušavati više puta.",
+    "Što raniji trag, to više bodova."
+  ],
   "timeLimitSeconds": 12,
   "defaultQuestions": 4,
   "questions": [
@@ -18,14 +23,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "1911.",
         "Bili",
         "Stari plac",
         "Torcida",
         "Splitski nogometni klub"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-002",
@@ -38,14 +43,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Bijeli",
         "Kantrida",
         "Armada",
         "Rujevica",
         "Klub s Kvarnera"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-003",
@@ -58,14 +63,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Republika",
         "Sveti Vlaho",
         "Lovrijenac",
         "Stradun",
         "Zidine na jugu"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-004",
@@ -78,14 +83,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Sljeme",
         "Uspinjača",
         "Dolac",
         "Trg bana Jelačića",
         "Hrvatska metropola"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-005",
@@ -98,14 +103,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Riva",
         "Marjan",
         "Peristil",
         "Dioklecijanova palača",
         "Najveći dalmatinski grad"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-006",
@@ -118,14 +123,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Zalazak sunca",
         "Kalelarga",
         "Sveti Donat",
         "Pozdrav suncu",
         "Morske orgulje"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-007",
@@ -138,14 +143,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Filmski festival",
         "Uljanik",
         "Augustov hram",
         "Arena",
         "Najveći istarski grad"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-008",
@@ -158,14 +163,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Ravnica",
         "Tamburica",
         "Bećarac",
         "Kulen",
         "Osijek, Vinkovci, Požega"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-009",
@@ -179,14 +184,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Poluotok",
         "Boškarin",
         "Tartufi",
         "Motovun",
         "Pula, Rovinj, Poreč"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-010",
@@ -199,14 +204,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Zadar",
         "Broj 10",
         "Tottenham",
         "Zlatna lopta 2018.",
         "Kapetan Vatrenih"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-011",
@@ -219,14 +224,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Golubovi",
         "Smiljan",
         "Edisonov suparnik",
         "Izmjenična struja",
         "Auti Elona Muska"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-012",
@@ -239,14 +244,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Split",
         "Ljevak",
         "Pozivnica",
         "Bivši Đokovićev trener",
         "Wimbledon 2001."
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-013",
@@ -259,14 +264,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Salt Lake City",
         "Tata Ante",
         "Četiri olimpijska zlata",
         "Snježna kraljica",
         "Najbolja hrvatska skijašica"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-014",
@@ -279,14 +284,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "1959.",
         "Zlata Bartl",
         "Plava vrećica",
         "Koprivnica",
         "Podravkin dodatak jelima"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-015",
@@ -299,14 +304,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Ki-Ki",
         "Domaćica",
         "Životinjsko carstvo",
         "Bajadera",
         "Zagrebačka tvornica slatkiša"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-016",
@@ -319,14 +324,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Devet vitamina",
         "Pliva",
         "Košarkaški klub",
         "Narančasti prašak",
         "Vitaminski napitak"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-017",
@@ -340,14 +345,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Zeleno-bijelo-crvena",
         "Vespa",
         "Serie A",
         "Čizma",
         "Rim, Milano, Napulj"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-018",
@@ -360,14 +365,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Otočna država",
         "Trešnjin cvat",
         "Sumo",
         "Fuji",
         "Tokio"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-019",
@@ -380,14 +385,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Zeleno-žuta",
         "Pet naslova prvaka",
         "Samba",
         "Amazona",
         "Rio de Janeiro"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-020",
@@ -400,14 +405,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Sena",
         "Olimpijske igre 2024.",
         "Montmartre",
         "Louvre",
         "Eiffelov toranj"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-021",
@@ -420,14 +425,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Temza",
         "Crveni autobusi",
         "Arsenal i Chelsea",
         "Big Ben",
         "Glavni grad Engleske"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-022",
@@ -442,14 +447,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Žuti taksiji",
         "Hudson",
         "Broadway",
         "Manhattan",
         "Kip slobode"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-023",
@@ -463,14 +468,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Sova",
         "Ožiljak",
         "Peron 9¾",
         "Hogwarts",
         "Dječak čarobnjak"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-024",
@@ -484,14 +489,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Novi Zeland",
         "Trilogija",
         "Tolkien",
         "Gandalf",
         "Frodo i Gollum"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-025",
@@ -504,14 +509,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "1912.",
         "Southampton",
         "Céline Dion",
         "Jack i Rose",
         "Santa leda"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-026",
@@ -525,14 +530,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Zid",
         "Zmajevi",
         "Zima dolazi",
         "Jon Snow",
         "Starkovi i Lannisteri"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-027",
@@ -545,14 +550,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Kafić",
         "Narančasti kauč",
         "Central Perk",
         "Ross i Rachel",
         "Chandler, Joey, Monica"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-028",
@@ -566,14 +571,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Žuta",
         "Springfield",
         "Krafne",
         "Bart",
         "Homer i Marge"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-029",
@@ -587,14 +592,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Četvorka",
         "Liverpool",
         "Abbey Road",
         "Yesterday",
         "John, Paul, George, Ringo"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-030",
@@ -608,14 +613,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "1970.",
         "Wembley 1985.",
         "We Will Rock You",
         "Bohemian Rhapsody",
         "Freddie Mercury"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-031",
@@ -628,36 +633,36 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Vela Luka",
         "Skalinada",
         "Galeb i ja",
         "Cesarica",
         "Legendarni dalmatinski pjevač"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-032",
       "prompt": null,
       "image": null,
-      "answer": "Eurosong",
+      "answer": "Eurovizija",
       "accepted": [
-        "Eurovizija",
+        "Eurosong",
         "Eurovision",
         "Pjesma Eurovizije",
         "ESC"
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Svibanj",
         "Dvanaest bodova",
         "ABBA 1974.",
         "Baby Lasagna",
         "Europsko natjecanje pjesama"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-033",
@@ -672,14 +677,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Karton",
         "Korner",
         "Zaleđe",
         "Jedanaesterac",
         "Messi i Ronaldo"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-034",
@@ -693,14 +698,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Skok",
         "Blokada",
         "Trica",
         "Zakucavanje",
         "NBA"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-035",
@@ -713,14 +718,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Mreža",
         "As",
         "Tie-break",
         "Roland Garros",
         "Wimbledon"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-036",
@@ -735,14 +740,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Svake četiri godine",
         "Zlato, srebro, bronca",
         "Baklja",
         "Atena 1896.",
         "Pet krugova"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-037",
@@ -756,14 +761,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Monaco",
         "Boksovi",
         "Pole position",
         "Ferrari",
         "Verstappen i Hamilton"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-038",
@@ -776,14 +781,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Bazen",
         "Kapice",
         "Peterac",
         "Jug i Mladost",
         "Golovi i plivanje"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-039",
@@ -798,14 +803,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Zrno",
         "Etiopija",
         "Džezva",
         "Kofein",
         "Espresso"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-040",
@@ -818,14 +823,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Tijesto",
         "Krušna peć",
         "Napulj",
         "Margherita",
         "Capricciosa i miješana"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-041",
@@ -839,14 +844,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Tabla",
         "Kakaovac",
         "Mliječna ili tamna",
         "Milka i Dorina",
         "Slatkiš od kakaa"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-042",
@@ -861,14 +866,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Pjena",
         "Ječam",
         "Hmelj",
         "Krigla",
         "Ožujsko i Karlovačko"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-043",
@@ -882,14 +887,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Kuglica",
         "Kornet",
         "Ledo",
         "Vanilija ili jagoda",
         "Hladna ljetna slastica"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-044",
@@ -902,14 +907,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Luk",
         "Roštilj",
         "Kajmak",
         "Lepinja",
         "Banjalučki i sarajevski"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-045",
@@ -922,14 +927,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Krateri",
         "Mijene",
         "Plima i oseka",
         "Apollo 11",
         "Zemljin prirodni satelit"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-046",
@@ -942,14 +947,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Čokoladica",
         "Bog rata",
         "Fobos i Deimos",
         "Roveri",
         "Četvrti od Sunca"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-047",
@@ -963,14 +968,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "79",
         "Au",
         "Karati",
         "Poluge",
         "Medalja za pobjednika"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-048",
@@ -984,14 +989,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "71 % Zemljine površine",
         "Tri agregatna stanja",
         "Ledište 0 °C",
         "Formula H2O",
         "Teče iz slavine"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-049",
@@ -1007,14 +1012,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Njuška",
         "Vučji rođak",
         "Povodac",
         "Dalmatiner i labrador",
         "Čovjekov najbolji prijatelj"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-050",
@@ -1028,14 +1033,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Kraljica",
         "Roj",
         "Žalac",
         "Košnica",
         "Med"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-051",
@@ -1048,14 +1053,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Bura",
         "Park prirode",
         "Degenija",
         "Zavižan",
-        "Najduža hrvatska planina"
-      ],
-      "placeholder": false
+        "Najdulja hrvatska planina"
+      ]
     },
     {
       "id": "clu-052",
@@ -1069,14 +1074,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Šesnaest",
         "Sedra",
         "UNESCO 1979.",
         "Veliki slap",
         "Najstariji nacionalni park"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-053",
@@ -1090,14 +1095,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Maestral",
         "Trajekti",
         "Više od tisuću otoka",
         "Hvar, Brač, Krk",
         "More uz Hrvatsku"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-054",
@@ -1111,14 +1116,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Pšenica",
         "Bor",
         "Ponoćka",
         "Jaslice",
         "25. prosinca"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-055",
@@ -1132,14 +1137,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Proljeće",
         "Nedjelja",
         "Šunka i hren",
         "Zec",
         "Pisanice"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-056",
@@ -1154,14 +1159,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Ponoć",
         "Odbrojavanje",
         "Vatromet",
         "Šampanjac",
         "1. siječnja"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-057",
@@ -1176,14 +1181,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Veljača",
         "Krafne",
         "Zvončari",
         "Maske",
         "Rijeka, Venecija, Rio"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-058",
@@ -1199,14 +1204,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Punjač",
         "Zaslon",
         "SIM kartica",
         "Aplikacije",
         "iPhone i Samsung"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-059",
@@ -1221,14 +1226,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 2,
       "clues": [
         "Drška",
         "Sklopivi",
         "Ne otvaraj u kući",
         "Mary Poppins",
         "Otvaraš kad pljušti"
-      ],
-      "placeholder": false
+      ]
     },
     {
       "id": "clu-060",
@@ -1243,14 +1248,14 @@
       ],
       "options": null,
       "funFact": null,
+      "level": 1,
       "clues": [
         "Lanac",
         "Zvonce",
         "Pedale",
         "Tour de France",
         "Dva kotača, bez motora"
-      ],
-      "placeholder": false
+      ]
     }
   ]
 }

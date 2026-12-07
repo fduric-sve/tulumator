@@ -4,6 +4,12 @@
   "mode": "solo",
   "title": "Would you rather",
   "intro": "Two options, neither good. You score if you pick what the majority picks.",
+  "howTo": [
+    "Pick one of the options on your phone.",
+    "Only the side most players choose scores.",
+    "If it is a tie, nobody scores."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 20,
   "defaultQuestions": 5,
   "questions": [
@@ -16,7 +22,6 @@
         "always arrive two hours early"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-001",
       "prompt": "I’d rather…"
     },
@@ -29,7 +34,6 @@
         "go a year without coffee"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-002",
       "prompt": "I’d rather…"
     },
@@ -42,7 +46,6 @@
         "only ever holiday in the mountains in winter"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-003",
       "prompt": "I’d rather…"
     },
@@ -55,7 +58,6 @@
         "know how to play every instrument"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-004",
       "prompt": "I’d rather…"
     },
@@ -68,7 +70,6 @@
         "eat only ćevapi for the rest of my life"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-005",
       "prompt": "I’d rather…"
     },
@@ -81,7 +82,6 @@
         "have everyone see my search history"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-006",
       "prompt": "I’d rather…"
     },
@@ -94,7 +94,6 @@
         "live without films and TV series"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-007",
       "prompt": "I’d rather…"
     },
@@ -107,7 +106,6 @@
         "never be allowed to talk about myself again"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-008",
       "prompt": "I’d rather…"
     },
@@ -120,7 +118,6 @@
         "have a boss who never replies to messages"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-009",
       "prompt": "I’d rather…"
     },
@@ -133,7 +130,6 @@
         "travel to the future"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-010",
       "prompt": "I’d rather…"
     },
@@ -146,7 +142,6 @@
         "give a speech at a stranger’s wedding"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-011",
       "prompt": "I’d rather…"
     },
@@ -159,7 +154,6 @@
         "live in the suburbs with no tram"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-012",
       "prompt": "I’d rather…"
     },
@@ -172,7 +166,6 @@
         "always have a pebble in my shoe"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-013",
       "prompt": "I’d rather…"
     },
@@ -185,7 +178,6 @@
         "be invisible"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-014",
       "prompt": "I’d rather…"
     },
@@ -198,7 +190,6 @@
         "never eat the same dish twice again"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-015",
       "prompt": "I’d rather…"
     },
@@ -211,7 +202,6 @@
         "live in a flat above a nursery"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-016",
       "prompt": "I’d rather…"
     },
@@ -224,7 +214,6 @@
         "feel like I’m about to sneeze my whole life"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-017",
       "prompt": "I’d rather…"
     },
@@ -237,7 +226,6 @@
         "spend the whole winter without heating"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-018",
       "prompt": "I’d rather…"
     },
@@ -250,7 +238,6 @@
         "dance whenever I walk anywhere"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-019",
       "prompt": "I’d rather…"
     },
@@ -263,7 +250,6 @@
         "have a squeaky voice in every recording"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-020",
       "prompt": "I’d rather…"
     },
@@ -276,7 +262,6 @@
         "stay home and work the whole summer"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-021",
       "prompt": "I’d rather…"
     },
@@ -289,7 +274,6 @@
         "have a personal driver"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-022",
       "prompt": "I’d rather…"
     },
@@ -302,7 +286,6 @@
         "walk for an hour in the rain"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-023",
       "prompt": "I’d rather…"
     },
@@ -315,7 +298,6 @@
         "have my boss read my private messages"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-024",
       "prompt": "I’d rather…"
     },
@@ -328,7 +310,6 @@
         "only ever whisper"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-025",
       "prompt": "I’d rather…"
     },
@@ -341,7 +322,6 @@
         "never eat pizza again"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-026",
       "prompt": "I’d rather…"
     },
@@ -354,7 +334,6 @@
         "be the funniest one in the gang"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-027",
       "prompt": "I’d rather…"
     },
@@ -367,7 +346,6 @@
         "drink warm beer my whole life"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-028",
       "prompt": "I’d rather…"
     },
@@ -380,7 +358,6 @@
         "have a neighbour who plays the accordion until midnight"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-029",
       "prompt": "I’d rather…"
     },
@@ -393,7 +370,6 @@
         "stub my little toe on the bed every evening"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-030",
       "prompt": "I’d rather…"
     },
@@ -406,7 +382,6 @@
         "live a year without salt"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-031",
       "prompt": "I’d rather…"
     },
@@ -419,7 +394,6 @@
         "wear pyjamas every day"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-032",
       "prompt": "I’d rather…"
     },
@@ -432,7 +406,6 @@
         "never be allowed to complain again"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-033",
       "prompt": "I’d rather…"
     },
@@ -445,7 +418,6 @@
         "have free coffee for the rest of my life"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-034",
       "prompt": "I’d rather…"
     },
@@ -458,7 +430,6 @@
         "live in a city a hundred kilometres from the sea"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-035",
       "prompt": "I’d rather…"
     },
@@ -471,7 +442,6 @@
         "have horns"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-036",
       "prompt": "I’d rather…"
     },
@@ -484,7 +454,6 @@
         "spend my whole life looking for parking"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-037",
       "prompt": "I’d rather…"
     },
@@ -497,7 +466,6 @@
         "understand what babies want"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-038",
       "prompt": "I’d rather…"
     },
@@ -510,7 +478,6 @@
         "have everyone applaud whenever I leave a room"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-039",
       "prompt": "I’d rather…"
     },
@@ -523,7 +490,6 @@
         "eat spaghetti with a spoon"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-040",
       "prompt": "I’d rather…"
     },
@@ -536,7 +502,6 @@
         "sleep without a blanket"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-041",
       "prompt": "I’d rather…"
     },
@@ -549,7 +514,6 @@
         "have a phone whose battery lasts an hour"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-042",
       "prompt": "I’d rather…"
     },
@@ -562,7 +526,6 @@
         "be rich without anyone knowing who I am"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-043",
       "prompt": "I’d rather…"
     },
@@ -575,7 +538,6 @@
         "go to bed at eight every evening"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-044",
       "prompt": "I’d rather…"
     },
@@ -588,7 +550,6 @@
         "always have a wet sleeve"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-045",
       "prompt": "I’d rather…"
     },
@@ -601,7 +562,6 @@
         "watch only the weather forecast"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-046",
       "prompt": "I’d rather…"
     },
@@ -614,7 +574,6 @@
         "have to tell a stranger a joke every day"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-047",
       "prompt": "I’d rather…"
     },
@@ -627,7 +586,6 @@
         "have an uncle who explains politics to me"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-048",
       "prompt": "I’d rather…"
     },
@@ -640,7 +598,6 @@
         "wear flip-flops in winter"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-049",
       "prompt": "I’d rather…"
     },
@@ -653,7 +610,6 @@
         "retake my driving test in front of the whole gang"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-050",
       "prompt": "I’d rather…"
     },
@@ -666,7 +622,6 @@
         "have a laugh like a donkey"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-051",
       "prompt": "I’d rather…"
     },
@@ -679,7 +634,6 @@
         "eat only sweet food"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-052",
       "prompt": "I’d rather…"
     },
@@ -692,7 +646,6 @@
         "cry fizzy drink"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-053",
       "prompt": "I’d rather…"
     },
@@ -705,7 +658,6 @@
         "always stand on the bus"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-054",
       "prompt": "I’d rather…"
     },
@@ -718,7 +670,6 @@
         "have a TV that switches itself to the news"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-055",
       "prompt": "I’d rather…"
     },
@@ -731,7 +682,6 @@
         "forget all birthdays"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-056",
       "prompt": "I’d rather…"
     },
@@ -744,7 +694,6 @@
         "be able to rewind the last ten seconds"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-057",
       "prompt": "I’d rather…"
     },
@@ -757,7 +706,6 @@
         "wash up for ten people every day"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-058",
       "prompt": "I’d rather…"
     },
@@ -770,7 +718,6 @@
         "have a flatmate who never stops talking"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-059",
       "prompt": "I’d rather…"
     },
@@ -783,7 +730,6 @@
         "get stuck in a lift with a neighbour who complains about noise"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-060",
       "prompt": "I’d rather…"
     },
@@ -796,7 +742,6 @@
         "give the toast at every wedding"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-061",
       "prompt": "I’d rather…"
     },
@@ -809,7 +754,6 @@
         "go everywhere on a kid’s scooter"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-062",
       "prompt": "I’d rather…"
     },
@@ -822,7 +766,6 @@
         "sign every email with my primary-school nickname"
       ],
       "funFact": null,
-      "placeholder": false,
       "id": "wr-063",
       "prompt": "I’d rather…"
     }

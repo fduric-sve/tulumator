@@ -3,7 +3,7 @@
 // the same question ids (a question may be left out, never added), numbers and images untouched.
 const fs = require('fs');
 const files = process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync('content/en').filter(f => f.endsWith('.json'));
-const NEVER_TRANSLATED = ['id', 'roundType', 'image', 'images', 'timeLimitSeconds', 'defaultQuestions', 'placeholder', 'mode'];
+const NEVER_TRANSLATED = ['id', 'roundType', 'image', 'images', 'timeLimitSeconds', 'defaultQuestions', 'placeholder', 'mode', 'bestMin', 'bestMax'];
 let bad = 0;
 const croatian = /[čćšžđČĆŠŽĐ]/;
 

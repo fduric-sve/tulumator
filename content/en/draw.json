@@ -5,6 +5,12 @@
   "category": "Pictures",
   "title": "Drawing",
   "intro": "One player draws on their phone, everyone else guesses. Drawers take turns.",
+  "howTo": [
+    "On your turn, draw the word on your phone; it shows on the TV.",
+    "The others type what it is, as many times as they like.",
+    "Guessers score, and the artist scores for every guess."
+  ],
+  "bestMin": 3,
   "timeLimitSeconds": 40,
   "defaultQuestions": 3,
   "questions": [
@@ -17,8 +23,7 @@
         "home"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-002",
@@ -29,8 +34,7 @@
         "kitten"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-003",
@@ -42,8 +46,7 @@
         "cycle"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-004",
@@ -52,8 +55,7 @@
       "answer": "Sun",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-005",
@@ -64,8 +66,7 @@
         "pica"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-006",
@@ -74,8 +75,7 @@
       "answer": "Lighthouse",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-007",
@@ -88,8 +88,7 @@
         "boat"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-008",
@@ -98,8 +97,7 @@
       "answer": "Ice cream",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-009",
@@ -108,8 +106,7 @@
       "answer": "Snowman",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-010",
@@ -118,8 +115,7 @@
       "answer": "Umbrella",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-011",
@@ -128,8 +124,7 @@
       "answer": "Octopus",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-012",
@@ -138,8 +133,7 @@
       "answer": "Giraffe",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-013",
@@ -148,8 +142,7 @@
       "answer": "Snail",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-014",
@@ -158,8 +151,7 @@
       "answer": "Castle",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-015",
@@ -168,8 +160,7 @@
       "answer": "Rocket",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-016",
@@ -178,8 +169,7 @@
       "answer": "Guitar",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-017",
@@ -188,8 +178,7 @@
       "answer": "Glasses",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-018",
@@ -198,8 +187,7 @@
       "answer": "Tram",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-019",
@@ -208,8 +196,7 @@
       "answer": "Barbecue",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-020",
@@ -218,8 +205,7 @@
       "answer": "Watermelon",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-021",
@@ -228,8 +214,7 @@
       "answer": "Cactus",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-022",
@@ -238,8 +223,7 @@
       "answer": "Volcano",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-023",
@@ -248,8 +232,7 @@
       "answer": "Rainbow",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-024",
@@ -261,8 +244,7 @@
         "fisherman"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-025",
@@ -271,8 +253,7 @@
       "answer": "Parasol",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-026",
@@ -281,8 +262,7 @@
       "answer": "Dragon",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-027",
@@ -291,8 +271,7 @@
       "answer": "Robot",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-028",
@@ -301,8 +280,7 @@
       "answer": "Tie",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-029",
@@ -311,8 +289,7 @@
       "answer": "Traffic light",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-030",
@@ -321,8 +298,7 @@
       "answer": "Butterfly",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-031",
@@ -331,8 +307,7 @@
       "answer": "Elephant",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-032",
@@ -341,8 +316,7 @@
       "answer": "Penguin",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-033",
@@ -355,8 +329,7 @@
         "pine tree"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-034",
@@ -365,8 +338,7 @@
       "answer": "Windmill",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-035",
@@ -375,8 +347,7 @@
       "answer": "Helicopter",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-036",
@@ -385,8 +356,7 @@
       "answer": "Tractor",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-037",
@@ -395,8 +365,7 @@
       "answer": "Anchor",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-038",
@@ -405,8 +374,7 @@
       "answer": "Turtle",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-039",
@@ -417,8 +385,7 @@
         "clock"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-040",
@@ -427,8 +394,7 @@
       "answer": "Tent",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-041",
@@ -439,8 +405,7 @@
         "puppy"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-042",
@@ -451,8 +416,7 @@
         "goldfish"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-043",
@@ -464,8 +428,7 @@
         "piglet"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-044",
@@ -477,8 +440,7 @@
         "hare"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-045",
@@ -487,8 +449,7 @@
       "answer": "Frog",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-046",
@@ -497,8 +458,7 @@
       "answer": "Bee",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-047",
@@ -507,8 +467,7 @@
       "answer": "Ladybird",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-048",
@@ -517,8 +476,7 @@
       "answer": "Owl",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-049",
@@ -527,8 +485,7 @@
       "answer": "Duck",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-050",
@@ -540,8 +497,7 @@
         "cock"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-051",
@@ -550,8 +506,7 @@
       "answer": "Hedgehog",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-052",
@@ -560,8 +515,7 @@
       "answer": "Shark",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-053",
@@ -570,8 +524,7 @@
       "answer": "Whale",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-054",
@@ -580,8 +533,7 @@
       "answer": "Crocodile",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-055",
@@ -590,8 +542,7 @@
       "answer": "Camel",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-056",
@@ -600,8 +551,7 @@
       "answer": "Dinosaur",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-057",
@@ -610,8 +560,7 @@
       "answer": "Unicorn",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-058",
@@ -620,8 +569,7 @@
       "answer": "Mermaid",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-059",
@@ -630,8 +578,7 @@
       "answer": "Ghost",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-060",
@@ -640,8 +587,7 @@
       "answer": "Witch",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-061",
@@ -652,8 +598,7 @@
         "pirat"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-062",
@@ -662,8 +607,7 @@
       "answer": "Astronaut",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-063",
@@ -674,8 +618,7 @@
         "extraterrestrial"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-064",
@@ -684,8 +627,7 @@
       "answer": "Clown",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-065",
@@ -694,8 +636,7 @@
       "answer": "Aeroplane",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-066",
@@ -704,8 +645,7 @@
       "answer": "Submarine",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-067",
@@ -716,8 +656,7 @@
         "balloon"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-068",
@@ -726,8 +665,7 @@
       "answer": "Sled",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-069",
@@ -736,8 +674,7 @@
       "answer": "Parachute",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-070",
@@ -746,8 +683,7 @@
       "answer": "Pyramid",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-071",
@@ -756,8 +692,7 @@
       "answer": "Igloo",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-072",
@@ -766,8 +701,7 @@
       "answer": "Ladder",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-073",
@@ -776,8 +710,7 @@
       "answer": "Slide",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-074",
@@ -786,8 +719,7 @@
       "answer": "Swing",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-075",
@@ -796,8 +728,7 @@
       "answer": "Fountain",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-076",
@@ -806,8 +737,7 @@
       "answer": "Palm tree",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-077",
@@ -816,8 +746,7 @@
       "answer": "Mushroom",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-078",
@@ -826,8 +755,7 @@
       "answer": "Sunflower",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-079",
@@ -836,8 +764,7 @@
       "answer": "Grapes",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-080",
@@ -846,8 +773,7 @@
       "answer": "Pineapple",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-081",
@@ -856,8 +782,7 @@
       "answer": "Corn",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-082",
@@ -868,8 +793,7 @@
         "egg"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-083",
@@ -878,8 +802,7 @@
       "answer": "Hamburger",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-084",
@@ -888,8 +811,7 @@
       "answer": "Doughnut",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-085",
@@ -898,8 +820,7 @@
       "answer": "Lollipop",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-086",
@@ -908,8 +829,7 @@
       "answer": "Teapot",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-087",
@@ -918,8 +838,7 @@
       "answer": "Scissors",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-088",
@@ -928,8 +847,7 @@
       "answer": "Key",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-089",
@@ -938,8 +856,7 @@
       "answer": "Light bulb",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-090",
@@ -948,8 +865,7 @@
       "answer": "Candle",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-091",
@@ -961,8 +877,7 @@
         "telly"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-092",
@@ -971,8 +886,7 @@
       "answer": "Camera",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-093",
@@ -981,8 +895,7 @@
       "answer": "Headphones",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-094",
@@ -991,8 +904,7 @@
       "answer": "Microphone",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-095",
@@ -1003,8 +915,7 @@
         "drums"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-096",
@@ -1013,8 +924,7 @@
       "answer": "Piano",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-097",
@@ -1023,8 +933,7 @@
       "answer": "Accordion",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-098",
@@ -1035,8 +944,7 @@
         "luggage"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-099",
@@ -1045,8 +953,7 @@
       "answer": "Hat",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-100",
@@ -1055,8 +962,7 @@
       "answer": "Crown",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-101",
@@ -1065,8 +971,7 @@
       "answer": "Boot",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-102",
@@ -1075,8 +980,7 @@
       "answer": "Glove",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-103",
@@ -1088,8 +992,7 @@
         "chest"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-104",
@@ -1098,8 +1001,7 @@
       "answer": "Trophy",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-105",
@@ -1108,8 +1010,7 @@
       "answer": "Seashell",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-106",
@@ -1118,8 +1019,7 @@
       "answer": "Starfish",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-107",
@@ -1128,8 +1028,7 @@
       "answer": "Island",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-108",
@@ -1141,8 +1040,7 @@
         "thunderbolt"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-109",
@@ -1153,8 +1051,7 @@
         "pahulja"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-110",
@@ -1163,8 +1060,7 @@
       "answer": "Saturn",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-111",
@@ -1176,8 +1072,7 @@
         "fire"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-112",
@@ -1186,8 +1081,7 @@
       "answer": "Fireworks",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-113",
@@ -1196,8 +1090,7 @@
       "answer": "Present",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-114",
@@ -1206,8 +1099,7 @@
       "answer": "Scarecrow",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-115",
@@ -1216,8 +1108,7 @@
       "answer": "Spider web",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-116",
@@ -1226,8 +1117,7 @@
       "answer": "Skeleton",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-117",
@@ -1238,8 +1128,7 @@
         "tikva"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-118",
@@ -1248,8 +1137,7 @@
       "answer": "Bathtub",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-119",
@@ -1260,8 +1148,7 @@
         "brush"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-120",
@@ -1270,8 +1157,7 @@
       "answer": "Chimney",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-121",
@@ -1282,8 +1168,7 @@
         "teddy"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-122",
@@ -1292,8 +1177,7 @@
       "answer": "Hen",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-123",
@@ -1302,8 +1186,7 @@
       "answer": "Strawberry",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "dr-124",
@@ -1312,8 +1195,7 @@
       "answer": "Ant",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

@@ -1,9 +1,14 @@
 {
   "roundType": "estimate",
   "id": "guess-year",
-  "category": "Povijest",
+  "category": "Opće znanje",
   "title": "Pogodi godinu",
   "intro": "Namjesti klizač na godinu: povijest, sport i glazba. Bodove nose najbliži.",
+  "howTo": [
+    "Pročitaj događaj na TV-u.",
+    "Klizačem na mobitelu namjesti godinu.",
+    "Bodove nose oni koji su najbliže točnoj godini."
+  ],
   "timeLimitSeconds": 25,
   "defaultQuestions": 4,
   "questions": [
@@ -15,9 +20,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 500,
-      "max": 1500,
-      "placeholder": false
+      "min": 20,
+      "max": 1120
     },
     {
       "id": "gy-002",
@@ -27,9 +31,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 800,
-      "max": 1600,
-      "placeholder": false
+      "min": 910,
+      "max": 1800
     },
     {
       "id": "gy-003",
@@ -39,9 +42,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1100,
-      "max": 1800,
-      "placeholder": false
+      "min": 1230,
+      "max": 2030
     },
     {
       "id": "gy-004",
@@ -51,9 +53,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1200,
-      "max": 1800,
-      "placeholder": false
+      "min": 1270,
+      "max": 1930
     },
     {
       "id": "gy-005",
@@ -63,21 +64,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1200,
-      "max": 1900,
-      "placeholder": false
-    },
-    {
-      "id": "gy-006",
-      "prompt": "Koje su godine održane prve moderne Olimpijske igre?",
-      "image": null,
-      "answer": "1896",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1750,
-      "max": 2000,
-      "placeholder": false
+      "min": 1270,
+      "max": 2030
     },
     {
       "id": "gy-007",
@@ -87,33 +75,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1750,
-      "max": 2000,
-      "placeholder": false
-    },
-    {
-      "id": "gy-008",
-      "prompt": "Koje je godine Alexander Fleming otkrio penicilin?",
-      "image": null,
-      "answer": "1928",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1750,
-      "max": 2000,
-      "placeholder": false
-    },
-    {
-      "id": "gy-009",
-      "prompt": "Koje je godine Jurij Gagarin poletio u svemir?",
-      "image": null,
-      "answer": "1961",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1900,
-      "max": 2020,
-      "placeholder": false
+      "min": 1700,
+      "max": 1980
     },
     {
       "id": "gy-010",
@@ -124,8 +87,7 @@
       "options": null,
       "funFact": null,
       "min": 1900,
-      "max": 2020,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "gy-011",
@@ -135,9 +97,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1200,
-      "max": 1800,
-      "placeholder": false
+      "min": 1030,
+      "max": 1690
     },
     {
       "id": "gy-012",
@@ -147,9 +108,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1200,
-      "max": 1800,
-      "placeholder": false
+      "min": 1120,
+      "max": 1780
     },
     {
       "id": "gy-013",
@@ -159,9 +119,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1300,
-      "max": 1900,
-      "placeholder": false
+      "min": 1450,
+      "max": 2030
     },
     {
       "id": "gy-014",
@@ -171,9 +130,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1300,
-      "max": 1900,
-      "placeholder": false
+      "min": 1420,
+      "max": 2030
     },
     {
       "id": "gy-015",
@@ -183,9 +141,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1500,
-      "max": 1900,
-      "placeholder": false
+      "min": 1610,
+      "max": 2030
     },
     {
       "id": "gy-016",
@@ -195,9 +152,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1500,
-      "max": 1900,
-      "placeholder": false
+      "min": 1450,
+      "max": 1900
     },
     {
       "id": "gy-017",
@@ -207,9 +163,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1600,
-      "max": 2000,
-      "placeholder": false
+      "min": 1490,
+      "max": 1940
     },
     {
       "id": "gy-018",
@@ -220,8 +175,7 @@
       "options": null,
       "funFact": null,
       "min": 1850,
-      "max": 2000,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "gy-019",
@@ -231,9 +185,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1800,
-      "max": 2000,
-      "placeholder": false
+      "min": 1720,
+      "max": 1950
     },
     {
       "id": "gy-020",
@@ -243,21 +196,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1800,
-      "max": 2000,
-      "placeholder": false
-    },
-    {
-      "id": "gy-021",
-      "prompt": "Koje je godine čovjek prvi put stao na Mjesec?",
-      "image": null,
-      "answer": "1969",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1900,
-      "max": 2020,
-      "placeholder": false
+      "min": 1890,
+      "max": 2030
     },
     {
       "id": "gy-022",
@@ -267,9 +207,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1900,
-      "max": 2020,
-      "placeholder": false
+      "min": 1890,
+      "max": 2030
     },
     {
       "id": "gy-023",
@@ -280,44 +219,7 @@
       "options": null,
       "funFact": null,
       "min": 1900,
-      "max": 2020,
-      "placeholder": false
-    },
-    {
-      "id": "gy-024",
-      "prompt": "Koje je godine grupa Riva pobijedila na Eurosongu?",
-      "image": null,
-      "answer": "1989",
-      "accepted": null,
-      "options": null,
-      "funFact": "Pjesmom „Rock Me” donijela je Eurosong u Zagreb.",
-      "min": 1956,
-      "max": 2020,
-      "placeholder": false
-    },
-    {
-      "id": "gy-025",
-      "prompt": "Koje je godine Hrvatska osvojila broncu na Svjetskom nogometnom prvenstvu u Francuskoj?",
-      "image": null,
-      "answer": "1998",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1950,
-      "max": 2022,
-      "placeholder": false
-    },
-    {
-      "id": "gy-026",
-      "prompt": "Koje je godine Goran Ivanišević osvojio Wimbledon?",
-      "image": null,
-      "answer": "2001",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1950,
-      "max": 2022,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "gy-027",
@@ -327,9 +229,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1980,
-      "max": 2020,
-      "placeholder": false
+      "min": 1950,
+      "max": 2030
     },
     {
       "id": "gy-028",
@@ -339,9 +240,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 0,
-      "max": 1000,
-      "placeholder": false
+      "min": 60,
+      "max": 1160
     },
     {
       "id": "gy-029",
@@ -351,9 +251,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 300,
-      "max": 1300,
-      "placeholder": false
+      "min": 570,
+      "max": 1670
     },
     {
       "id": "gy-030",
@@ -363,9 +262,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 700,
-      "max": 1500,
-      "placeholder": false
+      "min": 380,
+      "max": 1270
     },
     {
       "id": "gy-031",
@@ -375,9 +273,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1000,
-      "max": 1700,
-      "placeholder": false
+      "min": 1130,
+      "max": 1910
     },
     {
       "id": "gy-032",
@@ -387,9 +284,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1200,
-      "max": 1800,
-      "placeholder": false
+      "min": 980,
+      "max": 1640
     },
     {
       "id": "gy-033",
@@ -399,9 +295,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1200,
-      "max": 1800,
-      "placeholder": false
+      "min": 1050,
+      "max": 1710
     },
     {
       "id": "gy-034",
@@ -411,9 +306,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1300,
-      "max": 1900,
-      "placeholder": false
+      "min": 1450,
+      "max": 2030
     },
     {
       "id": "gy-035",
@@ -423,9 +317,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1600,
-      "max": 1950,
-      "placeholder": false
+      "min": 1570,
+      "max": 1960
     },
     {
       "id": "gy-036",
@@ -435,9 +328,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1600,
-      "max": 1950,
-      "placeholder": false
+      "min": 1550,
+      "max": 1940
     },
     {
       "id": "gy-037",
@@ -447,21 +339,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1600,
-      "max": 2000,
-      "placeholder": false
-    },
-    {
-      "id": "gy-038",
-      "prompt": "Koje je godine Darwin objavio „Podrijetlo vrsta”?",
-      "image": null,
-      "answer": "1859",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1700,
-      "max": 2000,
-      "placeholder": false
+      "min": 1520,
+      "max": 1970
     },
     {
       "id": "gy-039",
@@ -471,9 +350,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1750,
-      "max": 2000,
-      "placeholder": false
+      "min": 1650,
+      "max": 1930
     },
     {
       "id": "gy-040",
@@ -483,21 +361,19 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1750,
-      "max": 2000,
-      "placeholder": false
+      "min": 1670,
+      "max": 1950
     },
     {
       "id": "gy-041",
-      "prompt": "Koje je godine puštena u promet zagrebačka uspinjača?",
+      "prompt": "Koje je godine izgrađena zagrebačka uspinjača?",
       "image": null,
       "answer": "1890",
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1750,
-      "max": 2000,
-      "placeholder": false
+      "min": 1700,
+      "max": 1980
     },
     {
       "id": "gy-042",
@@ -507,9 +383,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1800,
-      "max": 2000,
-      "placeholder": false
+      "min": 1850,
+      "max": 2030
     },
     {
       "id": "gy-043",
@@ -519,9 +394,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1850,
-      "max": 2000,
-      "placeholder": false
+      "min": 1870,
+      "max": 2030
     },
     {
       "id": "gy-044",
@@ -532,8 +406,7 @@
       "options": null,
       "funFact": null,
       "min": 1900,
-      "max": 2020,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "gy-045",
@@ -543,9 +416,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1850,
-      "max": 2020,
-      "placeholder": false
+      "min": 1910,
+      "max": 2030
     },
     {
       "id": "gy-046",
@@ -555,21 +427,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1900,
-      "max": 2020,
-      "placeholder": false
-    },
-    {
-      "id": "gy-047",
-      "prompt": "Koje je godine u Zagrebu održana Univerzijada?",
-      "image": null,
-      "answer": "1987",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1950,
-      "max": 2020,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "gy-048",
@@ -579,9 +438,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1900,
-      "max": 2020,
-      "placeholder": false
+      "min": 1880,
+      "max": 2030
     },
     {
       "id": "gy-049",
@@ -592,8 +450,7 @@
       "options": null,
       "funFact": null,
       "min": 1900,
-      "max": 2020,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "gy-050",
@@ -603,21 +460,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1960,
-      "max": 2020,
-      "placeholder": false
-    },
-    {
-      "id": "gy-051",
-      "prompt": "Koje je godine poginuo Dražen Petrović?",
-      "image": null,
-      "answer": "1993",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1950,
-      "max": 2022,
-      "placeholder": false
+      "min": 1900,
+      "max": 2030
     },
     {
       "id": "gy-052",
@@ -627,9 +471,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2022,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "gy-053",
@@ -639,9 +482,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1970,
-      "max": 2022,
-      "placeholder": false
+      "min": 1940,
+      "max": 2030
     },
     {
       "id": "gy-054",
@@ -651,9 +493,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1980,
-      "max": 2022,
-      "placeholder": false
+      "min": 1960,
+      "max": 2030
     },
     {
       "id": "gy-055",
@@ -663,9 +504,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1990,
-      "max": 2023,
-      "placeholder": false
+      "min": 1960,
+      "max": 2030
     },
     {
       "id": "sr-001",
@@ -675,9 +515,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-002",
@@ -687,9 +526,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-003",
@@ -699,9 +537,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-004",
@@ -711,9 +548,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-005",
@@ -723,9 +559,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-006",
@@ -735,9 +570,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-007",
@@ -747,9 +581,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-008",
@@ -759,9 +592,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-009",
@@ -771,9 +603,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-010",
@@ -783,21 +614,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
-    },
-    {
-      "id": "sr-011",
-      "prompt": "Koje je godine Goran Ivanišević osvojio Wimbledon?",
-      "image": null,
-      "answer": "2001",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-012",
@@ -807,9 +625,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-013",
@@ -819,9 +636,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-014",
@@ -831,9 +647,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-015",
@@ -843,9 +658,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-016",
@@ -855,9 +669,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-017",
@@ -867,9 +680,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-018",
@@ -879,9 +691,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-019",
@@ -891,9 +702,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-020",
@@ -903,9 +713,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-021",
@@ -915,9 +724,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-022",
@@ -927,9 +735,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-023",
@@ -939,9 +746,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-024",
@@ -951,9 +757,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-025",
@@ -963,9 +768,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-026",
@@ -975,9 +779,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-027",
@@ -987,9 +790,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-028",
@@ -999,9 +801,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-029",
@@ -1011,9 +812,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-030",
@@ -1023,9 +823,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-031",
@@ -1035,9 +834,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-032",
@@ -1047,9 +845,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-033",
@@ -1059,9 +856,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-034",
@@ -1071,9 +867,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-035",
@@ -1083,9 +878,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-036",
@@ -1095,9 +889,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-037",
@@ -1107,9 +900,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-038",
@@ -1119,9 +911,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-039",
@@ -1131,9 +922,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-040",
@@ -1143,9 +933,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-041",
@@ -1155,9 +944,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-042",
@@ -1167,9 +955,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-043",
@@ -1179,9 +966,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-044",
@@ -1191,9 +977,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-045",
@@ -1203,9 +988,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-046",
@@ -1215,9 +999,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-047",
@@ -1227,9 +1010,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-048",
@@ -1239,9 +1021,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-049",
@@ -1251,9 +1032,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-050",
@@ -1263,9 +1043,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-051",
@@ -1275,9 +1054,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-052",
@@ -1287,9 +1065,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-053",
@@ -1299,9 +1076,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-054",
@@ -1311,9 +1087,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-055",
@@ -1323,9 +1098,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-056",
@@ -1335,9 +1109,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-057",
@@ -1347,9 +1120,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-058",
@@ -1359,9 +1131,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sr-059",
@@ -1371,9 +1142,8 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "min": 1930,
+      "max": 2030
     },
     {
       "id": "sy-001",
@@ -1384,8 +1154,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-002",
@@ -1396,8 +1165,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-003",
@@ -1408,8 +1176,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-004",
@@ -1420,8 +1187,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-005",
@@ -1432,8 +1198,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-006",
@@ -1444,8 +1209,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-007",
@@ -1456,8 +1220,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-008",
@@ -1468,8 +1231,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-009",
@@ -1480,8 +1242,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-010",
@@ -1492,8 +1253,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": true
+      "max": 2030
     },
     {
       "id": "sy-011",
@@ -1504,8 +1264,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-012",
@@ -1516,8 +1275,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-013",
@@ -1528,8 +1286,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-014",
@@ -1540,8 +1297,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-015",
@@ -1552,8 +1308,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-016",
@@ -1564,8 +1319,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-017",
@@ -1576,8 +1330,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-018",
@@ -1588,8 +1341,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-019",
@@ -1600,8 +1352,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-020",
@@ -1612,8 +1363,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-021",
@@ -1624,8 +1374,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-022",
@@ -1636,8 +1385,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-023",
@@ -1648,8 +1396,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-024",
@@ -1660,8 +1407,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-025",
@@ -1672,8 +1418,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-026",
@@ -1684,8 +1429,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-027",
@@ -1696,8 +1440,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-028",
@@ -1708,8 +1451,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-029",
@@ -1720,8 +1462,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-030",
@@ -1732,8 +1473,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-031",
@@ -1744,8 +1484,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-032",
@@ -1756,8 +1495,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-033",
@@ -1768,8 +1506,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-034",
@@ -1780,8 +1517,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-035",
@@ -1792,8 +1528,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-036",
@@ -1804,8 +1539,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-037",
@@ -1816,8 +1550,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-038",
@@ -1828,8 +1561,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-039",
@@ -1840,8 +1572,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-040",
@@ -1852,8 +1583,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-041",
@@ -1864,8 +1594,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-042",
@@ -1876,8 +1605,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-043",
@@ -1888,8 +1616,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-044",
@@ -1900,8 +1627,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-045",
@@ -1912,8 +1638,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-046",
@@ -1924,8 +1649,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-047",
@@ -1936,8 +1660,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-048",
@@ -1948,8 +1671,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-049",
@@ -1960,8 +1682,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-050",
@@ -1972,8 +1693,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-051",
@@ -1984,8 +1704,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-052",
@@ -1996,8 +1715,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-053",
@@ -2008,8 +1726,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-054",
@@ -2020,8 +1737,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-055",
@@ -2032,8 +1748,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-056",
@@ -2044,8 +1759,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-057",
@@ -2056,8 +1770,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-058",
@@ -2068,8 +1781,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-059",
@@ -2080,8 +1792,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-060",
@@ -2092,8 +1803,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     },
     {
       "id": "sy-061",
@@ -2104,8 +1814,7 @@
       "options": null,
       "funFact": null,
       "min": 1950,
-      "max": 2025,
-      "placeholder": false
+      "max": 2030
     }
   ]
 }

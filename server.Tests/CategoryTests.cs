@@ -266,7 +266,8 @@ public class CategoryTests
         Assert.False(room.PlayerNext(ivo, At(0)));
         Assert.Equal(Phases.Lobby, room.Phase);
 
-        Assert.True(room.PlayerNext(ana, At(0))); // starts the game
+        Assert.False(room.PlayerNext(ana, At(0))); // the menu is where a game starts, not this button
+        Assert.True(room.Start(At(0)));
         Assert.Equal(Phases.RoundIntro, room.Phase);
         Assert.Equal("Dalje", Button(ana, 1));
         Assert.True(room.PlayerNext(ana, At(1)));

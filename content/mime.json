@@ -4,6 +4,12 @@
   "mode": "pairs",
   "title": "Pantomima",
   "intro": "Bez ijedne riječi i bez zvukova: jedan iz tima glumi ono što piše na mobitelu, partner upisuje što vidi.",
+  "howTo": [
+    "Jedan iz tima vidi riječ na mobitelu i glumi je bez glasa.",
+    "Suigrači upisuju što misle da glumi.",
+    "Svaki pogodak nosi bodove timu; tešku riječ možeš preskočiti."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 75,
   "defaultQuestions": 2,
   "verb": "glumi",

@@ -5,6 +5,11 @@
   "category": "General knowledge",
   "title": "Quick finale",
   "intro": "Ten short questions, very little time, double points. Anyone can still win.",
+  "howTo": [
+    "The questions come fast, one after another.",
+    "Pick one of the four answers; there is little time.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 8,
   "defaultQuestions": 10,
   "questions": [
@@ -20,38 +25,7 @@
         "Vienna",
         "Budapest"
       ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "fi-002",
-      "prompt": "Capital of Egypt?",
-      "image": null,
-      "answer": "Cairo",
-      "accepted": null,
-      "options": [
-        "Cairo",
-        "Alexandria",
-        "Tunis",
-        "Luxor"
-      ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "fi-003",
-      "prompt": "Capital of Argentina?",
-      "image": null,
-      "answer": "Buenos Aires",
-      "accepted": null,
-      "options": [
-        "Santiago",
-        "Lima",
-        "Montevideo",
-        "Buenos Aires"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-004",
@@ -65,8 +39,7 @@
         "Seville",
         "Valencia"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-005",
@@ -80,8 +53,7 @@
         "Ki",
         "Ox"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-006",
@@ -95,23 +67,7 @@
         "Si",
         "Ag"
       ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "fi-007",
-      "prompt": "The hardest natural mineral?",
-      "image": null,
-      "answer": "Diamond",
-      "accepted": null,
-      "options": [
-        "Corundum",
-        "Diamond",
-        "Topaz",
-        "Quartz"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-008",
@@ -125,8 +81,7 @@
         "13",
         "14"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-009",
@@ -140,8 +95,7 @@
         "1400",
         "1640"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-010",
@@ -155,8 +109,7 @@
         "Van Gogh",
         "Dalí"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-011",
@@ -170,8 +123,7 @@
         "Camus",
         "Saint-Exupéry"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-012",
@@ -185,8 +137,7 @@
         "Chekhov",
         "Pushkin"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-013",
@@ -200,8 +151,7 @@
         "Kilimanjaro",
         "Mount Everest"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-014",
@@ -215,8 +165,7 @@
         "Drava",
         "Kupa"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-015",
@@ -230,8 +179,7 @@
         "Sava",
         "Elbe"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-016",
@@ -245,8 +193,7 @@
         "Poreč",
         "Pula"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-017",
@@ -260,8 +207,7 @@
         "Zadar",
         "Dubrovnik"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-018",
@@ -275,8 +221,7 @@
         "Rupee",
         "Yen"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-019",
@@ -290,23 +235,7 @@
         "Zloty",
         "Lev"
       ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "fi-020",
-      "prompt": "How many volleyball players per team are on the court?",
-      "image": null,
-      "answer": "6",
-      "accepted": null,
-      "options": [
-        "5",
-        "6",
-        "7",
-        "8"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-021",
@@ -320,8 +249,7 @@
         "6",
         "7"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-022",
@@ -335,8 +263,7 @@
         "Tennis",
         "Rugby"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-023",
@@ -350,8 +277,7 @@
         "Europe",
         "North America"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-024",
@@ -365,8 +291,7 @@
         "Atlantic",
         "Southern"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-025",
@@ -380,8 +305,7 @@
         "Camel",
         "Giraffe"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-026",
@@ -395,8 +319,7 @@
         "10",
         "6"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-027",
@@ -410,23 +333,7 @@
         "Lamb",
         "Kid"
       ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "fi-028",
-      "prompt": "Lead singer of Queen?",
-      "image": null,
-      "answer": "Freddie Mercury",
-      "accepted": null,
-      "options": [
-        "Mick Jagger",
-        "Bono",
-        "Sting",
-        "Freddie Mercury"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-029",
@@ -440,8 +347,7 @@
         "Madonna",
         "Stevie Wonder"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-030",
@@ -455,8 +361,7 @@
         "Denmark",
         "Netherlands"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-031",
@@ -470,8 +375,7 @@
         "Vanna",
         "Severina"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-032",
@@ -485,8 +389,7 @@
         "Rocky",
         "Predator"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-033",
@@ -500,8 +403,7 @@
         "Saturn",
         "Mercury"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-034",
@@ -515,8 +417,7 @@
         "D",
         "L"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-035",
@@ -530,8 +431,7 @@
         "Lime",
         "Avocado"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-036",
@@ -545,8 +445,7 @@
         "Fusilli",
         "Rigatoni"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-037",
@@ -560,8 +459,7 @@
         "1939",
         "1941"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-038",
@@ -575,23 +473,7 @@
         "Buzz Aldrin",
         "John Glenn"
       ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "fi-039",
-      "prompt": "Which organ produces insulin?",
-      "image": null,
-      "answer": "Pancreas",
-      "accepted": null,
-      "options": [
-        "Liver",
-        "Kidney",
-        "Pancreas",
-        "Spleen"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-040",
@@ -605,8 +487,7 @@
         "Polaris",
         "Alpha Centauri"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-041",
@@ -620,8 +501,7 @@
         "Naples",
         "Turin"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-042",
@@ -635,23 +515,7 @@
         "Bonn",
         "Hamburg"
       ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "fi-043",
-      "prompt": "Capital of Japan?",
-      "image": null,
-      "answer": "Tokyo",
-      "accepted": null,
-      "options": [
-        "Kyoto",
-        "Osaka",
-        "Seoul",
-        "Tokyo"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-044",
@@ -665,8 +529,7 @@
         "Belgrade",
         "Podgorica"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-045",
@@ -680,8 +543,7 @@
         "Bratislava",
         "Warsaw"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-046",
@@ -695,8 +557,7 @@
         "Gothenburg",
         "Copenhagen"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-047",
@@ -710,8 +571,7 @@
         "Celje",
         "Ljubljana"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-048",
@@ -725,8 +585,7 @@
         "C",
         "Cu"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-049",
@@ -740,8 +599,7 @@
         "Hl",
         "Hi"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-050",
@@ -755,8 +613,7 @@
         "58",
         "64"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-051",
@@ -770,8 +627,7 @@
         "60",
         "90"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-052",
@@ -785,8 +641,7 @@
         "3600",
         "1440"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-053",
@@ -800,8 +655,7 @@
         "D",
         "M"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-054",
@@ -815,8 +669,7 @@
         "Sophocles",
         "Ovid"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-055",
@@ -830,8 +683,7 @@
         "Petar Hektorović",
         "Marko Marulić"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-056",
@@ -845,8 +697,7 @@
         "Picasso",
         "Goya"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-057",
@@ -860,8 +711,7 @@
         "Raphael",
         "Titian"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-058",
@@ -875,8 +725,7 @@
         "Lake Prokljan",
         "Kozjak"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-059",
@@ -890,8 +739,7 @@
         "Thames",
         "Seine"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-060",
@@ -905,8 +753,7 @@
         "Poreč",
         "Zadar"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-061",
@@ -920,8 +767,7 @@
         "Zadar",
         "Šibenik"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-062",
@@ -935,8 +781,7 @@
         "Forint",
         "Euro"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-063",
@@ -950,8 +795,7 @@
         "8",
         "7"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-064",
@@ -965,8 +809,7 @@
         "3",
         "5"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-065",
@@ -980,8 +823,7 @@
         "High jump",
         "Shot put"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-066",
@@ -995,8 +837,7 @@
         "Discus throw",
         "Triple jump"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-067",
@@ -1010,8 +851,7 @@
         "Colombia",
         "Brazil"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-068",
@@ -1025,8 +865,7 @@
         "Antarctica",
         "North America"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-069",
@@ -1040,8 +879,7 @@
         "Condor",
         "Albatross"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-070",
@@ -1055,8 +893,7 @@
         "Calf",
         "Foal"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-071",
@@ -1070,8 +907,7 @@
         "Mick Jagger",
         "Bono"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-072",
@@ -1085,8 +921,7 @@
         "Oliver Dragojević",
         "Tedi Spalato"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-073",
@@ -1100,8 +935,7 @@
         "England",
         "Canada"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-074",
@@ -1115,8 +949,7 @@
         "Whitney Houston",
         "Kylie Minogue"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-075",
@@ -1130,8 +963,7 @@
         "Dune",
         "Star Wars"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-076",
@@ -1145,8 +977,7 @@
         "Leonardo DiCaprio",
         "Matt Damon"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-077",
@@ -1160,8 +991,7 @@
         "9",
         "10"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-078",
@@ -1175,8 +1005,7 @@
         "Spinach",
         "Rocket"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-079",
@@ -1190,8 +1019,7 @@
         "Milk",
         "Soy"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-080",
@@ -1205,8 +1033,7 @@
         "1945",
         "1946"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-081",
@@ -1220,8 +1047,7 @@
         "1992",
         "1995"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-082",
@@ -1235,8 +1061,7 @@
         "Spleen",
         "Pancreas"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-083",
@@ -1250,8 +1075,7 @@
         "14",
         "12"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-084",
@@ -1265,8 +1089,7 @@
         "Panda",
         "Koala"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "fi-085",
@@ -1280,8 +1103,7 @@
         "12",
         "16"
       ],
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

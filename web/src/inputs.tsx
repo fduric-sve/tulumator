@@ -1,4 +1,5 @@
-import { lazy, Suspense, useState, type FC, type FormEvent } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type FC, type FormEvent } from 'react'
+import { jpegUnder, photoCanvas } from './picture'
 import { DrawInput } from './draw'
 import { PathInput } from './path'
 import { LETTERS, type InputSpec, type SubmitResult } from './types'
@@ -10,6 +11,10 @@ export type InputProps = {
   submit: (value: unknown) => Promise<SubmitResult>
   /** Live side channel for the drawing input. */
   stroke?: (batch: unknown) => void
+  /** Sends a picture (the "photo" input): it goes over HTTP, not through the hub. */
+  photo?: (jpeg: Blob) => Promise<SubmitResult>
+  /** What the player already sent in this step, so a refreshed page shows it again. */
+  sent?: unknown
 }
 
 /** Sends a value once; exposes the server's refusal so the player can try again. */
@@ -28,8 +33,8 @@ function useSend(submit: InputProps['submit']) {
 }
 
 /** Big buttons: `choice` for answers (A, B, C…), `vote` for players or other people's answers. */
-function ChoiceInput({ spec, submit }: InputProps) {
-  const [picked, setPicked] = useState<number | null>(null)
+function ChoiceInput({ spec, submit, sent }: InputProps) {
+  const [picked, setPicked] = useState<number | null>(typeof sent === 'number' ? sent : null)
   const { error, send } = useSend(submit)
   const pick = async (index: number) => {
     setPicked(index)
@@ -49,6 +54,7 @@ function ChoiceInput({ spec, submit }: InputProps) {
             onClick={() => pick(i)}
           >
             {!vote && <span className="letter">{LETTERS[i]}</span>}
+            {spec.images?.[i] && <img className="thumb" src={spec.images[i]} alt="" />}
             <span>{option}</span>
           </button>
         )
@@ -62,15 +68,18 @@ function ChoiceInput({ spec, submit }: InputProps) {
 function TextInput({ spec, submit }: InputProps) {
   const [text, setText] = useState('')
   const { busy, error, send } = useSend(submit)
+  const field = useRef<HTMLInputElement>(null)
   const go = async (e: FormEvent) => {
     e.preventDefault()
     if (await send(text)) setText('')
+    field.current?.focus() // a step that takes many answers: the keyboard stays up for the next one
   }
   return (
     <form className="entry" onSubmit={go}>
-      <input value={text} onChange={e => setText(e.target.value)} maxLength={100} autoComplete="off" autoFocus enterKeyHint="send" aria-label="Odgovor" />
+      <input ref={field} value={text} onChange={e => setText(e.target.value)} maxLength={100} autoComplete="off" autoFocus enterKeyHint="send" aria-label="Odgovor" />
       {error && <p className="error">{error}</p>}
-      <button className="big" disabled={busy || !text.trim()}>
+      {/* The tap must not take the focus (and with it the keyboard) away from the field. */}
+      <button className="big" disabled={busy || !text.trim()} onMouseDown={e => e.preventDefault()}>
         Pošalji
       </button>
       {spec.entries && (
@@ -279,7 +288,54 @@ function PadsInput({ spec, submit }: InputProps) {
   )
 }
 
+/** A photo taken on the spot: the camera opens from a file field (that works over plain HTTP), then look, and send or retake. */
+function PhotoInput({ photo }: InputProps) {
+  const [shot, setShot] = useState<File | null>(null)
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+  const preview = useMemo(() => shot && URL.createObjectURL(shot), [shot])
+  useEffect(() => () => void (preview && URL.revokeObjectURL(preview)), [preview])
+  const send = async () => {
+    setBusy(true)
+    setError('')
+    // 960 px on the long side and under 190 KB: plenty for a TV, and quick over any Wi-Fi.
+    const jpeg = await photoCanvas(shot!, 960).then(canvas => jpegUnder(canvas, 190_000), () => null)
+    const result: SubmitResult = jpeg && photo ? await photo(jpeg) : { ok: false, error: 'Ta se slika ne može učitati. Probaj drugu.' }
+    setBusy(false)
+    if (!result.ok) setError(result.error ?? 'Slika nije prihvaćena.')
+  }
+  const camera = (
+    <input
+      type="file"
+      accept="image/*"
+      capture="environment"
+      onChange={e => {
+        setShot(e.target.files?.[0] ?? shot)
+        setError('')
+        e.target.value = ''
+      }}
+    />
+  )
+  return (
+    <div className="entry photo-entry">
+      {preview && <img className="shot" src={preview} alt="" />}
+      {error && <p className="error">{error}</p>}
+      {shot ? (
+        <>
+          <button className="big" disabled={busy} onClick={send}>
+            Pošalji
+          </button>
+          <label className="big quiet upload">Ponovi{camera}</label>
+        </>
+      ) : (
+        <label className="big upload shoot">Slikaj{camera}</label>
+      )}
+    </div>
+  )
+}
+
 export const inputs: Record<string, FC<InputProps>> = {
+  photo: PhotoInput,
   choice: ChoiceInput,
   vote: ChoiceInput,
   text: TextInput,

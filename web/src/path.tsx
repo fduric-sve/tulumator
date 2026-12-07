@@ -7,15 +7,26 @@ export function PathGrid({ size, marks, path, onCell }: { size: number; marks: n
   const drawing = useRef(false)
   const x = (cell: number) => (cell % size) + 0.5
   const y = (cell: number) => Math.floor(cell / size) + 0.5
-  const cellAt = (e: PointerEvent) => {
-    const box = svg.current!.getBoundingClientRect()
-    const column = Math.floor(((e.clientX - box.left) / box.width) * size)
-    const row = Math.floor(((e.clientY - box.top) / box.height) * size)
-    return column < 0 || row < 0 || column >= size || row >= size ? null : row * size + column
-  }
+  // Where the finger was last, in cells. A fast drag skips cells between two events, so the way from there to here
+  // is walked in quarter-cell steps and every cell on it is reported.
+  const from = useRef<{ x: number; y: number; cell: number | null }>({ x: 0, y: 0, cell: null })
   const touch = (e: PointerEvent, start: boolean) => {
-    const cell = cellAt(e)
-    if (cell != null) onCell?.(cell, start)
+    const box = svg.current!.getBoundingClientRect()
+    const to = { x: ((e.clientX - box.left) / box.width) * size, y: ((e.clientY - box.top) / box.height) * size }
+    if (start) from.current = { ...to, cell: null }
+    const { x, y } = from.current
+    const steps = Math.max(1, Math.ceil(Math.hypot(to.x - x, to.y - y) * 4))
+    for (let i = 1; i <= steps; i++) {
+      const column = Math.floor(x + ((to.x - x) * i) / steps)
+      const row = Math.floor(y + ((to.y - y) * i) / steps)
+      if (column < 0 || row < 0 || column >= size || row >= size) continue
+      const cell = row * size + column
+      if (cell === from.current.cell) continue
+      from.current.cell = cell
+      onCell?.(cell, start)
+    }
+    from.current.x = to.x
+    from.current.y = to.y
   }
   const line = path ?? []
 
@@ -66,33 +77,53 @@ export function PathInput({ spec, submit }: InputProps) {
     if (!result.ok) setError(result.error ?? 'Put nije prihvaćen.')
   }
 
+  // One cell further along the rules, or the same path when the cell cannot be entered.
+  const step = (now: number[], cell: number, start: boolean): number[] => {
+    const at = now.indexOf(cell)
+    const last = now[now.length - 1]
+    if (now.length === 0) return cell === marks[0] ? [cell] : now
+    // Touching the line again takes it back to that cell: one step while dragging, anywhere with a fresh touch.
+    if (at >= 0) return start || at === now.length - 2 ? now.slice(0, at + 1) : now
+    const near = Math.abs((cell % size) - (last % size)) + Math.abs(Math.floor(cell / size) - Math.floor(last / size)) === 1
+    // The numbers have to come in order: only the next one may be entered.
+    const due = marks.find(mark => !now.includes(mark))
+    return near && (!marks.includes(cell) || cell === due) ? [...now, cell] : now
+  }
+
+  // Several cells can arrive within one touch event, so the path so far is kept in a ref as well as in state.
+  const current = useRef<number[]>([])
+  const set = (next: number[]) => {
+    current.current = next
+    setPath(next)
+    setError('')
+  }
   const onCell = (cell: number, start: boolean) => {
-    setPath(now => {
-      const at = now.indexOf(cell)
-      const last = now[now.length - 1]
-      let next = now
-      if (now.length === 0) next = cell === marks[0] ? [cell] : now
-      // Touching the line again takes it back to that cell: one step while dragging, anywhere with a fresh touch.
-      else if (at >= 0) next = start || at === now.length - 2 ? now.slice(0, at + 1) : now
-      else {
-        const near = Math.abs((cell % size) - (last % size)) + Math.abs(Math.floor(cell / size) - Math.floor(last / size)) === 1
-        // The numbers have to come in order: only the next one may be entered.
-        const due = marks.find(mark => !now.includes(mark))
-        if (near && (!marks.includes(cell) || cell === due)) next = [...now, cell]
-      }
-      if (next !== now) {
-        setError('')
-        if (next.length === size * size && next[next.length - 1] === marks[marks.length - 1]) void send(next)
-      }
-      return next
-    })
+    const now = current.current
+    let next = step(now, cell, start)
+    const last = now[now.length - 1]
+    // Cutting a corner lands on the cell diagonally across: go round through whichever neighbour the rules allow.
+    if (next === now && !start && now.length > 0 && !now.includes(cell)) {
+      const dx = (cell % size) - (last % size)
+      const dy = Math.floor(cell / size) - Math.floor(last / size)
+      if (Math.abs(dx) === 1 && Math.abs(dy) === 1)
+        for (const via of [last + dx, last + dy * size]) {
+          const round = now.includes(via) ? now : step(step(now, via, false), cell, false)
+          if (round.length === now.length + 2) {
+            next = round
+            break
+          }
+        }
+    }
+    if (next === now) return
+    set(next)
+    if (next.length === size * size && next[next.length - 1] === marks[marks.length - 1]) void send(next)
   }
 
   return (
     <div className="entry path-entry">
       <PathGrid size={size} marks={marks} path={path} onCell={onCell} />
       <p className={error ? 'error' : 'hint'}>{error || `Polja: ${path.length}/${size * size}`}</p>
-      <button className="big quiet" onClick={() => setPath([])}>
+      <button className="big quiet" onClick={() => set([])}>
         Obriši put
       </button>
     </div>

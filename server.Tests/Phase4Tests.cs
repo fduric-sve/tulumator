@@ -149,13 +149,13 @@ public class Phase4Tests
         room.Submit(p[0], J(0), At(100)); // the last one standing misses: stays in
         room.Submit(p[1], J(1), At(100)); // out, but right: small points
         room.Tick(At(120));
-        Assert.Equal([1000, 100, 0], p.Select(x => x.Score));
+        Assert.Equal([1000, 250, 0], p.Select(x => x.Score));
         Assert.Contains("Nitko ne ispada", View(room, 121).GetProperty("Question").GetProperty("Note").GetString());
 
         NextQuestion(room, 200);
         room.Submit(p[0], J(1), At(200));
         room.Tick(At(220));
-        Assert.Equal([1000 + 1000 + 500, 100, 0], p.Select(x => x.Score)); // survivor bonus on the last question
+        Assert.Equal([1000 + 1000 + 500, 250, 0], p.Select(x => x.Score)); // survivor bonus on the last question
     }
 
     // ---- Higher or lower ----
@@ -179,8 +179,8 @@ public class Phase4Tests
         room.Submit(p[1], J(0), At(201));
         room.Tick(At(220));
 
-        Assert.Equal(100 + 200 + 300 + 200, p[0].Score); // the third in a row also earns the streak bonus every game has
-        Assert.Equal(100 + 0 + 100, p[1].Score);
+        Assert.Equal(300 + 400 + 500 + 200, p[0].Score); // the third in a row also earns the streak bonus every game has
+        Assert.Equal(300 + 0 + 300, p[1].Score);
         Assert.NotEmpty(new HigherLowerRound().Validate(Q(new { id = "x", prompt = "?", a = "A", b = "B", aValue = 1, bValue = 1 })));
     }
 
@@ -201,22 +201,24 @@ public class Phase4Tests
         foreach (var (ana, ivo) in new[] { (1, 1), (1, 0), (0, 0) })
         {
             Assert.StartsWith("Q#", room.Phase);
-            Assert.Equal(JsonValueKind.Null, Me(room, p[2], t).GetProperty("Input").ValueKind); // spectators watch
+            Assert.Equal("choice", Me(room, p[2], t).GetProperty("Input").GetProperty("Type").GetString()); // the others answer along
             room.Submit(p[0], J(ana), At(t));
             room.Submit(p[1], J(ivo), At(t));
+            room.Submit(p[2], J(1), At(t)); // Mia: right every time
+            room.Submit(p[3], J(0), At(t)); // Luka: wrong every time
             Assert.StartsWith("Show#", room.Phase);
             room.Next(At(t));
             t++;
         }
 
         Assert.Equal(Phases.Reveal, room.Phase);
-        Assert.Equal([1000, 0, 300, 0], p.Select(x => x.Score));
+        Assert.Equal([1000, 0, 300 + 3 * 100, 0], p.Select(x => x.Score)); // Mia: her bet, and 100 for each right answer
         Assert.Contains("Ana 2 : 1 Ivo", View(room, t).GetProperty("Question").GetProperty("Title").GetString());
         Assert.Contains("Pobjeda: Ana", View(room, t).GetProperty("Question").GetProperty("Prompt").GetString());
     }
 
     [Fact]
-    public void Duel_with_two_players_has_no_betting_and_a_full_tie_splits_the_prize()
+    public void Duel_with_two_players_has_no_betting_and_an_empty_duel_pays_nobody()
     {
         var (room, p) = Play(new DuelRound(), Questions("d", 3), players: 2);
         Assert.Equal("Q#0", room.Phase);
@@ -226,7 +228,7 @@ public class Phase4Tests
             room.Next(At(100 + i * 100));
         }
         Assert.Equal(Phases.Reveal, room.Phase);
-        Assert.Equal([500, 500], p.Select(x => x.Score));
+        Assert.Equal([0, 0], p.Select(x => x.Score));
         Assert.Equal(2, new DuelRound().MaxQuestions(GameOf(new DuelRound(), "d", Questions("d", 6)).Def));
     }
 }

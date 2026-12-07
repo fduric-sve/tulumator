@@ -4,7 +4,7 @@ import type { Stroke } from './types'
 
 type Pen = { x: number; y: number } | null
 
-const INK = '#241046'
+const INK = '#17130f' // --ink
 /** Pens on the phone; the last one is the paper's colour and works as an eraser. */
 const PENS = [INK, '#e5322d', '#0a8fd6', '#00a36c', '#ffc21a', '#e0218a', '#8b5a2b', '#ffffff']
 
@@ -79,7 +79,8 @@ export function DrawInput({ stroke }: { stroke?: (batch: unknown) => void }) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const pen = useRef<Pen>(null)
   const pending = useRef<Stroke>({ pts: [] })
-  const drawing = useRef(false)
+  // One finger draws; a second one (or a palm) is ignored.
+  const active = useRef<number | null>(null)
   const [color, setColor] = useState(INK)
 
   const flush = () => {
@@ -90,6 +91,15 @@ export function DrawInput({ stroke }: { stroke?: (batch: unknown) => void }) {
     const id = setInterval(flush, 60)
     return () => clearInterval(id)
   })
+  // What was drawn in the last moment before the step ended still goes out.
+  const last = useRef(flush)
+  last.current = flush
+  useEffect(() => () => last.current(), [])
+  const lift = (e: PointerEvent) => {
+    if (e.pointerId !== active.current) return
+    active.current = null
+    flush()
+  }
 
   const add = (e: PointerEvent, start: boolean) => {
     const box = canvas.current!.getBoundingClientRect()
@@ -126,22 +136,24 @@ export function DrawInput({ stroke }: { stroke?: (batch: unknown) => void }) {
           />
         ))}
       </div>
-      <canvas
-        ref={canvas}
-        className="sketch"
-        width={800}
-        height={600}
-        onPointerDown={e => {
-          e.currentTarget.setPointerCapture(e.pointerId)
-          drawing.current = true
-          add(e, true)
-        }}
-        onPointerMove={e => drawing.current && add(e, false)}
-        onPointerUp={() => {
-          drawing.current = false
-          flush()
-        }}
-      />
+      {/* The easel takes the room that is left; the paper keeps its shape inside it. */}
+      <div className="easel">
+        <canvas
+          ref={canvas}
+          className="sketch"
+          width={800}
+          height={600}
+          onPointerDown={e => {
+            if (active.current != null) return
+            e.currentTarget.setPointerCapture(e.pointerId)
+            active.current = e.pointerId
+            add(e, true)
+          }}
+          onPointerMove={e => e.pointerId === active.current && add(e, false)}
+          onPointerUp={lift}
+          onPointerCancel={lift}
+        />
+      </div>
       <button className="big quiet" onClick={clear}>
         Obriši sve
       </button>

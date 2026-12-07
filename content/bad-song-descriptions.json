@@ -4,6 +4,11 @@
   "category": "Glazba",
   "title": "Loše opisana pjesma",
   "intro": "Pogodi pjesmu iz najgoreg mogućeg opisa.",
+  "howTo": [
+    "Pročitaj opis pjesme na TV-u.",
+    "Upiši naslov pjesme; sitne tipfelere igra oprašta.",
+    "Točan odgovor nosi bodove, a brži nosi više."
+  ],
   "timeLimitSeconds": 30,
   "defaultQuestions": 4,
   "questions": [
@@ -15,7 +20,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "bs-002",
@@ -27,7 +32,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "bs-003",
@@ -37,7 +42,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "bs-004",
@@ -47,7 +52,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "bs-005",
@@ -59,7 +64,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "bs-006",
@@ -73,7 +78,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "bs-007",
@@ -85,7 +90,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "bs-008",
@@ -95,7 +100,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "bs-009",
@@ -105,7 +110,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-010",
@@ -115,7 +120,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-011",
@@ -127,7 +132,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-012",
@@ -137,7 +142,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-013",
@@ -147,7 +152,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-014",
@@ -157,7 +162,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-015",
@@ -167,7 +172,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-016",
@@ -177,7 +182,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-017",
@@ -187,7 +192,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-018",
@@ -197,7 +202,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-019",
@@ -207,7 +212,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-020",
@@ -219,7 +224,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-021",
@@ -231,7 +236,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-022",
@@ -241,7 +246,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-023",
@@ -251,7 +256,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-024",
@@ -261,7 +266,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-025",
@@ -274,7 +279,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-026",
@@ -284,7 +289,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-027",
@@ -296,7 +301,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-028",
@@ -306,7 +311,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-029",
@@ -316,7 +321,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-030",
@@ -326,7 +331,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-031",
@@ -336,7 +341,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-032",
@@ -348,7 +353,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-033",
@@ -362,7 +367,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-034",
@@ -376,7 +381,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "bs-035",
@@ -388,7 +393,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-036",
@@ -401,7 +406,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-037",
@@ -413,7 +418,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-038",
@@ -423,7 +428,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-039",
@@ -433,7 +438,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-040",
@@ -443,17 +448,19 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-041",
       "prompt": "Pjevač moli da ga se probudi tek kad završi jedan mjesec u godini.",
       "image": null,
       "answer": "Wake Me Up When September Ends",
-      "accepted": [],
+      "accepted": [
+        "When September Ends"
+      ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-042",
@@ -463,7 +470,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-043",
@@ -473,7 +480,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-044",
@@ -483,7 +490,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-045",
@@ -493,7 +500,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-046",
@@ -503,7 +510,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-047",
@@ -513,7 +520,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-048",
@@ -523,7 +530,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-049",
@@ -535,7 +542,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-050",
@@ -545,7 +552,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-051",
@@ -557,7 +564,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "bs-052",
@@ -567,7 +574,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "bs-053",
@@ -577,7 +584,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     }
   ]
 }

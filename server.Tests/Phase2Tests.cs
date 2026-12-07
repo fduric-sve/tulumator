@@ -17,10 +17,11 @@ public class TextMatchTests
     [Theory]
     [InlineData("Gospodar Prstenova!", true)]   // case and punctuation
     [InlineData("gospodar prstenva", true)]     // one typo in a long answer
-    [InlineData("gospodra prstenva", false)]    // too many edits (a swap counts as two)
+    [InlineData("gospodra prstenva", true)]     // a swap of two neighbours is one slip, a dropped letter the other
+    [InlineData("gopsodra prstenva", false)]    // too many edits
     [InlineData("LOTR", true)]                  // accepted alias
-    [InlineData("lotl", true)]                  // one typo in a short answer
-    [InlineData("lott r", true)]                // spacing does not matter
+    [InlineData("lotl", false)]                 // four letters or fewer must be exact
+    [InlineData("lo t r", true)]                // spacing does not matter
     [InlineData("loop", false)]
     [InlineData("gospodarprstenova", true)]
     [InlineData("", false)]
@@ -40,7 +41,7 @@ public class TextMatchTests
     [InlineData("kitten", "sitting", 3)]
     [InlineData("", "abc", 3)]
     [InlineData("isto", "isto", 0)]
-    public void Levenshtein_distance(string a, string b, int expected) => Assert.Equal(expected, TextMatch.Levenshtein(a, b));
+    public void Levenshtein_distance(string a, string b, int expected) => Assert.Equal(expected, TextMatch.Edits(a, b));
 }
 
 public class TextGuessTests
@@ -167,8 +168,7 @@ public class PlaylistTests
     {
         var room = new Room("TEST", Library(), new ScoringConfig());
         room.Join("Ana");
-        var lobby = View(room, 0).GetProperty("Lobby");
-        Assert.Equal(3, lobby.GetProperty("Library").GetArrayLength());
+        Assert.Equal(3, room.Config.Playlist!.Count);
         room.Start(At(0));
         Assert.Equal(["Igra a x5", "Igra b x3", "Igra c x2"], RoundsPlayed(room));
     }
@@ -185,15 +185,15 @@ public class PlaylistTests
     }
 
     [Fact]
-    public void Recommended_playlist_comes_from_config_and_empty_playlist_cannot_start()
+    public void An_empty_playlist_cannot_start()
     {
-        var room = new Room("TEST", Library(), new ScoringConfig(), recommended: ["c", "a", "x"]);
+        var room = new Room("TEST", Library(), new ScoringConfig());
         room.Join("Ana");
-        Assert.Equal(["c", "a"], room.Config.Playlist!.Select(i => i.Id));
+        var all = room.Config.Playlist!;
 
         room.Configure(new GameConfig([]));
         Assert.False(room.Start(At(0)));
-        room.Configure(new GameConfig(View(room, 0).GetProperty("Lobby").GetProperty("Recommended").Deserialize<List<PlaylistItem>>()));
+        room.Configure(new GameConfig(all));
         Assert.True(room.Start(At(0)));
     }
 

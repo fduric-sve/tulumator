@@ -19,17 +19,31 @@ public class GameHub(GameService game) : Hub
     public object? RejoinHost(string code, string hostToken) =>
         game.Find(code) is { } room && room.HostToken == hostToken ? AttachHost(room) : null;
 
-    public void StartGame() => HostAct((room, now) => room.Start(now));
     public void Play(string[] ids, int rounds) => HostAct((room, now) => room.Play(ids, now, rounds));
     public void NextStep() => HostAct((room, now) => room.Next(now));
     public void Pause() => HostAct((room, now) => room.TogglePause(now));
+    public void AddTime() => HostAct((room, now) => room.AddTime(now));
+    public void SetLeader(string playerId) => HostAct((room, _) => room.SetLeader(playerId));
+    public void Resume() => HostAct((room, now) => room.Resume(now));
     public void Skip() => HostAct((room, now) => room.Skip(now));
     public void Reset() => HostAct((room, _) => room.Reset());
     public void ClearScores() => HostAct((room, _) => room.ClearScores());
     public void AdjustScore(string playerId, int delta) => HostAct((room, _) => room.AdjustScore(playerId, delta));
 
-    public void Configure(GameConfig config) => HostAct((room, _) => room.Configure(config));
-    public void HostAction(JsonElement action) => HostAct((room, _) => room.HostAction(action));
+    public void Configure(GameConfig config)
+    {
+        if (IsHost && Room is { } room) game.Configure(room, config);
+    }
+
+    public void HostAction(JsonElement action) => HostAct((room, now) => room.HostAction(action, now));
+
+    // The host's own questions, for the room's language.
+    public object? OwnQuestions() => IsHost && Room is { } room ? game.OwnQuestions(room.Config.Language) : null;
+
+    public object SaveOwnQuestion(string gameId, GameService.OwnQuestion question) =>
+        IsHost && Room is { } room ? game.SaveOwnQuestion(room.Config.Language, gameId, question) : new { ok = false, error = "Nisi voditelj.", id = (string?)null };
+
+    public bool DeleteOwnQuestion(string gameId, string id) => IsHost && Room is { } room && game.DeleteOwnQuestion(room.Config.Language, gameId, id);
 
     public void AddBot()
     {
@@ -48,6 +62,9 @@ public class GameHub(GameService game) : Hub
     }
 
     // ---- players ----
+
+    /// <summary>Before joining: whether the room exists and which of its players are away, so somebody coming back can pick their name.</summary>
+    public object Who(string code) => game.Who(code);
 
     public object Join(string code, string name)
     {
@@ -91,7 +108,7 @@ public class GameHub(GameService game) : Hub
 
     public void UseJoker(string kind, string? targetId = null)
     {
-        if (Room is { } room && Player is { } player) game.Act(room, (r, _) => r.UseJoker(player, kind, targetId));
+        if (Room is { } room && Player is { } player) game.Act(room, (r, now) => r.UseJoker(player, kind, targetId, now));
     }
 
     public void SetAvatar(int avatar)
@@ -141,6 +158,21 @@ public class GameHub(GameService game) : Hub
         if (Room is { } room && Player is { } player) game.Act(room, (r, now) => r.PlayerNext(player, now));
     }
 
+    public void PlayerPause()
+    {
+        if (Room is { } room && Player is { } player) game.Act(room, (r, now) => r.PlayerPause(player, now));
+    }
+
+    public void PlayerAddTime()
+    {
+        if (Room is { } room && Player is { } player) game.Act(room, (r, now) => r.PlayerAddTime(player, now));
+    }
+
+    public void PlayerReset()
+    {
+        if (Room is { } room && Player is { } player) game.Act(room, (r, _) => r.PlayerReset(player));
+    }
+
     public void PlayerPlay(string[] ids)
     {
         if (Room is { } room && Player is { } player) game.Act(room, (r, now) => r.PlayerPlay(player, ids, now));
@@ -167,10 +199,14 @@ public class GameHub(GameService game) : Hub
     public override Task OnDisconnectedAsync(Exception? exception)
     {
         if (Room is { } room)
-            game.Act(room, (r, _) =>
+            game.Act(room, (r, now) =>
             {
                 r.HostConnections.Remove(Context.ConnectionId);
-                if (Player is { } player && player.ConnectionId == Context.ConnectionId) player.ConnectionId = null;
+                if (Player is { } player && player.ConnectionId == Context.ConnectionId)
+                {
+                    player.ConnectionId = null;
+                    r.Dropped(now); // if they stay away, the step stops waiting for them
+                }
                 if (Spectator is { } spectator && spectator.ConnectionId == Context.ConnectionId) spectator.ConnectionId = null;
                 return true;
             });

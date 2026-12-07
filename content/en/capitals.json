@@ -4,61 +4,14 @@
   "category": "Geography",
   "title": "Capital Cities",
   "intro": "Type in the capital city. The biggest city is often not the right answer.",
+  "howTo": [
+    "Read the country on the TV.",
+    "Type its capital; small typos are forgiven.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
-    {
-      "id": "cp-001",
-      "prompt": "What is the capital of Australia?",
-      "image": null,
-      "answer": "Canberra",
-      "accepted": [],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "cp-002",
-      "prompt": "What is the capital of Canada?",
-      "image": null,
-      "answer": "Ottawa",
-      "accepted": [],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "cp-003",
-      "prompt": "What is the capital of Turkey?",
-      "image": null,
-      "answer": "Ankara",
-      "accepted": [],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "cp-004",
-      "prompt": "What is the capital of Brazil?",
-      "image": null,
-      "answer": "Brasília",
-      "accepted": [
-        "Brasilia"
-      ],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "cp-005",
-      "prompt": "What is the capital of New Zealand?",
-      "image": null,
-      "answer": "Wellington",
-      "accepted": [],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
     {
       "id": "cp-006",
       "prompt": "What is the capital of Switzerland?",
@@ -69,17 +22,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "cp-007",
-      "prompt": "What is the capital of Morocco?",
-      "image": null,
-      "answer": "Rabat",
-      "accepted": [],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-008",
@@ -92,7 +35,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-009",
@@ -102,7 +45,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-010",
@@ -115,7 +58,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-011",
@@ -130,7 +73,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-012",
@@ -142,7 +85,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-013",
@@ -152,7 +95,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-014",
@@ -164,7 +107,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-015",
@@ -174,7 +117,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-016",
@@ -184,7 +127,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-017",
@@ -194,7 +137,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-018",
@@ -206,7 +149,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-019",
@@ -216,7 +159,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-020",
@@ -229,7 +172,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-021",
@@ -241,7 +184,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-022",
@@ -253,7 +196,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-023",
@@ -266,7 +209,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-024",
@@ -276,7 +219,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-025",
@@ -286,7 +229,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-026",
@@ -296,7 +239,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-027",
@@ -308,7 +251,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-028",
@@ -318,7 +261,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-029",
@@ -328,7 +271,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-030",
@@ -338,7 +281,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-031",
@@ -350,7 +293,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-032",
@@ -360,7 +303,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-033",
@@ -370,7 +313,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-034",
@@ -380,7 +323,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-035",
@@ -390,7 +333,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-036",
@@ -402,7 +345,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-037",
@@ -412,7 +355,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-038",
@@ -422,7 +365,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-039",
@@ -437,7 +380,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-040",
@@ -449,7 +392,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-041",
@@ -461,7 +404,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-042",
@@ -471,7 +414,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-043",
@@ -481,7 +424,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-044",
@@ -493,39 +436,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "cp-045",
-      "prompt": "What is the capital of Portugal?",
-      "image": null,
-      "answer": "Lisbon",
-      "accepted": [
-        "Lisboa"
-      ],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "cp-046",
-      "prompt": "What is the capital of Ireland?",
-      "image": null,
-      "answer": "Dublin",
-      "accepted": [],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "cp-047",
-      "prompt": "What is the capital of Norway?",
-      "image": null,
-      "answer": "Oslo",
-      "accepted": [],
-      "options": null,
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-048",
@@ -535,7 +446,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-049",
@@ -548,7 +459,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-050",
@@ -558,7 +469,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-051",
@@ -568,7 +479,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-052",
@@ -578,7 +489,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-053",
@@ -588,7 +499,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-054",
@@ -598,7 +509,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-055",
@@ -608,7 +519,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cp-056",
@@ -621,7 +532,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-057",
@@ -631,7 +542,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-058",
@@ -643,7 +554,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-059",
@@ -655,7 +566,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-060",
@@ -665,7 +576,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-061",
@@ -677,7 +588,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-062",
@@ -687,7 +598,7 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cp-063",
@@ -699,7 +610,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "cp-064",
@@ -712,7 +623,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     }
   ]
 }

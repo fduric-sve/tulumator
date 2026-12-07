@@ -4,6 +4,12 @@
   "category": "General knowledge",
   "title": "Am I the closest?",
   "intro": "Type in a number. Once all the answers are revealed, say whether you think you are the closest.",
+  "howTo": [
+    "Type your estimate of the number.",
+    "Look at all the answers on the TV and say if yours is closest.",
+    "Closeness scores, and judging yourself right scores extra."
+  ],
+  "bestMin": 3,
   "timeLimitSeconds": 25,
   "defaultQuestions": 4,
   "questions": [
@@ -15,8 +21,7 @@
       "accepted": null,
       "options": null,
       "funFact": "A new antenna installed in 2022 made it six metres taller.",
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "dw-002",
@@ -26,8 +31,7 @@
       "accepted": null,
       "options": null,
       "funFact": "Among them are 188 staff bedrooms and 92 offices.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-003",
@@ -37,8 +41,7 @@
       "accepted": null,
       "options": null,
       "funFact": "Each capsule weighs about 10 tonnes.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-004",
@@ -48,8 +51,7 @@
       "accepted": null,
       "options": null,
       "funFact": "It was only finished in 1880, after a break of almost three centuries.",
-      "unit": "years",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "dw-005",
@@ -59,8 +61,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "dw-006",
@@ -70,8 +71,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "dw-007",
@@ -81,8 +81,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "dw-008",
@@ -92,19 +91,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
-    },
-    {
-      "id": "dw-009",
-      "prompt": "How many seconds did the Wright brothers' first flight in 1903 last?",
-      "image": null,
-      "answer": "12",
-      "accepted": null,
-      "options": null,
-      "funFact": "The aircraft covered only about 37 metres.",
-      "unit": "s",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "dw-010",
@@ -114,8 +101,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "dw-011",
@@ -125,8 +111,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-012",
@@ -136,8 +121,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-013",
@@ -147,8 +131,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-014",
@@ -158,8 +141,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "dw-015",
@@ -169,8 +151,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "cm",
-      "placeholder": false
+      "unit": "cm"
     },
     {
       "id": "dw-016",
@@ -180,8 +161,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "cm",
-      "placeholder": false
+      "unit": "cm"
     },
     {
       "id": "dw-017",
@@ -191,8 +171,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-018",
@@ -202,8 +181,7 @@
       "accepted": null,
       "options": null,
       "funFact": "The board is a grid of 19 × 19 lines.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-019",
@@ -213,8 +191,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-020",
@@ -224,8 +201,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-021",
@@ -235,8 +211,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "ml",
-      "placeholder": false
+      "unit": "ml"
     },
     {
       "id": "dw-022",
@@ -246,8 +221,7 @@
       "accepted": null,
       "options": null,
       "funFact": "That is exactly 42 US gallons.",
-      "unit": "l",
-      "placeholder": false
+      "unit": "l"
     },
     {
       "id": "dw-023",
@@ -257,8 +231,7 @@
       "accepted": null,
       "options": null,
       "funFact": "At first it was sold under the name \"Vegeta 40\".",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-024",
@@ -268,8 +241,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-025",
@@ -279,8 +251,7 @@
       "accepted": null,
       "options": null,
       "funFact": "Both feet together contain roughly a quarter of all the bones in the body.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-026",
@@ -290,8 +261,7 @@
       "accepted": null,
       "options": null,
       "funFact": "Eight bones form the cranium and fourteen the face.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-027",
@@ -301,8 +271,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-028",
@@ -312,8 +281,7 @@
       "accepted": null,
       "options": null,
       "funFact": "Two large compound eyes and three small simple eyes on top of the head.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-029",
@@ -323,8 +291,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "dw-030",
@@ -334,8 +301,7 @@
       "accepted": null,
       "options": null,
       "funFact": "To be precise, 122 years and 164 days.",
-      "unit": "years",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "dw-031",
@@ -345,8 +311,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "years",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "dw-032",
@@ -356,8 +321,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km/h",
-      "placeholder": false
+      "unit": "km/h"
     },
     {
       "id": "dw-033",
@@ -367,8 +331,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-034",
@@ -378,8 +341,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-035",
@@ -389,8 +351,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "years",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "dw-036",
@@ -400,8 +361,7 @@
       "accepted": null,
       "options": null,
       "funFact": "He spent them on the Mir space station.",
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "dw-037",
@@ -411,8 +371,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-038",
@@ -422,8 +381,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "s",
-      "placeholder": false
+      "unit": "s"
     },
     {
       "id": "dw-039",
@@ -433,8 +391,7 @@
       "accepted": null,
       "options": null,
       "funFact": "Five vowels and eight consonants.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-040",
@@ -444,8 +401,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-041",
@@ -455,8 +411,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km²",
-      "placeholder": false
+      "unit": "km²"
     },
     {
       "id": "dw-042",
@@ -466,8 +421,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "dw-043",
@@ -477,8 +431,7 @@
       "accepted": null,
       "options": null,
       "funFact": "It is only 53 centimetres wide.",
-      "unit": "cm",
-      "placeholder": false
+      "unit": "cm"
     },
     {
       "id": "dw-044",
@@ -488,8 +441,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "dw-045",
@@ -499,8 +451,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-001",
@@ -510,8 +461,7 @@
       "accepted": null,
       "options": null,
       "funFact": "The figure itself, from heel to crown, is 34 metres tall.",
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "wg-002",
@@ -521,8 +471,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-003",
@@ -532,8 +481,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-004",
@@ -543,8 +491,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "wg-005",
@@ -554,8 +501,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "wg-006",
@@ -565,8 +511,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-007",
@@ -576,8 +521,7 @@
       "accepted": null,
       "options": null,
       "funFact": "The older figure of 44 hectares is still widely quoted, by the Vatican itself too.",
-      "unit": "ha",
-      "placeholder": false
+      "unit": "ha"
     },
     {
       "id": "wg-008",
@@ -587,8 +531,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "wg-009",
@@ -598,8 +541,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "wg-010",
@@ -609,8 +551,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "wg-011",
@@ -620,8 +561,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "wg-012",
@@ -631,8 +571,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-013",
@@ -642,8 +581,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-014",
@@ -653,8 +591,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-015",
@@ -664,8 +601,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-016",
@@ -675,19 +611,7 @@
       "accepted": null,
       "options": null,
       "funFact": "It was abolished by the French in 1808.",
-      "unit": "years",
-      "placeholder": false
-    },
-    {
-      "id": "wg-017",
-      "prompt": "In which year was the University of Zagreb founded?",
-      "image": null,
-      "answer": "1669",
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "wg-018",
@@ -697,8 +621,7 @@
       "accepted": null,
       "options": null,
       "funFact": "It was founded by Split students in Prague.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-019",
@@ -708,8 +631,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "km",
-      "placeholder": false
+      "unit": "km"
     },
     {
       "id": "wg-020",
@@ -719,8 +641,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "years",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "wg-021",
@@ -730,8 +651,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-022",
@@ -741,8 +661,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "wg-023",
@@ -752,8 +671,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-024",
@@ -763,8 +681,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-025",
@@ -774,8 +691,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-026",
@@ -785,8 +701,7 @@
       "accepted": null,
       "options": null,
       "funFact": "That won him the Golden Boot.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-027",
@@ -796,8 +711,7 @@
       "accepted": null,
       "options": null,
       "funFact": "She won three of them at the same Games, in 2002.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-028",
@@ -807,8 +721,7 @@
       "accepted": null,
       "options": null,
       "funFact": "She cleared it in Zagreb in 2009.",
-      "unit": "cm",
-      "placeholder": false
+      "unit": "cm"
     },
     {
       "id": "wg-029",
@@ -818,8 +731,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-030",
@@ -829,8 +741,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-031",
@@ -840,8 +751,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-032",
@@ -851,8 +761,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-033",
@@ -862,19 +771,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
-    },
-    {
-      "id": "wg-034",
-      "prompt": "How many chromosomes does a human cell have?",
-      "image": null,
-      "answer": "46",
-      "accepted": null,
-      "options": null,
-      "funFact": "Until 1956, scientists mistakenly thought it was 48.",
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-035",
@@ -884,8 +781,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "years",
-      "placeholder": false
+      "unit": "years"
     },
     {
       "id": "wg-036",
@@ -895,8 +791,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "wg-037",
@@ -906,8 +801,7 @@
       "accepted": null,
       "options": null,
       "funFact": "It also spins in the opposite direction to most planets.",
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "wg-038",
@@ -917,8 +811,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "days",
-      "placeholder": false
+      "unit": "days"
     },
     {
       "id": "wg-039",
@@ -928,8 +821,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "m",
-      "placeholder": false
+      "unit": "m"
     },
     {
       "id": "wg-040",
@@ -939,8 +831,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-041",
@@ -950,8 +841,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "h",
-      "placeholder": false
+      "unit": "h"
     },
     {
       "id": "wg-042",
@@ -961,8 +851,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "mm",
-      "placeholder": false
+      "unit": "mm"
     },
     {
       "id": "wg-043",
@@ -972,8 +861,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-044",
@@ -983,8 +871,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "",
-      "placeholder": false
+      "unit": ""
     },
     {
       "id": "wg-045",
@@ -994,8 +881,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "unit": "cm",
-      "placeholder": false
+      "unit": "cm"
     }
   ]
 }

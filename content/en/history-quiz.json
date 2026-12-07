@@ -4,6 +4,11 @@
   "category": "History",
   "title": "History quiz",
   "intro": "Four answers, one correct.",
+  "howTo": [
+    "Read the history question on the TV.",
+    "Pick one of the four answers on your phone.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
@@ -14,28 +19,13 @@
       "answer": "Augustus",
       "accepted": null,
       "options": [
-        "Julius Caesar",
-        "Nero",
         "Augustus",
+        "Nero",
+        "Julius Caesar",
         "Trajan"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "hq-002",
-      "prompt": "Which country was the first to give women the right to vote in national elections, in 1893?",
-      "image": null,
-      "answer": "New Zealand",
-      "accepted": null,
-      "options": [
-        "Finland",
-        "USA",
-        "Switzerland",
-        "New Zealand"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-003",
@@ -50,7 +40,7 @@
         "Victoria"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-004",
@@ -65,7 +55,7 @@
         "The Olmecs"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-005",
@@ -74,13 +64,13 @@
       "answer": "The Thirty Years’ War",
       "accepted": null,
       "options": [
-        "The Hundred Years’ War",
-        "The Seven Years’ War",
         "The Thirty Years’ War",
+        "The Seven Years’ War",
+        "The Hundred Years’ War",
         "The Wars of the Roses"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-006",
@@ -95,7 +85,7 @@
         "Mikhail Gorbachev"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-007",
@@ -110,7 +100,7 @@
         "Akhenaten"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-008",
@@ -120,12 +110,12 @@
       "accepted": null,
       "options": [
         "Explorer 1",
-        "Vostok 1",
+        "Sputnik 1",
         "Apollo 1",
-        "Sputnik 1"
+        "Vostok 1"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-009",
@@ -135,12 +125,12 @@
       "accepted": null,
       "options": [
         "2004",
-        "2007",
         "2013",
+        "2007",
         "2015"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-010",
@@ -149,13 +139,13 @@
       "answer": "Abraham Lincoln",
       "accepted": null,
       "options": [
-        "Abraham Lincoln",
+        "Ulysses S. Grant",
         "George Washington",
         "Thomas Jefferson",
-        "Ulysses S. Grant"
+        "Abraham Lincoln"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-011",
@@ -165,12 +155,12 @@
       "accepted": null,
       "options": [
         "Ivan Mažuranić",
-        "Petar Zrinski",
         "Josip Jelačić",
+        "Petar Zrinski",
         "Károly Khuen-Héderváry"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-012",
@@ -179,13 +169,13 @@
       "answer": "Ante Starčević",
       "accepted": null,
       "options": [
-        "Stjepan Radić",
-        "Ljudevit Gaj",
         "Ante Starčević",
+        "Ljudevit Gaj",
+        "Stjepan Radić",
         "Josip Juraj Strossmayer"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-013",
@@ -195,12 +185,12 @@
       "accepted": null,
       "options": [
         "Alaric",
-        "Attila",
+        "Hannibal",
         "Genghis Khan",
-        "Hannibal"
+        "Attila"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-014",
@@ -211,11 +201,11 @@
       "options": [
         "Constantine",
         "Trajan",
-        "Hadrian",
-        "Diocletian"
+        "Diocletian",
+        "Hadrian"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-015",
@@ -226,11 +216,11 @@
       "options": [
         "Columbus’s",
         "Drake’s",
-        "Magellan’s",
-        "Da Gama’s"
+        "Da Gama’s",
+        "Magellan’s"
       ],
       "funFact": "Magellan was killed in the Philippines, and Elcano completed the voyage.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-016",
@@ -241,11 +231,11 @@
       "options": [
         "Austerlitz",
         "Leipzig",
-        "Waterloo",
-        "Trafalgar"
+        "Trafalgar",
+        "Waterloo"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-017",
@@ -260,7 +250,7 @@
         "Anthony Eden"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-018",
@@ -270,12 +260,12 @@
       "accepted": null,
       "options": [
         "Fat Man",
-        "Little Boy",
+        "Enola Gay",
         "Trinity",
-        "Enola Gay"
+        "Little Boy"
       ],
       "funFact": "The Enola Gay was the aircraft that dropped it.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-019",
@@ -286,11 +276,11 @@
       "options": [
         "The Persian Empire",
         "The Mughal Empire",
-        "The Ottoman Empire",
-        "The Byzantine Empire"
+        "The Byzantine Empire",
+        "The Ottoman Empire"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-020",
@@ -299,13 +289,13 @@
       "answer": "The Romanovs",
       "accepted": null,
       "options": [
-        "The Habsburgs",
+        "The Romanovs",
         "The Rurikids",
         "The Hohenzollerns",
-        "The Romanovs"
+        "The Habsburgs"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-021",
@@ -320,7 +310,7 @@
         "Stjepan Držislav"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-022",
@@ -330,12 +320,12 @@
       "accepted": null,
       "options": [
         "Nikola Šubić Zrinski",
-        "Matija Gubec",
+        "Fran Krsto Frankopan",
         "Nikola Jurišić",
-        "Fran Krsto Frankopan"
+        "Matija Gubec"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-023",
@@ -344,13 +334,13 @@
       "answer": "The Sumerians",
       "accepted": null,
       "options": [
-        "The Egyptians",
-        "The Phoenicians",
         "The Sumerians",
+        "The Phoenicians",
+        "The Egyptians",
         "The Hittites"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-024",
@@ -360,12 +350,12 @@
       "accepted": null,
       "options": [
         "Cyrillic",
-        "Latin",
         "Glagolitic",
+        "Latin",
         "Bosnian Cyrillic (Bosančica)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-025",
@@ -374,13 +364,13 @@
       "answer": "Mayflower",
       "accepted": null,
       "options": [
-        "Endeavour",
         "Mayflower",
+        "Endeavour",
         "Bounty",
         "Discovery"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-026",
@@ -389,13 +379,13 @@
       "answer": "George Washington",
       "accepted": null,
       "options": [
-        "John Adams",
         "George Washington",
+        "John Adams",
         "Thomas Jefferson",
         "Benjamin Franklin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-027",
@@ -404,13 +394,13 @@
       "answer": "Pompeii",
       "accepted": null,
       "options": [
-        "Pompeii",
-        "Syracuse",
         "Carthage",
+        "Syracuse",
+        "Pompeii",
         "Ostia"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-028",
@@ -425,7 +415,7 @@
         "Franjo Tuđman"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-029",
@@ -440,7 +430,7 @@
         "Cnut the Great"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-030",
@@ -450,12 +440,12 @@
       "accepted": null,
       "options": [
         "Mary I",
-        "Elizabeth I",
         "Victoria",
+        "Elizabeth I",
         "Mary, Queen of Scots"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-031",
@@ -470,7 +460,7 @@
         "Fontainebleau"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-032",
@@ -485,7 +475,7 @@
         "Hannibal"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-033",
@@ -494,13 +484,13 @@
       "answer": "Tomislav",
       "accepted": null,
       "options": [
-        "Trpimir",
-        "Branimir",
         "Tomislav",
+        "Branimir",
+        "Trpimir",
         "Domagoj"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-034",
@@ -515,7 +505,7 @@
         "The Russian Empire"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-035",
@@ -524,13 +514,13 @@
       "answer": "Karl Marx",
       "accepted": null,
       "options": [
-        "Karl Marx",
-        "Vladimir Lenin",
         "Leon Trotsky",
+        "Vladimir Lenin",
+        "Karl Marx",
         "Mikhail Bakunin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-036",
@@ -541,11 +531,11 @@
       "options": [
         "The Truman Doctrine",
         "The New Deal",
-        "The Monroe Doctrine",
-        "The Marshall Plan"
+        "The Marshall Plan",
+        "The Monroe Doctrine"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-037",
@@ -560,7 +550,7 @@
         "Francis I"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-038",
@@ -569,13 +559,13 @@
       "answer": "Constantinople",
       "accepted": null,
       "options": [
-        "Athens",
         "Constantinople",
+        "Athens",
         "Thessaloniki",
         "Antioch"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-039",
@@ -584,13 +574,13 @@
       "answer": "Johannes Gutenberg",
       "accepted": null,
       "options": [
-        "Johannes Gutenberg",
-        "Martin Luther",
         "Aldus Manutius",
+        "Martin Luther",
+        "Johannes Gutenberg",
         "William Caxton"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-040",
@@ -605,7 +595,7 @@
         "Joan of Arc"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-041",
@@ -620,7 +610,7 @@
         "Toma Erdődy"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-042",
@@ -630,12 +620,12 @@
       "accepted": null,
       "options": [
         "Buzz Aldrin",
-        "Neil Armstrong",
         "Michael Collins",
+        "Neil Armstrong",
         "Yuri Gagarin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-043",
@@ -644,13 +634,13 @@
       "answer": "Nelson Mandela",
       "accepted": null,
       "options": [
-        "Nelson Mandela",
         "Desmond Tutu",
+        "Nelson Mandela",
         "Kofi Annan",
         "Robert Mugabe"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-044",
@@ -665,7 +655,7 @@
         "Gavrilo Princip"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-045",
@@ -674,13 +664,13 @@
       "answer": "The Treaty of Karlowitz",
       "accepted": null,
       "options": [
-        "The Treaty of Požarevac",
-        "The Treaty of Sistova",
         "The Treaty of Karlowitz",
+        "The Treaty of Sistova",
+        "The Treaty of Požarevac",
         "The Treaty of Zsitvatorok"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hq-046",
@@ -695,7 +685,7 @@
         "Petar Preradović"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-047",
@@ -704,13 +694,13 @@
       "answer": "Tenochtitlán",
       "accepted": null,
       "options": [
-        "Tenochtitlán",
+        "Tikal",
         "Cuzco",
         "Teotihuacán",
-        "Tikal"
+        "Tenochtitlán"
       ],
       "funFact": "Today’s Mexico City was built on its ruins.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hq-048",
@@ -720,12 +710,12 @@
       "accepted": null,
       "options": [
         "Kublai Khan",
-        "Timur",
+        "Genghis Khan",
         "Batu Khan",
-        "Genghis Khan"
+        "Timur"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-049",
@@ -740,7 +730,7 @@
         "The Vance-Owen Plan"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-050",
@@ -750,12 +740,12 @@
       "accepted": null,
       "options": [
         "Paul von Hindenburg",
-        "Otto von Bismarck",
+        "Klemens von Metternich",
         "Helmuth von Moltke",
-        "Klemens von Metternich"
+        "Otto von Bismarck"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }

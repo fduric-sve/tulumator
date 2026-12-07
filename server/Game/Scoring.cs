@@ -21,7 +21,6 @@ public class ScoringConfig
     public int DrawPerGuess { get; set; } = 200;
 
     // Game-wide mechanics.
-    public double StealFraction { get; set; } = 0.2; // no longer used: stealing takes a fixed amount
     /// <summary>What "Krađa" moves from the chosen player to the thief.</summary>
     public int StealAmount { get; set; } = 300;
     /// <summary>The most a single question can give one player before multipliers, so no one game decides an evening.</summary>
@@ -33,9 +32,25 @@ public class ScoringConfig
     public double WagerMaxFraction { get; set; } = 0.5;
     public int DuelWin { get; set; } = 1000;
     public int DuelBet { get; set; } = 300;
-    public int EliminatedCorrect { get; set; } = 100;
+    public int EliminatedCorrect { get; set; } = 250;
     public int SurvivorBonus { get; set; } = 500;
+    /// <summary>Higher or lower: the first hit, and what each further hit in a row adds.</summary>
+    public int StreakFirst { get; set; } = 300;
     public int StreakStep { get; set; } = 100;
+    /// <summary>What every player gets when the whole group reaches a game's goal together.</summary>
+    public int TeamGoalBonus { get; set; } = 300;
+
+    /// <summary>
+    /// The values from a configuration section over the defaults. The binder appends to an array that already has
+    /// values, so the ranks are read on their own and replace the defaults instead of following them.
+    /// </summary>
+    public static ScoringConfig From(IConfiguration section)
+    {
+        var config = new ScoringConfig();
+        section.Bind(config);
+        if (section.GetSection(nameof(ProximityRanks)).Get<int[]>() is { Length: > 0 } ranks) config.ProximityRanks = ranks;
+        return config;
+    }
 }
 
 public static class Scoring

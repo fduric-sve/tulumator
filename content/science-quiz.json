@@ -4,6 +4,11 @@
   "category": "Znanost i priroda",
   "title": "Znanstveni kviz",
   "intro": "Četiri odgovora, jedan točan.",
+  "howTo": [
+    "Pročitaj pitanje iz znanosti na TV-u.",
+    "Odaberi jedan od četiri odgovora na mobitelu.",
+    "Točan odgovor nosi bodove, a brži nosi više."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
@@ -15,27 +20,12 @@
       "accepted": null,
       "options": [
         "Jetra",
-        "Gušterača",
+        "Slezena",
         "Bubreg",
-        "Slezena"
+        "Gušterača"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-002",
-      "prompt": "Koji je kemijski simbol kalija?",
-      "image": null,
-      "answer": "K",
-      "accepted": null,
-      "options": [
-        "Ka",
-        "Kl",
-        "K",
-        "P"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-003",
@@ -46,11 +36,11 @@
       "options": [
         "Nikola Kopernik",
         "Galileo Galilei",
-        "Isaac Newton",
-        "Johannes Kepler"
+        "Johannes Kepler",
+        "Isaac Newton"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-004",
@@ -65,7 +55,7 @@
         "Nosorog"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-005",
@@ -74,13 +64,13 @@
       "answer": "46",
       "accepted": null,
       "options": [
-        "46",
-        "23",
         "44",
+        "23",
+        "46",
         "48"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-006",
@@ -95,7 +85,7 @@
         "Vega"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-007",
@@ -110,37 +100,7 @@
         "Taljenje"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-008",
-      "prompt": "Koji se planet okreće „na boku”?",
-      "image": null,
-      "answer": "Uran",
-      "accepted": null,
-      "options": [
-        "Uran",
-        "Neptun",
-        "Saturn",
-        "Venera"
-      ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-009",
-      "prompt": "Koja je mjerna jedinica električnog otpora?",
-      "image": null,
-      "answer": "Om",
-      "accepted": null,
-      "options": [
-        "Volt",
-        "Amper",
-        "Om",
-        "Vat"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-010",
@@ -150,12 +110,12 @@
       "accepted": null,
       "options": [
         "Jetra",
-        "Koža",
         "Pluća",
+        "Koža",
         "Crijeva"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-011",
@@ -164,43 +124,13 @@
       "answer": "Ugljikov dioksid",
       "accepted": null,
       "options": [
-        "Kisik",
-        "Dušik",
         "Ugljikov dioksid",
+        "Dušik",
+        "Kisik",
         "Vodik"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-012",
-      "prompt": "Kojeg plina ima najviše u Zemljinoj atmosferi?",
-      "image": null,
-      "answer": "Dušik",
-      "accepted": null,
-      "options": [
-        "Kisik",
-        "Dušik",
-        "Ugljikov dioksid",
-        "Argon"
-      ],
-      "funFact": "Dušik čini oko 78 % zraka, a kisik oko 21 %.",
-      "placeholder": false
-    },
-    {
-      "id": "sq-013",
-      "prompt": "Koji je kemijski simbol željeza?",
-      "image": null,
-      "answer": "Fe",
-      "accepted": null,
-      "options": [
-        "Že",
-        "Ir",
-        "Zn",
-        "Fe"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-014",
@@ -209,13 +139,13 @@
       "answer": "Alexander Fleming",
       "accepted": null,
       "options": [
-        "Louis Pasteur",
-        "Robert Koch",
         "Alexander Fleming",
+        "Robert Koch",
+        "Louis Pasteur",
         "Marie Curie"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-015",
@@ -230,22 +160,7 @@
         "B negativna"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-016",
-      "prompt": "U kojem je mjestu rođen Nikola Tesla?",
-      "image": null,
-      "answer": "Smiljan",
-      "accepted": null,
-      "options": [
-        "Gospić",
-        "Smiljan",
-        "Karlovac",
-        "Otočac"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-017",
@@ -255,12 +170,12 @@
       "accepted": null,
       "options": [
         "Lavoslav Ružička",
-        "Vladimir Prelog",
+        "Ruđer Bošković",
         "Andrija Mohorovičić",
-        "Ruđer Bošković"
+        "Vladimir Prelog"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-018",
@@ -275,7 +190,7 @@
         "Ozonski omotač"
       ],
       "funFact": "Ta se granica po njemu zove Mohorovičićev diskontinuitet ili kraće Moho.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-019",
@@ -286,11 +201,11 @@
       "options": [
         "Kvarc",
         "Granit",
-        "Dijamant",
-        "Rubin"
+        "Rubin",
+        "Dijamant"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-020",
@@ -305,7 +220,7 @@
         "Jupiter"
       ],
       "funFact": "Gusta atmosfera od ugljikova dioksida grije Veneru na više od 460 °C.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-021",
@@ -315,12 +230,12 @@
       "accepted": null,
       "options": [
         "Proton",
-        "Neutron",
         "Elektron",
+        "Neutron",
         "Foton"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-022",
@@ -331,26 +246,11 @@
       "options": [
         "Vitamin A",
         "Vitamin C",
-        "Vitamin D",
-        "Vitamin K"
+        "Vitamin K",
+        "Vitamin D"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-023",
-      "prompt": "Koja je najmanja kost u ljudskom tijelu?",
-      "image": null,
-      "answer": "Stremen",
-      "accepted": null,
-      "options": [
-        "Čekić",
-        "Nakovanj",
-        "Trtica",
-        "Stremen"
-      ],
-      "funFact": "Nalazi se u srednjem uhu i duga je oko tri milimetra.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-024",
@@ -360,12 +260,12 @@
       "accepted": null,
       "options": [
         "Brzina vjetra",
-        "Jačina potresa",
         "Tvrdoća minerala",
+        "Jačina potresa",
         "Kiselost otopine"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-025",
@@ -380,7 +280,7 @@
         "Dupin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-026",
@@ -389,13 +289,13 @@
       "answer": "NaCl",
       "accepted": null,
       "options": [
-        "NaCl",
-        "KCl",
         "NaOH",
+        "KCl",
+        "NaCl",
         "CaCO₃"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-027",
@@ -404,28 +304,13 @@
       "answer": "Vodik",
       "accepted": null,
       "options": [
-        "Helij",
+        "Vodik",
         "Kisik",
         "Ugljik",
-        "Vodik"
+        "Helij"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-028",
-      "prompt": "Što proučava ornitologija?",
-      "image": null,
-      "answer": "Ptice",
-      "accepted": null,
-      "options": [
-        "Kukce",
-        "Ptice",
-        "Ribe",
-        "Gmazove"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-029",
@@ -436,11 +321,11 @@
       "options": [
         "Jezgra",
         "Ribosom",
-        "Mitohondrij",
-        "Stanična membrana"
+        "Stanična membrana",
+        "Mitohondrij"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-030",
@@ -455,22 +340,7 @@
         "Daktiloskopiju"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-031",
-      "prompt": "Koji je kemijski simbol zlata?",
-      "image": null,
-      "answer": "Au",
-      "accepted": null,
-      "options": [
-        "Ag",
-        "Au",
-        "Zl",
-        "Go"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-032",
@@ -485,7 +355,7 @@
         "Mars"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sq-033",
@@ -500,7 +370,7 @@
         "Trokut"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-034",
@@ -509,13 +379,13 @@
       "answer": "CH₄",
       "accepted": null,
       "options": [
-        "CO₂",
+        "CH₄",
         "NH₃",
         "C₂H₆",
-        "CH₄"
+        "CO₂"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-035",
@@ -525,12 +395,12 @@
       "accepted": null,
       "options": [
         "Neon",
-        "Helij",
         "Argon",
+        "Helij",
         "Vodik"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-036",
@@ -545,22 +415,7 @@
         "6"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-037",
-      "prompt": "Koja je najdulja kost u ljudskom tijelu?",
-      "image": null,
-      "answer": "Bedrena kost",
-      "accepted": null,
-      "options": [
-        "Bedrena kost",
-        "Goljenična kost",
-        "Nadlaktična kost",
-        "Lisna kost"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-038",
@@ -569,13 +424,13 @@
       "answer": "Šarenica",
       "accepted": null,
       "options": [
-        "Rožnica",
+        "Šarenica",
         "Mrežnica",
         "Zjenica",
-        "Šarenica"
+        "Rožnica"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-039",
@@ -590,7 +445,7 @@
         "Limfociti"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-040",
@@ -600,12 +455,12 @@
       "accepted": null,
       "options": [
         "Marie Curie",
-        "Wilhelm Röntgen",
         "Henri Becquerel",
+        "Wilhelm Röntgen",
         "Ernest Rutherford"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sq-041",
@@ -614,13 +469,13 @@
       "answer": "Dmitrij Mendeljejev",
       "accepted": null,
       "options": [
-        "Dmitrij Mendeljejev",
+        "John Dalton",
         "Antoine Lavoisier",
         "Niels Bohr",
-        "John Dalton"
+        "Dmitrij Mendeljejev"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-042",
@@ -629,13 +484,13 @@
       "answer": "Galileo Galilei",
       "accepted": null,
       "options": [
-        "Johannes Kepler",
+        "Galileo Galilei",
         "Nikola Kopernik",
         "Isaac Newton",
-        "Galileo Galilei"
+        "Johannes Kepler"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-043",
@@ -645,12 +500,12 @@
       "accepted": null,
       "options": [
         "Vat",
-        "Herc",
+        "Džul",
         "Paskal",
-        "Džul"
+        "Herc"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-044",
@@ -661,11 +516,11 @@
       "options": [
         "Električni napon",
         "Snaga",
-        "Magnetska indukcija",
-        "Frekvencija"
+        "Frekvencija",
+        "Magnetska indukcija"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sq-045",
@@ -674,13 +529,13 @@
       "answer": "Lavoslav Ružička",
       "accepted": null,
       "options": [
-        "Lavoslav Ružička",
+        "Milutin Milanković",
         "Vladimir Prelog",
         "Andrija Mohorovičić",
-        "Milutin Milanković"
+        "Lavoslav Ružička"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-046",
@@ -690,12 +545,12 @@
       "accepted": null,
       "options": [
         "Ruđer Bošković",
-        "Marin Getaldić",
+        "Faust Vrančić",
         "Ivan Lupis",
-        "Faust Vrančić"
+        "Marin Getaldić"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-047",
@@ -710,7 +565,7 @@
         "Franjo Hanaman"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "sq-048",
@@ -725,22 +580,7 @@
         "Leopard"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "sq-049",
-      "prompt": "Koji je jedini sisavac sposoban za aktivan let?",
-      "image": null,
-      "answer": "Šišmiš",
-      "accepted": null,
-      "options": [
-        "Šišmiš",
-        "Leteća vjeverica",
-        "Lemur",
-        "Kuna"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-050",
@@ -749,13 +589,13 @@
       "answer": "Klorofil",
       "accepted": null,
       "options": [
-        "Melanin",
+        "Klorofil",
         "Karoten",
         "Hemoglobin",
-        "Klorofil"
+        "Melanin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-051",
@@ -764,13 +604,13 @@
       "answer": "−273,15 °C",
       "accepted": null,
       "options": [
-        "−100 °C",
         "−273,15 °C",
+        "−100 °C",
         "−196 °C",
         "−373,15 °C"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-052",
@@ -785,7 +625,7 @@
         "Cink"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-053",
@@ -794,13 +634,13 @@
       "answer": "Tlak zraka",
       "accepted": null,
       "options": [
-        "Tlak zraka",
+        "Količinu oborina",
         "Vlažnost zraka",
         "Brzinu vjetra",
-        "Količinu oborina"
+        "Tlak zraka"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-054",
@@ -815,7 +655,7 @@
         "Velike boginje"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-055",
@@ -830,7 +670,7 @@
         "Hipofiza"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-056",
@@ -840,12 +680,12 @@
       "accepted": null,
       "options": [
         "Pasteur i Koch",
-        "Hahn i Meitner",
         "Watson i Crick",
+        "Hahn i Meitner",
         "Banting i Best"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-057",
@@ -856,11 +696,11 @@
       "options": [
         "Čimpanza Ham",
         "Mačka Félicette",
-        "Pas Lajka",
-        "Majmun Albert"
+        "Majmun Albert",
+        "Pas Lajka"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "sq-058",
@@ -875,7 +715,7 @@
         "Bor"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "sq-059",
@@ -884,13 +724,13 @@
       "answer": "Vitamin C",
       "accepted": null,
       "options": [
-        "Vitamin A",
+        "Vitamin C",
         "Vitamin B12",
         "Vitamin K",
-        "Vitamin C"
+        "Vitamin A"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     }
   ]
 }

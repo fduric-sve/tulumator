@@ -5,6 +5,12 @@
   "category": "Opće znanje",
   "title": "Blef",
   "intro": "Napiši lažan odgovor koji zvuči istinito, pa među svima pronađi pravi.",
+  "howTo": [
+    "Napiši lažan odgovor koji zvuči kao pravi.",
+    "Među svim odgovorima pronađi istinu.",
+    "Bodove nosi i svatko koga prevariš."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 45,
   "defaultQuestions": 3,
   "questions": [
@@ -17,8 +23,7 @@
         "jednorozi"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-002",
@@ -31,8 +36,7 @@
         "ljubicaste"
       ],
       "options": null,
-      "funFact": "Poslije su se uzgajale i žute i crvene, a narančastu su sortu razvili nizozemski uzgajivači.",
-      "placeholder": false
+      "funFact": "Poslije su se uzgajale i žute i crvene, a narančastu su sortu razvili nizozemski uzgajivači."
     },
     {
       "id": "bl-003",
@@ -41,8 +45,7 @@
       "answer": "Golf",
       "accepted": [],
       "options": null,
-      "funFact": "Udario je dvije loptice.",
-      "placeholder": false
+      "funFact": "Udario je dvije loptice."
     },
     {
       "id": "bl-004",
@@ -55,8 +58,7 @@
         "emuovi"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-005",
@@ -68,8 +70,7 @@
         "leptir"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-006",
@@ -83,8 +84,7 @@
         "tapeta za zid"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-007",
@@ -95,8 +95,7 @@
         "stomatolog"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-008",
@@ -107,8 +106,7 @@
         "jagode"
       ],
       "options": null,
-      "funFact": "Botanički su te „sjemenke” zapravo sitni plodovi (oraščići), a u svakom je po jedna sjemenka.",
-      "placeholder": false
+      "funFact": "Botanički su te „sjemenke” zapravo sitni plodovi (oraščići), a u svakom je po jedna sjemenka."
     },
     {
       "id": "bl-009",
@@ -119,8 +117,7 @@
         "3"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-010",
@@ -133,8 +130,7 @@
         "narancaste"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-011",
@@ -143,8 +139,7 @@
       "answer": "Sudan",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-012",
@@ -156,8 +151,7 @@
         "Kanadi"
       ],
       "options": null,
-      "funFact": "Smislio ju je 1962. grčki doseljenik Sam Panopoulos u Ontariju.",
-      "placeholder": false
+      "funFact": "Smislio ju je 1962. grčki doseljenik Sam Panopoulos u Ontariju."
     },
     {
       "id": "bl-013",
@@ -170,8 +164,7 @@
         "psima"
       ],
       "options": null,
-      "funFact": "Najvjerojatnije od latinskog „Canariae Insulae”, otoci pasa. Kanarinci su ime dobili po otocima, ne obrnuto.",
-      "placeholder": false
+      "funFact": "Najvjerojatnije od latinskog „Canariae Insulae”, otoci pasa. Kanarinci su ime dobili po otocima, ne obrnuto."
     },
     {
       "id": "bl-014",
@@ -182,8 +175,7 @@
         "Zanzibarom"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-015",
@@ -194,8 +186,7 @@
         "Novom Zelandu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-016",
@@ -206,8 +197,7 @@
         "prazni orkestar"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-017",
@@ -219,8 +209,7 @@
         "lijepo se igraj"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-018",
@@ -232,8 +221,7 @@
         "karte za igranje"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-019",
@@ -246,8 +234,7 @@
         "papirnu masu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-020",
@@ -256,8 +243,7 @@
       "answer": "Med",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-021",
@@ -270,8 +256,7 @@
         "morske vidre"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-022",
@@ -284,8 +269,7 @@
         "kockast"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-023",
@@ -297,8 +281,7 @@
         "na Veneri"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-024",
@@ -312,8 +295,7 @@
         "kaugume"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-025",
@@ -324,8 +306,7 @@
         "Back Rub"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-026",
@@ -334,8 +315,7 @@
       "answer": "Nepal",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-027",
@@ -347,8 +327,7 @@
         "12 sekundi"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-028",
@@ -361,8 +340,7 @@
         "povlačenje užeta"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-029",
@@ -373,8 +351,7 @@
         "koale"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-030",
@@ -385,8 +362,7 @@
         "crne"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-031",
@@ -398,8 +374,7 @@
         "kolibrići"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-032",
@@ -412,8 +387,7 @@
         "srce"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-033",
@@ -426,8 +400,7 @@
         "čišćenje zidova"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-034",
@@ -436,8 +409,7 @@
       "answer": "Uran",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-035",
@@ -449,8 +421,7 @@
         "sismis"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-036",
@@ -462,8 +433,7 @@
         "sivi sokol"
       ],
       "options": null,
-      "funFact": "Navodi se da u obrušavanju prelazi 300 km/h.",
-      "placeholder": false
+      "funFact": "Navodi se da u obrušavanju prelazi 300 km/h."
     },
     {
       "id": "bl-037",
@@ -475,8 +445,7 @@
         "od srebra"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-038",
@@ -488,8 +457,7 @@
         "mikrovalka"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-039",
@@ -501,8 +469,7 @@
         "traktori"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-040",
@@ -515,8 +482,7 @@
         "mlinac za kavu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-041",
@@ -527,8 +493,7 @@
         "116 godina"
       ],
       "options": null,
-      "funFact": "Trajao je od 1337. do 1453.",
-      "placeholder": false
+      "funFact": "Trajao je od 1337. do 1453."
     },
     {
       "id": "bl-042",
@@ -540,8 +505,7 @@
         "iz ekvadora"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-043",
@@ -554,8 +518,7 @@
         "srednje uho"
       ],
       "options": null,
-      "funFact": "Zove se stremen.",
-      "placeholder": false
+      "funFact": "Zove se stremen."
     },
     {
       "id": "bl-044",
@@ -564,8 +527,7 @@
       "answer": "Francuska",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-045",
@@ -576,8 +538,7 @@
         "svedska"
       ],
       "options": null,
-      "funFact": "Švedska statistika broji 267 570 otoka, no države otoke broje po različitim mjerilima.",
-      "placeholder": false
+      "funFact": "Švedska statistika broji 267 570 otoka, no države otoke broje po različitim mjerilima."
     },
     {
       "id": "bl-046",
@@ -589,8 +550,7 @@
         "antarktici"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-047",
@@ -599,8 +559,7 @@
       "answer": "Odbojka",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-048",
@@ -614,8 +573,7 @@
         "košaru za breskve"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-049",
@@ -628,8 +586,7 @@
         "sargasko"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-050",
@@ -638,8 +595,7 @@
       "answer": "Kongo",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-051",
@@ -650,8 +606,7 @@
         "safran"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-052",
@@ -663,8 +618,7 @@
         "plava agava"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-053",
@@ -673,8 +627,7 @@
       "answer": "Kikiriki",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-054",
@@ -686,8 +639,7 @@
         "iz repe"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-055",
@@ -699,8 +651,7 @@
         "ajnštajn"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-056",
@@ -713,8 +664,7 @@
         "đokonda"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-057",
@@ -725,8 +675,7 @@
         "toy story"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-058",
@@ -739,8 +688,7 @@
         "u zoološkom"
       ],
       "options": null,
-      "funFact": "Zove se „Me at the zoo”.",
-      "placeholder": false
+      "funFact": "Zove se „Me at the zoo”."
     },
     {
       "id": "bl-059",
@@ -752,8 +700,7 @@
         "sretan bozic"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-060",
@@ -768,8 +715,7 @@
         "lonac kave"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-061",
@@ -778,8 +724,7 @@
       "answer": "Kivi",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-062",
@@ -788,8 +733,7 @@
       "answer": "Mars",
       "accepted": [],
       "options": null,
-      "funFact": "Olympus Mons visok je više od 21 km.",
-      "placeholder": false
+      "funFact": "Olympus Mons visok je više od 21 km."
     },
     {
       "id": "bl-063",
@@ -804,8 +748,7 @@
         "q, j"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-064",
@@ -817,8 +760,7 @@
         "meksiku"
       ],
       "options": null,
-      "funFact": "Nastala je u Tijuani 1920-ih.",
-      "placeholder": false
+      "funFact": "Nastala je u Tijuani 1920-ih."
     },
     {
       "id": "bl-065",
@@ -831,8 +773,7 @@
         "eiffel"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-066",
@@ -841,8 +782,7 @@
       "answer": "666",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

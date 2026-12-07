@@ -13,7 +13,7 @@ fs.cpSync('content', `${out}/content`, { recursive: true });
 fs.copyFileSync('paket/PROCITAJ.txt', `${out}/PROCITAJ.txt`);
 // Everything lives beside the exe, the game listens on the whole network and opens the TV screen by itself.
 const settings = JSON.parse(fs.readFileSync(`${out}/appsettings.json`, 'utf8'));
-Object.assign(settings, { ContentPath: 'content', HallPath: 'data/hall.json', UsedPath: 'data/used.json', Urls: 'http://0.0.0.0:5000', OpenBrowser: true, DevMode: true }) // DevMode: the "+ Bot" button;
+Object.assign(settings, { ContentPath: 'content', HallPath: 'data/hall.json', UsedPath: 'data/used.json', SettingsPath: 'data/settings.json', RoomsPath: 'data/rooms.json', OwnPath: 'data/own', Urls: 'http://0.0.0.0:5000', OpenBrowser: true, DevMode: true }) // DevMode: the "+ Bot" button;
 fs.writeFileSync(`${out}/appsettings.json`, JSON.stringify(settings, null, 2));
 fs.rmSync('dist/Tulumator.zip', { force: true });
 run(`powershell -NoProfile -Command "Compress-Archive -Path '${out}' -DestinationPath 'dist/Tulumator.zip'"`);

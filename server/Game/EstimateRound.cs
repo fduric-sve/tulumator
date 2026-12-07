@@ -14,6 +14,9 @@ public class EstimateRound : IRoundType
 
     public virtual string Id => "estimate";
     public bool Streaks => false;
+    public string? OwnForm => "number";
+    public int Par => 450;
+    public bool Bets => true; // "closest" can be bet on
 
     public IEnumerable<string> Validate(QuestionDef q)
     {

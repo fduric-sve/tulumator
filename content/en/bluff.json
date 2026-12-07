@@ -5,6 +5,12 @@
   "category": "General knowledge",
   "title": "Bluff",
   "intro": "Write a fake answer that sounds true, then find the real one among everyone's.",
+  "howTo": [
+    "Write a fake answer that sounds real.",
+    "Find the truth among all the answers.",
+    "You also score for everyone you fool."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 45,
   "defaultQuestions": 3,
   "questions": [
@@ -17,8 +23,7 @@
         "unicorns"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-002",
@@ -29,8 +34,7 @@
         "purple ones"
       ],
       "options": null,
-      "funFact": "Yellow and red ones came later, and the orange variety was developed by Dutch growers.",
-      "placeholder": false
+      "funFact": "Yellow and red ones came later, and the orange variety was developed by Dutch growers."
     },
     {
       "id": "bl-003",
@@ -39,8 +43,7 @@
       "answer": "Golf",
       "accepted": [],
       "options": null,
-      "funFact": "He hit two balls.",
-      "placeholder": false
+      "funFact": "He hit two balls."
     },
     {
       "id": "bl-004",
@@ -52,8 +55,7 @@
         "the emu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-005",
@@ -65,8 +67,7 @@
         "a night butterfly"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-006",
@@ -79,8 +80,7 @@
         "wall wallpaper"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-007",
@@ -91,8 +91,7 @@
         "a dentist"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-008",
@@ -103,8 +102,7 @@
         "strawberries"
       ],
       "options": null,
-      "funFact": "Botanically, those \"seeds\" are actually tiny fruits (achenes), each with a single seed inside.",
-      "placeholder": false
+      "funFact": "Botanically, those \"seeds\" are actually tiny fruits (achenes), each with a single seed inside."
     },
     {
       "id": "bl-009",
@@ -115,8 +113,7 @@
         "3"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-010",
@@ -127,8 +124,7 @@
         "orange one"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-011",
@@ -137,8 +133,7 @@
       "answer": "Sudan",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-012",
@@ -149,8 +144,7 @@
         "in Canada"
       ],
       "options": null,
-      "funFact": "It was created in 1962 by the Greek immigrant Sam Panopoulos in Ontario.",
-      "placeholder": false
+      "funFact": "It was created in 1962 by the Greek immigrant Sam Panopoulos in Ontario."
     },
     {
       "id": "bl-013",
@@ -161,8 +155,7 @@
         "dogs"
       ],
       "options": null,
-      "funFact": "Most likely from the Latin \"Canariae Insulae\", the islands of dogs. Canaries were named after the islands, not the other way round.",
-      "placeholder": false
+      "funFact": "Most likely from the Latin \"Canariae Insulae\", the islands of dogs. Canaries were named after the islands, not the other way round."
     },
     {
       "id": "bl-014",
@@ -173,8 +166,7 @@
         "Zanzibar"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-015",
@@ -185,8 +177,7 @@
         "New Zealand"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-016",
@@ -197,8 +188,7 @@
         "empty band"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-017",
@@ -210,8 +200,7 @@
         "play well together"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-018",
@@ -223,8 +212,7 @@
         "playing cards for games"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-019",
@@ -237,8 +225,7 @@
         "paper pulp"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-020",
@@ -247,8 +234,7 @@
       "answer": "Honey",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-021",
@@ -261,8 +247,7 @@
         "sea otters"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-022",
@@ -275,8 +260,7 @@
         "cubic"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-023",
@@ -287,8 +271,7 @@
         "on Venus"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-024",
@@ -301,8 +284,7 @@
         "a pack of gum"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-025",
@@ -313,8 +295,7 @@
         "Back Rub"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-026",
@@ -323,8 +304,7 @@
       "answer": "Nepal",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-027",
@@ -336,8 +316,7 @@
         "12 seconds"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-028",
@@ -349,8 +328,7 @@
         "rope pulling"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-029",
@@ -361,8 +339,7 @@
         "koalas"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-030",
@@ -373,8 +350,7 @@
         "black skin"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-031",
@@ -386,8 +362,7 @@
         "humming bird"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-032",
@@ -400,8 +375,7 @@
         "king hearts"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-033",
@@ -414,8 +388,7 @@
         "cleaning walls"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-034",
@@ -424,8 +397,7 @@
       "answer": "Uranus",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-035",
@@ -436,8 +408,7 @@
         "bats"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-036",
@@ -450,8 +421,7 @@
         "peregrine"
       ],
       "options": null,
-      "funFact": "It is said to exceed 300 km/h in a dive.",
-      "placeholder": false
+      "funFact": "It is said to exceed 300 km/h in a dive."
     },
     {
       "id": "bl-037",
@@ -462,8 +432,7 @@
         "made of silver"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-038",
@@ -475,8 +444,7 @@
         "a microwave"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-039",
@@ -487,8 +455,7 @@
         "tractor"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-040",
@@ -502,8 +469,7 @@
         "coffee grinder"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-041",
@@ -514,8 +480,7 @@
         "116 years"
       ],
       "options": null,
-      "funFact": "It lasted from 1337 to 1453.",
-      "placeholder": false
+      "funFact": "It lasted from 1337 to 1453."
     },
     {
       "id": "bl-042",
@@ -526,8 +491,7 @@
         "from Ecuador"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-043",
@@ -540,8 +504,7 @@
         "middle ear"
       ],
       "options": null,
-      "funFact": "It is called the stirrup.",
-      "placeholder": false
+      "funFact": "It is called the stirrup."
     },
     {
       "id": "bl-044",
@@ -550,8 +513,7 @@
       "answer": "France",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-045",
@@ -560,8 +522,7 @@
       "answer": "Sweden",
       "accepted": [],
       "options": null,
-      "funFact": "Swedish statistics count 267,570 islands, but countries count islands by different criteria.",
-      "placeholder": false
+      "funFact": "Swedish statistics count 267,570 islands, but countries count islands by different criteria."
     },
     {
       "id": "bl-046",
@@ -573,8 +534,7 @@
         "in antarctica"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-047",
@@ -583,8 +543,7 @@
       "answer": "Volleyball",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-048",
@@ -598,8 +557,7 @@
         "a peach basket"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-049",
@@ -611,8 +569,7 @@
         "the sargasso sea"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-050",
@@ -624,8 +581,7 @@
         "congo river"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-051",
@@ -636,8 +592,7 @@
         "saffron"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-052",
@@ -649,8 +604,7 @@
         "agaves"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-053",
@@ -662,8 +616,7 @@
         "groundnut"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-054",
@@ -676,8 +629,7 @@
         "swede"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-055",
@@ -688,8 +640,7 @@
         "einstein"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-056",
@@ -702,8 +653,7 @@
         "gioconda"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-057",
@@ -714,8 +664,7 @@
         "Toy Story"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-058",
@@ -728,8 +677,7 @@
         "in a zoo"
       ],
       "options": null,
-      "funFact": "It is called \"Me at the zoo\".",
-      "placeholder": false
+      "funFact": "It is called \"Me at the zoo\"."
     },
     {
       "id": "bl-059",
@@ -740,8 +688,7 @@
         "happy christmas"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-060",
@@ -756,8 +703,7 @@
         "coffee"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-061",
@@ -766,8 +712,7 @@
       "answer": "Kiwi",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-062",
@@ -778,8 +723,7 @@
         "on Mars"
       ],
       "options": null,
-      "funFact": "Olympus Mons is more than 21 km high.",
-      "placeholder": false
+      "funFact": "Olympus Mons is more than 21 km high."
     },
     {
       "id": "bl-063",
@@ -794,8 +738,7 @@
         "q, j"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-064",
@@ -806,8 +749,7 @@
         "in Mexico"
       ],
       "options": null,
-      "funFact": "It was created in Tijuana in the 1920s.",
-      "placeholder": false
+      "funFact": "It was created in Tijuana in the 1920s."
     },
     {
       "id": "bl-065",
@@ -819,8 +761,7 @@
         "eiffel"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "bl-066",
@@ -829,8 +770,7 @@
       "answer": "666",
       "accepted": [],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

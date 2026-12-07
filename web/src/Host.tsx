@@ -1,16 +1,17 @@
 import QRCode from 'qrcode'
-import { useEffect, useState, type CSSProperties, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import type { HubConnection } from '@microsoft/signalr'
 import { Buddy, Crown, Face, Mark, tint } from './art'
-import { language } from './i18n'
-import { useHub, useMiniOpen, useRemaining } from './hub'
+import { bodovi, igre, language } from './i18n'
+import { OwnQuestions } from './own'
+import { store, useAutoLeft, useHub, useMiniOpen, useRemaining } from './hub'
+import { deal, pool, PRESETS, suits, type Preset } from './party'
+import { keepResult } from './picture'
 import { Still } from './draw'
 import { QuestionView } from './QuestionView'
-import { music, setVolume, sounds } from './sound'
-import type { GameConfig, LobbyInfo, PlayerInfo, Snapshot } from './types'
+import { music, ownSounds, setVolume, sounds, useAudioLocked } from './sound'
+import type { GameConfig, LobbyInfo, MenuItem, PlayerInfo, Snapshot } from './types'
 
-/** How many games a random party gets. */
-const PARTY_SIZE = 6
 const MAX_PARTY = 12 // as many tiles as the menu shows at once
 const MAX_ROUNDS = 10
 
@@ -37,15 +38,44 @@ export default function Host() {
     const id = setTimeout(() => setArmed(false), 4000)
     return () => clearTimeout(id)
   }, [armed])
-  const { conn, snap, online } = useHub(async c => {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null') as { code: string; hostToken: string } | null
+  const { conn, snap, online, trouble } = useHub(async c => {
+    let saved: { code: string; hostToken: string } | null = null
+    try {
+      saved = JSON.parse(store.get(STORAGE_KEY) ?? 'null')
+    } catch {
+      // unreadable: a new room
+    }
     const room =
       (saved && (await c.invoke<HostInfo | null>('RejoinHost', saved.code, saved.hostToken))) ||
       (await c.invoke<HostInfo>('CreateRoom'))
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ code: room.code, hostToken: room.hostToken }))
+    store.set(STORAGE_KEY, JSON.stringify({ code: room.code, hostToken: room.hostToken }))
     setInfo(room)
     return true
   })
+  const silent = useAudioLocked()
+
+  // Keys for whoever sits at the laptop (or holds a presenter's clicker): Space or Enter moves on, P pauses, T adds time.
+  // Never while typing, and never in the menu, where they belong to whatever has the focus.
+  const keys = useRef((_: KeyboardEvent) => {})
+  keys.current = e => {
+    if (!snap || snap.phase === 'Lobby' || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return
+    if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return
+    const key = e.key.toLowerCase()
+    const next = key === ' ' || key === 'enter'
+    if (!next && key !== 'p' && key !== 't') return
+    // A button clicked earlier still has the focus and would be pressed by the same key: take the focus off it.
+    e.preventDefault()
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
+    if (next) snap.paused || void conn?.invoke('NextStep').catch(console.error)
+    else if (key === 'p') (snap.deadline != null || snap.autoAt != null || snap.paused) && void conn?.invoke('Pause').catch(console.error)
+    else snap.deadline != null && !snap.paused && void conn?.invoke('AddTime').catch(console.error)
+  }
+  useEffect(ownSounds, [])
+  useEffect(() => {
+    const press = (e: KeyboardEvent) => keys.current(e)
+    window.addEventListener('keydown', press)
+    return () => window.removeEventListener('keydown', press)
+  }, [])
 
   // Load the round's images while its intro is on screen, so no timer ever waits for a download.
   const images = snap?.round?.images?.join('|') ?? ''
@@ -72,7 +102,7 @@ export default function Host() {
     else sounds.start()
   }, [phaseNow])
 
-  if (!snap || !info) return <div className="splash">Spajanje…</div>
+  if (!snap || !info) return <div className="splash">{trouble ? 'Ne mogu se spojiti. Pokušavam ponovno…' : 'Spajanje…'}</div>
 
   const send: Send = (method, ...args) => void conn?.invoke(method, ...args).catch(console.error)
   const { phase, players, round, question } = snap
@@ -83,7 +113,7 @@ export default function Host() {
   return (
     <div className="host">
       {phase === 'Lobby' ? (
-        <Lobby snap={snap} info={info} send={send} />
+        <Lobby snap={snap} info={info} send={send} conn={conn} />
       ) : (
         <>
           {/* Score bug: where the evening is, what is being asked for, and the clock. */}
@@ -93,9 +123,10 @@ export default function Host() {
                 <span>{round.category}</span>
                 <span>
                   {round.title}
-                  {phase !== 'RoundIntro' && ` ${round.questionIndex + 1}/${round.questionCount}`}
+                  {phase !== 'RoundIntro' && !round.tiebreak && ` ${round.questionIndex + 1}/${round.questionCount}`}
                 </span>
                 {round.multiplier > 1 && <span className="hot">bodovi ×{round.multiplier}</span>}
+                {snap.twist && <span className="hot">{snap.twist.title}</span>}
               </>
             ) : (
               <span>Tulumator</span>
@@ -110,12 +141,31 @@ export default function Host() {
                 <Buddy of={round.id} group={round.category} />
                 <div>
                   <h1>{round.title}</h1>
-                  <p className="meta">
-                    Igra {round.gameIndex + 1}/{round.gameCount}
-                    {round.multiplier > 1 && ` · bodovi ×${round.multiplier}`}
-                    {round.booster && ` · ${round.booster} je birao i igra za bodove ×${round.boost.toLocaleString('hr')}`}
-                  </p>
+                  {round.tiebreak ? (
+                    <p className="meta">Razigravanje</p>
+                  ) : (
+                    <p className="meta">
+                      Igra {round.gameIndex + 1}/{round.gameCount}
+                      {round.multiplier > 1 && ` · bodovi ×${round.multiplier}`}
+                      {round.booster && ` · ${round.booster} je birao i igra za bodove ×${round.boost.toLocaleString('hr')}`}
+                    </p>
+                  )}
                   {round.intro && <p className="about">{round.intro}</p>}
+                  {/* What is different about this game tonight: the twist drawn after the last table, the common goal. */}
+                  {snap.twist && (
+                    <p className="about">
+                      <b>Preokret: {snap.twist.title}.</b> {snap.twist.text}
+                    </p>
+                  )}
+                  {snap.goal && <p className="meta">{`Zajednički cilj: ${bodovi(snap.goal.target)}`}</p>}
+                  {/* How it is played, in a few steps. */}
+                  {round.howTo && (
+                    <ol className="how">
+                      {round.howTo.slice(0, 4).map(step => (
+                        <li key={step}>{step}</li>
+                      ))}
+                    </ol>
+                  )}
                 </div>
               </div>
             )}
@@ -125,6 +175,21 @@ export default function Host() {
               <p className="dare">
                 <b>Izazov za: {snap.challenge.player}</b> {snap.challenge.text}
               </p>
+            )}
+            {/* With the table: the twist for the next game and how the common goal ended, side by side in one row. */}
+            {phase === 'Scoreboard' && (snap.twist || snap.goal) && (
+              <div className="strips">
+                {snap.twist && (
+                  <p className="dare twist">
+                    <b>Preokret: {snap.twist.title}</b> {snap.twist.text}
+                  </p>
+                )}
+                {snap.goal && (
+                  <p className={`dare goalstrip ${snap.goal.done ? 'done' : ''}`}>
+                    <b>Zajednički cilj</b> {snap.goal.done ? `Cilj ispunjen! +${snap.goal.bonus} svima` : `${snap.goal.reached} / ${snap.goal.target}`}
+                  </p>
+                )}
+              </div>
             )}
             {phase === 'Scoreboard' && snap.mini && <MiniStrip snap={snap} />}
             {(phase === 'Scoreboard' || phase === 'FinalResults') && snap.teams && (
@@ -146,7 +211,7 @@ export default function Host() {
                 <div className="gallery" style={{ '--n': snap.highlights!.length } as CSSProperties}>
                   {snap.highlights!.map((hit, i) => (
                     <figure key={i}>
-                      {hit.strokes ? <Still strokes={hit.strokes} /> : <blockquote>„{hit.text}”</blockquote>}
+                      {hit.image ? <img className="sketch" src={hit.image} alt="" /> : hit.strokes ? <Still strokes={hit.strokes} /> : <blockquote>„{hit.text}”</blockquote>}
                       <figcaption>
                         <span>{hit.player}</span>
                         <small>{hit.title}</small>
@@ -177,6 +242,22 @@ export default function Host() {
               <p>
                 Igrači{snap.audience > 0 && ` · publika ${snap.audience}`} <span>{snap.showPoints ? 'bodovi' : `soba ${snap.code}`}</span>
               </p>
+              {/* What everybody is playing for together in this game: a bar that fills. */}
+              {snap.goal && (
+                <>
+                  <p className={snap.goal.done ? 'goal done' : 'goal'}>
+                    {snap.goal.done ? `Cilj ispunjen! +${snap.goal.bonus} svima` : 'Zajednički cilj'}
+                    {!snap.goal.done && (
+                      <strong>
+                        {snap.goal.reached} / {snap.goal.target}
+                      </strong>
+                    )}
+                  </p>
+                  <i className="goalbar">
+                    <i style={{ width: `${Math.min(100, (100 * snap.goal.reached) / (snap.goal.target || 1))}%` }} />
+                  </i>
+                </>
+              )}
               {players.map(p => {
                 const reveal = phase === 'Reveal'
                 const lit = reveal ? (p.gain ?? 0) > 0 : p.answered
@@ -184,13 +265,18 @@ export default function Host() {
                 return (
                   <div key={p.id} className={`${p.connected ? '' : 'offline'} ${marked ? (lit ? 'in' : 'out') : ''} ${snap.showPoints && p.score > 0 && p.score === top ? 'lead' : ''}`}>
                     <Face avatar={p.avatar} color={p.color} photo={p.photo} />
+                    {/* The name on a line of its own, so the badges under it never push it out. */}
                     <span>
-                      {p.name}
-                      {p.jokers.map(j => (
-                        <em key={j}>{JOKER_BADGES[j]}</em>
-                      ))}
-                      {p.streak >= 3 && <em className="hot">niz {p.streak}</em>}
-                      {p.fans > 0 && <em className="fans">navija {p.fans}</em>}
+                      <i>{p.name}</i>
+                      {(p.jokers.length > 0 || p.streak >= 3 || p.fans > 0) && (
+                        <small>
+                          {p.jokers.map(j => (
+                            <em key={j}>{JOKER_BADGES[j]}</em>
+                          ))}
+                          {p.streak >= 3 && <em className="hot">niz {p.streak}</em>}
+                          {p.fans > 0 && <em className="fans">navija {p.fans}</em>}
+                        </small>
+                      )}
                     </span>
                     {snap.showPoints && (
                       <u>
@@ -223,13 +309,25 @@ export default function Host() {
             {players.some(p => p.score !== 0) && <button onClick={() => send('ClearScores')}>Bodovi na nulu</button>}
           </>
         ) : (
-          <button className="primary" disabled={snap.paused} onClick={() => send('NextStep')}>
+          <button className="primary" title="Razmak ili Enter" disabled={snap.paused} onClick={() => send('NextStep')}>
             {timed ? 'Završi korak' : phase === 'FinalResults' || (phase === 'Scoreboard' && snap.single) ? 'Natrag u izbornik' : 'Dalje'}
+            <AutoLeft snap={snap} />
           </button>
         )}
         {phase === 'FinalResults' && <button onClick={() => send('Again')}>Još jednom, iste igre</button>}
         {phase === 'FinalResults' && !!snap.highlights?.length && <button onClick={() => setRecap(!recap)}>{recap ? 'Konačna tablica' : 'Hitovi večeri'}</button>}
-        {timed && <button onClick={() => send('Pause')}>{snap.paused ? 'Nastavi' : 'Pauza'}</button>}
+        {/* Whenever something is running, a clock or the wait before the game moves on by itself, it can be stopped. */}
+        {(timed || snap.autoAt != null || snap.paused) && (
+          <button title="Tipka P" onClick={() => send('Pause')}>
+            {snap.paused ? 'Nastavi' : 'Pauza'}
+          </button>
+        )}
+        {timed && !snap.paused && (
+          <button title="Tipka T" onClick={() => send('AddTime')}>
+            +15 s
+          </button>
+        )}
+        {phase === 'FinalResults' && <button onClick={() => void keepResult(snap, false)}>Spremi sliku</button>}
         {(inStep || phase === 'Wager') && <button onClick={() => send('Skip')}>Preskoči pitanje</button>}
         {phase !== 'Lobby' && <button onClick={() => setPanel(panel === 'adjust' ? null : 'adjust')}>Bodovi ±</button>}
         {phase !== 'Lobby' && phase !== 'FinalResults' && (
@@ -261,6 +359,7 @@ export default function Host() {
               <b>{p.score}</b>
               <button onClick={() => send('AdjustScore', p.id, -100)}>−100</button>
               <button onClick={() => send('AdjustScore', p.id, 100)}>+100</button>
+              {p.removable && <button onClick={() => send('RemovePlayer', p.id)}>Makni</button>}
             </div>
           ))}
           <button onClick={() => setPanel(null)}>Zatvori</button>
@@ -268,10 +367,41 @@ export default function Host() {
       )}
 
       <Reactions conn={conn} />
+      <AutoBar snap={snap} />
       {snap.paused && <div className="overlay">Pauza</div>}
       {!online && <div className="toast">Veza je prekinuta, spajam se ponovno…</div>}
+      {/* The browser plays nothing until somebody has clicked or pressed a key on this page. */}
+      {silent && snap.volume > 0 && <div className="mute">Klikni za zvuk</div>}
     </div>
   )
+}
+
+/** Seconds until the game moves on by itself, after the label of the button that would do it. */
+function AutoLeft({ snap }: { snap: Snapshot }) {
+  const left = useAutoLeft(snap)
+  return left == null ? null : <> ({Math.ceil(left / 1000)})</>
+}
+
+/** The same wait for the sofa: a thin line along the bottom edge that runs out. */
+function AutoBar({ snap }: { snap: Snapshot }) {
+  const left = useAutoLeft(snap)
+  const whole = useRef(0)
+  if (left == null) {
+    whole.current = 0
+    return null
+  }
+  whole.current = Math.max(whole.current, left)
+  return <i className="autobar" style={{ width: `${(100 * left) / (whole.current || 1)}%` }} />
+}
+
+/** "3–6", "4+", "do 5": how many players a game is at its best with, or null when it does not say. */
+const best = (g: MenuItem) =>
+  g.bestMin != null && g.bestMax != null ? (g.bestMin === g.bestMax ? `${g.bestMin}` : `${g.bestMin}–${g.bestMax}`) : g.bestMin != null ? `${g.bestMin}+` : g.bestMax != null ? `do ${g.bestMax}` : null
+
+/** What a phone's camera reads from a Wi-Fi QR code. The marks that structure it are escaped inside the values. */
+function wifiCode(name: string, password: string | null | undefined) {
+  const safe = (value: string) => value.replace(/([\\;,:"])/g, '\\$1')
+  return password ? `WIFI:T:WPA;S:${safe(name)};P:${safe(password)};;` : `WIFI:T:nopass;S:${safe(name)};;`
 }
 
 /** The reflex mini-game while the table is up: the phones get a button that opens after a few seconds. */
@@ -313,7 +443,7 @@ const MODES = [
 type View = 'home' | 'mix' | 'custom' | 'single' | 'options'
 
 /** The main menu: four choices under the title, and behind three of them the games to pick from. */
-function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Send }) {
+function Lobby({ snap, info, send, conn }: { snap: Snapshot; info: HostInfo; send: Send; conn: HubConnection | null }) {
   const [view, setView] = useState<View>('home')
   // The games of the party being put together, in order (mix and custom).
   const [picked, setPicked] = useState<string[]>([])
@@ -325,6 +455,7 @@ function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Sen
   const origin = joinOrigin(info)
   const url = joinUrl(info, snap.code)
   const leader = snap.players.find(p => p.leader)
+  const wifi = snap.lobby?.config.wifiName
   const menu = snap.menu ?? []
   const partyProblem = snap.lobby?.partyProblem
   const shown = menu.find(g => g.id === hover)
@@ -333,20 +464,20 @@ function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Sen
   const group = groups.includes(tab) ? tab : (groups[0] ?? '')
   const title = (id: string) => menu.find(g => g.id === id)?.title
 
-  const ready = menu.filter(g => !g.problem).map(g => g.id)
-  const mostGames = Math.min(MAX_PARTY, ready.length)
+  // Remix party: what the games are drawn from (see party.ts).
+  const [preset, setPreset] = useState<Preset>('mix')
+  const mostGames = Math.min(MAX_PARTY, pool(menu, preset).length)
   /** Deals a party of that many games: the ones kept stay, the rest are drawn at random. */
-  const deal = (count: number, keep: string[] = []) => {
-    const rest = ready.filter(id => !keep.includes(id))
-    for (let i = rest.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1))
-      ;[rest[i], rest[j]] = [rest[j], rest[i]]
-    }
-    setPicked([...keep, ...rest].slice(0, Math.max(1, Math.min(count, mostGames))))
+  const dealt = (count: number, keep: string[] = [], from = preset) => setPicked(deal(menu, Math.min(count, MAX_PARTY), snap.players.length, from, keep))
+  const shuffle = () => dealt(picked.length || PRESETS[preset].games)
+  /** A preset sets what is dealt and where the two dials stand; they can be turned afterwards. */
+  const choose = (next: Preset) => {
+    setPreset(next)
+    setRounds(PRESETS[next].rounds)
+    dealt(PRESETS[next].games, [], next)
   }
-  const shuffle = () => deal(picked.length || PARTY_SIZE)
   const open = (mode: (typeof MODES)[number][0]) => {
-    if (mode === 'mix') deal(PARTY_SIZE)
+    if (mode === 'mix') dealt(PRESETS[preset].games)
     else setPicked([])
     setTab('') // every choice opens on the first shelf
     setView(mode)
@@ -385,6 +516,14 @@ function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Sen
               <Crew snap={snap} send={send} />
             </div>
             <div className="modes">
+              {/* A party the server was restarted in the middle of: one click picks it up where it stopped. */}
+              {snap.lobby?.resume && (
+                <button className="mode resume" onClick={() => send('Resume')}>
+                  <Mark of="mode-single" />
+                  <b>Nastavi party</b>
+                  <span>{`još ${igre(snap.lobby.resume.games)}`}</span>
+                </button>
+              )}
               {MODES.map(([mode, name, about]) => (
                 <button key={mode} className="mode" style={tint(`mode-${mode}`)} onClick={() => open(mode)}>
                   <Mark of={`mode-${mode}`} />
@@ -400,7 +539,7 @@ function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Sen
               <button onClick={() => setView('home')}>Natrag</button>
               <h1>Postavke</h1>
             </div>
-            {snap.lobby && <Setup lobby={snap.lobby} send={send} />}
+            {snap.lobby && <Setup lobby={snap.lobby} send={send} conn={conn} />}
           </>
         ) : (
           <>
@@ -417,7 +556,14 @@ function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Sen
             </div>
             {view === 'mix' && (
               <div className="dials">
-                <Dial label="Broj igara" value={picked.length} min={1} max={mostGames} set={n => deal(n, picked)} />
+                <span className="presets" role="group">
+                  {(Object.keys(PRESETS) as Preset[]).map(key => (
+                    <button key={key} className={key === preset ? 'on' : ''} aria-pressed={key === preset} onClick={() => choose(key)}>
+                      {PRESETS[key].name}
+                    </button>
+                  ))}
+                </span>
+                <Dial label="Broj igara" value={picked.length} min={1} max={mostGames} set={n => dealt(n, picked)} />
                 <Dial label="Rundi po igri" value={rounds} min={0} max={MAX_ROUNDS} zero="kako igra kaže" set={setRounds} />
               </div>
             )}
@@ -456,7 +602,19 @@ function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Sen
                   >
                     <Buddy of={g.id} group={g.group} />
                     {place >= 0 && <i>{place + 1}</i>}
-                    {g.problem ? <small>{g.problem}</small> : g.mode === 'pairs' && <em>u parovima</em>}
+                    {g.problem ? (
+                      <small>{g.problem}</small>
+                    ) : (
+                      <span className="tags">
+                        {/* Where the game says how many it is best with: a warning when tonight's company is not that. */}
+                        {view !== 'mix' && best(g) && (
+                          <u className={suits(g, snap.players.length) ? '' : 'warn'} title="Najbolje za toliko igrača">
+                            {best(g)}
+                          </u>
+                        )}
+                        {g.mode === 'pairs' && <em>u parovima</em>}
+                      </span>
+                    )}
                     <b>{g.title}</b>
                   </button>
                 )
@@ -512,20 +670,35 @@ function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Sen
           </>
         )}
       </section>
-      <aside className="sheet door">
+      <aside className={wifi ? 'sheet door wifi' : 'sheet door'}>
+        {/* With the home network set up, the door has two steps: onto the Wi-Fi, then into the game. */}
+        {wifi && (
+          <div className="net">
+            <Qr url={wifiCode(wifi, snap.lobby?.config.wifiPassword)} alt="QR kod za Wi-Fi" />
+            <p>
+              <b>1. Spoji se na Wi-Fi</b>
+              <span>{wifi}</span>
+            </p>
+          </div>
+        )}
+        {wifi && (
+          <p>
+            <b>2. Uđi u igru</b>
+          </p>
+        )}
         <Qr url={url} />
-        <p>Skeniraj ili otvori</p>
+        {!wifi && <p>Skeniraj ili otvori</p>}
         <p className="url">{origin.replace(/^https?:\/\//, '')}/play</p>
-        <p>Kod sobe</p>
+        {!wifi && <p>Kod sobe</p>}
         <p className="code">{snap.code}</p>
         {/* An empty room shows how to get in instead of who won last time: there is room for one of the two. */}
-        {!empty && snap.lobby?.hall?.last && (
+        {!wifi && !empty && snap.lobby?.hall?.last && (
           <p className="hall">
             Zadnji party: <b>{snap.lobby.hall.last.winner}</b>
             {snap.lobby.hall.wins[0] && ` · najviše pobjeda: ${snap.lobby.hall.wins.map(w => `${w.name} ${w.wins}`).join(', ')}`}
           </p>
         )}
-        {empty && <p className="help">Stranica se ne otvara? Mobitel mora biti na istom Wi-Fi-ju, a Windows vatrozid mora dopustiti igru na privatnim mrežama.</p>}
+        {!wifi && empty && <p className="help">Stranica se ne otvara? Mobitel mora biti na istom Wi-Fi-ju, a Windows vatrozid mora dopustiti igru na privatnim mrežama.</p>}
         <p className="plan">
           Igrača: {snap.players.length}/{MAX_PLAYERS}
           {snap.audience > 0 && ` · publika: ${snap.audience}`}
@@ -562,6 +735,11 @@ function Crew({ snap, send }: { snap: Snapshot; send: Send }) {
           {p.score !== 0 && <b>{p.score}</b>}
           {p.leader && <em>kapetan</em>}
           {p.team != null && <em>Tim {TEAMS[p.team]}</em>}
+          {!p.leader && !p.isBot && (
+            <button className="cap" aria-label={`Kapetan: ${p.name}`} title="Postavi za kapetana" onClick={() => send('SetLeader', p.id)}>
+              K
+            </button>
+          )}
           <button aria-label={`Makni ${p.name}`} title="Makni iz sobe" onClick={() => send('RemovePlayer', p.id)}>
             ×
           </button>
@@ -576,7 +754,7 @@ function Crew({ snap, send }: { snap: Snapshot; send: Send }) {
  * Settings, as a page of the menu: the topics down the left as big bars, each saying how things stand, and the topic
  * that is open on the right.
  */
-function Setup({ lobby, send }: { lobby: LobbyInfo; send: Send }) {
+function Setup({ lobby, send, conn }: { lobby: LobbyInfo; send: Send; conn: HubConnection | null }) {
   const { config } = lobby
   const [tab, setTab] = useState('pace')
   const update = (patch: Partial<GameConfig>) => send('Configure', { ...config, ...patch })
@@ -586,10 +764,14 @@ function Setup({ lobby, send }: { lobby: LobbyInfo; send: Send }) {
   const points: Toggle[] = [
     ['scores', 'Igra se na bodove', 'Bez toga nema tablica, samo zabava.'],
     ['phonePoints', 'Bodovi na mobitelu', 'Svatko vidi svoje bodove na mobitelu.', !config.scores],
+    ['teamGoal', 'Zajednički cilj', 'Ako ekipa zajedno skupi dovoljno bodova u igri, svi dobivaju bonus.', !config.scores],
   ]
   const flow: Toggle[] = [
     ['finale', 'Brzo finale', 'Deset kratkih pitanja za dvostruke bodove.'],
     ['teams', 'Timski party', 'Bodovi tima su prosjek njegovih igrača.'],
+    ['anyoneNext', 'Svi mogu pritisnuti Dalje', 'Inače samo kapetan i laptop.'],
+    ['twists', 'Preokreti između igara', 'Nakon tablice karta mijenja pravila sljedeće igre.'],
+    ['noTv', 'Igra bez TV-a', 'Pitanja se vide i na mobitelu.'],
   ]
   // Off in a new room, so a first evening has little to learn. Each adds something to keep track of.
   const extras: Toggle[] = [
@@ -609,9 +791,32 @@ function Setup({ lobby, send }: { lobby: LobbyInfo; send: Send }) {
     ['extras', '#c2255c', 'Dodaci', on(extras) ? <>{on(extras)} od 4 uključeno</> : 'Sve isključeno'],
     ['sound', '#3b3350', 'Zvuk', <>{config.volume ? `${config.volume} %` : 'isključen'}{config.music ? ', s glazbom' : ', bez glazbe'}</>],
     ['dares', '#e8590c', 'Izazovi', dares ? <>{dares} vlastitih</> : 'Ugrađeni izazovi'],
+    ['own', '#2643e9', 'Moja pitanja', 'Dolaze prva na red'],
+    ['wifi', '#0e9488', 'Wi-Fi', config.wifiName || 'Nije upisan'],
     ['lang', '#7a3ff2', 'Jezik', english ? 'English' : 'Hrvatski'],
   ]
-  const pick = (key: 'speed' | 'length', label: string, hint: string, names: string[]) => (
+  /** A line of text that is saved when it is left, or with Enter. */
+  const field = (key: 'wifiName' | 'wifiPassword', label: string, hint: string) => (
+    <label className="row">
+      <span>
+        <b>{label}</b>
+        <small>{hint}</small>
+      </span>
+      <input
+        type="text"
+        maxLength={63}
+        autoComplete="off"
+        spellCheck={false}
+        defaultValue={config[key] ?? ''}
+        onBlur={e => {
+          const value = (key === 'wifiName' ? e.target.value.trim() : e.target.value) || null
+          if (value !== (config[key] ?? null)) update({ [key]: value })
+        }}
+        onKeyDown={e => e.key === 'Enter' && e.currentTarget.blur()}
+      />
+    </label>
+  )
+  const pick = (key: 'speed' | 'length' | 'autoNext' | 'difficulty', label: string, hint: string, names: string[], values = names.map((_, i) => i)) => (
     <div className="row" role="group" aria-label={label}>
       <span>
         <b>{label}</b>
@@ -619,7 +824,7 @@ function Setup({ lobby, send }: { lobby: LobbyInfo; send: Send }) {
       </span>
       <span className="seg">
         {names.map((name, i) => (
-          <button key={name} className={config[key] === i ? 'on' : ''} aria-pressed={config[key] === i} onClick={() => update({ [key]: i })}>
+          <button key={name} className={(config[key] ?? 0) === values[i] ? 'on' : ''} aria-pressed={(config[key] ?? 0) === values[i]} onClick={() => update({ [key]: values[i] })}>
             {name}
           </button>
         ))}
@@ -651,6 +856,8 @@ function Setup({ lobby, send }: { lobby: LobbyInfo; send: Send }) {
           <>
             {pick('speed', 'Sat', 'Koliko vremena ima svako pitanje.', SPEED)}
             {pick('length', 'Duljina igara', 'Koliko pitanja ima jedna igra.', LENGTH)}
+            {pick('difficulty', 'Težina pitanja', 'Vrijedi za kvizove koji imaju označenu težinu.', ['Miješano', 'Lakše', 'Teže'])}
+            {pick('autoNext', 'Dalje samo od sebe', 'Otkrivanje i tablica idu dalje bez klika.', ['Isključeno', '5 s', '8 s', '12 s'], [0, 5, 8, 12])}
           </>
         )}
         {tab === 'points' && points.map(toggle)}
@@ -674,6 +881,7 @@ function Setup({ lobby, send }: { lobby: LobbyInfo; send: Send }) {
             {toggle(['music', 'Glazba', 'Melodija u izborniku i tiha podloga dok sat teče.'])}
           </>
         )}
+        {tab === 'own' && <OwnQuestions conn={conn} />}
         {tab === 'dares' && (
           <label className="dares">
             <small>Svaki u svom retku. Prazno: ugrađeni izazovi.</small>
@@ -684,6 +892,12 @@ function Setup({ lobby, send }: { lobby: LobbyInfo; send: Send }) {
               onBlur={e => update({ challenges: e.target.value.split('\n').map(line => line.trim()).filter(Boolean) })}
             />
           </label>
+        )}
+        {tab === 'wifi' && (
+          <>
+            {field('wifiName', 'Ime mreže', 'Gosti se spoje skeniranjem koda na TV-u.')}
+            {field('wifiPassword', 'Lozinka', 'Prazno: mreža bez lozinke.')}
+          </>
         )}
         {tab === 'lang' && (
           <>
@@ -739,12 +953,12 @@ function Reactions({ conn }: { conn: HubConnection | null }) {
   )
 }
 
-function Qr({ url }: { url: string }) {
+function Qr({ url, alt }: { url: string; alt?: string }) {
   const [src, setSrc] = useState('')
   useEffect(() => {
     QRCode.toDataURL(url, { margin: 1, width: 720 }).then(setSrc)
   }, [url])
-  return src ? <img className="qr" src={src} alt={`QR kod za ${url}`} /> : <div className="qr" />
+  return src ? <img className="qr" src={src} alt={alt ?? `QR kod za ${url}`} /> : <div className="qr" />
 }
 
 /** The match clock in the score bug. It changes in place; the last five seconds turn it red and tick. */

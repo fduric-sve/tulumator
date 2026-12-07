@@ -48,7 +48,7 @@ public class PartyTests
 
         Assert.Equal(Phases.Reveal, room.Phase);
         Assert.Equal(500, impostor.Score);
-        Assert.All(p.Where(x => x != impostor), x => Assert.Equal(300, x.Score));
+        Assert.All(p.Where(x => x != impostor), x => Assert.Equal(500, x.Score)); // caught: pointing at the impostor pays more
     }
 
     [Fact]

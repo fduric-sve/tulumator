@@ -1,9 +1,16 @@
 {
-  "roundType": "text-guess",
+  "roundType": "herd",
   "id": "google-autocomplete",
+  "mode": "solo",
   "category": "Internet i riječi",
   "title": "Google nastavak",
-  "intro": "Kako Google najčešće dovrši ovu pretragu?",
+  "intro": "Dovrši pretragu onako kako bi je dovršila većina. Bodove dobivaju oni koji napišu isto što i većina.",
+  "howTo": [
+    "Pročitaj početak pretrage na TV-u.",
+    "Upiši nastavak za koji misliš da će ga napisati većina.",
+    "Bodove dobivaju svi iz najveće skupine istih odgovora."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 25,
   "questions": [
     {
@@ -13,8 +20,7 @@
       "answer": "plavo",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "ga-002",
@@ -25,8 +31,7 @@
         "jaja"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "ga-003",
@@ -35,8 +40,7 @@
       "answer": "predu",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "ga-004",
@@ -47,8 +51,7 @@
         "kravata"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "ga-005",
@@ -59,8 +62,7 @@
         "putovnicu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "ga-006",
@@ -71,8 +73,7 @@
         "na brzinu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-007",
@@ -83,8 +84,7 @@
         "trava"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-008",
@@ -96,8 +96,7 @@
         "palacinke"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-009",
@@ -109,8 +108,7 @@
         "mrave"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-010",
@@ -119,8 +117,7 @@
       "answer": "slano",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-011",
@@ -131,8 +128,7 @@
         "rucak"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-012",
@@ -145,8 +141,7 @@
         "lovu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-013",
@@ -157,8 +152,7 @@
         "pusiti"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-014",
@@ -170,8 +164,7 @@
         "cokoladu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-015",
@@ -182,8 +175,7 @@
         "povrce"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-016",
@@ -194,8 +186,7 @@
         "neznam"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-017",
@@ -207,8 +198,7 @@
         "desni dlan"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-018",
@@ -219,8 +209,7 @@
         "banane"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-019",
@@ -233,8 +222,7 @@
         "rernu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-020",
@@ -246,8 +234,7 @@
         "belu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-021",
@@ -258,8 +245,7 @@
         "placu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-022",
@@ -270,8 +256,7 @@
         "engleski jezik"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-023",
@@ -280,8 +265,7 @@
       "answer": "spava",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-024",
@@ -292,8 +276,7 @@
         "kosti"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-025",
@@ -305,8 +288,7 @@
         "svida"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-026",
@@ -317,8 +299,7 @@
         "voda"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-027",
@@ -327,8 +308,7 @@
       "answer": "zarazno",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-028",
@@ -337,8 +317,7 @@
       "answer": "kruh",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-029",
@@ -351,8 +330,7 @@
         "rizu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-030",
@@ -361,8 +339,7 @@
       "answer": "luk",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-031",
@@ -374,8 +351,7 @@
         "stomaka"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-032",
@@ -384,8 +360,7 @@
       "answer": "zaspati",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-033",
@@ -396,8 +371,7 @@
         "rep"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-034",
@@ -409,8 +383,7 @@
         "njujorku"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-035",
@@ -419,8 +392,7 @@
       "answer": "pruge",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-036",
@@ -431,8 +403,7 @@
         "noga"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-037",
@@ -444,8 +415,7 @@
         "cv"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-038",
@@ -457,8 +427,7 @@
         "rodendan"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-039",
@@ -469,8 +438,7 @@
         "prehlada"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-040",
@@ -483,8 +451,7 @@
         "stucavicu"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-041",
@@ -493,8 +460,7 @@
       "answer": "zelena",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-042",
@@ -506,8 +472,7 @@
         "bijele boje"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-043",
@@ -516,8 +481,7 @@
       "answer": "godina",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-044",
@@ -528,8 +492,7 @@
         "planeta zemlja"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-045",
@@ -541,8 +504,7 @@
         "tenisice u perilici"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-046",
@@ -557,8 +519,7 @@
         "pomidore"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-047",
@@ -567,8 +528,7 @@
       "answer": "mlijeko",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-048",
@@ -581,8 +541,7 @@
         "vino"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-049",
@@ -594,8 +553,7 @@
         "nos"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-050",
@@ -608,8 +566,7 @@
         "otvaraca"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-051",
@@ -620,8 +577,7 @@
         "na dan"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-052",
@@ -632,8 +588,7 @@
         "kocka"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "ga-053",
@@ -646,8 +601,7 @@
         "pozuti"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

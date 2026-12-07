@@ -4,6 +4,12 @@
   "mode": "pairs",
   "title": "Team word association",
   "intro": "There are twelve words on the TV and each team secretly has three. One player from the team gives a one-word clue, and the others pick three words.",
+  "howTo": [
+    "One teammate sees your three words and writes a one-word clue.",
+    "The others pick those three among the twelve words on the TV.",
+    "Every word you find scores for the team."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 45,
   "defaultQuestions": 2,
   "questions": [
@@ -13,7 +19,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-001",
       "prompt": null
     },
@@ -23,7 +28,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-002",
       "prompt": null
     },
@@ -33,7 +37,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-003",
       "prompt": null
     },
@@ -43,7 +46,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-004",
       "prompt": null
     },
@@ -53,7 +55,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-005",
       "prompt": null
     },
@@ -63,7 +64,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-006",
       "prompt": null
     },
@@ -75,7 +75,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-007",
       "prompt": null
     },
@@ -85,7 +84,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-008",
       "prompt": null
     },
@@ -95,7 +93,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-009",
       "prompt": null
     },
@@ -105,7 +102,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-010",
       "prompt": null
     },
@@ -115,7 +111,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-011",
       "prompt": null
     },
@@ -125,7 +120,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-012",
       "prompt": null
     },
@@ -137,7 +131,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-013",
       "prompt": null
     },
@@ -147,7 +140,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-014",
       "prompt": null
     },
@@ -157,7 +149,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-015",
       "prompt": null
     },
@@ -167,7 +158,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-016",
       "prompt": null
     },
@@ -177,7 +167,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-017",
       "prompt": null
     },
@@ -187,7 +176,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-018",
       "prompt": null
     },
@@ -197,7 +185,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-019",
       "prompt": null
     },
@@ -207,7 +194,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-020",
       "prompt": null
     },
@@ -217,7 +203,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-021",
       "prompt": null
     },
@@ -227,7 +212,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-022",
       "prompt": null
     },
@@ -237,7 +221,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-023",
       "prompt": null
     },
@@ -247,7 +230,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-024",
       "prompt": null
     },
@@ -257,7 +239,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-025",
       "prompt": null
     },
@@ -267,7 +248,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-026",
       "prompt": null
     },
@@ -277,7 +257,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-027",
       "prompt": null
     },
@@ -289,7 +268,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-028",
       "prompt": null
     },
@@ -301,7 +279,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-029",
       "prompt": null
     },
@@ -311,7 +288,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-030",
       "prompt": null
     },
@@ -321,7 +297,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-031",
       "prompt": null
     },
@@ -331,7 +306,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-032",
       "prompt": null
     },
@@ -341,7 +315,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-033",
       "prompt": null
     },
@@ -351,7 +324,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-034",
       "prompt": null
     },
@@ -361,7 +333,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-035",
       "prompt": null
     },
@@ -371,7 +342,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-036",
       "prompt": null
     },
@@ -381,7 +351,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-037",
       "prompt": null
     },
@@ -391,7 +360,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-038",
       "prompt": null
     },
@@ -403,7 +371,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-039",
       "prompt": null
     },
@@ -413,7 +380,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-040",
       "prompt": null
     },
@@ -423,7 +389,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-041",
       "prompt": null
     },
@@ -433,7 +398,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-042",
       "prompt": null
     },
@@ -443,7 +407,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-043",
       "prompt": null
     },
@@ -453,7 +416,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-044",
       "prompt": null
     },
@@ -463,7 +425,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-045",
       "prompt": null
     },
@@ -473,7 +434,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-046",
       "prompt": null
     },
@@ -485,7 +445,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-047",
       "prompt": null
     },
@@ -495,7 +454,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-048",
       "prompt": null
     },
@@ -505,7 +463,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-049",
       "prompt": null
     },
@@ -517,7 +474,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-050",
       "prompt": null
     },
@@ -527,7 +483,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-051",
       "prompt": null
     },
@@ -537,7 +492,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-052",
       "prompt": null
     },
@@ -550,7 +504,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-053",
       "prompt": null
     },
@@ -560,7 +513,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-054",
       "prompt": null
     },
@@ -570,7 +522,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-055",
       "prompt": null
     },
@@ -580,7 +531,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-056",
       "prompt": null
     },
@@ -590,7 +540,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-057",
       "prompt": null
     },
@@ -600,7 +549,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-058",
       "prompt": null
     },
@@ -610,7 +558,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-059",
       "prompt": null
     },
@@ -620,7 +567,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-060",
       "prompt": null
     },
@@ -630,7 +576,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-061",
       "prompt": null
     },
@@ -640,7 +585,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-062",
       "prompt": null
     },
@@ -650,7 +594,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-063",
       "prompt": null
     },
@@ -660,7 +603,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-064",
       "prompt": null
     },
@@ -670,7 +612,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-065",
       "prompt": null
     },
@@ -680,7 +621,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-066",
       "prompt": null
     },
@@ -690,7 +630,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-067",
       "prompt": null
     },
@@ -700,7 +639,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-068",
       "prompt": null
     },
@@ -710,7 +648,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-069",
       "prompt": null
     },
@@ -720,7 +657,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-070",
       "prompt": null
     },
@@ -730,7 +666,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-071",
       "prompt": null
     },
@@ -740,7 +675,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-072",
       "prompt": null
     },
@@ -750,7 +684,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-073",
       "prompt": null
     },
@@ -760,7 +693,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-074",
       "prompt": null
     },
@@ -770,7 +702,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-075",
       "prompt": null
     },
@@ -780,7 +711,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-076",
       "prompt": null
     },
@@ -790,7 +720,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-077",
       "prompt": null
     },
@@ -800,7 +729,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-078",
       "prompt": null
     },
@@ -810,7 +738,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-079",
       "prompt": null
     },
@@ -820,7 +747,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-080",
       "prompt": null
     },
@@ -830,7 +756,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-081",
       "prompt": null
     },
@@ -840,7 +765,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-082",
       "prompt": null
     },
@@ -850,7 +774,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-083",
       "prompt": null
     },
@@ -860,7 +783,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-084",
       "prompt": null
     },
@@ -870,7 +792,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-085",
       "prompt": null
     },
@@ -880,7 +801,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-086",
       "prompt": null
     },
@@ -890,7 +810,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-087",
       "prompt": null
     },
@@ -900,7 +819,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-088",
       "prompt": null
     },
@@ -910,7 +828,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-089",
       "prompt": null
     },
@@ -920,7 +837,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-090",
       "prompt": null
     },
@@ -930,7 +846,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-091",
       "prompt": null
     },
@@ -940,7 +855,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-092",
       "prompt": null
     },
@@ -950,7 +864,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-093",
       "prompt": null
     },
@@ -960,7 +873,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-094",
       "prompt": null
     },
@@ -970,7 +882,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-095",
       "prompt": null
     },
@@ -980,7 +891,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-096",
       "prompt": null
     },
@@ -990,7 +900,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-097",
       "prompt": null
     },
@@ -1000,7 +909,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-098",
       "prompt": null
     },
@@ -1010,7 +918,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-099",
       "prompt": null
     },
@@ -1020,7 +927,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-100",
       "prompt": null
     },
@@ -1032,7 +938,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-101",
       "prompt": null
     },
@@ -1042,7 +947,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-102",
       "prompt": null
     },
@@ -1054,7 +958,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-103",
       "prompt": null
     },
@@ -1064,7 +967,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-104",
       "prompt": null
     },
@@ -1074,7 +976,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-105",
       "prompt": null
     },
@@ -1086,7 +987,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-106",
       "prompt": null
     },
@@ -1096,7 +996,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-107",
       "prompt": null
     },
@@ -1108,7 +1007,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-108",
       "prompt": null
     },
@@ -1118,7 +1016,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-109",
       "prompt": null
     },
@@ -1128,7 +1025,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-110",
       "prompt": null
     },
@@ -1138,7 +1034,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-111",
       "prompt": null
     },
@@ -1148,7 +1043,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-112",
       "prompt": null
     },
@@ -1158,7 +1052,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-113",
       "prompt": null
     },
@@ -1168,7 +1061,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-114",
       "prompt": null
     },
@@ -1178,7 +1070,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-115",
       "prompt": null
     },
@@ -1188,7 +1079,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-116",
       "prompt": null
     },
@@ -1198,7 +1088,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-117",
       "prompt": null
     },
@@ -1208,7 +1097,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-118",
       "prompt": null
     },
@@ -1218,7 +1106,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-119",
       "prompt": null
     },
@@ -1228,7 +1115,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-120",
       "prompt": null
     },
@@ -1238,7 +1124,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-121",
       "prompt": null
     },
@@ -1248,7 +1133,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-122",
       "prompt": null
     },
@@ -1258,7 +1142,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-123",
       "prompt": null
     },
@@ -1270,7 +1153,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-124",
       "prompt": null
     },
@@ -1280,7 +1162,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-125",
       "prompt": null
     },
@@ -1290,7 +1171,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-126",
       "prompt": null
     },
@@ -1300,7 +1180,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-127",
       "prompt": null
     },
@@ -1310,7 +1189,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-128",
       "prompt": null
     },
@@ -1320,7 +1198,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-129",
       "prompt": null
     },
@@ -1330,7 +1207,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-130",
       "prompt": null
     },
@@ -1340,7 +1216,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-131",
       "prompt": null
     },
@@ -1350,7 +1225,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-132",
       "prompt": null
     },
@@ -1363,7 +1237,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-133",
       "prompt": null
     },
@@ -1373,7 +1246,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-134",
       "prompt": null
     },
@@ -1383,7 +1255,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-135",
       "prompt": null
     },
@@ -1393,7 +1264,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-136",
       "prompt": null
     },
@@ -1403,7 +1273,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-137",
       "prompt": null
     },
@@ -1413,7 +1282,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-138",
       "prompt": null
     },
@@ -1423,7 +1291,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-139",
       "prompt": null
     },
@@ -1433,7 +1300,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-140",
       "prompt": null
     },
@@ -1443,7 +1309,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-141",
       "prompt": null
     },
@@ -1453,7 +1318,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-142",
       "prompt": null
     },
@@ -1463,7 +1327,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-143",
       "prompt": null
     },
@@ -1473,7 +1336,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-144",
       "prompt": null
     },
@@ -1483,7 +1345,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-145",
       "prompt": null
     },
@@ -1493,7 +1354,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-146",
       "prompt": null
     },
@@ -1505,7 +1365,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-147",
       "prompt": null
     },
@@ -1515,7 +1374,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-148",
       "prompt": null
     },
@@ -1525,7 +1383,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-149",
       "prompt": null
     },
@@ -1535,7 +1392,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-150",
       "prompt": null
     },
@@ -1545,7 +1401,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-151",
       "prompt": null
     },
@@ -1555,7 +1410,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-152",
       "prompt": null
     },
@@ -1565,7 +1419,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-153",
       "prompt": null
     },
@@ -1577,7 +1430,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-154",
       "prompt": null
     },
@@ -1587,7 +1439,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-155",
       "prompt": null
     },
@@ -1597,7 +1448,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-156",
       "prompt": null
     },
@@ -1607,7 +1457,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-157",
       "prompt": null
     },
@@ -1617,7 +1466,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-158",
       "prompt": null
     },
@@ -1627,7 +1475,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-159",
       "prompt": null
     },
@@ -1637,7 +1484,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-160",
       "prompt": null
     },
@@ -1647,7 +1493,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-161",
       "prompt": null
     },
@@ -1657,7 +1502,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-162",
       "prompt": null
     },
@@ -1667,7 +1511,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-163",
       "prompt": null
     },
@@ -1677,7 +1520,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-164",
       "prompt": null
     },
@@ -1687,7 +1529,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-165",
       "prompt": null
     },
@@ -1697,7 +1538,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-166",
       "prompt": null
     },
@@ -1707,7 +1547,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-167",
       "prompt": null
     },
@@ -1717,7 +1556,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-168",
       "prompt": null
     },
@@ -1727,7 +1565,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-169",
       "prompt": null
     },
@@ -1737,7 +1574,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-170",
       "prompt": null
     },
@@ -1747,7 +1583,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-171",
       "prompt": null
     },
@@ -1757,7 +1592,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-172",
       "prompt": null
     },
@@ -1767,7 +1601,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-173",
       "prompt": null
     },
@@ -1779,7 +1612,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-174",
       "prompt": null
     },
@@ -1789,7 +1621,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-175",
       "prompt": null
     },
@@ -1799,7 +1630,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-176",
       "prompt": null
     },
@@ -1809,7 +1639,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-177",
       "prompt": null
     },
@@ -1819,7 +1648,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-178",
       "prompt": null
     },
@@ -1829,7 +1657,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-179",
       "prompt": null
     },
@@ -1839,7 +1666,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-180",
       "prompt": null
     },
@@ -1849,7 +1675,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-181",
       "prompt": null
     },
@@ -1859,7 +1684,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-182",
       "prompt": null
     },
@@ -1869,7 +1693,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-183",
       "prompt": null
     },
@@ -1879,7 +1702,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-184",
       "prompt": null
     },
@@ -1889,7 +1711,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-185",
       "prompt": null
     },
@@ -1899,7 +1720,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-186",
       "prompt": null
     },
@@ -1909,7 +1729,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-187",
       "prompt": null
     },
@@ -1919,7 +1738,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-188",
       "prompt": null
     },
@@ -1929,7 +1747,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-189",
       "prompt": null
     },
@@ -1939,7 +1756,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-190",
       "prompt": null
     },
@@ -1949,7 +1765,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-191",
       "prompt": null
     },
@@ -1959,7 +1774,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-192",
       "prompt": null
     },
@@ -1969,7 +1783,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-193",
       "prompt": null
     },
@@ -1981,7 +1794,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-194",
       "prompt": null
     },
@@ -1991,7 +1803,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-195",
       "prompt": null
     },
@@ -2003,7 +1814,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-196",
       "prompt": null
     },
@@ -2015,7 +1825,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-197",
       "prompt": null
     },
@@ -2025,7 +1834,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-198",
       "prompt": null
     },
@@ -2035,7 +1843,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-199",
       "prompt": null
     },
@@ -2045,7 +1852,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-200",
       "prompt": null
     },
@@ -2055,7 +1861,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-201",
       "prompt": null
     },
@@ -2065,7 +1870,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-202",
       "prompt": null
     },
@@ -2075,7 +1879,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-203",
       "prompt": null
     },
@@ -2087,7 +1890,6 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-204",
       "prompt": null
     },
@@ -2097,7 +1899,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-205",
       "prompt": null
     },
@@ -2107,7 +1908,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-206",
       "prompt": null
     },
@@ -2117,7 +1917,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-207",
       "prompt": null
     },
@@ -2127,7 +1926,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-208",
       "prompt": null
     },
@@ -2137,7 +1935,6 @@
       "accepted": [],
       "options": null,
       "funFact": null,
-      "placeholder": false,
       "id": "cd-209",
       "prompt": null
     }

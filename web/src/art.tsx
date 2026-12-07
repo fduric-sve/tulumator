@@ -134,6 +134,8 @@ const MARKS: Record<string, ReactNode> = {
   // Four pads, one lit.
   memory: <><rect x="5" y="5" width="17" height="17" rx="5" fill="currentColor" /><rect x="26" y="5" width="17" height="17" rx="5" fill="none" stroke="currentColor" strokeWidth="4" /><rect x="5" y="26" width="17" height="17" rx="5" fill="none" stroke="currentColor" strokeWidth="4" /><rect x="26" y="26" width="17" height="17" rx="5" fill="none" stroke="currentColor" strokeWidth="4" /></>,
   // A microphone.
+  // A camera.
+  photo: <><path d="M4 14h9l4-6h14l4 6h9v27H4z" fill="currentColor" /><circle cx="24" cy="27" r="8" fill="var(--c)" /></>,
   'who-sings': <><rect x="16" y="3" width="16" height="25" rx="8" fill="currentColor" /><path d="M9 22a15 15 0 0 0 30 0M24 37v8M15 45h18" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" /></>,
 }
 
@@ -155,6 +157,7 @@ const GAMES = [
   'would-you-rather', 'never-have-i', 'wavelength', 'codes',
   'draw-best', 'rank-us', 'finale',
   'clues', 'words', 'memory', 'letter', 'path', 'sequence', 'quick-math', 'anagram', 'did-i-win', 'worst-guess', 'order',
+  'photo',
 ]
 const PALETTE = ['#e5322d', '#7a3ff2', '#0a8fd6', '#e8590c', '#00a36c', '#e0218a', '#ffc21a', '#2643e9', '#0e9488', '#8b5a2b', '#ff3d5a', '#3b3350']
 const LIGHT = ['#ffc21a'] // light enough that what sits on it is ink rather than white

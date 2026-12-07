@@ -12,6 +12,8 @@ public class ImpostorRound : IRoundType
     const string Talk = "Talk", Vote = "Vote", Guess = "Guess";
 
     public string Id => "impostor";
+    public string? OwnForm => "text";
+    public int Par => 300;
     public int MinPlayers => 3;
 
     public IEnumerable<string> Validate(QuestionDef q)
@@ -20,10 +22,16 @@ public class ImpostorRound : IRoundType
         if (string.IsNullOrWhiteSpace(q.Answer)) yield return "nedostaje \"answer\" (tajni pojam)";
     }
 
+    /// <summary>Drawn among the connected players who have not been it yet in this game; once everybody has, the round starts over.</summary>
     static string Impostor(QuestionContext ctx) => ctx.Once("impostor", () =>
     {
-        var pool = ctx.Players.Where(p => p.Connected).DefaultIfEmpty(ctx.Players[0]).ToList();
-        return pool[ctx.Rng().Next(pool.Count)].Id;
+        var been = ctx.RoundOnce("been", () => new HashSet<string>());
+        var able = ctx.Players.Where(p => p.Connected).DefaultIfEmpty(ctx.Players[0]).ToList();
+        if (able.All(p => been.Contains(p.Id))) been.Clear();
+        var pool = able.Where(p => !been.Contains(p.Id)).ToList();
+        var impostor = pool[ctx.Rng().Next(pool.Count)].Id;
+        been.Add(impostor);
+        return impostor;
     });
 
     static List<Player> Others(QuestionContext ctx, string playerId) => [.. ctx.Players.Where(p => p.Id != playerId)];
@@ -78,8 +86,10 @@ public class ImpostorRound : IRoundType
     public Dictionary<string, int> Score(QuestionContext ctx)
     {
         var impostor = Impostor(ctx);
-        var result = Votes(ctx).Where(v => v.Value == impostor).ToDictionary(v => v.Key, _ => ctx.Scoring.Vote);
-        if (!Caught(ctx)) result[impostor] = ctx.Scoring.BluffFound;
+        // Pointing at the impostor pays more when the group actually catches them.
+        var caught = Caught(ctx);
+        var result = Votes(ctx).Where(v => v.Value == impostor).ToDictionary(v => v.Key, _ => caught ? ctx.Scoring.Correct : ctx.Scoring.Vote);
+        if (!caught) result[impostor] = ctx.Scoring.BluffFound;
         else if (Guessed(ctx)) result[impostor] = ctx.Scoring.BluffFooled;
         return result;
     }
@@ -138,6 +148,7 @@ public class ExplainRound : IRoundType
     const int MaxLaps = 5;
 
     public string Id => "explain";
+    public string? OwnForm => "word";
     public int MinPlayers => 4;
     public int MaxQuestions(RoundDef round) => Math.Min(MaxLaps, round.Questions.Count);
 
@@ -153,7 +164,12 @@ public class ExplainRound : IRoundType
     static (string Kind, int Team) Current(QuestionContext ctx) =>
         ctx.Step.Split('#') is [var kind, var index] ? (kind, int.Parse(index)) : (ctx.Step, -1);
 
-    static Player Explainer(QuestionContext ctx, int team) => Teams(ctx)[team][ctx.QuestionIndex % Teams(ctx)[team].Count];
+    /// <summary>Teammates take turns explaining; whoever is not connected is passed over.</summary>
+    static Player Explainer(QuestionContext ctx, int team) => ctx.Once($"explainer:{team}", () =>
+    {
+        var able = Teams(ctx)[team].Where(p => p.Connected).DefaultIfEmpty(Teams(ctx)[team][0]).ToList();
+        return able[ctx.QuestionIndex % able.Count];
+    });
 
     // One shuffled deck for the whole game, so a word comes back only after all the others.
     static List<QuestionDef> Deck(QuestionContext ctx) => ctx.RoundOnce("deck", () => ctx.Shuffle(ctx.Pool));

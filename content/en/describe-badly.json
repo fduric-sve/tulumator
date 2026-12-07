@@ -5,6 +5,13 @@
   "category": "Film & TV",
   "title": "Describe it badly",
   "intro": "Everyone gets a film and describes it as badly as possible. The others guess.",
+  "howTo": [
+    "Your phone gives you a title: describe it badly, but fairly.",
+    "Then guess the titles behind the others' descriptions.",
+    "The author scores only if some guess it, but not everyone."
+  ],
+  "bestMin": 4,
+  "bestMax": 6,
   "timeLimitSeconds": 60,
   "defaultQuestions": 1,
   "questions": [
@@ -17,8 +24,7 @@
         "the titanic"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-002",
@@ -29,8 +35,7 @@
         "matrix"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-003",
@@ -41,8 +46,7 @@
         "shrek 2"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-004",
@@ -53,8 +57,7 @@
         "godfather"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-005",
@@ -65,8 +68,7 @@
         "jaws 2"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-006",
@@ -77,8 +79,7 @@
         "home alone 2"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-007",
@@ -89,8 +90,7 @@
         "lion king"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-008",
@@ -102,8 +102,7 @@
         "lotr"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-009",
@@ -115,8 +114,7 @@
         "harry potter and the sorcerer's stone"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-010",
@@ -127,8 +125,7 @@
         "starwars"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-011",
@@ -139,8 +136,7 @@
         "jurassic world"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-012",
@@ -149,8 +145,7 @@
       "answer": "Forrest Gump",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-013",
@@ -159,8 +154,7 @@
       "answer": "Avatar",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-014",
@@ -171,8 +165,7 @@
         "rocky balboa"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-015",
@@ -181,8 +174,7 @@
       "answer": "The Terminator",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-016",
@@ -193,8 +185,7 @@
         "back to the future 2"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": true
+      "funFact": null
     },
     {
       "id": "db-017",
@@ -205,8 +196,7 @@
         "the gladiator"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-018",
@@ -217,8 +207,7 @@
         "pirates of the caribbean: the curse of the black pearl"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-019",
@@ -229,8 +218,7 @@
         "hangover"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-020",
@@ -241,8 +229,7 @@
         "nemo"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-021",
@@ -254,8 +241,7 @@
         "spider man"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-022",
@@ -266,18 +252,19 @@
         "frozen 2"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-023",
       "prompt": null,
       "image": null,
       "answer": "Whoever Sings Means No Harm",
-      "accepted": null,
+      "accepted": [
+        "Tko pjeva zlo ne misli",
+        "One Song a Day Takes Mischief Away"
+      ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-024",
@@ -289,8 +276,7 @@
         "maratonci trce pocasni krug"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-025",
@@ -301,8 +287,7 @@
         "wolf of wall street"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-026",
@@ -311,8 +296,7 @@
       "answer": "Indiana Jones",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-027",
@@ -321,8 +305,7 @@
       "answer": "Batman",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-028",
@@ -331,8 +314,7 @@
       "answer": "Joker",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-029",
@@ -343,8 +325,7 @@
         "toy story 2"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-030",
@@ -355,8 +336,7 @@
         "pulp fiction"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-031",
@@ -367,8 +347,7 @@
         "fight club"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-032",
@@ -379,8 +358,7 @@
         "die hard 2"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-033",
@@ -391,8 +369,7 @@
         "aliens"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-034",
@@ -404,8 +381,7 @@
         "e.t. the extra-terrestrial"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-035",
@@ -414,8 +390,7 @@
       "answer": "King Kong",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-036",
@@ -426,8 +401,7 @@
         "beauty & the beast"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-037",
@@ -438,8 +412,7 @@
         "cinderella"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-038",
@@ -450,8 +423,7 @@
         "aladdin"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-039",
@@ -460,8 +432,7 @@
       "answer": "Kung Fu Panda",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-040",
@@ -472,8 +443,7 @@
         "ice age"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-041",
@@ -484,8 +454,7 @@
         "madagascar"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-042",
@@ -496,8 +465,7 @@
         "inception"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-043",
@@ -506,8 +474,7 @@
       "answer": "Interstellar",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-044",
@@ -518,8 +485,7 @@
         "dirty dancing"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-045",
@@ -530,8 +496,7 @@
         "grease"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-046",
@@ -542,8 +507,7 @@
         "pretty woman"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-047",
@@ -552,8 +516,7 @@
       "answer": "Top Gun",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-048",
@@ -564,8 +527,7 @@
         "mission impossible"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-049",
@@ -577,8 +539,7 @@
         "bond"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-050",
@@ -589,8 +550,7 @@
         "ghostbusters"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-051",
@@ -601,8 +561,7 @@
         "mib"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-052",
@@ -614,8 +573,7 @@
         "shawshank redemption"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-053",
@@ -626,8 +584,7 @@
         "parasite"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-054",
@@ -638,8 +595,7 @@
         "hunger games"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-055",
@@ -650,8 +606,7 @@
         "shining"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-056",
@@ -660,8 +615,7 @@
       "answer": "Ratatouille",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-057",
@@ -672,8 +626,7 @@
         "up!"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-058",
@@ -686,8 +639,7 @@
         "ko to tamo peva"
       ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-059",
@@ -696,18 +648,18 @@
       "answer": "Balkan Spy",
       "accepted": null,
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     },
     {
       "id": "db-060",
       "prompt": null,
       "image": null,
       "answer": "How the War Started on My Island",
-      "accepted": null,
+      "accepted": [
+        "Kako je počeo rat na mom otoku"
+      ],
       "options": null,
-      "funFact": null,
-      "placeholder": false
+      "funFact": null
     }
   ]
 }

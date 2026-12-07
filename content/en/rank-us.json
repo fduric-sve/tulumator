@@ -4,255 +4,253 @@
   "mode": "solo",
   "title": "Rank the Gang",
   "intro": "Everyone ranks the gang. You score points for every place where you agree with the majority.",
+  "howTo": [
+    "Read the question and rank all the players on your phone.",
+    "Tap the names in order, starting with whoever fits best.",
+    "You score for every place where you agree with the group."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 45,
   "defaultQuestions": 4,
   "questions": [
     {
-      "id": "r1",
-      "prompt": "Who would survive longest on a desert island?"
-    },
-    {
-      "id": "r2",
+      "id": "rk-002",
       "prompt": "Who would make the best boss?"
     },
     {
-      "id": "r3",
+      "id": "rk-003",
       "prompt": "Who is the best cook in the gang?"
     },
     {
-      "id": "r4",
+      "id": "rk-004",
       "prompt": "Who would win the most on Who Wants to Be a Millionaire?"
     },
     {
-      "id": "r5",
+      "id": "rk-005",
       "prompt": "Who is the biggest sleepyhead?"
     },
     {
-      "id": "r6",
+      "id": "rk-006",
       "prompt": "Who would spend a million euros fastest?"
     },
     {
-      "id": "r7",
-      "prompt": "Who could last longest without their phone?"
-    },
-    {
-      "id": "r8",
+      "id": "rk-008",
       "prompt": "Who is the best driver?"
     },
     {
-      "id": "r9",
+      "id": "rk-009",
       "prompt": "Who would do best in a zombie apocalypse?"
     },
     {
-      "id": "r10",
+      "id": "rk-010",
       "prompt": "Who is the biggest romantic?"
     },
     {
-      "id": "r11",
+      "id": "rk-011",
       "prompt": "Who could last longest in a tent without a shower?"
     },
     {
-      "id": "r12",
+      "id": "rk-012",
       "prompt": "Who is the best dancer?"
     },
     {
-      "id": "r13",
+      "id": "rk-013",
       "prompt": "Who would keep a secret best?"
     },
     {
-      "id": "r14",
+      "id": "rk-014",
       "prompt": "Who takes longest to choose what to order?"
     },
     {
-      "id": "r15",
+      "id": "rk-015",
       "prompt": "Who is the most stubborn?"
     },
     {
-      "id": "r16",
+      "id": "rk-016",
       "prompt": "Who would cope best in a foreign country without knowing the language?"
     },
     {
-      "id": "r17",
+      "id": "rk-017",
       "prompt": "Who talks the most?"
     },
     {
-      "id": "r18",
+      "id": "rk-018",
       "prompt": "Who would make the best president?"
     },
     {
-      "id": "r19",
+      "id": "rk-019",
       "prompt": "Who is the biggest foodie?"
     },
     {
-      "id": "r20",
+      "id": "rk-020",
       "prompt": "Who would be first to arrive at a meet-up?"
     },
     {
-      "id": "r21",
+      "id": "rk-021",
       "prompt": "Who would make the best stand-up comedian?"
     },
     {
-      "id": "r22",
+      "id": "rk-022",
       "prompt": "Who is the biggest adventurer?"
     },
     {
-      "id": "r23",
+      "id": "rk-023",
       "prompt": "Who would best organise a trip for the whole gang?"
     },
     {
-      "id": "r24",
+      "id": "rk-024",
       "prompt": "Who sings best in the shower?"
     },
     {
-      "id": "r25",
+      "id": "rk-025",
       "prompt": "Who could last longest in a room full of spiders?"
     },
     {
-      "id": "r26",
+      "id": "rk-026",
       "prompt": "Who gives the best advice?"
     },
     {
-      "id": "r27",
+      "id": "rk-027",
       "prompt": "Who would haggle best at a market?"
     },
     {
-      "id": "r28",
+      "id": "rk-028",
       "prompt": "Who is the biggest animal lover?"
     },
     {
-      "id": "r29",
+      "id": "rk-029",
       "prompt": "Who would act best in a soap opera?"
     },
     {
-      "id": "r30",
+      "id": "rk-030",
       "prompt": "Who has the most contagious laugh?"
     },
     {
-      "id": "r31",
+      "id": "rk-031",
       "prompt": "Who would make the best secret agent?"
     },
     {
-      "id": "r32",
+      "id": "rk-032",
       "prompt": "Who could last longest without coffee?"
     },
     {
-      "id": "r33",
+      "id": "rk-033",
       "prompt": "Who would be the strictest parent?"
     },
     {
-      "id": "r34",
+      "id": "rk-034",
       "prompt": "Who is late the most?"
     },
     {
-      "id": "r35",
+      "id": "rk-035",
       "prompt": "Who would be first to fall asleep at a party?"
     },
     {
-      "id": "r36",
+      "id": "rk-036",
       "prompt": "Who gets most into board games?"
     },
     {
-      "id": "r37",
+      "id": "rk-037",
       "prompt": "Who would make the best teacher?"
     },
     {
-      "id": "r38",
+      "id": "rk-038",
       "prompt": "Who parks best?"
     },
     {
-      "id": "r39",
+      "id": "rk-039",
       "prompt": "Who could last longest without sweets?"
     },
     {
-      "id": "r40",
+      "id": "rk-040",
       "prompt": "Who has the best taste in music?"
     },
     {
-      "id": "r41",
+      "id": "rk-041",
       "prompt": "Who would assemble flat-pack furniture fastest?"
     },
     {
-      "id": "r42",
+      "id": "rk-042",
       "prompt": "Who comes up with the best excuses?"
     },
     {
-      "id": "r43",
+      "id": "rk-043",
       "prompt": "Who would win a ćevapi-eating contest?"
     },
     {
-      "id": "r44",
+      "id": "rk-044",
       "prompt": "Who gets scared most easily?"
     },
     {
-      "id": "r45",
+      "id": "rk-045",
       "prompt": "Who would host a quiz best?"
     },
     {
-      "id": "r46",
+      "id": "rk-046",
       "prompt": "Who panics most before a trip?"
     },
     {
-      "id": "r47",
+      "id": "rk-047",
       "prompt": "Who would make the best tour guide of their own city?"
     },
     {
-      "id": "r48",
+      "id": "rk-048",
       "prompt": "Who photographs their food the most?"
     },
     {
-      "id": "r49",
+      "id": "rk-049",
       "prompt": "Who could last longest without gossip?"
     },
     {
-      "id": "r50",
+      "id": "rk-050",
       "prompt": "Who copes best without satnav?"
     },
     {
-      "id": "r51",
+      "id": "rk-051",
       "prompt": "Who would make the best detective?"
     },
     {
-      "id": "r52",
+      "id": "rk-052",
       "prompt": "Who replies to messages fastest?"
     },
     {
-      "id": "r53",
+      "id": "rk-053",
       "prompt": "Who would best pretend to like a bad present?"
     },
     {
-      "id": "r54",
+      "id": "rk-054",
       "prompt": "Who finds it easiest to get up early in the morning?"
     },
     {
-      "id": "r55",
+      "id": "rk-055",
       "prompt": "Who would negotiate the best pay rise?"
     },
     {
-      "id": "r56",
+      "id": "rk-056",
       "prompt": "Who knows the most useless facts?"
     },
     {
-      "id": "r57",
+      "id": "rk-057",
       "prompt": "Who has the best memory?"
     },
     {
-      "id": "r58",
+      "id": "rk-058",
       "prompt": "Who chooses the best presents?"
     },
     {
-      "id": "r59",
+      "id": "rk-059",
       "prompt": "Who is the biggest optimist?"
     },
     {
-      "id": "r60",
+      "id": "rk-060",
       "prompt": "Who would best fix a problem around the house?"
     },
     {
-      "id": "r61",
+      "id": "rk-061",
       "prompt": "Who talks longest on the phone?"
     },
     {
-      "id": "r62",
+      "id": "rk-062",
       "prompt": "Who would be first to buy a one-way ticket and just leave?"
     }
   ]

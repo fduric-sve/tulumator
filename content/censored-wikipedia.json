@@ -4,6 +4,11 @@
   "category": "Internet i riječi",
   "title": "Cenzurirana Wikipedia",
   "intro": "Uvod članka sa zacrnjenim riječima. O čemu je članak?",
+  "howTo": [
+    "Pročitaj uvod članka sa zacrnjenim riječima.",
+    "Upiši o čemu ili o kome je članak.",
+    "Točan odgovor nosi bodove, a brži nosi više."
+  ],
   "timeLimitSeconds": 35,
   "questions": [
     {
@@ -14,7 +19,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "cw-002",
@@ -26,7 +31,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "cw-003",
@@ -39,7 +44,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "cw-004",
@@ -51,7 +56,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "cw-005",
@@ -61,7 +66,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "cw-006",
@@ -71,7 +76,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-007",
@@ -83,7 +88,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-008",
@@ -93,7 +98,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-009",
@@ -107,7 +112,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-010",
@@ -120,7 +125,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-011",
@@ -130,7 +135,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-012",
@@ -143,7 +148,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-013",
@@ -153,7 +158,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-014",
@@ -165,7 +170,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-015",
@@ -177,7 +182,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-016",
@@ -190,7 +195,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-017",
@@ -203,7 +208,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-018",
@@ -216,7 +221,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-019",
@@ -229,7 +234,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-020",
@@ -242,7 +247,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-021",
@@ -256,7 +261,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-022",
@@ -271,7 +276,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-023",
@@ -285,7 +290,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-024",
@@ -298,7 +303,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-025",
@@ -310,7 +315,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cw-026",
@@ -320,7 +325,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-027",
@@ -330,7 +335,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-028",
@@ -342,7 +347,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-029",
@@ -354,7 +359,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cw-030",
@@ -364,7 +369,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-031",
@@ -374,7 +379,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-032",
@@ -384,7 +389,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-033",
@@ -396,7 +401,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-034",
@@ -409,7 +414,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-035",
@@ -421,7 +426,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-036",
@@ -433,7 +438,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-037",
@@ -445,7 +450,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-038",
@@ -457,7 +462,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-039",
@@ -469,7 +474,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-040",
@@ -481,7 +486,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-041",
@@ -493,7 +498,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-042",
@@ -506,7 +511,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-043",
@@ -516,7 +521,7 @@
       "accepted": null,
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-044",
@@ -529,7 +534,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-045",
@@ -541,20 +546,20 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-046",
       "prompt": "████ je najveća životinja koja je ikad živjela, morski sisavac dug do 30 metara.",
       "image": null,
-      "answer": "Plavi kit",
+      "answer": "Plavetni kit",
       "accepted": [
-        "plavetni kit",
+        "plavi kit",
         "kit"
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-047",
@@ -568,7 +573,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-048",
@@ -582,7 +587,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-049",
@@ -596,7 +601,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-050",
@@ -609,7 +614,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "cw-051",
@@ -621,7 +626,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-052",
@@ -633,7 +638,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-053",
@@ -645,7 +650,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "cw-054",
@@ -659,7 +664,7 @@
       ],
       "options": null,
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }

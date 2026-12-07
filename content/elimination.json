@@ -4,6 +4,12 @@
   "category": "Opće znanje",
   "title": "Ispadanje",
   "intro": "Krivi odgovor te izbacuje. Tko preživi do kraja, dobiva bonus.",
+  "howTo": [
+    "Odaberi odgovor na mobitelu.",
+    "Krivi odgovor te izbacuje, ali i dalje igraš za manje bodova.",
+    "Tko preživi do zadnjeg pitanja, dobiva bonus."
+  ],
+  "bestMin": 3,
   "timeLimitSeconds": 15,
   "defaultQuestions": 6,
   "questions": [
@@ -20,7 +26,7 @@
         "Perth"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-002",
@@ -35,7 +41,7 @@
         "Srce"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-003",
@@ -50,26 +56,11 @@
         "9"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "el-004",
-      "prompt": "Koji je metal tekuć na sobnoj temperaturi?",
-      "image": null,
-      "answer": "Živa",
-      "accepted": null,
-      "options": [
-        "Olovo",
-        "Živa",
-        "Kositar",
-        "Cink"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-005",
-      "prompt": "Koja je najduža kost u ljudskom tijelu?",
+      "prompt": "Koja je najdulja kost u ljudskom tijelu?",
       "image": null,
       "answer": "Bedrena",
       "accepted": null,
@@ -80,7 +71,7 @@
         "Lisna"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-006",
@@ -95,7 +86,7 @@
         "Etiopija"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-007",
@@ -110,7 +101,7 @@
         "Peter Paul Rubens"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-008",
@@ -125,7 +116,7 @@
         "Neptun"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-009",
@@ -140,7 +131,7 @@
         "Smiljan"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-010",
@@ -155,7 +146,7 @@
         "10"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-011",
@@ -170,11 +161,11 @@
         "Hamilton"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-012",
-      "prompt": "Koja je najduža rijeka Europe?",
+      "prompt": "Koja je najdulja rijeka Europe?",
       "image": null,
       "answer": "Volga",
       "accepted": null,
@@ -185,22 +176,7 @@
         "Rajna"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "el-013",
-      "prompt": "Koji plin biljke uzimaju iz zraka za fotosintezu?",
-      "image": null,
-      "answer": "Ugljikov dioksid",
-      "accepted": null,
-      "options": [
-        "Kisik",
-        "Dušik",
-        "Ugljikov dioksid",
-        "Vodik"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-014",
@@ -215,7 +191,7 @@
         "George Orwell"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-015",
@@ -230,7 +206,7 @@
         "Valencia"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-016",
@@ -245,7 +221,7 @@
         "So"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-017",
@@ -260,7 +236,7 @@
         "Rosalind Franklin"
       ],
       "funFact": "Dobila ju je 1903. za fiziku, a 1911. i za kemiju.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-018",
@@ -275,7 +251,7 @@
         "36"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-019",
@@ -290,7 +266,7 @@
         "Njemačka"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-020",
@@ -305,7 +281,7 @@
         "Origami"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-021",
@@ -320,7 +296,7 @@
         "Marka"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-022",
@@ -335,7 +311,7 @@
         "Mljet"
       ],
       "funFact": "Proglašen je 1949.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-023",
@@ -350,7 +326,7 @@
         "360"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-024",
@@ -365,7 +341,7 @@
         "Franz Schubert"
       ],
       "funFact": "Završni je stavak njegove Devete simfonije i himna Europske unije.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-025",
@@ -380,7 +356,7 @@
         "Merkur"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-026",
@@ -395,7 +371,7 @@
         "Salvador"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-027",
@@ -410,7 +386,7 @@
         "Žirafa"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-028",
@@ -425,7 +401,7 @@
         "Lav Tolstoj"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-029",
@@ -440,7 +416,7 @@
         "Bk"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-030",
@@ -455,7 +431,7 @@
         "Južnoafrička Republika"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-031",
@@ -470,7 +446,7 @@
         "2048"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-032",
@@ -485,22 +461,7 @@
         "Karlovac"
       ],
       "funFact": "To su Kupa, Korana, Mrežnica i Dobra.",
-      "placeholder": false
-    },
-    {
-      "id": "el-033",
-      "prompt": "Koju krvnu grupu nazivamo univerzalnim davateljem?",
-      "image": null,
-      "answer": "0 negativnu",
-      "accepted": null,
-      "options": [
-        "AB pozitivnu",
-        "A negativnu",
-        "0 negativnu",
-        "B pozitivnu"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-034",
@@ -515,7 +476,7 @@
         "Na Neptunu"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-035",
@@ -530,7 +491,7 @@
         "Botticelli"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-036",
@@ -545,7 +506,7 @@
         "Zlot"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-037",
@@ -560,7 +521,7 @@
         "9"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-038",
@@ -575,7 +536,7 @@
         "Violina"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-039",
@@ -590,7 +551,7 @@
         "Herman Melville"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-040",
@@ -605,7 +566,7 @@
         "Maroku"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-041",
@@ -620,37 +581,7 @@
         "Tonganska brazda"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "el-042",
-      "prompt": "Manjak kojeg vitamina uzrokuje skorbut?",
-      "image": null,
-      "answer": "Vitamina C",
-      "accepted": null,
-      "options": [
-        "Vitamina A",
-        "Vitamina C",
-        "Vitamina D",
-        "Vitamina K"
-      ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "el-043",
-      "prompt": "Koliko kromosoma ima ljudska tjelesna stanica?",
-      "image": null,
-      "answer": "46",
-      "accepted": null,
-      "options": [
-        "46",
-        "23",
-        "44",
-        "48"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-044",
@@ -665,7 +596,7 @@
         "August Šenoa"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-045",
@@ -680,7 +611,7 @@
         "Žuta rijeka"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "el-046",
@@ -695,7 +626,7 @@
         "Cardiff"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-047",
@@ -710,7 +641,7 @@
         "Cipar"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-048",
@@ -725,7 +656,7 @@
         "U alpskom skijanju"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-049",
@@ -740,7 +671,7 @@
         "Max Planck"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-050",
@@ -755,7 +686,7 @@
         "Akrofobija"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "el-051",
@@ -770,7 +701,7 @@
         "Kuhinjska sol"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }

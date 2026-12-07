@@ -4,6 +4,12 @@
   "mode": "pairs",
   "title": "Explain the word",
   "intro": "One teammate explains the word from their phone, their partner types it in. You may not say the word or its root. As many words as you can before the clock runs out!",
+  "howTo": [
+    "One teammate sees words on the phone and explains them aloud.",
+    "The others type what they think the word is.",
+    "Every hit scores for the team; a hard word can be skipped."
+  ],
+  "bestMin": 4,
   "timeLimitSeconds": 60,
   "defaultQuestions": 2,
   "verb": "explains",

@@ -4,6 +4,11 @@
   "category": "Povijest",
   "title": "Povijesni kviz",
   "intro": "Četiri odgovora, jedan točan.",
+  "howTo": [
+    "Pročitaj pitanje iz povijesti na TV-u.",
+    "Odaberi jedan od četiri odgovora na mobitelu.",
+    "Točan odgovor nosi bodove, a brži nosi više."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
@@ -14,28 +19,13 @@
       "answer": "August",
       "accepted": null,
       "options": [
-        "Julije Cezar",
-        "Neron",
         "August",
+        "Neron",
+        "Julije Cezar",
         "Trajan"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "hq-002",
-      "prompt": "Koja je država prva dala ženama pravo glasa na nacionalnim izborima, 1893.?",
-      "image": null,
-      "answer": "Novi Zeland",
-      "accepted": null,
-      "options": [
-        "Finska",
-        "SAD",
-        "Švicarska",
-        "Novi Zeland"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-003",
@@ -50,7 +40,7 @@
         "Victoria"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-004",
@@ -65,7 +55,7 @@
         "Olmeci"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-005",
@@ -74,13 +64,13 @@
       "answer": "Tridesetogodišnji rat",
       "accepted": null,
       "options": [
-        "Stogodišnji rat",
-        "Sedmogodišnji rat",
         "Tridesetogodišnji rat",
+        "Sedmogodišnji rat",
+        "Stogodišnji rat",
         "Rat ruža"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-006",
@@ -95,7 +85,7 @@
         "Mihail Gorbačov"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-007",
@@ -110,7 +100,7 @@
         "Ehnaton"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-008",
@@ -120,12 +110,12 @@
       "accepted": null,
       "options": [
         "Explorer 1",
-        "Vostok 1",
+        "Sputnik 1",
         "Apollo 1",
-        "Sputnik 1"
+        "Vostok 1"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-009",
@@ -135,12 +125,12 @@
       "accepted": null,
       "options": [
         "2004.",
-        "2007.",
         "2013.",
+        "2007.",
         "2015."
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-010",
@@ -149,13 +139,13 @@
       "answer": "Abraham Lincoln",
       "accepted": null,
       "options": [
-        "Abraham Lincoln",
+        "Ulysses S. Grant",
         "George Washington",
         "Thomas Jefferson",
-        "Ulysses S. Grant"
+        "Abraham Lincoln"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-011",
@@ -165,12 +155,12 @@
       "accepted": null,
       "options": [
         "Ivan Mažuranić",
-        "Petar Zrinski",
         "Josip Jelačić",
+        "Petar Zrinski",
         "Károly Khuen-Héderváry"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-012",
@@ -179,13 +169,13 @@
       "answer": "Antu Starčevića",
       "accepted": null,
       "options": [
-        "Stjepana Radića",
-        "Ljudevita Gaja",
         "Antu Starčevića",
+        "Ljudevita Gaja",
+        "Stjepana Radića",
         "Josipa Jurja Strossmayera"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-013",
@@ -195,12 +185,12 @@
       "accepted": null,
       "options": [
         "Alarik",
-        "Atila",
+        "Hanibal",
         "Džingis-kan",
-        "Hanibal"
+        "Atila"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-014",
@@ -211,11 +201,11 @@
       "options": [
         "Konstantin",
         "Trajan",
-        "Hadrijan",
-        "Dioklecijan"
+        "Dioklecijan",
+        "Hadrijan"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-015",
@@ -226,11 +216,11 @@
       "options": [
         "Kolumbova",
         "Drakeova",
-        "Magellanova",
-        "Da Gamina"
+        "Da Gamina",
+        "Magellanova"
       ],
       "funFact": "Magellan je poginuo na Filipinima, a put je dovršio Elcano.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-016",
@@ -241,11 +231,11 @@
       "options": [
         "Kod Austerlitza",
         "Kod Leipziga",
-        "Kod Waterlooa",
-        "Kod Trafalgara"
+        "Kod Trafalgara",
+        "Kod Waterlooa"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-017",
@@ -260,7 +250,7 @@
         "Anthony Eden"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-018",
@@ -270,12 +260,12 @@
       "accepted": null,
       "options": [
         "Fat Man",
-        "Little Boy",
+        "Enola Gay",
         "Trinity",
-        "Enola Gay"
+        "Little Boy"
       ],
       "funFact": "Enola Gay bio je zrakoplov koji ju je bacio.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-019",
@@ -286,11 +276,11 @@
       "options": [
         "Perzijskim",
         "Mogulskim",
-        "Osmanskim",
-        "Bizantskim"
+        "Bizantskim",
+        "Osmanskim"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-020",
@@ -299,13 +289,13 @@
       "answer": "Romanovi",
       "accepted": null,
       "options": [
-        "Habsburgovci",
+        "Romanovi",
         "Rjurikoviči",
         "Hohenzollerni",
-        "Romanovi"
+        "Habsburgovci"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-021",
@@ -320,7 +310,7 @@
         "Stjepanu Držislavu"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-022",
@@ -330,12 +320,12 @@
       "accepted": null,
       "options": [
         "Nikola Šubić Zrinski",
-        "Matija Gubec",
+        "Fran Krsto Frankopan",
         "Nikola Jurišić",
-        "Fran Krsto Frankopan"
+        "Matija Gubec"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-023",
@@ -344,13 +334,13 @@
       "answer": "Sumerani",
       "accepted": null,
       "options": [
-        "Egipćani",
-        "Feničani",
         "Sumerani",
+        "Feničani",
+        "Egipćani",
         "Hetiti"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-024",
@@ -360,12 +350,12 @@
       "accepted": null,
       "options": [
         "Ćirilica",
-        "Latinica",
         "Glagoljica",
+        "Latinica",
         "Bosančica"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-025",
@@ -374,13 +364,13 @@
       "answer": "Mayflower",
       "accepted": null,
       "options": [
-        "Endeavour",
         "Mayflower",
+        "Endeavour",
         "Bounty",
         "Discovery"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-026",
@@ -389,13 +379,13 @@
       "answer": "George Washington",
       "accepted": null,
       "options": [
-        "John Adams",
         "George Washington",
+        "John Adams",
         "Thomas Jefferson",
         "Benjamin Franklin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-027",
@@ -404,13 +394,13 @@
       "answer": "Pompeje",
       "accepted": null,
       "options": [
-        "Pompeje",
-        "Sirakuzu",
         "Kartagu",
+        "Sirakuzu",
+        "Pompeje",
         "Ostiju"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-028",
@@ -425,7 +415,7 @@
         "Franjo Tuđman"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-029",
@@ -440,7 +430,7 @@
         "Knut Veliki"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-030",
@@ -450,12 +440,12 @@
       "accepted": null,
       "options": [
         "Marija I. Tudor",
-        "Elizabeta I.",
         "Viktorija",
+        "Elizabeta I.",
         "Marija Stuart"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-031",
@@ -470,7 +460,7 @@
         "Fontainebleau"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-032",
@@ -485,7 +475,7 @@
         "Hanibal"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-033",
@@ -494,13 +484,13 @@
       "answer": "Tomislava",
       "accepted": null,
       "options": [
-        "Trpimira",
-        "Branimira",
         "Tomislava",
+        "Branimira",
+        "Trpimira",
         "Domagoja"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-034",
@@ -515,7 +505,7 @@
         "Rusko Carstvo"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-035",
@@ -524,13 +514,13 @@
       "answer": "Karl Marx",
       "accepted": null,
       "options": [
-        "Karl Marx",
-        "Vladimir Lenjin",
         "Lav Trocki",
+        "Vladimir Lenjin",
+        "Karl Marx",
         "Mihail Bakunjin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-036",
@@ -541,11 +531,11 @@
       "options": [
         "Trumanova doktrina",
         "New Deal",
-        "Monroeova doktrina",
-        "Marshallov plan"
+        "Marshallov plan",
+        "Monroeova doktrina"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-037",
@@ -560,7 +550,7 @@
         "Franju I."
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-038",
@@ -569,13 +559,13 @@
       "answer": "Carigrad",
       "accepted": null,
       "options": [
-        "Atena",
         "Carigrad",
+        "Atena",
         "Solun",
         "Antiohija"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-039",
@@ -584,13 +574,13 @@
       "answer": "Johannes Gutenberg",
       "accepted": null,
       "options": [
-        "Johannes Gutenberg",
-        "Martin Luther",
         "Aldo Manuzio",
+        "Martin Luther",
+        "Johannes Gutenberg",
         "William Caxton"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-040",
@@ -605,7 +595,7 @@
         "Ivana Orleanska"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-041",
@@ -620,7 +610,7 @@
         "Toma Erdődy"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-042",
@@ -630,12 +620,12 @@
       "accepted": null,
       "options": [
         "Buzz Aldrin",
-        "Neil Armstrong",
         "Michael Collins",
+        "Neil Armstrong",
         "Jurij Gagarin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-043",
@@ -644,13 +634,13 @@
       "answer": "Nelson Mandela",
       "accepted": null,
       "options": [
-        "Nelson Mandela",
         "Desmond Tutu",
+        "Nelson Mandela",
         "Kofi Annan",
         "Robert Mugabe"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-044",
@@ -665,7 +655,7 @@
         "Gavrilo Princip"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-045",
@@ -674,13 +664,13 @@
       "answer": "Mirom u Srijemskim Karlovcima",
       "accepted": null,
       "options": [
-        "Požarevačkim mirom",
-        "Svištovskim mirom",
         "Mirom u Srijemskim Karlovcima",
+        "Svištovskim mirom",
+        "Požarevačkim mirom",
         "Mirom na ušću Žitve"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hq-046",
@@ -695,7 +685,7 @@
         "Petar Preradović"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "hq-047",
@@ -704,13 +694,13 @@
       "answer": "Tenochtitlán",
       "accepted": null,
       "options": [
-        "Tenochtitlán",
+        "Tikal",
         "Cuzco",
         "Teotihuacán",
-        "Tikal"
+        "Tenochtitlán"
       ],
       "funFact": "Na njegovim je ruševinama izgrađen današnji Ciudad de México.",
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "hq-048",
@@ -720,12 +710,12 @@
       "accepted": null,
       "options": [
         "Kublaj-kan",
-        "Timur",
+        "Džingis-kan",
         "Batu-kan",
-        "Džingis-kan"
+        "Timur"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-049",
@@ -740,7 +730,7 @@
         "Vance-Owenovim planom"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "hq-050",
@@ -750,12 +740,12 @@
       "accepted": null,
       "options": [
         "Paul von Hindenburg",
-        "Otto von Bismarck",
+        "Klemens von Metternich",
         "Helmuth von Moltke",
-        "Klemens von Metternich"
+        "Otto von Bismarck"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }

@@ -4,6 +4,11 @@
   "category": "Music",
   "title": "Music quiz",
   "intro": "Four answers, one correct.",
+  "howTo": [
+    "Read the music question on the TV.",
+    "Pick one of the four answers on your phone.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
@@ -20,7 +25,7 @@
         "Hajde da ludujemo"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "mq-002",
@@ -30,12 +35,12 @@
       "accepted": null,
       "options": [
         "Jura Stublić",
-        "Darko Rundek",
         "Branimir “Johnny” Štulić",
+        "Darko Rundek",
         "Jasenko Houra"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "mq-003",
@@ -44,13 +49,13 @@
       "answer": "Ivan Zajc",
       "accepted": null,
       "options": [
-        "Vatroslav Lisinski",
         "Ivan Zajc",
+        "Vatroslav Lisinski",
         "Jakov Gotovac",
         "Blagoje Bersa"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "mq-004",
@@ -65,7 +70,7 @@
         "Nikola Šubić Zrinjski"
       ],
       "funFact": "It was composed by Vatroslav Lisinski and premiered in 1846.",
-      "placeholder": true
+      "level": 3
     },
     {
       "id": "mq-005",
@@ -76,26 +81,11 @@
       "options": [
         "Diminuendo",
         "Allegro",
-        "Crescendo",
-        "Staccato"
+        "Staccato",
+        "Crescendo"
       ],
       "funFact": null,
-      "placeholder": true
-    },
-    {
-      "id": "mq-006",
-      "prompt": "Who recorded the album “The Dark Side of the Moon”?",
-      "image": null,
-      "answer": "Pink Floyd",
-      "accepted": null,
-      "options": [
-        "Led Zeppelin",
-        "Genesis",
-        "Pink Floyd",
-        "The Who"
-      ],
-      "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "mq-007",
@@ -110,7 +100,7 @@
         "Abbey Road"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "mq-008",
@@ -125,7 +115,7 @@
         "7"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "mq-009",
@@ -136,11 +126,11 @@
       "options": [
         "5",
         "6",
-        "4",
-        "7"
+        "7",
+        "4"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "mq-010",
@@ -150,12 +140,12 @@
       "accepted": null,
       "options": [
         "Mamma Mia",
-        "Waterloo",
+        "SOS",
         "Dancing Queen",
-        "SOS"
+        "Waterloo"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-011",
@@ -164,13 +154,13 @@
       "answer": "Baby Lasagna",
       "accepted": null,
       "options": [
-        "Baby Lasagna",
+        "Mia Dimšić",
         "Let 3",
         "Albina",
-        "Mia Dimšić"
+        "Baby Lasagna"
       ],
       "funFact": "The song is called “Rim Tim Tagi Dim”.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-012",
@@ -181,11 +171,11 @@
       "options": [
         "Husein Hasanefendić Hus",
         "Davorin Bogović",
-        "Jasenko Houra",
-        "Aki Rahimovski"
+        "Aki Rahimovski",
+        "Jasenko Houra"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-013",
@@ -195,12 +185,12 @@
       "accepted": null,
       "options": [
         "Željko Bebek",
-        "Alen Islamović",
         "Goran Bregović",
+        "Alen Islamović",
         "Mladen Vojičić Tifa"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-014",
@@ -210,12 +200,12 @@
       "accepted": null,
       "options": [
         "Zagreb",
-        "Split",
         "Zadar",
+        "Split",
         "Pula"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-015",
@@ -224,43 +214,13 @@
       "answer": "Pag",
       "accepted": null,
       "options": [
-        "Pag",
         "Hvar",
+        "Pag",
         "Brač",
         "Krk"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "mq-016",
-      "prompt": "How many keys does a standard piano have?",
-      "image": null,
-      "answer": "88",
-      "accepted": null,
-      "options": [
-        "76",
-        "85",
-        "92",
-        "88"
-      ],
-      "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "mq-017",
-      "prompt": "Who composed “The Four Seasons”?",
-      "image": null,
-      "answer": "Antonio Vivaldi",
-      "accepted": null,
-      "options": [
-        "Johann Sebastian Bach",
-        "Wolfgang Amadeus Mozart",
-        "Antonio Vivaldi",
-        "Giuseppe Verdi"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-018",
@@ -270,12 +230,12 @@
       "accepted": null,
       "options": [
         "Wolfgang Amadeus Mozart",
-        "Ludwig van Beethoven",
+        "Richard Wagner",
         "Johann Strauss",
-        "Richard Wagner"
+        "Ludwig van Beethoven"
       ],
       "funFact": "It is the final movement of his Ninth Symphony.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-019",
@@ -284,13 +244,13 @@
       "answer": "Josip Runjanin",
       "accepted": null,
       "options": [
-        "Josip Runjanin",
         "Ivan Zajc",
+        "Josip Runjanin",
         "Vatroslav Lisinski",
         "Antun Mihanović"
       ],
       "funFact": "Antun Mihanović wrote the lyrics.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-020",
@@ -305,7 +265,7 @@
         "Australia"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-021",
@@ -320,7 +280,7 @@
         "USA"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-022",
@@ -329,13 +289,13 @@
       "answer": "Šibenik",
       "accepted": null,
       "options": [
-        "Split",
         "Šibenik",
+        "Split",
         "Zadar",
         "Dubrovnik"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-023",
@@ -344,13 +304,13 @@
       "answer": "Vela Luka",
       "accepted": null,
       "options": [
-        "Vela Luka",
-        "Blato",
         "Lumbarda",
+        "Blato",
+        "Vela Luka",
         "Korčula Town"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-024",
@@ -359,13 +319,13 @@
       "answer": "Marija Magdalena",
       "accepted": null,
       "options": [
-        "Željo moja",
+        "Marija Magdalena",
         "Neka mi ne svane",
         "Sveta ljubav",
-        "Marija Magdalena"
+        "Željo moja"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-025",
@@ -380,7 +340,7 @@
         "Jay-Z"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-026",
@@ -389,13 +349,13 @@
       "answer": "Kurt Cobain",
       "accepted": null,
       "options": [
-        "Dave Grohl",
         "Kurt Cobain",
+        "Dave Grohl",
         "Eddie Vedder",
         "Chris Cornell"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-027",
@@ -410,7 +370,7 @@
         "Elton John"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-028",
@@ -420,12 +380,12 @@
       "accepted": null,
       "options": [
         "London",
-        "Manchester",
         "Liverpool",
+        "Manchester",
         "Birmingham"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-029",
@@ -436,11 +396,11 @@
       "options": [
         "Norway",
         "Denmark",
-        "the Netherlands",
-        "Sweden"
+        "Sweden",
+        "the Netherlands"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-030",
@@ -449,13 +409,13 @@
       "answer": "4",
       "accepted": null,
       "options": [
-        "3",
         "4",
+        "3",
         "5",
         "6"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-031",
@@ -470,7 +430,7 @@
         "Guitar"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-032",
@@ -479,13 +439,13 @@
       "answer": "Jasenko Houra",
       "accepted": null,
       "options": [
-        "Jasenko Houra",
-        "Husein Hasanefendić Hus",
         "Davorin Bogović",
+        "Husein Hasanefendić Hus",
+        "Jasenko Houra",
         "Neno Belan"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-033",
@@ -495,12 +455,12 @@
       "accepted": null,
       "options": [
         "Pula",
-        "Zagreb",
         "Rijeka",
+        "Zagreb",
         "Osijek"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-034",
@@ -515,7 +475,7 @@
         "Zagreb"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-035",
@@ -524,13 +484,13 @@
       "answer": "Elvis Presley",
       "accepted": null,
       "options": [
-        "Chuck Berry",
         "Elvis Presley",
+        "Chuck Berry",
         "Little Richard",
         "Jerry Lee Lewis"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-036",
@@ -540,27 +500,12 @@
       "accepted": null,
       "options": [
         "Neverland",
-        "Graceland",
+        "Heartbreak Hotel",
         "Paisley Park",
-        "Heartbreak Hotel"
+        "Graceland"
       ],
       "funFact": null,
-      "placeholder": false
-    },
-    {
-      "id": "mq-037",
-      "prompt": "Who composed “Eine kleine Nachtmusik”?",
-      "image": null,
-      "answer": "Wolfgang Amadeus Mozart",
-      "accepted": null,
-      "options": [
-        "Johann Sebastian Bach",
-        "Franz Schubert",
-        "Wolfgang Amadeus Mozart",
-        "Joseph Haydn"
-      ],
-      "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-038",
@@ -575,7 +520,7 @@
         "Jakov Gotovac"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-039",
@@ -590,7 +535,7 @@
         "Tonči Huljić"
       ],
       "funFact": "The piece was written by Tonči Huljić.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-040",
@@ -601,11 +546,11 @@
       "options": [
         "4",
         "5",
-        "6",
-        "8"
+        "8",
+        "6"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-041",
@@ -614,13 +559,13 @@
       "answer": "4",
       "accepted": null,
       "options": [
-        "3",
         "4",
+        "3",
         "5",
         "6"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-042",
@@ -629,13 +574,13 @@
       "answer": "Italy",
       "accepted": null,
       "options": [
-        "Spain",
-        "France",
         "Italy",
+        "France",
+        "Spain",
         "Portugal"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-043",
@@ -645,12 +590,12 @@
       "accepted": null,
       "options": [
         "Keith Richards",
-        "Robert Plant",
+        "Mick Jagger",
         "Roger Daltrey",
-        "Mick Jagger"
+        "Robert Plant"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-044",
@@ -659,13 +604,13 @@
       "answer": "Mile Kekin",
       "accepted": null,
       "options": [
-        "Mile Kekin",
+        "Damir Urban",
         "Davor Gobac",
         "Goran Bare",
-        "Damir Urban"
+        "Mile Kekin"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-045",
@@ -675,12 +620,12 @@
       "accepted": null,
       "options": [
         "Darko Rundek",
-        "Jura Stublić",
         "Davorin Bogović",
+        "Jura Stublić",
         "Massimo Savić"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-046",
@@ -695,7 +640,7 @@
         "Davor Gobac"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-047",
@@ -705,12 +650,12 @@
       "accepted": null,
       "options": [
         "Bob Dylan",
-        "Bruce Springsteen",
+        "Tom Petty",
         "Bon Jovi",
-        "Tom Petty"
+        "Bruce Springsteen"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-048",
@@ -725,7 +670,7 @@
         "Adam Levine"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-049",
@@ -736,15 +681,15 @@
       "options": [
         "The Rolling Stones",
         "The Who",
-        "The Beatles",
-        "Led Zeppelin"
+        "Led Zeppelin",
+        "The Beatles"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-050",
-      "prompt": "In which city is the Exit festival held?",
+      "prompt": "In which city did the Exit festival start?",
       "image": null,
       "answer": "Novi Sad",
       "accepted": null,
@@ -755,7 +700,7 @@
         "Ljubljana"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-051",
@@ -770,7 +715,7 @@
         "Rijeka"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-052",
@@ -779,13 +724,13 @@
       "answer": "Tamburica",
       "accepted": null,
       "options": [
-        "Mandolin",
-        "Gusle",
         "Tamburica",
+        "Gusle",
+        "Mandolin",
         "Zither"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-053",
@@ -796,11 +741,11 @@
       "options": [
         "Forte",
         "Allegro",
-        "Piano",
-        "Staccato"
+        "Staccato",
+        "Piano"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "mq-054",
@@ -809,13 +754,13 @@
       "answer": "Let 3",
       "accepted": null,
       "options": [
-        "Hladno pivo",
         "Let 3",
+        "Hladno pivo",
         "Psihomodo pop",
         "TBF"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-055",
@@ -824,13 +769,13 @@
       "answer": "Jim Morrison",
       "accepted": null,
       "options": [
-        "Jim Morrison",
-        "Jimi Hendrix",
         "Lou Reed",
+        "Jimi Hendrix",
+        "Jim Morrison",
         "Iggy Pop"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "mq-056",
@@ -839,13 +784,13 @@
       "answer": "Bora Đorđević",
       "accepted": null,
       "options": [
-        "Momčilo Bajagić",
+        "Bora Đorđević",
         "Đorđe Balašević",
         "Željko Bebek",
-        "Bora Đorđević"
+        "Momčilo Bajagić"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     }
   ]
 }

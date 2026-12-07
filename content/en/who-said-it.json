@@ -4,6 +4,11 @@
   "category": "Film & TV",
   "title": "Who said it",
   "intro": "The quote is on screen. Who said it?",
+  "howTo": [
+    "Read the quote on the TV.",
+    "Pick who said it.",
+    "A right answer scores, and a faster one scores more."
+  ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
@@ -20,7 +25,7 @@
         "Friedrich Nietzsche"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ws-002",
@@ -35,7 +40,7 @@
         "Hannibal"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ws-003",
@@ -50,7 +55,7 @@
         "Socrates"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ws-004",
@@ -65,7 +70,7 @@
         "Isaac Newton"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ws-005",
@@ -80,7 +85,7 @@
         "Charlemagne"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ws-006",
@@ -95,7 +100,7 @@
         "Travis Bickle"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ws-007",
@@ -110,7 +115,7 @@
         "Jesse Pinkman"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ws-008",
@@ -125,7 +130,7 @@
         "Joker"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 1
     },
     {
       "id": "ws-009",
@@ -140,7 +145,7 @@
         "Cersei Lannister"
       ],
       "funFact": null,
-      "placeholder": true
+      "level": 2
     },
     {
       "id": "ws-010",
@@ -155,7 +160,7 @@
         "Emperor Palpatine"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-011",
@@ -170,7 +175,7 @@
         "John McClane"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-012",
@@ -185,7 +190,7 @@
         "Vito Corleone"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-013",
@@ -200,7 +205,7 @@
         "Gandalf"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-014",
@@ -215,7 +220,7 @@
         "Truman Burbank"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-015",
@@ -230,7 +235,7 @@
         "Jordan Belfort (The Wolf of Wall Street)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-016",
@@ -245,7 +250,7 @@
         "Buzz Lightyear"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-017",
@@ -260,7 +265,7 @@
         "Obi-Wan Kenobi"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-018",
@@ -275,7 +280,7 @@
         "Boycie"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-019",
@@ -290,7 +295,7 @@
         "Bart Simpson"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-020",
@@ -305,7 +310,7 @@
         "Joey Tribbiani"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-021",
@@ -320,7 +325,7 @@
         "Barney Stinson"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-022",
@@ -335,7 +340,7 @@
         "Charlie Harper"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-023",
@@ -350,7 +355,7 @@
         "Inspector Columbo"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-024",
@@ -365,7 +370,7 @@
         "Ygritte"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-025",
@@ -380,7 +385,7 @@
         "Spartacus"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-026",
@@ -395,7 +400,7 @@
         "Morpheus"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-027",
@@ -410,7 +415,7 @@
         "Đuro (Whoever Sings Means No Harm)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-028",
@@ -425,7 +430,7 @@
         "King Lear"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-029",
@@ -440,7 +445,7 @@
         "Inspector Columbo"
       ],
       "funFact": "That line never appears in Arthur Conan Doyle’s books – stage and screen adaptations made it famous.",
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-030",
@@ -455,7 +460,7 @@
         "Mahatma Gandhi"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-031",
@@ -470,7 +475,7 @@
         "Neil Armstrong"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-032",
@@ -485,7 +490,7 @@
         "Euclid"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-033",
@@ -500,7 +505,7 @@
         "Diogenes"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "ws-034",
@@ -515,7 +520,7 @@
         "Jean-Paul Sartre"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-035",
@@ -530,7 +535,7 @@
         "Voltaire"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-036",
@@ -545,7 +550,7 @@
         "Fyodor Dostoevsky"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "ws-037",
@@ -560,7 +565,7 @@
         "Albert Einstein"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-038",
@@ -575,7 +580,7 @@
         "Napoleon Bonaparte"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-039",
@@ -590,7 +595,7 @@
         "Helmut Kohl"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-040",
@@ -605,7 +610,7 @@
         "Helmut Kohl"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-041",
@@ -620,7 +625,7 @@
         "Muhammad Ali"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-043",
@@ -635,7 +640,7 @@
         "Peter Parker"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-044",
@@ -650,7 +655,7 @@
         "Nick Fury (The Avengers)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-045",
@@ -665,7 +670,7 @@
         "Dory"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-046",
@@ -680,7 +685,7 @@
         "WALL-E"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-047",
@@ -695,7 +700,7 @@
         "Travis Bickle"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-048",
@@ -710,7 +715,7 @@
         "Regan (The Exorcist)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-049",
@@ -725,7 +730,7 @@
         "Joker (The Dark Knight)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-050",
@@ -740,7 +745,7 @@
         "Captain Ahab (Moby Dick)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 3
     },
     {
       "id": "ws-051",
@@ -755,7 +760,7 @@
         "Vito Corleone (The Godfather)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-052",
@@ -770,7 +775,7 @@
         "Michael Corleone"
       ],
       "funFact": "He says it in The Godfather Part II.",
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-053",
@@ -785,7 +790,7 @@
         "Bubba"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     },
     {
       "id": "ws-054",
@@ -800,7 +805,7 @@
         "Albus Dumbledore"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-055",
@@ -815,7 +820,7 @@
         "Tyrion Lannister"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-056",
@@ -830,7 +835,7 @@
         "Rachel Green"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 1
     },
     {
       "id": "ws-057",
@@ -845,7 +850,7 @@
         "Tyler Durden (Fight Club)"
       ],
       "funFact": null,
-      "placeholder": false
+      "level": 2
     }
   ]
 }
