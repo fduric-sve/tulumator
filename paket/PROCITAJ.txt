@@ -1,0 +1,41 @@
+TULUMATOR
+=========
+
+Pokretanje
+----------
+1. Dvaput klikni Tulumator.exe. Otvorit ce se crni prozor: ostavi ga otvorenog dok igrate.
+2. Ako Windows pita smije li program koristiti mrezu, dopusti za PRIVATNE mreze.
+   Bez toga se mobiteli ne mogu spojiti.
+   Ako Windows upozori na nepoznat program ("Windows je zastitio vase racunalo"),
+   klikni "Vise informacija" pa "Svejedno pokreni".
+3. Preglednik se sam otvara na http://localhost:5000/host . Taj ekran ide na TV.
+4. Igraci mobitelom skeniraju QR kod s ekrana. Mobiteli moraju biti na istom Wi-Fi-ju
+   kao racunalo.
+
+Gasenje
+-------
+Zatvori crni prozor.
+
+Ako nesto ne radi
+-----------------
+- Mobitel ne moze otvoriti stranicu: provjeri da je na istom Wi-Fi-ju i da je u koraku 2
+  dopustena mreza. Na "gostujucim" mrezama uredaji se cesto ne vide medusobno.
+- Netko je ispao iz igre: skenira mali QR kod u donjem desnom kutu TV-a i upise isto ime.
+- Netko je otisao kuci: u glavnom izborniku klikni X uz njegovo ime i mjesto je slobodno.
+- Racunalo nece zaspati niti ugasiti ekran dok je program upaljen; ne treba nista namjestati.
+- Mobitel se zakljucava usred igre: igra ga pokusava drzati budnim, ali ako to ne uspije,
+  na mobitelu privremeno produlji vrijeme do zakljucavanja ekrana.
+- Prozor javi da se igra nije mogla pokrenuti: vec je pokrenuta ili neki drugi program
+  koristi port 5000.
+
+Sto je u mapi
+-------------
+- Tulumator.exe     program (ne treba nista instalirati)
+- wwwroot           izgled igre; ne dirati
+- content           pitanja i slike; .json datoteke mozes dopunjavati u obicnom uredivacu teksta
+- appsettings.json  postavke bodovanja
+- data              nastaje sama: dvorana slavnih i popis vec postavljenih pitanja.
+                    Obrisi je ako zelis krenuti ispocetka.
+
+Mapu drzi na okupu: Tulumator.exe radi samo uz mape wwwroot i content pokraj sebe.
+Igra radi samo dok je program upaljen i samo unutar iste mreze; nije dostupna preko interneta.

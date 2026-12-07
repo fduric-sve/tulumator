@@ -1,0 +1,1121 @@
+{
+  "roundType": "text-guess",
+  "id": "anagram",
+  "category": "Logika",
+  "title": "Anagram",
+  "intro": "Slova su izmiješana. Koja je to riječ?",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "id": "an-001",
+      "prompt": "M A A K Č",
+      "image": null,
+      "answer": "mačka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-002",
+      "prompt": "R T V A A",
+      "image": null,
+      "answer": "trava",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-003",
+      "prompt": "D E A Z J I Z V",
+      "image": null,
+      "answer": "zvijezda",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-004",
+      "prompt": "O A R I N K Š B",
+      "image": null,
+      "answer": "kišobran",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-005",
+      "prompt": "L A N N P A I",
+      "image": null,
+      "answer": "planina",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-006",
+      "prompt": "J A K B A U",
+      "image": null,
+      "answer": "jabuka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-007",
+      "prompt": "P O Z R O R",
+      "image": null,
+      "answer": "prozor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-008",
+      "prompt": "P L C I E A",
+      "image": null,
+      "answer": "cipela",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-009",
+      "prompt": "Č A L K O",
+      "image": null,
+      "answer": "kolač",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-010",
+      "prompt": "S N U E C",
+      "image": null,
+      "answer": "sunce",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-011",
+      "prompt": "M R O E",
+      "image": null,
+      "answer": "more",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-012",
+      "prompt": "A O Š L K",
+      "image": null,
+      "answer": "škola",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-013",
+      "prompt": "Z I A Z P",
+      "image": null,
+      "answer": "pizza",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-014",
+      "prompt": "R T A I G A",
+      "image": null,
+      "answer": "gitara",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-015",
+      "prompt": "T A L O P",
+      "image": null,
+      "answer": "lopta",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-016",
+      "prompt": "R U H K",
+      "image": null,
+      "answer": "kruh",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-017",
+      "prompt": "S E J C E M",
+      "image": null,
+      "answer": "mjesec",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-018",
+      "prompt": "A K V L",
+      "image": null,
+      "answer": "vlak",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-019",
+      "prompt": "A V I N O",
+      "image": null,
+      "answer": "avion",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-020",
+      "prompt": "R B O D",
+      "image": null,
+      "answer": "brod",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-021",
+      "prompt": "U K Č J L",
+      "image": null,
+      "answer": "ključ",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-022",
+      "prompt": "G I K A N J",
+      "image": null,
+      "answer": "knjiga",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-023",
+      "prompt": "L O A C I S T",
+      "image": null,
+      "answer": "stolica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-024",
+      "prompt": "E R K T E V",
+      "image": null,
+      "answer": "krevet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-025",
+      "prompt": "G A O L L D O E",
+      "image": null,
+      "answer": "ogledalo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-026",
+      "prompt": "R U A N J T",
+      "image": null,
+      "answer": "tanjur",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-027",
+      "prompt": "A Ž C L I",
+      "image": null,
+      "answer": "žlica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-028",
+      "prompt": "Č O K D A O A L",
+      "image": null,
+      "answer": "čokolada",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-029",
+      "prompt": "L D A E L S O D",
+      "image": null,
+      "answer": "sladoled",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-030",
+      "prompt": "A A A B N N",
+      "image": null,
+      "answer": "banana",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-031",
+      "prompt": "N Č A A N R A",
+      "image": null,
+      "answer": "naranča",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-032",
+      "prompt": "I M L N U",
+      "image": null,
+      "answer": "limun",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-033",
+      "prompt": "C R A A Č I J",
+      "image": null,
+      "answer": "rajčica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-034",
+      "prompt": "U P K I R R M",
+      "image": null,
+      "answer": "krumpir",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-035",
+      "prompt": "R P I K P A A",
+      "image": null,
+      "answer": "paprika",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-036",
+      "prompt": "K I O L M E J",
+      "image": null,
+      "answer": "mlijeko",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-037",
+      "prompt": "A V K A",
+      "image": null,
+      "answer": "kava",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-038",
+      "prompt": "N F E E O L T",
+      "image": null,
+      "answer": "telefon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-039",
+      "prompt": "A Č A O R L N U",
+      "image": null,
+      "answer": "računalo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-040",
+      "prompt": "K A N I O T C P V I",
+      "image": null,
+      "answer": "tipkovnica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-041",
+      "prompt": "Z I V O L E T R E",
+      "image": null,
+      "answer": "televizor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-042",
+      "prompt": "L D N H K A A J",
+      "image": null,
+      "answer": "hladnjak",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-043",
+      "prompt": "C A Ć N P I E",
+      "image": null,
+      "answer": "pećnica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-044",
+      "prompt": "I C K I B L",
+      "image": null,
+      "answer": "bicikl",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-045",
+      "prompt": "B A U U O T S",
+      "image": null,
+      "answer": "autobus",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-046",
+      "prompt": "M A R V A T J",
+      "image": null,
+      "answer": "tramvaj",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-047",
+      "prompt": "E O F R S A M",
+      "image": null,
+      "answer": "semafor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-048",
+      "prompt": "M T O S",
+      "image": null,
+      "answer": "most",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-049",
+      "prompt": "R V O D A C",
+      "image": null,
+      "answer": "dvorac",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-050",
+      "prompt": "M Š U A",
+      "image": null,
+      "answer": "šuma",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-051",
+      "prompt": "A E K J I R",
+      "image": null,
+      "answer": "rijeka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-052",
+      "prompt": "E Z E O J R",
+      "image": null,
+      "answer": "jezero",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-053",
+      "prompt": "T O O K",
+      "image": null,
+      "answer": "otok",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-054",
+      "prompt": "Ž L P A A",
+      "image": null,
+      "answer": "plaža",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-055",
+      "prompt": "E J S I P K A",
+      "image": null,
+      "answer": "pijesak",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-056",
+      "prompt": "O L B K A",
+      "image": null,
+      "answer": "oblak",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-057",
+      "prompt": "S N E J I G",
+      "image": null,
+      "answer": "snijeg",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-058",
+      "prompt": "E J V A T R",
+      "image": null,
+      "answer": "vjetar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-059",
+      "prompt": "U J A M N",
+      "image": null,
+      "answer": "munja",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-060",
+      "prompt": "A G U D",
+      "image": null,
+      "answer": "duga",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-061",
+      "prompt": "T L R I P E",
+      "image": null,
+      "answer": "leptir",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-062",
+      "prompt": "L P Č E A",
+      "image": null,
+      "answer": "pčela",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-063",
+      "prompt": "E J V D E M D",
+      "image": null,
+      "answer": "medvjed",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-064",
+      "prompt": "A I I S C L",
+      "image": null,
+      "answer": "lisica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-065",
+      "prompt": "N S O L",
+      "image": null,
+      "answer": "slon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-066",
+      "prompt": "A I R A Ž F",
+      "image": null,
+      "answer": "žirafa",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-067",
+      "prompt": "A U J N M M",
+      "image": null,
+      "answer": "majmun",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-068",
+      "prompt": "N D U P I",
+      "image": null,
+      "answer": "dupin",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-069",
+      "prompt": "A O Č A N J K R",
+      "image": null,
+      "answer": "kornjača",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-070",
+      "prompt": "P I P A G A",
+      "image": null,
+      "answer": "papiga",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-071",
+      "prompt": "B U G L O",
+      "image": null,
+      "answer": "golub",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-072",
+      "prompt": "O J K N",
+      "image": null,
+      "answer": "konj",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-073",
+      "prompt": "V R K A A",
+      "image": null,
+      "answer": "krava",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-074",
+      "prompt": "C O A V",
+      "image": null,
+      "answer": "ovca",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-075",
+      "prompt": "V A S N I J",
+      "image": null,
+      "answer": "svinja",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-076",
+      "prompt": "K T D R O O",
+      "image": null,
+      "answer": "doktor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-077",
+      "prompt": "E U T L I J Č",
+      "image": null,
+      "answer": "učitelj",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-078",
+      "prompt": "U A R H K",
+      "image": null,
+      "answer": "kuhar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-079",
+      "prompt": "Z V Č O A",
+      "image": null,
+      "answer": "vozač",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-080",
+      "prompt": "V P J E Č A",
+      "image": null,
+      "answer": "pjevač",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-081",
+      "prompt": "M U C L A G",
+      "image": null,
+      "answer": "glumac",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-082",
+      "prompt": "I R K A L S",
+      "image": null,
+      "answer": "slikar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-083",
+      "prompt": "E K A P R",
+      "image": null,
+      "answer": "pekar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-084",
+      "prompt": "I A B R R",
+      "image": null,
+      "answer": "ribar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-085",
+      "prompt": "R C A O T G A S V A",
+      "image": null,
+      "answer": "vatrogasac",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-086",
+      "prompt": "O G O T M N E",
+      "image": null,
+      "answer": "nogomet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-087",
+      "prompt": "A O Š K K A R",
+      "image": null,
+      "answer": "košarka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-088",
+      "prompt": "U M K E O R T",
+      "image": null,
+      "answer": "rukomet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-089",
+      "prompt": "E N S I T",
+      "image": null,
+      "answer": "tenis",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-090",
+      "prompt": "N P L J V A E I",
+      "image": null,
+      "answer": "plivanje",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-091",
+      "prompt": "J A N E S J K I",
+      "image": null,
+      "answer": "skijanje",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-092",
+      "prompt": "A E T R K",
+      "image": null,
+      "answer": "karte",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-093",
+      "prompt": "A O K K C",
+      "image": null,
+      "answer": "kocka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-094",
+      "prompt": "B A N O L",
+      "image": null,
+      "answer": "balon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-095",
+      "prompt": "O K O L P N",
+      "image": null,
+      "answer": "poklon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-096",
+      "prompt": "T O T R A",
+      "image": null,
+      "answer": "torta",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-097",
+      "prompt": "J A I Ć E V S",
+      "image": null,
+      "answer": "svijeća",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-098",
+      "prompt": "R S N T E P",
+      "image": null,
+      "answer": "prsten",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-099",
+      "prompt": "K A T A V A R",
+      "image": null,
+      "answer": "kravata",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-100",
+      "prompt": "R Š I E Š",
+      "image": null,
+      "answer": "šešir",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-101",
+      "prompt": "C K E V R A U I",
+      "image": null,
+      "answer": "rukavice",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-102",
+      "prompt": "A P E A Č R",
+      "image": null,
+      "answer": "čarape",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-103",
+      "prompt": "I N J L A H A",
+      "image": null,
+      "answer": "haljina",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-104",
+      "prompt": "O L J K A U Š",
+      "image": null,
+      "answer": "košulja",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-105",
+      "prompt": "N A A K J",
+      "image": null,
+      "answer": "jakna",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-106",
+      "prompt": "T U A P K",
+      "image": null,
+      "answer": "kaput",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-107",
+      "prompt": "E N L A A Č O",
+      "image": null,
+      "answer": "naočale",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-108",
+      "prompt": "V K O I N N Č A",
+      "image": null,
+      "answer": "novčanik",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-109",
+      "prompt": "F R O K E",
+      "image": null,
+      "answer": "kofer",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-110",
+      "prompt": "R A T K A",
+      "image": null,
+      "answer": "karta",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-111",
+      "prompt": "O K P S M A",
+      "image": null,
+      "answer": "kompas",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

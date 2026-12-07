@@ -1,0 +1,219 @@
+{
+  "roundType": "gallery",
+  "id": "draw-best",
+  "mode": "solo",
+  "title": "Najbolji crtež",
+  "intro": "Svi crtaju isto na mobitelu. Crteži se pokažu bez imena, a vi glasate za najbolji.",
+  "timeLimitSeconds": 40,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "g1",
+      "prompt": "mačka koja vozi bicikl"
+    },
+    {
+      "id": "g2",
+      "prompt": "tvoj šef na godišnjem"
+    },
+    {
+      "id": "g3",
+      "prompt": "ponedjeljak ujutro"
+    },
+    {
+      "id": "g4",
+      "prompt": "riba na skijanju"
+    },
+    {
+      "id": "g5",
+      "prompt": "baka kao superjunak"
+    },
+    {
+      "id": "g6",
+      "prompt": "pas koji kuha ručak"
+    },
+    {
+      "id": "g7",
+      "prompt": "izvanzemaljac na moru"
+    },
+    {
+      "id": "g8",
+      "prompt": "najgora frizura na svijetu"
+    },
+    {
+      "id": "g9",
+      "prompt": "krava u svemiru"
+    },
+    {
+      "id": "g10",
+      "prompt": "gužva u tramvaju"
+    },
+    {
+      "id": "g11",
+      "prompt": "dinosaur na rođendanu"
+    },
+    {
+      "id": "g12",
+      "prompt": "ćevapi koji bježe"
+    },
+    {
+      "id": "g13",
+      "prompt": "vještica na romobilu"
+    },
+    {
+      "id": "g14",
+      "prompt": "slon u dizalu"
+    },
+    {
+      "id": "g15",
+      "prompt": "pingvin na plaži"
+    },
+    {
+      "id": "g16",
+      "prompt": "robot koji pleše kolo"
+    },
+    {
+      "id": "g17",
+      "prompt": "kralj bez krune"
+    },
+    {
+      "id": "g18",
+      "prompt": "zmaj kod zubara"
+    },
+    {
+      "id": "g19",
+      "prompt": "tata roštilja"
+    },
+    {
+      "id": "g20",
+      "prompt": "duh koji se boji mraka"
+    },
+    {
+      "id": "g21",
+      "prompt": "kokoš na motoru"
+    },
+    {
+      "id": "g22",
+      "prompt": "Djed Mraz na ljetovanju"
+    },
+    {
+      "id": "g23",
+      "prompt": "hobotnica koja svira bubnjeve"
+    },
+    {
+      "id": "g24",
+      "prompt": "žirafa u malom autu"
+    },
+    {
+      "id": "g25",
+      "prompt": "snjegović u sauni"
+    },
+    {
+      "id": "g26",
+      "prompt": "galeb koji krade sendvič"
+    },
+    {
+      "id": "g27",
+      "prompt": "medvjed na jogi"
+    },
+    {
+      "id": "g28",
+      "prompt": "krokodil kod frizera"
+    },
+    {
+      "id": "g29",
+      "prompt": "susjed koji buši nedjeljom"
+    },
+    {
+      "id": "g30",
+      "prompt": "burek s nogama"
+    },
+    {
+      "id": "g31",
+      "prompt": "magarac na skejtu"
+    },
+    {
+      "id": "g32",
+      "prompt": "vampir na sunčanju"
+    },
+    {
+      "id": "g33",
+      "prompt": "morski pas u kadi"
+    },
+    {
+      "id": "g34",
+      "prompt": "puž na utrci Formule 1"
+    },
+    {
+      "id": "g35",
+      "prompt": "kaktus koji grli balon"
+    },
+    {
+      "id": "g36",
+      "prompt": "konobar s deset ruku"
+    },
+    {
+      "id": "g37",
+      "prompt": "žaba kao DJ"
+    },
+    {
+      "id": "g38",
+      "prompt": "ovca na modnoj pisti"
+    },
+    {
+      "id": "g39",
+      "prompt": "mobitel s 1 % baterije"
+    },
+    {
+      "id": "g40",
+      "prompt": "gusar na pedalini"
+    },
+    {
+      "id": "g41",
+      "prompt": "vitez u tramvaju"
+    },
+    {
+      "id": "g42",
+      "prompt": "baka na motoru"
+    },
+    {
+      "id": "g43",
+      "prompt": "mačka koja vodi sastanak"
+    },
+    {
+      "id": "g44",
+      "prompt": "pas na razgovoru za posao"
+    },
+    {
+      "id": "g45",
+      "prompt": "jež u trgovini balonima"
+    },
+    {
+      "id": "g46",
+      "prompt": "kit u dječjem bazenu"
+    },
+    {
+      "id": "g47",
+      "prompt": "sarma na ljetovanju"
+    },
+    {
+      "id": "g48",
+      "prompt": "lubenica s naočalama"
+    },
+    {
+      "id": "g49",
+      "prompt": "noj u teretani"
+    },
+    {
+      "id": "g50",
+      "prompt": "čudovište ispod kreveta koje se boji tebe"
+    },
+    {
+      "id": "g51",
+      "prompt": "tata koji traži daljinski"
+    },
+    {
+      "id": "g52",
+      "prompt": "komarac na dijeti"
+    }
+  ]
+}

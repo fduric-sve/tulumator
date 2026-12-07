@@ -1,0 +1,583 @@
+{
+  "roundType": "order",
+  "id": "science-order",
+  "category": "Znanost i priroda",
+  "title": "Poredaj: znanost",
+  "intro": "Dodiruj redom na mobitelu. Svaka stavka na pravom mjestu nosi bodove.",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "so-001",
+      "prompt": "Poredaj planete po veličini, od najvećeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Jupiter",
+        "Saturn",
+        "Uran",
+        "Neptun",
+        "Zemlja"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-002",
+      "prompt": "Poredaj elemente po atomskom broju, od najmanjeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Vodik",
+        "Ugljik",
+        "Kisik",
+        "Željezo",
+        "Zlato"
+      ],
+      "values": [
+        "1",
+        "6",
+        "8",
+        "26",
+        "79"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-003",
+      "prompt": "Poredaj životinje po životnom vijeku, od najkraćeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Kućni miš",
+        "Pas",
+        "Konj",
+        "Slon",
+        "Divovska kornjača"
+      ],
+      "values": [
+        "oko 2 g.",
+        "oko 13 g.",
+        "oko 28 g.",
+        "oko 70 g.",
+        "više od 150 g."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-004",
+      "prompt": "Poredaj od najmanjeg prema najvećem.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Kilobajt",
+        "Megabajt",
+        "Gigabajt",
+        "Terabajt",
+        "Petabajt"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-005",
+      "prompt": "Poredaj znanstvenike po godini rođenja, od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Nikola Kopernik",
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Charles Darwin",
+        "Albert Einstein"
+      ],
+      "values": [
+        "1473.",
+        "1564.",
+        "1643.",
+        "1809.",
+        "1879."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-006",
+      "prompt": "Poredaj po udaljenosti od Zemlje, od najbližeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Mjesec",
+        "Sunce",
+        "Neptun",
+        "Proxima Centauri",
+        "Galaktika Andromeda"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-007",
+      "prompt": "Poredaj planete po udaljenosti od Sunca, od najbližeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Merkur",
+        "Venera",
+        "Zemlja",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-008",
+      "prompt": "Poredaj zračenja po valnoj duljini, od najkraće.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Gama-zrake",
+        "Rendgenske zrake",
+        "Ultraljubičasto zračenje",
+        "Vidljiva svjetlost",
+        "Infracrveno zračenje",
+        "Radiovalovi"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-009",
+      "prompt": "Poredaj boje duge, od vanjskog ruba prema unutarnjem.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Crvena",
+        "Narančasta",
+        "Žuta",
+        "Zelena",
+        "Plava",
+        "Ljubičasta"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-010",
+      "prompt": "Poredaj izume i otkrića po vremenu nastanka, od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Gutenbergov tiskarski stroj",
+        "Teleskop",
+        "Wattov parni stroj",
+        "Telefon",
+        "Penicilin",
+        "World Wide Web"
+      ],
+      "values": [
+        "oko 1450.",
+        "1608.",
+        "1769.",
+        "1876.",
+        "1928.",
+        "1989."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-011",
+      "prompt": "Poredaj metale po gustoći, od najmanje.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Aluminij",
+        "Željezo",
+        "Srebro",
+        "Olovo",
+        "Zlato"
+      ],
+      "values": [
+        "2,7 g/cm³",
+        "7,9 g/cm³",
+        "10,5 g/cm³",
+        "11,3 g/cm³",
+        "19,3 g/cm³"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-012",
+      "prompt": "Poredaj minerale po tvrdoći, od najmekšeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Talk",
+        "Gips",
+        "Kvarc",
+        "Topaz",
+        "Dijamant"
+      ],
+      "values": [
+        "1",
+        "2",
+        "7",
+        "8",
+        "10"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-013",
+      "prompt": "Poredaj događaje iz istraživanja svemira, od najranijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Lansiranje Sputnika 1",
+        "Gagarinov let u svemir",
+        "Slijetanje Apolla 11 na Mjesec",
+        "Lansiranje teleskopa Hubble",
+        "Lansiranje teleskopa James Webb"
+      ],
+      "values": [
+        "1957.",
+        "1961.",
+        "1969.",
+        "1990.",
+        "2021."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-014",
+      "prompt": "Poredaj po veličini, od najmanjeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Atom",
+        "Virus",
+        "Bakterija",
+        "Crvena krvna stanica",
+        "Debljina ljudske vlasi"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-015",
+      "prompt": "Poredaj planete po masi, od najvećeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Jupiter",
+        "Saturn",
+        "Neptun",
+        "Uran",
+        "Zemlja"
+      ],
+      "values": [
+        "318 Zemljinih masa",
+        "95 Zemljinih masa",
+        "17 Zemljinih masa",
+        "14,5 Zemljinih masa",
+        "1 Zemljina masa"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-016",
+      "prompt": "Poredaj tvari po talištu, od najnižeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Živa",
+        "Led",
+        "Kositar",
+        "Olovo",
+        "Zlato",
+        "Željezo"
+      ],
+      "values": [
+        "−39 °C",
+        "0 °C",
+        "232 °C",
+        "327 °C",
+        "1064 °C",
+        "1538 °C"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-017",
+      "prompt": "Poredaj po najvećoj brzini, od najbržeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Sivi sokol u obrušavanju",
+        "Gepard",
+        "Lav",
+        "Usain Bolt",
+        "Vrtni puž"
+      ],
+      "values": [
+        "oko 390 km/h",
+        "oko 110 km/h",
+        "oko 74 km/h",
+        "44,7 km/h",
+        "oko 0,05 km/h"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-018",
+      "prompt": "Poredaj mjerne jedinice po duljini, od najkraće.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Inč",
+        "Stopa",
+        "Jard",
+        "Kilometar",
+        "Milja",
+        "Nautička milja"
+      ],
+      "values": [
+        "2,54 cm",
+        "30,48 cm",
+        "91,44 cm",
+        "1000 m",
+        "1609 m",
+        "1852 m"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-019",
+      "prompt": "Poredaj po vremenu pojave na Zemlji, od najranijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Prve bakterije",
+        "Prve ribe",
+        "Prvi kukci",
+        "Prvi dinosauri",
+        "Homo sapiens"
+      ],
+      "values": [
+        "prije oko 3,5 mlrd. godina",
+        "prije oko 500 mil. godina",
+        "prije oko 400 mil. godina",
+        "prije oko 230 mil. godina",
+        "prije oko 300 000 godina"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-020",
+      "prompt": "Poredaj znanstvenike i izumitelje po godini rođenja, od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Arhimed",
+        "Leonardo da Vinci",
+        "Ruđer Bošković",
+        "Nikola Tesla",
+        "Marie Curie",
+        "Stephen Hawking"
+      ],
+      "values": [
+        "oko 287. pr. Kr.",
+        "1452.",
+        "1711.",
+        "1856.",
+        "1867.",
+        "1942."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-021",
+      "prompt": "Poredaj događaje iz povijesti znanosti, od najranijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Nobelov patent dinamita",
+        "Otkriće rendgenskih zraka",
+        "Prvi let braće Wright",
+        "Otkriće strukture DNK",
+        "Prva transplantacija srca",
+        "Rođenje klonirane ovce Dolly"
+      ],
+      "values": [
+        "1867.",
+        "1895.",
+        "1903.",
+        "1953.",
+        "1967.",
+        "1996."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-022",
+      "prompt": "Poredaj plinove po udjelu u Zemljinoj atmosferi, od najvećeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Dušik",
+        "Kisik",
+        "Argon",
+        "Ugljikov dioksid"
+      ],
+      "values": [
+        "78 %",
+        "21 %",
+        "0,93 %",
+        "0,04 %"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-023",
+      "prompt": "Poredaj po trajanju trudnoće, od najkraće.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Kućni miš",
+        "Mačka",
+        "Čovjek",
+        "Konj",
+        "Afrički slon"
+      ],
+      "values": [
+        "oko 20 dana",
+        "oko 65 dana",
+        "oko 280 dana",
+        "oko 340 dana",
+        "oko 645 dana"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-024",
+      "prompt": "Poredaj životinje po masi odrasle jedinke, od najteže.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Plavetni kit",
+        "Afrički slon",
+        "Žirafa",
+        "Polarni medvjed",
+        "Lav"
+      ],
+      "values": [
+        "oko 150 t",
+        "oko 6 t",
+        "oko 1,2 t",
+        "oko 450 kg",
+        "oko 190 kg"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-025",
+      "prompt": "Poredaj dijelove probavnog sustava redom kojim kroz njih prolazi hrana.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Usta",
+        "Jednjak",
+        "Želudac",
+        "Tanko crijevo",
+        "Debelo crijevo"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "so-026",
+      "prompt": "Poredaj slojeve atmosfere, od tla prema svemiru.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Troposfera",
+        "Stratosfera",
+        "Mezosfera",
+        "Termosfera",
+        "Egzosfera"
+      ],
+      "placeholder": false
+    }
+  ]
+}

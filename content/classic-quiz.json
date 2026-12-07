@@ -1,0 +1,806 @@
+{
+  "roundType": "choice",
+  "id": "classic-quiz",
+  "category": "Opće znanje",
+  "title": "Klasični kviz",
+  "intro": "Četiri odgovora, jedan točan. Brži odgovor nosi više bodova.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "cq-001",
+      "prompt": "Koji je kemijski simbol volframa?",
+      "image": null,
+      "answer": "W",
+      "accepted": null,
+      "options": [
+        "V",
+        "Wo",
+        "Tu",
+        "W"
+      ],
+      "funFact": "W dolazi od njemačkog naziva Wolfram.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-002",
+      "prompt": "Koja je najmanja kost u ljudskom tijelu?",
+      "image": null,
+      "answer": "Stremen",
+      "accepted": null,
+      "options": [
+        "Nakovanj",
+        "Čekić",
+        "Trtična kost",
+        "Stremen"
+      ],
+      "funFact": "Nalazi se u srednjem uhu i duga je oko 3 mm.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-003",
+      "prompt": "Koji planet ima najviše poznatih mjeseca?",
+      "image": null,
+      "answer": "Saturn",
+      "accepted": null,
+      "options": [
+        "Jupiter",
+        "Uran",
+        "Neptun",
+        "Saturn"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-004",
+      "prompt": "Koja država ima najviše vremenskih zona, računajući prekomorske teritorije?",
+      "image": null,
+      "answer": "Francuska",
+      "accepted": null,
+      "options": [
+        "Rusija",
+        "Francuska",
+        "SAD",
+        "Ujedinjeno Kraljevstvo"
+      ],
+      "funFact": "Francuska ih ima 12, Rusija 11.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-005",
+      "prompt": "Koji je grad bio prva prijestolnica SAD-a nakon donošenja Ustava?",
+      "image": null,
+      "answer": "New York",
+      "accepted": null,
+      "options": [
+        "Philadelphia",
+        "Boston",
+        "New York",
+        "Washington"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-006",
+      "prompt": "U kojem je gradu sjedište Međunarodnog suda pravde?",
+      "image": null,
+      "answer": "Haag",
+      "accepted": null,
+      "options": [
+        "Ženeva",
+        "Bruxelles",
+        "Haag",
+        "Strasbourg"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-007",
+      "prompt": "Tko je naslikao triptih „Vrt naslada”?",
+      "image": null,
+      "answer": "Hieronymus Bosch",
+      "accepted": null,
+      "options": [
+        "Pieter Bruegel",
+        "Albrecht Dürer",
+        "Hieronymus Bosch",
+        "Jan van Eyck"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-008",
+      "prompt": "Koja je površinom najmanja država Afrike?",
+      "image": null,
+      "answer": "Sejšeli",
+      "accepted": null,
+      "options": [
+        "Sejšeli",
+        "Gambija",
+        "Mauricijus",
+        "Komori"
+      ],
+      "funFact": "Gambija je najmanja država na afričkom kopnu.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-009",
+      "prompt": "Kojeg plina ima najviše u Zemljinoj atmosferi?",
+      "image": null,
+      "answer": "Dušika",
+      "accepted": null,
+      "options": [
+        "Dušika",
+        "Kisika",
+        "Ugljikova dioksida",
+        "Argona"
+      ],
+      "funFact": "Dušik čini oko 78 % atmosfere.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-010",
+      "prompt": "Što mjeri Scovilleova ljestvica?",
+      "image": null,
+      "answer": "Ljutinu paprika",
+      "accepted": null,
+      "options": [
+        "Ljutinu paprika",
+        "Jačinu potresa",
+        "Tvrdoću minerala",
+        "Brzinu vjetra"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-011",
+      "prompt": "Tko je napisao roman „Sto godina samoće”?",
+      "image": null,
+      "answer": "Gabriel García Márquez",
+      "accepted": null,
+      "options": [
+        "Jorge Luis Borges",
+        "Mario Vargas Llosa",
+        "Pablo Neruda",
+        "Gabriel García Márquez"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-012",
+      "prompt": "Koje je jezero najdublje na svijetu?",
+      "image": null,
+      "answer": "Bajkalsko jezero",
+      "accepted": null,
+      "options": [
+        "Tanganjika",
+        "Kaspijsko jezero",
+        "Bajkalsko jezero",
+        "Viktorijino jezero"
+      ],
+      "funFact": "Duboko je više od 1600 metara.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-013",
+      "prompt": "Po kojem je narodu kravata dobila ime?",
+      "image": null,
+      "answer": "Po Hrvatima",
+      "accepted": null,
+      "options": [
+        "Po Hrvatima",
+        "Po Korzikancima",
+        "Po Kozacima",
+        "Po Kataloncima"
+      ],
+      "funFact": "Francuzi su u 17. stoljeću marame hrvatskih vojnika prozvali „cravate”.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-014",
+      "prompt": "Tko je izumio mehaničku olovku i patentirao je u Zagrebu 1906.?",
+      "image": null,
+      "answer": "Slavoljub Penkala",
+      "accepted": null,
+      "options": [
+        "Faust Vrančić",
+        "Nikola Tesla",
+        "Slavoljub Penkala",
+        "David Schwarz"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-015",
+      "prompt": "Koji je najviši vrh Hrvatske?",
+      "image": null,
+      "answer": "Dinara",
+      "accepted": null,
+      "options": [
+        "Vaganski vrh",
+        "Dinara",
+        "Sveti Jure",
+        "Bjelolasica"
+      ],
+      "funFact": "Vrh Sinjal na Dinari visok je 1831 metar.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-016",
+      "prompt": "Koliko srca ima hobotnica?",
+      "image": null,
+      "answer": "Tri",
+      "accepted": null,
+      "options": [
+        "Jedno",
+        "Dva",
+        "Četiri",
+        "Tri"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-017",
+      "prompt": "U kojoj se državi nalazi hramski kompleks Angkor Wat?",
+      "image": null,
+      "answer": "Kambodža",
+      "accepted": null,
+      "options": [
+        "Tajland",
+        "Vijetnam",
+        "Laos",
+        "Kambodža"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-018",
+      "prompt": "Iz kojeg jezika potječe riječ „robot”?",
+      "image": null,
+      "answer": "Iz češkog",
+      "accepted": null,
+      "options": [
+        "Iz češkog",
+        "Iz ruskog",
+        "Iz njemačkog",
+        "Iz engleskog"
+      ],
+      "funFact": "Proslavila ju je drama „R.U.R.” Karela Čapeka iz 1920.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-019",
+      "prompt": "Koji koncertni instrument ima 47 žica i sedam pedala?",
+      "image": null,
+      "answer": "Harfa",
+      "accepted": null,
+      "options": [
+        "Čembalo",
+        "Harfa",
+        "Citra",
+        "Lutnja"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-020",
+      "prompt": "Koji kanal, otvoren 1869., spaja Sredozemno i Crveno more?",
+      "image": null,
+      "answer": "Sueski kanal",
+      "accepted": null,
+      "options": [
+        "Sueski kanal",
+        "Panamski kanal",
+        "Korintski kanal",
+        "Kielski kanal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-021",
+      "prompt": "Tko je napisao dramu „Gospoda Glembajevi”?",
+      "image": null,
+      "answer": "Miroslav Krleža",
+      "accepted": null,
+      "options": [
+        "August Šenoa",
+        "Ivo Andrić",
+        "Miroslav Krleža",
+        "Tin Ujević"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-022",
+      "prompt": "Kako se zove najveći Saturnov mjesec?",
+      "image": null,
+      "answer": "Titan",
+      "accepted": null,
+      "options": [
+        "Europa",
+        "Ganimed",
+        "Titan",
+        "Triton"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-023",
+      "prompt": "Koji je bend snimio album „The Dark Side of the Moon”?",
+      "image": null,
+      "answer": "Pink Floyd",
+      "accepted": null,
+      "options": [
+        "Led Zeppelin",
+        "The Doors",
+        "Pink Floyd",
+        "Queen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-024",
+      "prompt": "Koje je godine Hrvatska uvela euro?",
+      "image": null,
+      "answer": "2023.",
+      "accepted": null,
+      "options": [
+        "2020.",
+        "2023.",
+        "2022.",
+        "2024."
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-025",
+      "prompt": "Koja je životinja bila na kovanici od pet kuna?",
+      "image": null,
+      "answer": "Mrki medvjed",
+      "accepted": null,
+      "options": [
+        "Slavuj",
+        "Tuna",
+        "Kuna",
+        "Mrki medvjed"
+      ],
+      "funFact": "Slavuj je bio na kovanici od jedne kune, a tuna na dvije.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-026",
+      "prompt": "Kojem otočju pripada Tenerife?",
+      "image": null,
+      "answer": "Kanarskim otocima",
+      "accepted": null,
+      "options": [
+        "Balearima",
+        "Azorima",
+        "Kanarskim otocima",
+        "Zelenortskim otocima"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-027",
+      "prompt": "Tko je režirao film „Kum”?",
+      "image": null,
+      "answer": "Francis Ford Coppola",
+      "accepted": null,
+      "options": [
+        "Francis Ford Coppola",
+        "Martin Scorsese",
+        "Stanley Kubrick",
+        "Sergio Leone"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-028",
+      "prompt": "Koja je najtvrđa tvar u ljudskom tijelu?",
+      "image": null,
+      "answer": "Zubna caklina",
+      "accepted": null,
+      "options": [
+        "Kost",
+        "Zubna caklina",
+        "Nokat",
+        "Hrskavica"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-029",
+      "prompt": "U kojoj se državi nalazi grad Timbuktu?",
+      "image": null,
+      "answer": "Mali",
+      "accepted": null,
+      "options": [
+        "Mali",
+        "Niger",
+        "Čad",
+        "Sudan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-030",
+      "prompt": "Tko je napisao roman „Zločin i kazna”?",
+      "image": null,
+      "answer": "Fjodor Dostojevski",
+      "accepted": null,
+      "options": [
+        "Lav Tolstoj",
+        "Anton Čehov",
+        "Ivan Turgenjev",
+        "Fjodor Dostojevski"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-031",
+      "prompt": "Koji element ima atomski broj 1?",
+      "image": null,
+      "answer": "Vodik",
+      "accepted": null,
+      "options": [
+        "Helij",
+        "Kisik",
+        "Vodik",
+        "Ugljik"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-032",
+      "prompt": "Koji je hrvatski otok imao najviše stanovnika prema popisu 2021.?",
+      "image": null,
+      "answer": "Krk",
+      "accepted": null,
+      "options": [
+        "Korčula",
+        "Krk",
+        "Brač",
+        "Hvar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-033",
+      "prompt": "Tko je autor skulpture „Mislilac”?",
+      "image": null,
+      "answer": "Auguste Rodin",
+      "accepted": null,
+      "options": [
+        "Auguste Rodin",
+        "Michelangelo",
+        "Ivan Meštrović",
+        "Donatello"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-034",
+      "prompt": "Tko je autor spomenika Grguru Ninskom u Splitu?",
+      "image": null,
+      "answer": "Ivan Meštrović",
+      "accepted": null,
+      "options": [
+        "Antun Augustinčić",
+        "Ivan Rendić",
+        "Vanja Radauš",
+        "Ivan Meštrović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-035",
+      "prompt": "Koja je mjerna jedinica za električni otpor?",
+      "image": null,
+      "answer": "Om",
+      "accepted": null,
+      "options": [
+        "Volt",
+        "Amper",
+        "Om",
+        "Vat"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-036",
+      "prompt": "U kojem je gradu katedrala svetog Jakova, upisana na UNESCO-ov popis?",
+      "image": null,
+      "answer": "Šibenik",
+      "accepted": null,
+      "options": [
+        "Zadar",
+        "Šibenik",
+        "Trogir",
+        "Split"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-037",
+      "prompt": "Koji je jedini sisavac koji može aktivno letjeti?",
+      "image": null,
+      "answer": "Šišmiš",
+      "accepted": null,
+      "options": [
+        "Šišmiš",
+        "Leteća vjeverica",
+        "Čudnovati kljunaš",
+        "Lemur"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-038",
+      "prompt": "Koliko minuta traje jedna četvrtina u NBA ligi?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "10",
+        "15",
+        "8",
+        "12"
+      ],
+      "funFact": "U europskoj košarci četvrtina traje 10 minuta.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-039",
+      "prompt": "Tko je napisao „Proces” i „Preobrazbu”?",
+      "image": null,
+      "answer": "Franz Kafka",
+      "accepted": null,
+      "options": [
+        "Thomas Mann",
+        "Hermann Hesse",
+        "Franz Kafka",
+        "Stefan Zweig"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-040",
+      "prompt": "Koji je instrument svirao Miles Davis?",
+      "image": null,
+      "answer": "Trubu",
+      "accepted": null,
+      "options": [
+        "Saksofon",
+        "Trubu",
+        "Klavir",
+        "Kontrabas"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-041",
+      "prompt": "U kojoj se državi najvećim dijelom prostire pustinja Atacama?",
+      "image": null,
+      "answer": "Čile",
+      "accepted": null,
+      "options": [
+        "Čile",
+        "Peru",
+        "Argentina",
+        "Bolivija"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-042",
+      "prompt": "Kako se još naziva vitamin C?",
+      "image": null,
+      "answer": "Askorbinska kiselina",
+      "accepted": null,
+      "options": [
+        "Folna kiselina",
+        "Limunska kiselina",
+        "Mliječna kiselina",
+        "Askorbinska kiselina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-043",
+      "prompt": "Koji je grad poznat po viteškoj igri Alki?",
+      "image": null,
+      "answer": "Sinj",
+      "accepted": null,
+      "options": [
+        "Knin",
+        "Imotski",
+        "Sinj",
+        "Trogir"
+      ],
+      "funFact": "Alka se trči od 1715. u spomen na pobjedu nad Osmanlijama.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-044",
+      "prompt": "U kojem se gradu održava ulični festival Špancirfest?",
+      "image": null,
+      "answer": "Varaždin",
+      "accepted": null,
+      "options": [
+        "Čakovec",
+        "Varaždin",
+        "Koprivnica",
+        "Karlovac"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-045",
+      "prompt": "Tko je režirao film „Pakleni šund”?",
+      "image": null,
+      "answer": "Quentin Tarantino",
+      "accepted": null,
+      "options": [
+        "Quentin Tarantino",
+        "David Fincher",
+        "Guy Ritchie",
+        "Martin Scorsese"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-046",
+      "prompt": "Koji je kontinent površinom najmanji?",
+      "image": null,
+      "answer": "Australija",
+      "accepted": null,
+      "options": [
+        "Europa",
+        "Antarktika",
+        "Južna Amerika",
+        "Australija"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-047",
+      "prompt": "Što proučava ornitologija?",
+      "image": null,
+      "answer": "Ptice",
+      "accepted": null,
+      "options": [
+        "Kukce",
+        "Ribe",
+        "Ptice",
+        "Gmazove"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-048",
+      "prompt": "Koji tjesnac razdvaja Europu i Afriku?",
+      "image": null,
+      "answer": "Gibraltarski tjesnac",
+      "accepted": null,
+      "options": [
+        "Bospor",
+        "Gibraltarski tjesnac",
+        "Mesinski tjesnac",
+        "Otrantska vrata"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-049",
+      "prompt": "Koja je najdulja rijeka Južne Amerike?",
+      "image": null,
+      "answer": "Amazona",
+      "accepted": null,
+      "options": [
+        "Amazona",
+        "Paraná",
+        "Orinoco",
+        "Magdalena"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-050",
+      "prompt": "Koji je metal glavni sastojak bronce?",
+      "image": null,
+      "answer": "Bakar",
+      "accepted": null,
+      "options": [
+        "Željezo",
+        "Cink",
+        "Aluminij",
+        "Bakar"
+      ],
+      "funFact": "Bronca je slitina bakra i kositra.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-051",
+      "prompt": "Tko je napisao „Čudnovate zgode šegrta Hlapića”?",
+      "image": null,
+      "answer": "Ivana Brlić-Mažuranić",
+      "accepted": null,
+      "options": [
+        "Mato Lovrak",
+        "Vladimir Nazor",
+        "Ivana Brlić-Mažuranić",
+        "Dragutin Tadijanović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-052",
+      "prompt": "Koji je glavni sastojak humusa?",
+      "image": null,
+      "answer": "Slanutak",
+      "accepted": null,
+      "options": [
+        "Leća",
+        "Slanutak",
+        "Grah",
+        "Patlidžan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-053",
+      "prompt": "Iz koje države potječe sir feta?",
+      "image": null,
+      "answer": "Grčka",
+      "accepted": null,
+      "options": [
+        "Grčka",
+        "Turska",
+        "Italija",
+        "Bugarska"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

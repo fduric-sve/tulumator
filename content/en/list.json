@@ -1,0 +1,1428 @@
+{
+  "roundType": "list",
+  "id": "list",
+  "category": "General knowledge",
+  "title": "Name as many as you can",
+  "intro": "Type your answers one at a time. Every correct one scores points.",
+  "timeLimitSeconds": 40,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "li-001",
+      "prompt": "Name the countries that border Germany.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Denmark",
+        "Poland",
+        [
+          "Czechia",
+          "Czech Republic"
+        ],
+        "Austria",
+        "Switzerland",
+        "France",
+        "Luxembourg",
+        "Belgium",
+        [
+          "Netherlands",
+          "Holland",
+          "The Netherlands"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-002",
+      "prompt": "Name the G7 countries.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "USA",
+          "United States",
+          "US",
+          "America",
+          "United States of America"
+        ],
+        "Canada",
+        [
+          "United Kingdom",
+          "UK",
+          "Britain",
+          "Great Britain",
+          "England"
+        ],
+        "France",
+        "Germany",
+        "Italy",
+        "Japan"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-003",
+      "prompt": "Name the noble gases.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Krypton",
+        "Xenon",
+        "Radon",
+        "Oganesson"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-004",
+      "prompt": "Name the Croatian counties (not counting the City of Zagreb).",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Zagreb County",
+          "Zagrebačka",
+          "Zagreb"
+        ],
+        [
+          "Krapina-Zagorje County",
+          "Krapinsko-zagorska",
+          "Krapina-Zagorje"
+        ],
+        [
+          "Sisak-Moslavina County",
+          "Sisačko-moslavačka",
+          "Sisak-Moslavina"
+        ],
+        [
+          "Karlovac County",
+          "Karlovačka",
+          "Karlovac"
+        ],
+        [
+          "Varaždin County",
+          "Varaždinska",
+          "Varazdin"
+        ],
+        [
+          "Koprivnica-Križevci County",
+          "Koprivničko-križevačka",
+          "Koprivnica-Križevci"
+        ],
+        [
+          "Bjelovar-Bilogora County",
+          "Bjelovarsko-bilogorska",
+          "Bjelovar-Bilogora"
+        ],
+        [
+          "Primorje-Gorski Kotar County",
+          "Primorsko-goranska",
+          "Primorje-Gorski Kotar"
+        ],
+        [
+          "Lika-Senj County",
+          "Ličko-senjska",
+          "Lika-Senj"
+        ],
+        [
+          "Virovitica-Podravina County",
+          "Virovitičko-podravska",
+          "Virovitica-Podravina"
+        ],
+        [
+          "Požega-Slavonia County",
+          "Požeško-slavonska",
+          "Požega-Slavonia"
+        ],
+        [
+          "Brod-Posavina County",
+          "Brodsko-posavska",
+          "Brod-Posavina"
+        ],
+        [
+          "Zadar County",
+          "Zadarska",
+          "Zadar"
+        ],
+        [
+          "Osijek-Baranja County",
+          "Osječko-baranjska",
+          "Osijek-Baranja"
+        ],
+        [
+          "Šibenik-Knin County",
+          "Šibensko-kninska",
+          "Šibenik-Knin"
+        ],
+        [
+          "Vukovar-Syrmia County",
+          "Vukovarsko-srijemska",
+          "Vukovar-Srijem",
+          "Vukovar-Syrmia"
+        ],
+        [
+          "Split-Dalmatia County",
+          "Splitsko-dalmatinska",
+          "Split-Dalmatia"
+        ],
+        [
+          "Istria County",
+          "Istarska",
+          "Istria"
+        ],
+        [
+          "Dubrovnik-Neretva County",
+          "Dubrovačko-neretvanska",
+          "Dubrovnik-Neretva"
+        ],
+        [
+          "Međimurje County",
+          "Međimurska",
+          "Međimurje",
+          "Medjimurje"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-005",
+      "prompt": "Name the planets of the Solar System.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-006",
+      "prompt": "Name the republics of the former Yugoslavia.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Slovenia",
+        "Croatia",
+        [
+          "Bosnia and Herzegovina",
+          "Bosnia",
+          "BiH",
+          "Bosnia & Herzegovina"
+        ],
+        "Serbia",
+        "Montenegro",
+        [
+          "North Macedonia",
+          "Macedonia"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-007",
+      "prompt": "Name the signs of the zodiac.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Aries",
+          "Ram"
+        ],
+        [
+          "Taurus",
+          "Bull"
+        ],
+        [
+          "Gemini",
+          "Twins"
+        ],
+        [
+          "Cancer",
+          "Crab"
+        ],
+        [
+          "Leo",
+          "Lion"
+        ],
+        [
+          "Virgo",
+          "Virgin"
+        ],
+        [
+          "Libra",
+          "Scales"
+        ],
+        "Scorpio",
+        [
+          "Sagittarius",
+          "Archer"
+        ],
+        [
+          "Capricorn",
+          "Goat"
+        ],
+        [
+          "Aquarius",
+          "Water Bearer"
+        ],
+        [
+          "Pisces",
+          "Fish"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-008",
+      "prompt": "Name the countries the Danube flows through.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Germany",
+        "Austria",
+        "Slovakia",
+        "Hungary",
+        "Croatia",
+        "Serbia",
+        "Romania",
+        "Bulgaria",
+        "Moldova",
+        "Ukraine"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-009",
+      "prompt": "Name the Croatian national parks.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Plitvice Lakes",
+          "Plitvice",
+          "Plitvička jezera"
+        ],
+        "Paklenica",
+        "Risnjak",
+        "Mljet",
+        "Kornati",
+        "Brijuni",
+        "Krka",
+        [
+          "Northern Velebit",
+          "Velebit"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-010",
+      "prompt": "Name the countries with a coastline on the Adriatic Sea.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Italy",
+        "Slovenia",
+        "Croatia",
+        [
+          "Bosnia and Herzegovina",
+          "Bosnia",
+          "BiH",
+          "Bosnia & Herzegovina"
+        ],
+        "Montenegro",
+        "Albania"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-011",
+      "prompt": "Name the permanent members of the UN Security Council.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "USA",
+          "United States",
+          "US",
+          "America",
+          "United States of America"
+        ],
+        [
+          "Russia",
+          "Russian Federation"
+        ],
+        "China",
+        "France",
+        [
+          "United Kingdom",
+          "UK",
+          "Britain",
+          "Great Britain",
+          "England"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-012",
+      "prompt": "Name the months that have 31 days.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "January",
+        "March",
+        "May",
+        "July",
+        "August",
+        "October",
+        "December"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-013",
+      "prompt": "Name the continents.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Europe",
+        "Asia",
+        "Africa",
+        "North America",
+        "South America",
+        [
+          "Australia",
+          "Oceania",
+          "Australia and Oceania"
+        ],
+        [
+          "Antarctica",
+          "Antarctic"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-014",
+      "prompt": "Name the countries Croatia shares a land border with.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Slovenia",
+        "Hungary",
+        "Serbia",
+        [
+          "Bosnia and Herzegovina",
+          "Bosnia",
+          "BiH",
+          "Bosnia & Herzegovina"
+        ],
+        "Montenegro"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-015",
+      "prompt": "Name the colours of the rainbow.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Red",
+        "Orange",
+        "Yellow",
+        "Green",
+        "Blue",
+        [
+          "Indigo",
+          "Dark blue"
+        ],
+        [
+          "Violet",
+          "Purple"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-016",
+      "prompt": "Name the Nordic countries.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Denmark",
+        "Sweden",
+        "Norway",
+        "Finland",
+        "Iceland"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-017",
+      "prompt": "Name the members of the Beatles.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "John Lennon",
+          "Lennon",
+          "John"
+        ],
+        [
+          "Paul McCartney",
+          "McCartney",
+          "Paul"
+        ],
+        [
+          "George Harrison",
+          "Harrison",
+          "George"
+        ],
+        [
+          "Ringo Starr",
+          "Ringo",
+          "Starr"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-018",
+      "prompt": "Name the countries that border Italy.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "France",
+        "Switzerland",
+        "Austria",
+        "Slovenia",
+        "San Marino",
+        [
+          "Vatican City",
+          "Vatican",
+          "The Vatican"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-019",
+      "prompt": "Name the oceans.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Pacific",
+          "Pacific Ocean"
+        ],
+        [
+          "Atlantic",
+          "Atlantic Ocean"
+        ],
+        [
+          "Indian",
+          "Indian Ocean"
+        ],
+        [
+          "Arctic",
+          "Arctic Ocean"
+        ],
+        [
+          "Southern",
+          "Southern Ocean",
+          "Antarctic",
+          "Antarctic Ocean"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-020",
+      "prompt": "Name the countries that border Austria.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Germany",
+        [
+          "Czechia",
+          "Czech Republic"
+        ],
+        "Slovakia",
+        "Hungary",
+        "Slovenia",
+        "Italy",
+        "Switzerland",
+        "Liechtenstein"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-021",
+      "prompt": "Name the five basic human senses.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Sight",
+          "Vision"
+        ],
+        [
+          "Hearing",
+          "Sound"
+        ],
+        "Smell",
+        "Taste",
+        "Touch"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-022",
+      "prompt": "Name the tennis Grand Slam tournaments.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Australian Open",
+          "Australia"
+        ],
+        [
+          "Roland Garros",
+          "French Open",
+          "France"
+        ],
+        "Wimbledon",
+        [
+          "US Open",
+          "USA"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-023",
+      "prompt": "Name the seven largest Croatian islands by area.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Cres",
+        "Krk",
+        "Brač",
+        "Hvar",
+        "Pag",
+        "Korčula",
+        [
+          "Dugi Otok",
+          "Dugi"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-024",
+      "prompt": "Name the countries of South America.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Argentina",
+        "Bolivia",
+        "Brazil",
+        "Chile",
+        "Colombia",
+        "Ecuador",
+        "Guyana",
+        "Paraguay",
+        "Peru",
+        "Suriname",
+        "Uruguay",
+        "Venezuela"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-025",
+      "prompt": "Name the chess pieces.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "King",
+        "Queen",
+        [
+          "Rook",
+          "Castle"
+        ],
+        "Bishop",
+        [
+          "Knight",
+          "Horse"
+        ],
+        "Pawn"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-001",
+      "prompt": "Name the countries that had won the football World Cup up to 2022.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Brazil",
+        "Germany",
+        "Italy",
+        "Argentina",
+        "France",
+        "Uruguay",
+        "England",
+        "Spain"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-002",
+      "prompt": "Name the host cities of the Summer Olympics from 1992 to 2024.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Barcelona",
+        "Atlanta",
+        "Sydney",
+        [
+          "Athens",
+          "Athina"
+        ],
+        [
+          "Beijing",
+          "Peking"
+        ],
+        "London",
+        [
+          "Rio de Janeiro",
+          "Rio"
+        ],
+        [
+          "Tokyo",
+          "Tokio"
+        ],
+        "Paris"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-003",
+      "prompt": "Name the events of the athletics decathlon.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "100 m",
+          "100 metres",
+          "100 meters",
+          "100m"
+        ],
+        "Long jump",
+        [
+          "Shot put",
+          "Shot"
+        ],
+        "High jump",
+        [
+          "400 m",
+          "400 metres",
+          "400 meters",
+          "400m"
+        ],
+        [
+          "110 m hurdles",
+          "110 metres hurdles",
+          "110 meters hurdles",
+          "hurdles",
+          "110m hurdles"
+        ],
+        [
+          "Discus throw",
+          "Discus"
+        ],
+        "Pole vault",
+        [
+          "Javelin throw",
+          "Javelin"
+        ],
+        [
+          "1500 m",
+          "1500 metres",
+          "1500 meters",
+          "1500m"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-004",
+      "prompt": "Name the colours of the Olympic rings.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Blue",
+        "Yellow",
+        "Black",
+        "Green",
+        "Red"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-005",
+      "prompt": "Name the four tennis Grand Slam tournaments.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Australian Open",
+          "Melbourne"
+        ],
+        [
+          "Roland Garros",
+          "French Open",
+          "Paris"
+        ],
+        "Wimbledon",
+        [
+          "US Open",
+          "New York"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-006",
+      "prompt": "Name the clubs that had been Croatian football champions (HNL) up to 2024.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Dinamo",
+          "Dinamo Zagreb",
+          "Croatia Zagreb",
+          "GNK Dinamo"
+        ],
+        [
+          "Hajduk",
+          "Hajduk Split"
+        ],
+        [
+          "Rijeka",
+          "HNK Rijeka"
+        ],
+        [
+          "NK Zagreb",
+          "Zagreb"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-007",
+      "prompt": "Name the host countries of the football World Cup from 1990 to 2022.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Italy",
+        [
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "United States of America"
+        ],
+        "France",
+        "Japan",
+        [
+          "South Korea",
+          "Korea"
+        ],
+        "Germany",
+        "South Africa",
+        "Brazil",
+        "Russia",
+        "Qatar"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-008",
+      "prompt": "Name the four swimming strokes.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Freestyle",
+          "Front crawl",
+          "Crawl"
+        ],
+        [
+          "Backstroke",
+          "Back"
+        ],
+        [
+          "Breaststroke",
+          "Breast"
+        ],
+        [
+          "Butterfly",
+          "Fly"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-009",
+      "prompt": "Name the chess pieces.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "King",
+        "Queen",
+        [
+          "Rook",
+          "Castle"
+        ],
+        "Bishop",
+        [
+          "Knight",
+          "Horse"
+        ],
+        "Pawn"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-010",
+      "prompt": "Name the Croatian tennis players who have won a Grand Slam singles title.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Goran Ivanišević",
+          "Ivanisevic",
+          "Goran"
+        ],
+        [
+          "Iva Majoli",
+          "Majoli",
+          "Iva"
+        ],
+        [
+          "Marin Čilić",
+          "Cilic",
+          "Marin"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-011",
+      "prompt": "Name the English clubs that had won the European Cup or Champions League up to 2023.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Liverpool",
+        [
+          "Manchester United",
+          "Man United",
+          "Man Utd",
+          "United"
+        ],
+        "Chelsea",
+        [
+          "Nottingham Forest",
+          "Nottingham",
+          "Forest"
+        ],
+        [
+          "Aston Villa",
+          "Villa"
+        ],
+        [
+          "Manchester City",
+          "Man City",
+          "City"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-012",
+      "prompt": "Name the host cities of the Winter Olympics from 1984 to 2022.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Sarajevo",
+        "Calgary",
+        "Albertville",
+        "Lillehammer",
+        "Nagano",
+        "Salt Lake City",
+        [
+          "Turin",
+          "Torino"
+        ],
+        "Vancouver",
+        [
+          "Sochi",
+          "Soči"
+        ],
+        [
+          "Pyeongchang",
+          "PyeongChang"
+        ],
+        [
+          "Beijing",
+          "Peking"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-013",
+      "prompt": "Name all of Croatia's opponents at the 2018 World Cup, from the group stage to the final.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Nigeria",
+        "Argentina",
+        "Iceland",
+        "Denmark",
+        "Russia",
+        "England",
+        "France"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-014",
+      "prompt": "Name the countries that had won the European Championship in football up to 2024.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Soviet Union",
+          "USSR",
+          "Russia"
+        ],
+        "Spain",
+        "Italy",
+        [
+          "Germany",
+          "West Germany"
+        ],
+        "Czechoslovakia",
+        "France",
+        [
+          "Netherlands",
+          "Holland",
+          "The Netherlands"
+        ],
+        "Denmark",
+        "Greece",
+        "Portugal"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-015",
+      "prompt": "Name the clubs that had won the European Cup or Champions League at least five times up to 2024.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Real Madrid",
+          "Real"
+        ],
+        [
+          "Milan",
+          "AC Milan"
+        ],
+        [
+          "Bayern",
+          "Bayern Munich",
+          "Bayern München",
+          "Bayern Munchen"
+        ],
+        "Liverpool",
+        [
+          "Barcelona",
+          "Barca",
+          "Barça"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-016",
+      "prompt": "Name the four main alpine skiing disciplines.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Downhill",
+        [
+          "Super-G",
+          "Super G",
+          "SuperG",
+          "Super giant slalom"
+        ],
+        "Giant slalom",
+        "Slalom"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-017",
+      "prompt": "Name the five playing positions in basketball.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Point guard",
+          "PG",
+          "playmaker",
+          "1"
+        ],
+        [
+          "Shooting guard",
+          "SG",
+          "2"
+        ],
+        [
+          "Small forward",
+          "SF",
+          "3"
+        ],
+        [
+          "Power forward",
+          "PF",
+          "4"
+        ],
+        [
+          "Center",
+          "Centre",
+          "C",
+          "5"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-018",
+      "prompt": "Name all of Croatia's opponents at the 2022 World Cup, from the group stage to the third-place match.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Morocco",
+        "Canada",
+        "Belgium",
+        "Japan",
+        "Brazil",
+        "Argentina"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-019",
+      "prompt": "Name all of Croatia's opponents at the 1998 World Cup, from the group stage to the third-place match.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Jamaica",
+        "Japan",
+        "Argentina",
+        "Romania",
+        "Germany",
+        "France",
+        [
+          "Netherlands",
+          "Holland",
+          "The Netherlands"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-020",
+      "prompt": "Name the countries that had won the men's Basketball World Cup up to 2023.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Argentina",
+        [
+          "USA",
+          "America",
+          "United States",
+          "US",
+          "United States of America"
+        ],
+        "Brazil",
+        [
+          "Soviet Union",
+          "USSR"
+        ],
+        "Yugoslavia",
+        "Spain",
+        "Germany"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-021",
+      "prompt": "Name the countries whose football leagues make up Europe's \"Big Five\".",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "England",
+        "Spain",
+        "Italy",
+        "Germany",
+        "France"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-022",
+      "prompt": "Name the drivers who had won at least four Formula 1 World Championships up to 2024.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Michael Schumacher",
+          "Schumacher"
+        ],
+        [
+          "Lewis Hamilton",
+          "Hamilton"
+        ],
+        [
+          "Juan Manuel Fangio",
+          "Fangio"
+        ],
+        [
+          "Alain Prost",
+          "Prost"
+        ],
+        [
+          "Sebastian Vettel",
+          "Vettel"
+        ],
+        [
+          "Max Verstappen",
+          "Verstappen"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-023",
+      "prompt": "Name the six apparatus in men's artistic gymnastics.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Floor",
+          "Floor exercise"
+        ],
+        [
+          "Pommel horse",
+          "Horse"
+        ],
+        [
+          "Rings",
+          "Still rings"
+        ],
+        "Vault",
+        "Parallel bars",
+        [
+          "High bar",
+          "Horizontal bar"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-024",
+      "prompt": "Name the host countries of the European Football Championship from 1996 to 2016.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "England",
+        "Belgium",
+        [
+          "Netherlands",
+          "Holland",
+          "The Netherlands"
+        ],
+        "Portugal",
+        "Austria",
+        "Switzerland",
+        "Poland",
+        "Ukraine",
+        "France"
+      ],
+      "placeholder": false
+    }
+  ]
+}

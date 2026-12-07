@@ -1,0 +1,761 @@
+{
+  "roundType": "duel",
+  "id": "duel",
+  "category": "Opće znanje",
+  "title": "Dvoboj",
+  "intro": "Dvoje vodećih odgovara na tri pitanja. Ostali se klade na pobjednika.",
+  "timeLimitSeconds": 12,
+  "defaultQuestions": 1,
+  "questions": [
+    {
+      "id": "du-001",
+      "prompt": "Koji je kemijski simbol zlata?",
+      "image": null,
+      "answer": "Au",
+      "accepted": null,
+      "options": [
+        "Au",
+        "Ag",
+        "Go",
+        "Zl"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-002",
+      "prompt": "Koliko minuta traje poluvrijeme rukometne utakmice?",
+      "image": null,
+      "answer": "30",
+      "accepted": null,
+      "options": [
+        "30",
+        "20",
+        "25",
+        "40"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-003",
+      "prompt": "Koji je glavni grad Kanade?",
+      "image": null,
+      "answer": "Ottawa",
+      "accepted": null,
+      "options": [
+        "Ottawa",
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-004",
+      "prompt": "Koliko nogu ima pauk?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "8",
+        "6",
+        "10",
+        "12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-005",
+      "prompt": "Tko je skladao „Četiri godišnja doba”?",
+      "image": null,
+      "answer": "Vivaldi",
+      "accepted": null,
+      "options": [
+        "Bach",
+        "Mozart",
+        "Vivaldi",
+        "Verdi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-006",
+      "prompt": "Koja rijeka ima najdulji tok kroz Hrvatsku?",
+      "image": null,
+      "answer": "Sava",
+      "accepted": null,
+      "options": [
+        "Drava",
+        "Sava",
+        "Kupa",
+        "Dunav"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-007",
+      "prompt": "Koji vitamin tijelo stvara na suncu?",
+      "image": null,
+      "answer": "D",
+      "accepted": null,
+      "options": [
+        "A",
+        "D",
+        "C",
+        "B12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-008",
+      "prompt": "Koliko igrača jedne momčadi je u vodi na vaterpolskoj utakmici?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-009",
+      "prompt": "Koji je planet najbliži Suncu?",
+      "image": null,
+      "answer": "Merkur",
+      "accepted": null,
+      "options": [
+        "Venera",
+        "Mars",
+        "Merkur",
+        "Zemlja"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-010",
+      "prompt": "U kojoj je državi Machu Picchu?",
+      "image": null,
+      "answer": "Peru",
+      "accepted": null,
+      "options": [
+        "Bolivija",
+        "Čile",
+        "Peru",
+        "Ekvador"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-011",
+      "prompt": "Koji je najveći otok na svijetu?",
+      "image": null,
+      "answer": "Grenland",
+      "accepted": null,
+      "options": [
+        "Madagaskar",
+        "Borneo",
+        "Grenland",
+        "Nova Gvineja"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-012",
+      "prompt": "Koji je ocean najveći?",
+      "image": null,
+      "answer": "Tihi",
+      "accepted": null,
+      "options": [
+        "Atlantski",
+        "Tihi",
+        "Indijski",
+        "Arktički"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-013",
+      "prompt": "Koliko žica ima klasična gitara?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-014",
+      "prompt": "Koji je glavni grad Portugala?",
+      "image": null,
+      "answer": "Lisabon",
+      "accepted": null,
+      "options": [
+        "Porto",
+        "Lisabon",
+        "Madrid",
+        "Coimbra"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-015",
+      "prompt": "Koja je najbrža kopnena životinja?",
+      "image": null,
+      "answer": "Gepard",
+      "accepted": null,
+      "options": [
+        "Lav",
+        "Gepard",
+        "Leopard",
+        "Antilopa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-016",
+      "prompt": "Koji je najveći planet Sunčeva sustava?",
+      "image": null,
+      "answer": "Jupiter",
+      "accepted": null,
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Neptun",
+        "Uran"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-017",
+      "prompt": "Tko je naslikao „Mona Lisu”?",
+      "image": null,
+      "answer": "Leonardo da Vinci",
+      "accepted": null,
+      "options": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Rafael",
+        "Botticelli"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-018",
+      "prompt": "Na kojem je otoku plaža Zlatni rat?",
+      "image": null,
+      "answer": "Brač",
+      "accepted": null,
+      "options": [
+        "Hvar",
+        "Vis",
+        "Brač",
+        "Korčula"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-019",
+      "prompt": "Koji je kemijski simbol željeza?",
+      "image": null,
+      "answer": "Fe",
+      "accepted": null,
+      "options": [
+        "Že",
+        "Fe",
+        "Ir",
+        "Fr"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-020",
+      "prompt": "Koji je glavni grad Turske?",
+      "image": null,
+      "answer": "Ankara",
+      "accepted": null,
+      "options": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Antalya"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-021",
+      "prompt": "Koliko boja ima duga?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-022",
+      "prompt": "Koji je najveći hrvatski poluotok?",
+      "image": null,
+      "answer": "Istra",
+      "accepted": null,
+      "options": [
+        "Istra",
+        "Pelješac",
+        "Prevlaka",
+        "Čiovo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-023",
+      "prompt": "Tko je napisao „Romea i Juliju”?",
+      "image": null,
+      "answer": "William Shakespeare",
+      "accepted": null,
+      "options": [
+        "Molière",
+        "Dante Alighieri",
+        "William Shakespeare",
+        "Victor Hugo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-024",
+      "prompt": "Koliko dana ima prijestupna godina?",
+      "image": null,
+      "answer": "366",
+      "accepted": null,
+      "options": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-025",
+      "prompt": "U kojem je gradu Koloseum?",
+      "image": null,
+      "answer": "Rim",
+      "accepted": null,
+      "options": [
+        "Atena",
+        "Napulj",
+        "Verona",
+        "Rim"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-026",
+      "prompt": "Koliko strana ima kocka?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-027",
+      "prompt": "Koji je glavni grad Grčke?",
+      "image": null,
+      "answer": "Atena",
+      "accepted": null,
+      "options": [
+        "Atena",
+        "Solun",
+        "Sparta",
+        "Patras"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-028",
+      "prompt": "Koja je država površinom najveća na svijetu?",
+      "image": null,
+      "answer": "Rusija",
+      "accepted": null,
+      "options": [
+        "Kanada",
+        "Kina",
+        "SAD",
+        "Rusija"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-029",
+      "prompt": "Koji je kemijski simbol kalija?",
+      "image": null,
+      "answer": "K",
+      "accepted": null,
+      "options": [
+        "Ka",
+        "Kl",
+        "K",
+        "P"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-030",
+      "prompt": "Koliko minuta traje nogometna utakmica bez nadoknade i produžetaka?",
+      "image": null,
+      "answer": "90",
+      "accepted": null,
+      "options": [
+        "80",
+        "90",
+        "100",
+        "120"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-031",
+      "prompt": "Koji je glavni grad Norveške?",
+      "image": null,
+      "answer": "Oslo",
+      "accepted": null,
+      "options": [
+        "Oslo",
+        "Bergen",
+        "Stockholm",
+        "Helsinki"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-032",
+      "prompt": "Koja je najveća životinja na svijetu?",
+      "image": null,
+      "answer": "Plavi kit",
+      "accepted": null,
+      "options": [
+        "Afrički slon",
+        "Ulješura",
+        "Kitopsina",
+        "Plavi kit"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-033",
+      "prompt": "Koliko sati ima tjedan?",
+      "image": null,
+      "answer": "168",
+      "accepted": null,
+      "options": [
+        "144",
+        "156",
+        "168",
+        "172"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-034",
+      "prompt": "Tko je napisao „Don Quijotea”?",
+      "image": null,
+      "answer": "Miguel de Cervantes",
+      "accepted": null,
+      "options": [
+        "Lope de Vega",
+        "Miguel de Cervantes",
+        "Dante Alighieri",
+        "Molière"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-035",
+      "prompt": "U kojoj je državi Taj Mahal?",
+      "image": null,
+      "answer": "Indija",
+      "accepted": null,
+      "options": [
+        "Indija",
+        "Pakistan",
+        "Iran",
+        "Nepal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-036",
+      "prompt": "Koji je drugi najveći grad u Hrvatskoj?",
+      "image": null,
+      "answer": "Split",
+      "accepted": null,
+      "options": [
+        "Rijeka",
+        "Osijek",
+        "Zadar",
+        "Split"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-037",
+      "prompt": "Koja boja nastaje miješanjem plave i žute?",
+      "image": null,
+      "answer": "Zelena",
+      "accepted": null,
+      "options": [
+        "Narančasta",
+        "Ljubičasta",
+        "Zelena",
+        "Smeđa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-038",
+      "prompt": "Koliko igrača jedne momčadi je na terenu u košarci?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "4"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-039",
+      "prompt": "Koji je glavni grad Irske?",
+      "image": null,
+      "answer": "Dublin",
+      "accepted": null,
+      "options": [
+        "Dublin",
+        "Belfast",
+        "Cork",
+        "Edinburgh"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-040",
+      "prompt": "Koja se rijeka ulijeva u more kod Omiša?",
+      "image": null,
+      "answer": "Cetina",
+      "accepted": null,
+      "options": [
+        "Krka",
+        "Neretva",
+        "Zrmanja",
+        "Cetina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-041",
+      "prompt": "Koja je najviša planina Afrike?",
+      "image": null,
+      "answer": "Kilimandžaro",
+      "accepted": null,
+      "options": [
+        "Mount Kenya",
+        "Atlas",
+        "Kilimandžaro",
+        "Ruwenzori"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-042",
+      "prompt": "Koliko šupljina (klijetki i pretklijetki) ima ljudsko srce?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-043",
+      "prompt": "Tko je skladao „Malu noćnu muziku”?",
+      "image": null,
+      "answer": "Mozart",
+      "accepted": null,
+      "options": [
+        "Mozart",
+        "Beethoven",
+        "Haydn",
+        "Schubert"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-044",
+      "prompt": "Koji je najdulji hrvatski otok?",
+      "image": null,
+      "answer": "Hvar",
+      "accepted": null,
+      "options": [
+        "Brač",
+        "Pag",
+        "Dugi otok",
+        "Hvar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-045",
+      "prompt": "Koji je glavni grad Poljske?",
+      "image": null,
+      "answer": "Varšava",
+      "accepted": null,
+      "options": [
+        "Krakov",
+        "Gdanjsk",
+        "Varšava",
+        "Prag"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-046",
+      "prompt": "Koja je valuta Ujedinjenog Kraljevstva?",
+      "image": null,
+      "answer": "Funta",
+      "accepted": null,
+      "options": [
+        "Euro",
+        "Funta",
+        "Dolar",
+        "Kruna"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-047",
+      "prompt": "Koliko nula ima milijun?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-048",
+      "prompt": "Na kojem je kontinentu Sahara?",
+      "image": null,
+      "answer": "Afrika",
+      "accepted": null,
+      "options": [
+        "Azija",
+        "Australija",
+        "Južna Amerika",
+        "Afrika"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-049",
+      "prompt": "Kojim se sportom bavio Dražen Petrović?",
+      "image": null,
+      "answer": "Košarkom",
+      "accepted": null,
+      "options": [
+        "Rukometom",
+        "Nogometom",
+        "Košarkom",
+        "Vaterpolom"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-050",
+      "prompt": "Koja je kemijska formula vode?",
+      "image": null,
+      "answer": "H2O",
+      "accepted": null,
+      "options": [
+        "CO2",
+        "H2O",
+        "O2",
+        "H2O2"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

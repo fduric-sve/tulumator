@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tulumator: tri prijedloga za odabir igre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Rubik:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #17130f; --card: #fff3d6; --soft: #f8e2ae; --muted: #6a5c45; --accent: #f7b500; }
+  body { margin: 0; padding: 32px 24px 80px; background: #1b1b1f; color: #eee; font: 16px/1.5 system-ui, sans-serif; }
+  section { max-width: 1280px; margin: 0 auto 72px; }
+  section > h2 { margin: 0; font-size: 28px; }
+  section > p { margin: 4px 0 18px; max-width: 75ch; color: #b9b9c2; }
+
+  /* One TV screen. Sizes inside are in cqw, so the mock scales with its frame. */
+  .tv { container-type: inline-size; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 10px; }
+  .screen { height: 100%; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) 25cqw; gap: 2.2cqw; padding: 2.6cqw 3.2cqw 4.4cqw;
+    background: repeating-conic-gradient(from 8deg, #ffffff12 0 5deg, #0000 5deg 10deg) #e8412c; color: var(--ink); font-family: Rubik, sans-serif; font-weight: 700; }
+  .screen * { box-sizing: border-box; }
+  .pop { box-shadow: 0 0 0 0.25cqw var(--ink), 0.5cqw 0.5cqw 0 0.25cqw var(--ink); }
+  .ring { box-shadow: 0 0 0 0.2cqw var(--ink); }
+  .display { font-family: 'Bagel Fat One', sans-serif; font-weight: 400; }
+  .menu { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 1.4cqw; }
+  .head { display: flex; align-items: center; gap: 1cqw; }
+  .head span { padding: 0.6cqw 1.5cqw; border-radius: 99cqw; background: var(--card); font-size: 1.5cqw; font-weight: 900; }
+  .head h3 { margin: 0; color: var(--card); font-size: 3.4cqw; line-height: 1; text-shadow: 0.3cqw 0.3cqw 0 var(--ink); }
+  .door { border-radius: 1.4cqw; background: var(--card); display: grid; place-items: center; color: var(--muted); font-size: 1.4cqw; text-align: center; }
+  .body { flex: 1; min-height: 0; display: grid; grid-template-columns: 14cqw minmax(0, 1fr); gap: 1.8cqw; }
+  .rail { display: grid; align-content: start; gap: 0.62cqw; }
+  .rail div { display: flex; align-items: center; gap: 0.6cqw; height: 2.45cqw; padding: 0 0.6cqw 0 0.3cqw; border-radius: 0.7cqw; background: var(--card); font-size: 1.15cqw; white-space: nowrap; }
+  .rail i { width: 1.9cqw; height: 1.9cqw; border-radius: 0.5cqw; background: var(--c); }
+  .rail .on { background: var(--c); color: #fff; font-weight: 900; transform: translateX(0.8cqw) rotate(-1.5deg); }
+  .rail .on i { background: var(--card); }
+  .blob { display: block; }
+
+  /* A. Trake */
+  .bars { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 0.95cqw 1.3cqw; }
+  .bar { min-height: 0; display: grid; grid-template-columns: 4.6cqw minmax(0, 1fr); align-items: center; overflow: hidden; border-radius: 1cqw; background: var(--card); }
+  .bar .blob { height: 100%; width: 100%; padding: 0.35cqw; background: var(--c); border-right: 0.25cqw solid var(--ink); }
+  .bar div { padding: 0 1cqw; min-width: 0; }
+  .bar b { display: block; font-size: 1.75cqw; line-height: 1.05; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar small { display: block; color: var(--muted); font-size: 1.02cqw; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar.hot { background: var(--accent); transform: translate(-0.2cqw, -0.2cqw) rotate(-0.6deg); }
+  .bar.hot small { color: var(--ink); }
+
+  /* B. Sve na jednom ekranu */
+  .wall { flex: 1; min-height: 0; display: grid; grid-auto-rows: 1fr; gap: 0.5cqw; }
+  .row { min-height: 0; display: grid; grid-template-columns: 11.5cqw minmax(0, 1fr); align-items: center; gap: 1cqw; }
+  .row > b { align-self: stretch; display: grid; align-items: center; padding: 0 0.9cqw; border-radius: 0.7cqw; background: var(--c); color: #fff; font-size: 1.12cqw; line-height: 1.05; }
+  .row:nth-child(odd) > b { rotate: -1deg; } .row:nth-child(even) > b { rotate: 1deg; }
+  .pills { display: flex; gap: 0.6cqw; overflow: hidden; }
+  .pill { flex: none; display: flex; align-items: center; gap: 0.45cqw; height: 2.5cqw; padding: 0 0.9cqw 0 0.25cqw; border-radius: 99cqw; background: var(--card); font-size: 1.08cqw; white-space: nowrap; }
+  .pill .blob { width: 2cqw; height: 2cqw; }
+  .pill.hot { background: var(--accent); transform: translateY(-0.25cqw) scale(1.06); }
+  .tip { flex: none; display: flex; align-items: center; gap: 1.2cqw; padding: 0.9cqw 1.6cqw; border-radius: 1.2cqw; background: var(--card); }
+  .tip b { font-size: 2.1cqw; } .tip span { color: var(--muted); font-size: 1.35cqw; font-weight: 500; }
+
+  /* C. Izlog */
+  .show { display: grid; grid-template-columns: 19cqw minmax(0, 1fr); gap: 1.6cqw; }
+  .list { display: grid; grid-auto-rows: 1fr; padding: 0.7cqw; border-radius: 1.2cqw; background: var(--card); }
+  .list div { display: flex; align-items: center; gap: 0.7cqw; padding: 0 0.8cqw; border-radius: 0.7cqw; font-size: 1.3cqw; white-space: nowrap; }
+  .list i { width: 1.1cqw; height: 1.1cqw; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 0.16cqw var(--ink); }
+  .list .on { background: var(--ink); color: var(--card); font-weight: 900; }
+  .stage { position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 2cqw 2.2cqw; border-radius: 1.6cqw; background: var(--c); color: #fff;
+    background-image: radial-gradient(circle at 78% 62%, #ffffff30 0 13cqw, #0000 13.1cqw); }
+  .stage h4 { margin: 0; font-size: 4.6cqw; line-height: 0.98; text-shadow: 0.35cqw 0.35cqw 0 var(--ink); max-width: 62%; }
+  .stage p { margin: 1cqw 0 0; max-width: 52%; font-size: 1.45cqw; font-weight: 500; line-height: 1.25; }
+  .stage .meta { display: flex; gap: 0.7cqw; margin-top: 1.2cqw; }
+  .stage .meta span { padding: 0.35cqw 1cqw; border-radius: 99cqw; background: var(--ink); color: var(--card); font-size: 1.1cqw; }
+  .stage .go { margin-top: auto; align-self: flex-start; padding: 0.9cqw 2.4cqw; border-radius: 99cqw; background: var(--accent); color: var(--ink); font-size: 1.9cqw; font-weight: 900; }
+  .stage .blob { position: absolute; right: 2cqw; bottom: -1.2cqw; width: 19cqw; height: 19cqw; rotate: 6deg; filter: drop-shadow(0.5cqw 0.5cqw 0 var(--ink)); }
+</style>
+</head>
+<body>
+<script>
+  const shelves = [['Party igre', '#e0218a'], ['U parovima', '#0a8fd6'], ['Film i serije', '#e8590c'], ['Geografija', '#1f9d5f'], ['Glazba', '#e0218a'], ['Internet i riječi', '#2643e9'],
+    ['Logika', '#00a36c'], ['Opće znanje', '#e5322d'], ['Povijest', '#d99a00'], ['Sport', '#0a8fd6'], ['Znanost i priroda', '#0e9488']]
+  const games = [['Blef', '#7a3ff2', 'Izmisli lažni odgovor i prevari ostale.'], ['Loše opiši sam', '#e8590c', 'Opiši film što lošije. Ostali pogađaju.'],
+    ['Najbolji crtež', '#8b5a2b', 'Svi crtaju isto, pa se glasa za najbolji.'], ['Crtanje', '#00a36c', 'Jedan crta na mobitelu, ostali pogađaju.'],
+    ['Misli kao ekipa', '#0a8fd6', 'Bodove nosi odgovor koji napiše većina.'], ['Varalica', '#3b3350', 'Svi znaju riječ osim jednog. Tko je to?'],
+    ['Kategorija i slovo', '#e8590c', 'Kategorija, slovo i tvoja riječ.'], ['Nikad nisam', '#d99a00', 'Priznaj jesi li, pa pogodi koliko ih jest.'],
+    ['Poredaj ekipu', '#ff3d5a', 'Poredajte jedni druge po zadanoj osobini.'], ['Dvije istine i laž', '#d99a00', 'Napiši tri tvrdnje. Koja je laž?'],
+    ['Na istoj valnoj duljini', '#0a8fd6', 'Pogodi gdje je na ljestvici kapetan.'], ['Tko od nas', '#0e9488', 'Glasaj tko iz ekipe najbolje odgovara opisu.'],
+    ['Čiji je odgovor', '#8b5a2b', 'Svi odgovore, pa se pogađa tko je što napisao.'], ['Radije bih', '#e0218a', 'Dva izbora. Budi u većini.'],
+    ['Pantomima', '#2643e9', 'Pokaži riječ bez ijednog glasa.'], ['Objasni riječ', '#ff3d5a', 'Objasni riječ, ali je ne smiješ izgovoriti.']]
+  const more = { 'U parovima': ['Asocijacije u timovima'], 'Film i serije': ['Loše opisan film', 'Hrvatski prijevod naslova', 'Emoji rebus', 'Tko je to rekao'],
+    'Geografija': ['Glavni gradovi', 'Zastave', 'Više ili niže: geografija', 'Karta svijeta', 'Karta Europe', 'Obris države'], 'Glazba': ['Loše opisana pjesma', 'Glazbeni kviz', 'Tko to pjeva'],
+    'Internet i riječi': ['Cenzurirana Wikipedia', 'Google nastavak', 'Recenzija s jednom zvjezdicom'], 'Logika': ['Anagram', 'Što ih povezuje?', 'Zapamti niz', 'Spoji put', 'Brza matematika', 'Niz brojeva'],
+    'Opće znanje': ['Klasični kviz', 'Jesam li najbliže?', 'Dvoboj', 'Ispadanje', 'Procjena', 'Više ili niže', 'Nabroji što više', 'Poredaj'], 'Povijest': ['Pogodi godinu', 'Povijesni kviz'],
+    'Sport': ['Sportski kviz'], 'Znanost i priroda': ['Procjena: znanost', 'Znanstveni kviz'] }
+  const blob = (c, skin = c) => `<svg class="blob" viewBox="0 0 100 100" style="--c:${c}"><path d="M50 10c27 0 42 19 42 41S77 92 50 92 8 73 8 51 23 10 50 10z" fill="${skin}" stroke="#17130f" stroke-width="4"/><circle cx="37" cy="47" r="10" fill="#fff" stroke="#17130f" stroke-width="3"/><circle cx="63" cy="47" r="10" fill="#fff" stroke="#17130f" stroke-width="3"/><circle cx="39" cy="48" r="4.5" fill="#17130f"/><circle cx="65" cy="48" r="4.5" fill="#17130f"/><path d="M41 68q9 8 18 0" fill="none" stroke="#17130f" stroke-width="4" stroke-linecap="round"/></svg>`
+  const rail = `<div class="rail">${shelves.map(([n, c], i) => `<div class="${i ? 'ring' : 'on pop'}" style="--c:${c}"><i class="ring"></i>${n}</div>`).join('')}</div>`
+  const frame = (title, inner) => `<div class="tv"><div class="screen"><div class="menu"><div class="head"><span class="pop">Natrag</span><h3 class="display">${title}</h3></div>${inner}</div><div class="door pop">QR kod<br>i kod sobe</div></div></div>`
+
+  const a = frame('Single party', `<div class="body">${rail}<div class="bars">${games.map(([n, c, d], i) =>
+    `<div class="bar pop ${i === 3 ? 'hot' : ''}" style="--c:${c}">${blob(c, '#fff3d6')}<div><b class="display">${n}</b><small>${d}</small></div></div>`).join('')}</div></div>`)
+
+  const b = frame('Single party', `<div class="wall">${shelves.map(([n, c]) => `<div class="row" style="--c:${c}"><b class="ring">${n}</b><div class="pills">${
+    (n === 'Party igre' ? games.slice(0, 7).map(g => [g[0], g[1]]) : (more[n] || []).map(g => [g, c])).map(([g, gc], i) =>
+      `<span class="pill ${n === 'Geografija' && i === 1 ? 'hot pop' : 'ring'}">${blob(gc)}${g}</span>`).join('')}${n === 'Party igre' ? '<span class="pill ring">+ 9</span>' : ''}</div></div>`).join('')}</div>
+    <div class="tip pop"><b class="display">Zastave</b><span>Čija je zastava na ekranu?</span></div>`)
+
+  const [gn, gc, gd] = games[5]
+  const c = frame('Single party', `<div class="body">${rail}<div class="show"><div class="list pop">${games.map(([n, col], i) =>
+    `<div class="${i === 5 ? 'on' : ''}" style="--c:${col}"><i></i>${n}</div>`).join('')}</div>
+    <div class="stage pop" style="--c:${gc}"><h4 class="display">${gn}</h4><p>${gd} Postavljajte pitanja i glasajte tko se pretvara.</p>
+    <div class="meta"><span>3 do 8 igrača</span><span>oko 10 minuta</span></div><span class="go pop">Igraj</span>${blob(gc, '#fff3d6')}</div></div></div>`)
+
+  document.body.innerHTML = [
+    ['A. Trake', 'Isti jezik kao početni ekran: igre su vodoravne trake, u dva stupca. Lik je u obojenom polju lijevo, a opis igre piše odmah ispod imena, bez prelaska mišem. Najmirnije i najčitljivije.', a],
+    ['B. Sve na jednom ekranu', 'Nema prebacivanja polica: svaka polica je jedan red, a igre su male pločice u njemu. Vidiš cijelu ponudu odjednom; opis odabrane igre je u traci na dnu. Najbrže za snalaženje, ali likovi su sitni, a duge police se ne vide cijele.', b],
+    ['C. Izlog', 'Lijevo popis imena, desno velika pozornica za igru na kojoj stojiš: veliki lik, opis, broj igrača i gumb „Igraj”. Najviše „showa” i mjesta za lik, ali za pokretanje trebaju dva klika.', c],
+  ].map(([t, p, f]) => `<section><h2>${t}</h2><p>${p}</p>${f}</section>`).join('')
+</script>
+</body>
+</html>

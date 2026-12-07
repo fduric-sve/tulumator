@@ -1,0 +1,830 @@
+{
+  "roundType": "majority",
+  "id": "would-you-rather",
+  "mode": "solo",
+  "title": "Radije bih",
+  "intro": "Dvije opcije, nijedna dobra. Bodove dobiva tko odabere isto što i većina.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "uvijek kasnio pola sata",
+        "uvijek dolazio dva sata ranije"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-001",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "godinu dana bez mobitela",
+        "godinu dana bez kave"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-002",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "ljetovao samo na moru",
+        "zimovao samo u planinama"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-003",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "znao sve jezike svijeta",
+        "znao svirati svaki instrument"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-004",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "jeo samo burek do kraja života",
+        "jeo samo ćevape do kraja života"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-005",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "da mi svi čitaju poruke",
+        "da mi svi vide povijest pretraživanja"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-006",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "živio bez glazbe",
+        "živio bez filmova i serija"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-007",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "uvijek govorio istinu",
+        "nikad više ne smio govoriti o sebi"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-008",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao šefa koji viče",
+        "imao šefa koji ne odgovara na poruke"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-009",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "putovao u prošlost",
+        "putovao u budućnost"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-010",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "pjevao karaoke pred sto ljudi",
+        "držao govor na svadbi nepoznatih"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-011",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "stanovao u centru bez parkinga",
+        "stanovao u predgrađu bez tramvaja"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-012",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "uvijek imao mokre čarape",
+        "uvijek imao kamenčić u cipeli"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-013",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "znao čitati misli",
+        "bio nevidljiv"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-014",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "svaki dan jeo isti ručak",
+        "nikad više ne jeo isto jelo dvaput"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-015",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "živio u stanu iznad kafića",
+        "živio u stanu iznad vrtića"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-016",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "cijeli život štucao",
+        "cijeli život imao osjećaj da ću kihnuti"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-017",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "cijelo ljeto bio bez klime",
+        "cijelu zimu bio bez grijanja"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-018",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "pjevao sve što želim reći",
+        "plesao kad god nekamo hodam"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-019",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "na svakoj fotografiji imao zatvorene oči",
+        "na svakoj snimci imao piskutav glas"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-020",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "išao na more s cijelom rodbinom",
+        "cijelo ljeto ostao doma i radio"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-021",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao osobnog kuhara",
+        "imao osobnog vozača"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-022",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "sat vremena stajao u krcatom tramvaju",
+        "sat vremena pješačio po kiši"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-023",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "da mi mama vodi Instagram",
+        "da mi šef čita privatne poruke"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-024",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "uvijek govorio preglasno",
+        "uvijek samo šaptao"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-025",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "svaki dan jeo pizzu s ananasom",
+        "nikad više ne jeo pizzu"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-026",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "bio najpametniji u ekipi",
+        "bio najsmješniji u ekipi"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-027",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "cijeli život pio mlaku kavu",
+        "cijeli život pio toplo pivo"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-028",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao susjeda koji buši nedjeljom ujutro",
+        "imao susjeda koji svira harmoniku do ponoći"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-029",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "svako jutro stao na Lego kockicu",
+        "svaku večer udario mali prst o krevet"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-030",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "godinu dana živio bez šećera",
+        "godinu dana živio bez soli"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-031",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "svaki dan nosio odijelo",
+        "svaki dan nosio pidžamu"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-032",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "uvijek morao reći što mislim",
+        "nikad više ne smio prigovarati"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-033",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao besplatan burek do kraja života",
+        "imao besplatnu kavu do kraja života"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-034",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "živio na otoku bez trajekta",
+        "živio u gradu sto kilometara od mora"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-035",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao rep",
+        "imao rogove"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-036",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "cijeli život vozio iza traktora",
+        "cijeli život tražio parking"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-037",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "razumio što psi laju",
+        "razumio što bebe žele"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-038",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "da mi svira fanfara kad god uđem u prostoriju",
+        "da mi svi plješću kad god izađem iz prostorije"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-039",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "jeo juhu vilicom",
+        "jeo špagete žlicom"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-040",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "spavao bez jastuka",
+        "spavao bez pokrivača"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-041",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao internet spor kao 2003.",
+        "imao mobitel kojem baterija traje sat vremena"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-042",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "bio slavan, ali bez novca",
+        "bio bogat, a da nitko ne zna za mene"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-043",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "svako jutro ustajao u pet",
+        "svaku večer išao spavati u osam"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-044",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "uvijek imao ljepljive ruke",
+        "uvijek imao mokar rukav"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-045",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "gledao samo turske serije",
+        "gledao samo vremensku prognozu"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-046",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "svaki tjedan morao zapjevati u tramvaju",
+        "svaki dan morao ispričati vic strancu"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-047",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao tetu koja me štipa za obraz",
+        "imao strica koji mi objašnjava politiku"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-048",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "ljeti nosio zimsku jaknu",
+        "zimi nosio japanke"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-049",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "ponovio četiri godine srednje škole",
+        "još jednom polagao vozački ispit pred cijelom ekipom"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-050",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao glas kao lik iz crtića",
+        "imao smijeh kao magarac"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-051",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "jeo samo slano",
+        "jeo samo slatko"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-052",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "kihao šljokice",
+        "plakao gazirani sok"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-053",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "u avionu uvijek sjedio na srednjem sjedalu",
+        "u autobusu uvijek stajao"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-054",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao mobitel koji naglas čita sve poruke",
+        "imao televizor koji se sam prebacuje na vijesti"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-055",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "zaboravio sve lozinke",
+        "zaboravio sve rođendane"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-056",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "mogao pauzirati vrijeme na minutu dnevno",
+        "mogao vratiti zadnjih deset sekundi"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-057",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "svaki dan kuhao za desetero ljudi",
+        "svaki dan prao suđe za desetero ljudi"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-058",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "imao cimera koji nikad ne pere suđe",
+        "imao cimera koji nikad ne prestaje pričati"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-059",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "zaglavio u dizalu sa šefom",
+        "zaglavio u dizalu sa susjedom koji se žali na buku"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-060",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "prvi zaplesao na svakoj svadbi",
+        "održao zdravicu na svakoj svadbi"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-061",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "svuda išao pješice",
+        "svuda išao na dječjem romobilu"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-062",
+      "prompt": "Radije bih…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "na svaki sastanak dolazio u kostimu maskote",
+        "svaki e-mail potpisivao nadimkom iz osnovne škole"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-063",
+      "prompt": "Radije bih…"
+    }
+  ]
+}

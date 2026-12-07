@@ -1,0 +1,911 @@
+{
+  "roundType": "choice",
+  "id": "quick-math",
+  "category": "Logic",
+  "title": "Quick Maths",
+  "intro": "Work it out in your head. The faster you answer, the more you score.",
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 6,
+  "questions": [
+    {
+      "id": "bm-001",
+      "prompt": "15 × 5 = ?",
+      "image": null,
+      "answer": "75",
+      "accepted": null,
+      "options": [
+        "85",
+        "65",
+        "75",
+        "76"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-002",
+      "prompt": "28 × 8 = ?",
+      "image": null,
+      "answer": "224",
+      "accepted": null,
+      "options": [
+        "225",
+        "224",
+        "234",
+        "214"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-003",
+      "prompt": "12 × 3 = ?",
+      "image": null,
+      "answer": "36",
+      "accepted": null,
+      "options": [
+        "46",
+        "36",
+        "37",
+        "26"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-004",
+      "prompt": "18 × 9 = ?",
+      "image": null,
+      "answer": "162",
+      "accepted": null,
+      "options": [
+        "172",
+        "162",
+        "163",
+        "152"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-005",
+      "prompt": "21 × 9 = ?",
+      "image": null,
+      "answer": "189",
+      "accepted": null,
+      "options": [
+        "189",
+        "179",
+        "190",
+        "199"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-006",
+      "prompt": "25 × 3 = ?",
+      "image": null,
+      "answer": "75",
+      "accepted": null,
+      "options": [
+        "85",
+        "76",
+        "65",
+        "75"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-007",
+      "prompt": "20 × 4 = ?",
+      "image": null,
+      "answer": "80",
+      "accepted": null,
+      "options": [
+        "70",
+        "81",
+        "90",
+        "80"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-008",
+      "prompt": "12 × 4 = ?",
+      "image": null,
+      "answer": "48",
+      "accepted": null,
+      "options": [
+        "49",
+        "58",
+        "38",
+        "48"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-009",
+      "prompt": "15 × 4 = ?",
+      "image": null,
+      "answer": "60",
+      "accepted": null,
+      "options": [
+        "50",
+        "70",
+        "60",
+        "61"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-010",
+      "prompt": "29 × 6 = ?",
+      "image": null,
+      "answer": "174",
+      "accepted": null,
+      "options": [
+        "184",
+        "164",
+        "174",
+        "175"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-011",
+      "prompt": "26 × 4 = ?",
+      "image": null,
+      "answer": "104",
+      "accepted": null,
+      "options": [
+        "105",
+        "94",
+        "104",
+        "114"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-012",
+      "prompt": "20 × 9 = ?",
+      "image": null,
+      "answer": "180",
+      "accepted": null,
+      "options": [
+        "180",
+        "170",
+        "190",
+        "181"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-013",
+      "prompt": "594 + 290 = ?",
+      "image": null,
+      "answer": "884",
+      "accepted": null,
+      "options": [
+        "894",
+        "884",
+        "885",
+        "874"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-014",
+      "prompt": "722 + 226 = ?",
+      "image": null,
+      "answer": "948",
+      "accepted": null,
+      "options": [
+        "948",
+        "949",
+        "938",
+        "958"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-015",
+      "prompt": "301 + 229 = ?",
+      "image": null,
+      "answer": "530",
+      "accepted": null,
+      "options": [
+        "520",
+        "540",
+        "531",
+        "530"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-016",
+      "prompt": "502 + 67 = ?",
+      "image": null,
+      "answer": "569",
+      "accepted": null,
+      "options": [
+        "569",
+        "559",
+        "579",
+        "570"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-017",
+      "prompt": "371 + 167 = ?",
+      "image": null,
+      "answer": "538",
+      "accepted": null,
+      "options": [
+        "548",
+        "538",
+        "528",
+        "539"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-018",
+      "prompt": "738 + 206 = ?",
+      "image": null,
+      "answer": "944",
+      "accepted": null,
+      "options": [
+        "945",
+        "944",
+        "954",
+        "934"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-019",
+      "prompt": "133 + 181 = ?",
+      "image": null,
+      "answer": "314",
+      "accepted": null,
+      "options": [
+        "304",
+        "315",
+        "314",
+        "324"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-020",
+      "prompt": "134 + 246 = ?",
+      "image": null,
+      "answer": "380",
+      "accepted": null,
+      "options": [
+        "390",
+        "380",
+        "381",
+        "370"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-021",
+      "prompt": "198 + 158 = ?",
+      "image": null,
+      "answer": "356",
+      "accepted": null,
+      "options": [
+        "356",
+        "357",
+        "346",
+        "366"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-022",
+      "prompt": "153 + 220 = ?",
+      "image": null,
+      "answer": "373",
+      "accepted": null,
+      "options": [
+        "383",
+        "374",
+        "363",
+        "373"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-023",
+      "prompt": "516 − 222 = ?",
+      "image": null,
+      "answer": "294",
+      "accepted": null,
+      "options": [
+        "284",
+        "304",
+        "295",
+        "294"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-024",
+      "prompt": "707 − 55 = ?",
+      "image": null,
+      "answer": "652",
+      "accepted": null,
+      "options": [
+        "652",
+        "662",
+        "642",
+        "653"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-025",
+      "prompt": "799 − 130 = ?",
+      "image": null,
+      "answer": "669",
+      "accepted": null,
+      "options": [
+        "679",
+        "669",
+        "670",
+        "659"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-026",
+      "prompt": "358 − 242 = ?",
+      "image": null,
+      "answer": "116",
+      "accepted": null,
+      "options": [
+        "117",
+        "126",
+        "116",
+        "106"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-027",
+      "prompt": "589 − 91 = ?",
+      "image": null,
+      "answer": "498",
+      "accepted": null,
+      "options": [
+        "488",
+        "498",
+        "499",
+        "508"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-028",
+      "prompt": "896 − 162 = ?",
+      "image": null,
+      "answer": "734",
+      "accepted": null,
+      "options": [
+        "744",
+        "735",
+        "734",
+        "724"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-029",
+      "prompt": "653 − 289 = ?",
+      "image": null,
+      "answer": "364",
+      "accepted": null,
+      "options": [
+        "374",
+        "354",
+        "365",
+        "364"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-030",
+      "prompt": "846 − 86 = ?",
+      "image": null,
+      "answer": "760",
+      "accepted": null,
+      "options": [
+        "760",
+        "770",
+        "761",
+        "750"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-031",
+      "prompt": "643 − 48 = ?",
+      "image": null,
+      "answer": "595",
+      "accepted": null,
+      "options": [
+        "605",
+        "595",
+        "596",
+        "585"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-032",
+      "prompt": "681 − 271 = ?",
+      "image": null,
+      "answer": "410",
+      "accepted": null,
+      "options": [
+        "411",
+        "410",
+        "400",
+        "420"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-033",
+      "prompt": "60 : 10 = ?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "-4",
+        "16",
+        "6",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-034",
+      "prompt": "92 : 4 = ?",
+      "image": null,
+      "answer": "23",
+      "accepted": null,
+      "options": [
+        "24",
+        "13",
+        "23",
+        "33"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-035",
+      "prompt": "150 : 6 = ?",
+      "image": null,
+      "answer": "25",
+      "accepted": null,
+      "options": [
+        "26",
+        "35",
+        "25",
+        "15"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-036",
+      "prompt": "60 : 4 = ?",
+      "image": null,
+      "answer": "15",
+      "accepted": null,
+      "options": [
+        "16",
+        "15",
+        "5",
+        "25"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-037",
+      "prompt": "198 : 9 = ?",
+      "image": null,
+      "answer": "22",
+      "accepted": null,
+      "options": [
+        "12",
+        "32",
+        "23",
+        "22"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-038",
+      "prompt": "54 : 3 = ?",
+      "image": null,
+      "answer": "18",
+      "accepted": null,
+      "options": [
+        "8",
+        "19",
+        "28",
+        "18"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-039",
+      "prompt": "189 : 9 = ?",
+      "image": null,
+      "answer": "21",
+      "accepted": null,
+      "options": [
+        "31",
+        "11",
+        "21",
+        "22"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-040",
+      "prompt": "60 : 5 = ?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "12",
+        "13",
+        "22",
+        "2"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-041",
+      "prompt": "168 : 7 = ?",
+      "image": null,
+      "answer": "24",
+      "accepted": null,
+      "options": [
+        "34",
+        "24",
+        "25",
+        "14"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-042",
+      "prompt": "72 : 9 = ?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "18",
+        "8",
+        "9",
+        "-2"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-043",
+      "prompt": "10 × 8 + 7 = ?",
+      "image": null,
+      "answer": "87",
+      "accepted": null,
+      "options": [
+        "88",
+        "87",
+        "97",
+        "77"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-044",
+      "prompt": "12 × 4 + 7 = ?",
+      "image": null,
+      "answer": "55",
+      "accepted": null,
+      "options": [
+        "55",
+        "65",
+        "56",
+        "45"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-045",
+      "prompt": "10 × 5 + 42 = ?",
+      "image": null,
+      "answer": "92",
+      "accepted": null,
+      "options": [
+        "82",
+        "93",
+        "102",
+        "92"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-046",
+      "prompt": "8 × 7 + 17 = ?",
+      "image": null,
+      "answer": "73",
+      "accepted": null,
+      "options": [
+        "63",
+        "83",
+        "74",
+        "73"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-047",
+      "prompt": "10 × 6 + 17 = ?",
+      "image": null,
+      "answer": "77",
+      "accepted": null,
+      "options": [
+        "87",
+        "78",
+        "67",
+        "77"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-048",
+      "prompt": "4 × 11 + 36 = ?",
+      "image": null,
+      "answer": "80",
+      "accepted": null,
+      "options": [
+        "81",
+        "80",
+        "90",
+        "70"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-049",
+      "prompt": "7 × 7 + 15 = ?",
+      "image": null,
+      "answer": "64",
+      "accepted": null,
+      "options": [
+        "64",
+        "74",
+        "65",
+        "54"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-050",
+      "prompt": "9 × 5 + 14 = ?",
+      "image": null,
+      "answer": "59",
+      "accepted": null,
+      "options": [
+        "49",
+        "60",
+        "59",
+        "69"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-051",
+      "prompt": "6 × 9 + 13 = ?",
+      "image": null,
+      "answer": "67",
+      "accepted": null,
+      "options": [
+        "57",
+        "77",
+        "67",
+        "68"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-052",
+      "prompt": "9 × 8 + 28 = ?",
+      "image": null,
+      "answer": "100",
+      "accepted": null,
+      "options": [
+        "100",
+        "90",
+        "110",
+        "101"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-053",
+      "prompt": "50 − 3 × 7 = ?",
+      "image": null,
+      "answer": "29",
+      "accepted": null,
+      "options": [
+        "30",
+        "29",
+        "39",
+        "19"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-054",
+      "prompt": "42 − 2 × 4 = ?",
+      "image": null,
+      "answer": "34",
+      "accepted": null,
+      "options": [
+        "44",
+        "34",
+        "35",
+        "24"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-055",
+      "prompt": "22 − 2 × 8 = ?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "7",
+        "-4",
+        "6",
+        "16"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-056",
+      "prompt": "46 − 2 × 2 = ?",
+      "image": null,
+      "answer": "42",
+      "accepted": null,
+      "options": [
+        "42",
+        "52",
+        "43",
+        "32"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-057",
+      "prompt": "29 − 2 × 4 = ?",
+      "image": null,
+      "answer": "21",
+      "accepted": null,
+      "options": [
+        "31",
+        "22",
+        "21",
+        "11"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-058",
+      "prompt": "78 − 7 × 5 = ?",
+      "image": null,
+      "answer": "43",
+      "accepted": null,
+      "options": [
+        "44",
+        "43",
+        "53",
+        "33"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-059",
+      "prompt": "50 − 7 × 2 = ?",
+      "image": null,
+      "answer": "36",
+      "accepted": null,
+      "options": [
+        "37",
+        "26",
+        "36",
+        "46"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bm-060",
+      "prompt": "24 − 7 × 3 = ?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "3",
+        "-7",
+        "13",
+        "4"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

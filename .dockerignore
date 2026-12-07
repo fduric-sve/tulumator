@@ -1,0 +1,6 @@
+**/bin
+**/obj
+**/node_modules
+server/wwwroot
+server.Tests
+.git

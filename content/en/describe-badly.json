@@ -1,0 +1,713 @@
+{
+  "roundType": "describe-badly",
+  "id": "describe-badly",
+  "mode": "solo",
+  "category": "Film & TV",
+  "title": "Describe it badly",
+  "intro": "Everyone gets a film and describes it as badly as possible. The others guess.",
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 1,
+  "questions": [
+    {
+      "id": "db-001",
+      "prompt": null,
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "the titanic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-002",
+      "prompt": null,
+      "image": null,
+      "answer": "The Matrix",
+      "accepted": [
+        "matrix"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-003",
+      "prompt": null,
+      "image": null,
+      "answer": "Shrek",
+      "accepted": [
+        "shrek 2"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-004",
+      "prompt": null,
+      "image": null,
+      "answer": "The Godfather",
+      "accepted": [
+        "godfather"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-005",
+      "prompt": null,
+      "image": null,
+      "answer": "Jaws",
+      "accepted": [
+        "jaws 2"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-006",
+      "prompt": null,
+      "image": null,
+      "answer": "Home Alone",
+      "accepted": [
+        "home alone 2"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-007",
+      "prompt": null,
+      "image": null,
+      "answer": "The Lion King",
+      "accepted": [
+        "lion king"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-008",
+      "prompt": null,
+      "image": null,
+      "answer": "The Lord of the Rings",
+      "accepted": [
+        "lord of the rings",
+        "lotr"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-009",
+      "prompt": null,
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [
+        "harry potter and the philosopher's stone",
+        "harry potter and the sorcerer's stone"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-010",
+      "prompt": null,
+      "image": null,
+      "answer": "Star Wars",
+      "accepted": [
+        "starwars"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-011",
+      "prompt": null,
+      "image": null,
+      "answer": "Jurassic Park",
+      "accepted": [
+        "jurassic world"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-012",
+      "prompt": null,
+      "image": null,
+      "answer": "Forrest Gump",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-013",
+      "prompt": null,
+      "image": null,
+      "answer": "Avatar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-014",
+      "prompt": null,
+      "image": null,
+      "answer": "Rocky",
+      "accepted": [
+        "rocky balboa"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-015",
+      "prompt": null,
+      "image": null,
+      "answer": "The Terminator",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-016",
+      "prompt": null,
+      "image": null,
+      "answer": "Back to the Future",
+      "accepted": [
+        "back to the future 2"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-017",
+      "prompt": null,
+      "image": null,
+      "answer": "Gladiator",
+      "accepted": [
+        "the gladiator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-018",
+      "prompt": null,
+      "image": null,
+      "answer": "Pirates of the Caribbean",
+      "accepted": [
+        "pirates of the caribbean: the curse of the black pearl"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-019",
+      "prompt": null,
+      "image": null,
+      "answer": "The Hangover",
+      "accepted": [
+        "hangover"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-020",
+      "prompt": null,
+      "image": null,
+      "answer": "Finding Nemo",
+      "accepted": [
+        "nemo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-021",
+      "prompt": null,
+      "image": null,
+      "answer": "Spider-Man",
+      "accepted": [
+        "spiderman",
+        "spider man"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-022",
+      "prompt": null,
+      "image": null,
+      "answer": "Frozen",
+      "accepted": [
+        "frozen 2"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-023",
+      "prompt": null,
+      "image": null,
+      "answer": "Whoever Sings Means No Harm",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-024",
+      "prompt": null,
+      "image": null,
+      "answer": "The Marathon Family",
+      "accepted": [
+        "marathon family",
+        "maratonci trce pocasni krug"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-025",
+      "prompt": null,
+      "image": null,
+      "answer": "The Wolf of Wall Street",
+      "accepted": [
+        "wolf of wall street"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-026",
+      "prompt": null,
+      "image": null,
+      "answer": "Indiana Jones",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-027",
+      "prompt": null,
+      "image": null,
+      "answer": "Batman",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-028",
+      "prompt": null,
+      "image": null,
+      "answer": "Joker",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-029",
+      "prompt": null,
+      "image": null,
+      "answer": "Toy Story",
+      "accepted": [
+        "toy story 2"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-030",
+      "prompt": null,
+      "image": null,
+      "answer": "Pulp Fiction",
+      "accepted": [
+        "pulp fiction"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-031",
+      "prompt": null,
+      "image": null,
+      "answer": "Fight Club",
+      "accepted": [
+        "fight club"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-032",
+      "prompt": null,
+      "image": null,
+      "answer": "Die Hard",
+      "accepted": [
+        "die hard 2"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-033",
+      "prompt": null,
+      "image": null,
+      "answer": "Alien",
+      "accepted": [
+        "aliens"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-034",
+      "prompt": null,
+      "image": null,
+      "answer": "E.T.",
+      "accepted": [
+        "et",
+        "e.t. the extra-terrestrial"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-035",
+      "prompt": null,
+      "image": null,
+      "answer": "King Kong",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-036",
+      "prompt": null,
+      "image": null,
+      "answer": "Beauty and the Beast",
+      "accepted": [
+        "beauty & the beast"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-037",
+      "prompt": null,
+      "image": null,
+      "answer": "Cinderella",
+      "accepted": [
+        "cinderella"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-038",
+      "prompt": null,
+      "image": null,
+      "answer": "Aladdin",
+      "accepted": [
+        "aladdin"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-039",
+      "prompt": null,
+      "image": null,
+      "answer": "Kung Fu Panda",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-040",
+      "prompt": null,
+      "image": null,
+      "answer": "Ice Age",
+      "accepted": [
+        "ice age"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-041",
+      "prompt": null,
+      "image": null,
+      "answer": "Madagascar",
+      "accepted": [
+        "madagascar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-042",
+      "prompt": null,
+      "image": null,
+      "answer": "Inception",
+      "accepted": [
+        "inception"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-043",
+      "prompt": null,
+      "image": null,
+      "answer": "Interstellar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-044",
+      "prompt": null,
+      "image": null,
+      "answer": "Dirty Dancing",
+      "accepted": [
+        "dirty dancing"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-045",
+      "prompt": null,
+      "image": null,
+      "answer": "Grease",
+      "accepted": [
+        "grease"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-046",
+      "prompt": null,
+      "image": null,
+      "answer": "Pretty Woman",
+      "accepted": [
+        "pretty woman"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-047",
+      "prompt": null,
+      "image": null,
+      "answer": "Top Gun",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-048",
+      "prompt": null,
+      "image": null,
+      "answer": "Mission: Impossible",
+      "accepted": [
+        "mission impossible"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-049",
+      "prompt": null,
+      "image": null,
+      "answer": "James Bond",
+      "accepted": [
+        "007",
+        "bond"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-050",
+      "prompt": null,
+      "image": null,
+      "answer": "Ghostbusters",
+      "accepted": [
+        "ghostbusters"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-051",
+      "prompt": null,
+      "image": null,
+      "answer": "Men in Black",
+      "accepted": [
+        "mib"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-052",
+      "prompt": null,
+      "image": null,
+      "answer": "The Shawshank Redemption",
+      "accepted": [
+        "shawshank",
+        "shawshank redemption"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-053",
+      "prompt": null,
+      "image": null,
+      "answer": "Parasite",
+      "accepted": [
+        "parasite"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-054",
+      "prompt": null,
+      "image": null,
+      "answer": "The Hunger Games",
+      "accepted": [
+        "hunger games"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-055",
+      "prompt": null,
+      "image": null,
+      "answer": "The Shining",
+      "accepted": [
+        "shining"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-056",
+      "prompt": null,
+      "image": null,
+      "answer": "Ratatouille",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-057",
+      "prompt": null,
+      "image": null,
+      "answer": "Up",
+      "accepted": [
+        "up!"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-058",
+      "prompt": null,
+      "image": null,
+      "answer": "Who's Singin' Over There?",
+      "accepted": [
+        "who's that singing over there",
+        "whos singing over there",
+        "ko to tamo peva"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-059",
+      "prompt": null,
+      "image": null,
+      "answer": "Balkan Spy",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-060",
+      "prompt": null,
+      "image": null,
+      "answer": "How the War Started on My Island",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

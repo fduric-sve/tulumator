@@ -1,0 +1,718 @@
+{
+  "roundType": "text-guess",
+  "id": "capitals",
+  "category": "Geography",
+  "title": "Capital Cities",
+  "intro": "Type in the capital city. The biggest city is often not the right answer.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "cp-001",
+      "prompt": "What is the capital of Australia?",
+      "image": null,
+      "answer": "Canberra",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-002",
+      "prompt": "What is the capital of Canada?",
+      "image": null,
+      "answer": "Ottawa",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-003",
+      "prompt": "What is the capital of Turkey?",
+      "image": null,
+      "answer": "Ankara",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-004",
+      "prompt": "What is the capital of Brazil?",
+      "image": null,
+      "answer": "Brasília",
+      "accepted": [
+        "Brasilia"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-005",
+      "prompt": "What is the capital of New Zealand?",
+      "image": null,
+      "answer": "Wellington",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-006",
+      "prompt": "What is the capital of Switzerland?",
+      "image": null,
+      "answer": "Bern",
+      "accepted": [
+        "Berne"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-007",
+      "prompt": "What is the capital of Morocco?",
+      "image": null,
+      "answer": "Rabat",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-008",
+      "prompt": "What is the capital of Kazakhstan?",
+      "image": null,
+      "answer": "Astana",
+      "accepted": [
+        "Nur-Sultan",
+        "Nursultan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-009",
+      "prompt": "What is the capital of Nigeria?",
+      "image": null,
+      "answer": "Abuja",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-010",
+      "prompt": "What is the capital of Mongolia?",
+      "image": null,
+      "answer": "Ulaanbaatar",
+      "accepted": [
+        "Ulan Bator",
+        "Ulanbator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-011",
+      "prompt": "What is the capital of the USA?",
+      "image": null,
+      "answer": "Washington, D.C.",
+      "accepted": [
+        "Washington",
+        "Washington D.C.",
+        "Washington DC",
+        "DC"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-012",
+      "prompt": "What is the capital of Vietnam?",
+      "image": null,
+      "answer": "Hanoi",
+      "accepted": [
+        "Ha Noi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-013",
+      "prompt": "What is the capital of Pakistan?",
+      "image": null,
+      "answer": "Islamabad",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-014",
+      "prompt": "What is the capital of India?",
+      "image": null,
+      "answer": "New Delhi",
+      "accepted": [
+        "Delhi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-015",
+      "prompt": "What is the capital of the Philippines?",
+      "image": null,
+      "answer": "Manila",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-016",
+      "prompt": "What is the capital of Peru?",
+      "image": null,
+      "answer": "Lima",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-017",
+      "prompt": "What is the capital of Ecuador?",
+      "image": null,
+      "answer": "Quito",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-018",
+      "prompt": "What is the capital of Colombia?",
+      "image": null,
+      "answer": "Bogotá",
+      "accepted": [
+        "Bogota"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-019",
+      "prompt": "What is the capital of Uruguay?",
+      "image": null,
+      "answer": "Montevideo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-020",
+      "prompt": "What is the capital of Cuba?",
+      "image": null,
+      "answer": "Havana",
+      "accepted": [
+        "La Habana",
+        "Habana"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-021",
+      "prompt": "What is the capital of Iceland?",
+      "image": null,
+      "answer": "Reykjavik",
+      "accepted": [
+        "Reykjavík"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-022",
+      "prompt": "What is the capital of Malta?",
+      "image": null,
+      "answer": "Valletta",
+      "accepted": [
+        "La Valletta"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-023",
+      "prompt": "What is the capital of Cyprus?",
+      "image": null,
+      "answer": "Nicosia",
+      "accepted": [
+        "Lefkosia",
+        "Nikosia"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-024",
+      "prompt": "What is the capital of Latvia?",
+      "image": null,
+      "answer": "Riga",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-025",
+      "prompt": "What is the capital of Saudi Arabia?",
+      "image": null,
+      "answer": "Riyadh",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-026",
+      "prompt": "What is the capital of the United Arab Emirates?",
+      "image": null,
+      "answer": "Abu Dhabi",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-027",
+      "prompt": "What is the capital of Ethiopia?",
+      "image": null,
+      "answer": "Addis Ababa",
+      "accepted": [
+        "Addis Abeba"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-028",
+      "prompt": "What is the capital of Kenya?",
+      "image": null,
+      "answer": "Nairobi",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-029",
+      "prompt": "What is the capital of Senegal?",
+      "image": null,
+      "answer": "Dakar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-030",
+      "prompt": "What is the capital of Jordan?",
+      "image": null,
+      "answer": "Amman",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-031",
+      "prompt": "What is the capital of Uzbekistan?",
+      "image": null,
+      "answer": "Tashkent",
+      "accepted": [
+        "Toshkent"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-032",
+      "prompt": "What is the capital of Georgia?",
+      "image": null,
+      "answer": "Tbilisi",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-033",
+      "prompt": "What is the capital of Liechtenstein?",
+      "image": null,
+      "answer": "Vaduz",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-034",
+      "prompt": "What is the capital of Montenegro?",
+      "image": null,
+      "answer": "Podgorica",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-035",
+      "prompt": "What is the capital of Tanzania?",
+      "image": null,
+      "answer": "Dodoma",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-036",
+      "prompt": "What is the capital of Chile?",
+      "image": null,
+      "answer": "Santiago",
+      "accepted": [
+        "Santiago de Chile"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-037",
+      "prompt": "What is the capital of Venezuela?",
+      "image": null,
+      "answer": "Caracas",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-038",
+      "prompt": "What is the capital of Argentina?",
+      "image": null,
+      "answer": "Buenos Aires",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-039",
+      "prompt": "What is the capital of Mexico?",
+      "image": null,
+      "answer": "Mexico City",
+      "accepted": [
+        "Ciudad de Mexico",
+        "Ciudad de México",
+        "CDMX",
+        "Mexico"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-040",
+      "prompt": "What is the capital of Japan?",
+      "image": null,
+      "answer": "Tokyo",
+      "accepted": [
+        "Tokio"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-041",
+      "prompt": "What is the capital of China?",
+      "image": null,
+      "answer": "Beijing",
+      "accepted": [
+        "Peking"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-042",
+      "prompt": "What is the capital of South Korea?",
+      "image": null,
+      "answer": "Seoul",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-043",
+      "prompt": "What is the capital of Thailand?",
+      "image": null,
+      "answer": "Bangkok",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-044",
+      "prompt": "What is the capital of Egypt?",
+      "image": null,
+      "answer": "Cairo",
+      "accepted": [
+        "Kairo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-045",
+      "prompt": "What is the capital of Portugal?",
+      "image": null,
+      "answer": "Lisbon",
+      "accepted": [
+        "Lisboa"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-046",
+      "prompt": "What is the capital of Ireland?",
+      "image": null,
+      "answer": "Dublin",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-047",
+      "prompt": "What is the capital of Norway?",
+      "image": null,
+      "answer": "Oslo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-048",
+      "prompt": "What is the capital of Finland?",
+      "image": null,
+      "answer": "Helsinki",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-049",
+      "prompt": "What is the capital of Denmark?",
+      "image": null,
+      "answer": "Copenhagen",
+      "accepted": [
+        "København",
+        "Kobenhavn"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-050",
+      "prompt": "What is the capital of Estonia?",
+      "image": null,
+      "answer": "Tallinn",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-051",
+      "prompt": "What is the capital of Lithuania?",
+      "image": null,
+      "answer": "Vilnius",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-052",
+      "prompt": "What is the capital of Slovakia?",
+      "image": null,
+      "answer": "Bratislava",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-053",
+      "prompt": "What is the capital of Bulgaria?",
+      "image": null,
+      "answer": "Sofia",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-054",
+      "prompt": "What is the capital of Albania?",
+      "image": null,
+      "answer": "Tirana",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-055",
+      "prompt": "What is the capital of North Macedonia?",
+      "image": null,
+      "answer": "Skopje",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-056",
+      "prompt": "What is the capital of Moldova?",
+      "image": null,
+      "answer": "Chișinău",
+      "accepted": [
+        "Chisinau",
+        "Kishinev"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-057",
+      "prompt": "What is the capital of Belarus?",
+      "image": null,
+      "answer": "Minsk",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-058",
+      "prompt": "What is the capital of Iran?",
+      "image": null,
+      "answer": "Tehran",
+      "accepted": [
+        "Teheran"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-059",
+      "prompt": "What is the capital of Lebanon?",
+      "image": null,
+      "answer": "Beirut",
+      "accepted": [
+        "Bejrut"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-060",
+      "prompt": "What is the capital of Ghana?",
+      "image": null,
+      "answer": "Accra",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-061",
+      "prompt": "What is the capital of Nepal?",
+      "image": null,
+      "answer": "Kathmandu",
+      "accepted": [
+        "Katmandu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-062",
+      "prompt": "What is the capital of Azerbaijan?",
+      "image": null,
+      "answer": "Baku",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-063",
+      "prompt": "What is the capital of Armenia?",
+      "image": null,
+      "answer": "Yerevan",
+      "accepted": [
+        "Erevan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-064",
+      "prompt": "What is the capital of Belgium?",
+      "image": null,
+      "answer": "Brussels",
+      "accepted": [
+        "Bruxelles",
+        "Brussel"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

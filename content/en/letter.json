@@ -1,0 +1,251 @@
+{
+  "roundType": "letter",
+  "id": "letter",
+  "mode": "solo",
+  "title": "Category and Letter",
+  "intro": "Category and letter: everyone types their own word. Anything nobody else wrote earns full points.",
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "id": "kl-001",
+      "prompt": "City"
+    },
+    {
+      "id": "kl-002",
+      "prompt": "Country"
+    },
+    {
+      "id": "kl-003",
+      "prompt": "Animal"
+    },
+    {
+      "id": "kl-004",
+      "prompt": "Food"
+    },
+    {
+      "id": "kl-005",
+      "prompt": "Drink"
+    },
+    {
+      "id": "kl-006",
+      "prompt": "Boy's name"
+    },
+    {
+      "id": "kl-007",
+      "prompt": "Girl's name"
+    },
+    {
+      "id": "kl-008",
+      "prompt": "Job"
+    },
+    {
+      "id": "kl-009",
+      "prompt": "Plant"
+    },
+    {
+      "id": "kl-010",
+      "prompt": "Fruit or vegetable"
+    },
+    {
+      "id": "kl-011",
+      "prompt": "Something in the kitchen"
+    },
+    {
+      "id": "kl-012",
+      "prompt": "Something in the bathroom"
+    },
+    {
+      "id": "kl-013",
+      "prompt": "Something at school"
+    },
+    {
+      "id": "kl-014",
+      "prompt": "Something at the beach"
+    },
+    {
+      "id": "kl-015",
+      "prompt": "Something in a car"
+    },
+    {
+      "id": "kl-016",
+      "prompt": "Clothing or footwear"
+    },
+    {
+      "id": "kl-017",
+      "prompt": "Sport"
+    },
+    {
+      "id": "kl-018",
+      "prompt": "Car brand"
+    },
+    {
+      "id": "kl-019",
+      "prompt": "Film"
+    },
+    {
+      "id": "kl-020",
+      "prompt": "TV series"
+    },
+    {
+      "id": "kl-021",
+      "prompt": "Singer or band"
+    },
+    {
+      "id": "kl-022",
+      "prompt": "Song"
+    },
+    {
+      "id": "kl-023",
+      "prompt": "Cartoon character"
+    },
+    {
+      "id": "kl-024",
+      "prompt": "Famous person"
+    },
+    {
+      "id": "kl-025",
+      "prompt": "River, lake or sea"
+    },
+    {
+      "id": "kl-026",
+      "prompt": "Colour or shade"
+    },
+    {
+      "id": "kl-027",
+      "prompt": "Part of the body"
+    },
+    {
+      "id": "kl-028",
+      "prompt": "Something you take to the seaside"
+    },
+    {
+      "id": "kl-029",
+      "prompt": "Something in an office"
+    },
+    {
+      "id": "kl-030",
+      "prompt": "Musical instrument"
+    },
+    {
+      "id": "kl-031",
+      "prompt": "Something sweet"
+    },
+    {
+      "id": "kl-032",
+      "prompt": "Something salty"
+    },
+    {
+      "id": "kl-033",
+      "prompt": "Tool"
+    },
+    {
+      "id": "kl-034",
+      "prompt": "Furniture"
+    },
+    {
+      "id": "kl-035",
+      "prompt": "Game or toy"
+    },
+    {
+      "id": "kl-036",
+      "prompt": "Something that flies"
+    },
+    {
+      "id": "kl-037",
+      "prompt": "Something round"
+    },
+    {
+      "id": "kl-038",
+      "prompt": "Something cold"
+    },
+    {
+      "id": "kl-039",
+      "prompt": "Something expensive"
+    },
+    {
+      "id": "kl-040",
+      "prompt": "Something people are afraid of"
+    },
+    {
+      "id": "kl-041",
+      "prompt": "Reason for being late"
+    },
+    {
+      "id": "kl-042",
+      "prompt": "Something you buy at a petrol station"
+    },
+    {
+      "id": "kl-043",
+      "prompt": "Something in a backpack"
+    },
+    {
+      "id": "kl-044",
+      "prompt": "Hobby"
+    },
+    {
+      "id": "kl-045",
+      "prompt": "School subject"
+    },
+    {
+      "id": "kl-046",
+      "prompt": "Vehicle"
+    },
+    {
+      "id": "kl-047",
+      "prompt": "Place to go out"
+    },
+    {
+      "id": "kl-048",
+      "prompt": "Something on a pizza"
+    },
+    {
+      "id": "kl-049",
+      "prompt": "Spice or condiment"
+    },
+    {
+      "id": "kl-050",
+      "prompt": "Island or mountain"
+    },
+    {
+      "id": "kl-051",
+      "prompt": "Something in a handbag"
+    },
+    {
+      "id": "kl-052",
+      "prompt": "Birthday present"
+    },
+    {
+      "id": "kl-053",
+      "prompt": "Something that stinks"
+    },
+    {
+      "id": "kl-054",
+      "prompt": "A word with exactly five letters"
+    },
+    {
+      "id": "kl-055",
+      "prompt": "Verb (an action)"
+    },
+    {
+      "id": "kl-056",
+      "prompt": "An adjective to describe a friend"
+    },
+    {
+      "id": "kl-057",
+      "prompt": "Something in the fridge"
+    },
+    {
+      "id": "kl-058",
+      "prompt": "Pet or its name"
+    },
+    {
+      "id": "kl-059",
+      "prompt": "Superpower"
+    },
+    {
+      "id": "kl-060",
+      "prompt": "Excuse for missing work"
+    }
+  ]
+}

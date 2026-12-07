@@ -1,0 +1,866 @@
+{
+  "roundType": "choice",
+  "id": "who-said-it",
+  "category": "Film i serije",
+  "title": "Tko je to rekao",
+  "intro": "Citat je na ekranu. Tko ga je izgovorio?",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "ws-001",
+      "prompt": "„Mislim, dakle jesam.”",
+      "image": null,
+      "answer": "René Descartes",
+      "accepted": null,
+      "options": [
+        "Platon",
+        "Immanuel Kant",
+        "René Descartes",
+        "Friedrich Nietzsche"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-002",
+      "prompt": "„Kocka je bačena.”",
+      "image": null,
+      "answer": "Julije Cezar",
+      "accepted": null,
+      "options": [
+        "August",
+        "Julije Cezar",
+        "Neron",
+        "Hanibal"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-003",
+      "prompt": "„Znam da ništa ne znam.”",
+      "image": null,
+      "answer": "Sokrat",
+      "accepted": null,
+      "options": [
+        "Platon",
+        "Aristotel",
+        "Diogen",
+        "Sokrat"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-004",
+      "prompt": "„Ipak se kreće.”",
+      "image": null,
+      "answer": "Galileo Galilei",
+      "accepted": null,
+      "options": [
+        "Galileo Galilei",
+        "Nikola Kopernik",
+        "Johannes Kepler",
+        "Isaac Newton"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-005",
+      "prompt": "„Država, to sam ja.”",
+      "image": null,
+      "answer": "Luj XIV.",
+      "accepted": null,
+      "options": [
+        "Napoleon Bonaparte",
+        "Luj XIV.",
+        "Luj XVI.",
+        "Karlo Veliki"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-006",
+      "prompt": "„Pozdravi mog malog prijatelja!”",
+      "image": null,
+      "answer": "Tony Montana",
+      "accepted": null,
+      "options": [
+        "Vito Corleone",
+        "Tyler Durden",
+        "Tony Montana",
+        "Travis Bickle"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-007",
+      "prompt": "„Ja sam onaj koji kuca.”",
+      "image": null,
+      "answer": "Walter White",
+      "accepted": null,
+      "options": [
+        "Saul Goodman",
+        "Walter White",
+        "Tony Soprano",
+        "Jesse Pinkman"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-008",
+      "prompt": "„Zašto tako ozbiljno?”",
+      "image": null,
+      "answer": "Joker",
+      "accepted": null,
+      "options": [
+        "Bane",
+        "Zagonetač",
+        "Pingvin",
+        "Joker"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-009",
+      "prompt": "„Zima dolazi.”",
+      "image": null,
+      "answer": "Ned Stark",
+      "accepted": null,
+      "options": [
+        "Ned Stark",
+        "Jon Snow",
+        "Tyrion Lannister",
+        "Cersei Lannister"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-010",
+      "prompt": "„Ja sam tvoj otac.”",
+      "image": null,
+      "answer": "Darth Vader",
+      "accepted": null,
+      "options": [
+        "Obi-Wan Kenobi",
+        "Darth Vader",
+        "Yoda",
+        "Car Palpatine"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-011",
+      "prompt": "„Vratit ću se.”",
+      "image": null,
+      "answer": "Terminator",
+      "accepted": null,
+      "options": [
+        "Terminator",
+        "Rambo",
+        "Rocky Balboa",
+        "John McClane"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-012",
+      "prompt": "„Dat ću mu ponudu koju neće moći odbiti.”",
+      "image": null,
+      "answer": "Vito Corleone",
+      "accepted": null,
+      "options": [
+        "Tony Soprano",
+        "Tony Montana",
+        "Al Capone",
+        "Vito Corleone"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-013",
+      "prompt": "„Moje dragocjeno...”",
+      "image": null,
+      "answer": "Golum",
+      "accepted": null,
+      "options": [
+        "Saruman",
+        "Sauron",
+        "Golum",
+        "Gandalf"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-014",
+      "prompt": "„Život je kao bombonijera.”",
+      "image": null,
+      "answer": "Forrest Gump",
+      "accepted": null,
+      "options": [
+        "Willy Wonka",
+        "Forrest Gump",
+        "Rocky Balboa",
+        "Truman Burbank"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-015",
+      "prompt": "„Ja sam kralj svijeta!”",
+      "image": null,
+      "answer": "Jack Dawson (Titanic)",
+      "accepted": null,
+      "options": [
+        "Jack Dawson (Titanic)",
+        "Simba (Kralj lavova)",
+        "Tony Stark (Iron Man)",
+        "Jordan Belfort (Vuk s Wall Streeta)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-016",
+      "prompt": "„To infinity and beyond!”",
+      "image": null,
+      "answer": "Buzz Lightyear",
+      "accepted": null,
+      "options": [
+        "Woody",
+        "WALL-E",
+        "Kapetan Kirk",
+        "Buzz Lightyear"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-017",
+      "prompt": "„Nećeš proći!”",
+      "image": null,
+      "answer": "Gandalf",
+      "accepted": null,
+      "options": [
+        "Dumbledore",
+        "Aragorn",
+        "Gandalf",
+        "Obi-Wan Kenobi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-018",
+      "prompt": "„Dogodine u ovo doba bit ćemo milijunaši!”",
+      "image": null,
+      "answer": "Del Boy",
+      "accepted": null,
+      "options": [
+        "Rodney",
+        "Del Boy",
+        "Trigger",
+        "Boycie"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-019",
+      "prompt": "„D'oh!”",
+      "image": null,
+      "answer": "Homer Simpson",
+      "accepted": null,
+      "options": [
+        "Homer Simpson",
+        "Peter Griffin",
+        "Fred Kremenko",
+        "Bart Simpson"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-020",
+      "prompt": "„How you doin'?”",
+      "image": null,
+      "answer": "Joey Tribbiani",
+      "accepted": null,
+      "options": [
+        "Chandler Bing",
+        "Ross Geller",
+        "Barney Stinson",
+        "Joey Tribbiani"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-021",
+      "prompt": "„Bazinga!”",
+      "image": null,
+      "answer": "Sheldon Cooper",
+      "accepted": null,
+      "options": [
+        "Leonard Hofstadter",
+        "Howard Wolowitz",
+        "Sheldon Cooper",
+        "Barney Stinson"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-022",
+      "prompt": "„Legen... čekaj malo... darno!”",
+      "image": null,
+      "answer": "Barney Stinson",
+      "accepted": null,
+      "options": [
+        "Ted Mosby",
+        "Barney Stinson",
+        "Joey Tribbiani",
+        "Charlie Harper"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-023",
+      "prompt": "„Svi lažu.”",
+      "image": null,
+      "answer": "Dr. House",
+      "accepted": null,
+      "options": [
+        "Dr. House",
+        "Sherlock Holmes",
+        "Tyrion Lannister",
+        "Inspektor Columbo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-024",
+      "prompt": "„Ništa ti ne znaš, Jon Snow.”",
+      "image": null,
+      "answer": "Ygritte",
+      "accepted": null,
+      "options": [
+        "Daenerys Targaryen",
+        "Arya Stark",
+        "Cersei Lannister",
+        "Ygritte"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-025",
+      "prompt": "„Ovo je Sparta!”",
+      "image": null,
+      "answer": "Leonida",
+      "accepted": null,
+      "options": [
+        "Maximus",
+        "Ahilej",
+        "Leonida",
+        "Spartak"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-026",
+      "prompt": "„Učini ili ne učini. Nema pokušaja.”",
+      "image": null,
+      "answer": "Yoda",
+      "accepted": null,
+      "options": [
+        "Gandalf",
+        "Yoda",
+        "Gospodin Miyagi",
+        "Morpheus"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-027",
+      "prompt": "„Vozi, Miško!”",
+      "image": null,
+      "answer": "Kondukter Krstić (Ko to tamo peva)",
+      "accepted": null,
+      "options": [
+        "Kondukter Krstić (Ko to tamo peva)",
+        "Ilija Čvorović (Balkanski špijun)",
+        "Laki Topalović (Maratonci trče počasni krug)",
+        "Đuro (Tko pjeva zlo ne misli)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-028",
+      "prompt": "„Biti ili ne biti, pitanje je sad.”",
+      "image": null,
+      "answer": "Hamlet",
+      "accepted": null,
+      "options": [
+        "Macbeth",
+        "Hamlet",
+        "Romeo",
+        "Kralj Lear"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-029",
+      "prompt": "„Elementarno, dragi moj Watsone.”",
+      "image": null,
+      "answer": "Sherlock Holmes",
+      "accepted": null,
+      "options": [
+        "Hercule Poirot",
+        "James Bond",
+        "Sherlock Holmes",
+        "Inspektor Columbo"
+      ],
+      "funFact": "Te rečenice nema u knjigama Arthura Conana Doylea – proslavile su je kazališne i filmske adaptacije.",
+      "placeholder": false
+    },
+    {
+      "id": "ws-030",
+      "prompt": "„Imam san.”",
+      "image": null,
+      "answer": "Martin Luther King",
+      "accepted": null,
+      "options": [
+        "Nelson Mandela",
+        "Martin Luther King",
+        "John F. Kennedy",
+        "Mahatma Gandhi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-031",
+      "prompt": "„Ovo je mali korak za čovjeka, ali golem skok za čovječanstvo.”",
+      "image": null,
+      "answer": "Neil Armstrong",
+      "accepted": null,
+      "options": [
+        "Jurij Gagarin",
+        "Buzz Aldrin",
+        "John Glenn",
+        "Neil Armstrong"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-032",
+      "prompt": "„Heureka!”",
+      "image": null,
+      "answer": "Arhimed",
+      "accepted": null,
+      "options": [
+        "Arhimed",
+        "Pitagora",
+        "Aristotel",
+        "Euklid"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-033",
+      "prompt": "„Sve teče.”",
+      "image": null,
+      "answer": "Heraklit",
+      "accepted": null,
+      "options": [
+        "Sokrat",
+        "Heraklit",
+        "Platon",
+        "Diogen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-034",
+      "prompt": "„Bog je mrtav.”",
+      "image": null,
+      "answer": "Friedrich Nietzsche",
+      "accepted": null,
+      "options": [
+        "Karl Marx",
+        "Sigmund Freud",
+        "Friedrich Nietzsche",
+        "Jean-Paul Sartre"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-035",
+      "prompt": "„Religija je opijum naroda.”",
+      "image": null,
+      "answer": "Karl Marx",
+      "accepted": null,
+      "options": [
+        "Karl Marx",
+        "Vladimir Lenjin",
+        "Friedrich Nietzsche",
+        "Voltaire"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-036",
+      "prompt": "„Pakao, to su drugi.”",
+      "image": null,
+      "answer": "Jean-Paul Sartre",
+      "accepted": null,
+      "options": [
+        "Albert Camus",
+        "Franz Kafka",
+        "Jean-Paul Sartre",
+        "Fjodor Dostojevski"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-037",
+      "prompt": "„Bog se ne kocka.”",
+      "image": null,
+      "answer": "Albert Einstein",
+      "accepted": null,
+      "options": [
+        "Isaac Newton",
+        "Stephen Hawking",
+        "Nikola Tesla",
+        "Albert Einstein"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-038",
+      "prompt": "„Ne mogu vam ponuditi ništa osim krvi, truda, suza i znoja.”",
+      "image": null,
+      "answer": "Winston Churchill",
+      "accepted": null,
+      "options": [
+        "Charles de Gaulle",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "Napoleon Bonaparte"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-039",
+      "prompt": "„Ich bin ein Berliner.”",
+      "image": null,
+      "answer": "John F. Kennedy",
+      "accepted": null,
+      "options": [
+        "Ronald Reagan",
+        "Willy Brandt",
+        "John F. Kennedy",
+        "Helmut Kohl"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-040",
+      "prompt": "„Gospodine Gorbačov, srušite ovaj zid!”",
+      "image": null,
+      "answer": "Ronald Reagan",
+      "accepted": null,
+      "options": [
+        "Ronald Reagan",
+        "John F. Kennedy",
+        "Margaret Thatcher",
+        "Helmut Kohl"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-041",
+      "prompt": "„Lebdi kao leptir, bodi kao pčela.”",
+      "image": null,
+      "answer": "Muhammad Ali",
+      "accepted": null,
+      "options": [
+        "Mike Tyson",
+        "Rocky Balboa",
+        "Bruce Lee",
+        "Muhammad Ali"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-042",
+      "prompt": "„Ljudi moji, pa je li to moguće!”",
+      "image": null,
+      "answer": "Mladen Delić",
+      "accepted": null,
+      "options": [
+        "Božo Sušec",
+        "Mladen Delić",
+        "Milka Babović",
+        "Oliver Mlakar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-043",
+      "prompt": "„Ja sam Iron Man.”",
+      "image": null,
+      "answer": "Tony Stark",
+      "accepted": null,
+      "options": [
+        "Bruce Wayne",
+        "Steve Rogers",
+        "Tony Stark",
+        "Peter Parker"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-044",
+      "prompt": "„S velikom moći dolazi i velika odgovornost.”",
+      "image": null,
+      "answer": "Stric Ben (Spider-Man)",
+      "accepted": null,
+      "options": [
+        "Alfred (Batman)",
+        "Stric Ben (Spider-Man)",
+        "Profesor X (X-Men)",
+        "Nick Fury (Osvetnici)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-045",
+      "prompt": "„Samo plivaj, samo plivaj.”",
+      "image": null,
+      "answer": "Dory",
+      "accepted": null,
+      "options": [
+        "Nemo",
+        "Marlin",
+        "Mala sirena Ariel",
+        "Dory"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-046",
+      "prompt": "„E.T. telefon kući.”",
+      "image": null,
+      "answer": "E.T.",
+      "accepted": null,
+      "options": [
+        "E.T.",
+        "Alf",
+        "Yoda",
+        "WALL-E"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-047",
+      "prompt": "„Prvo pravilo Kluba boraca: ne govori se o Klubu boraca.”",
+      "image": null,
+      "answer": "Tyler Durden",
+      "accepted": null,
+      "options": [
+        "Tony Montana",
+        "Tyler Durden",
+        "Patrick Bateman",
+        "Travis Bickle"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-048",
+      "prompt": "„Vidim mrtve ljude.”",
+      "image": null,
+      "answer": "Cole (Šesto čulo)",
+      "accepted": null,
+      "options": [
+        "Danny (Isijavanje)",
+        "Kevin (Sam u kući)",
+        "Cole (Šesto čulo)",
+        "Regan (Egzorcist)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-049",
+      "prompt": "„Evo Johnnyja!”",
+      "image": null,
+      "answer": "Jack Torrance (Isijavanje)",
+      "accepted": null,
+      "options": [
+        "Jack Torrance (Isijavanje)",
+        "Hannibal Lecter (Kad jaganjci utihnu)",
+        "Norman Bates (Psiho)",
+        "Joker (Vitez tame)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-050",
+      "prompt": "„Trebat će ti veći brod.”",
+      "image": null,
+      "answer": "Šef policije Brody (Ralje)",
+      "accepted": null,
+      "options": [
+        "Jack Sparrow (Pirati s Kariba)",
+        "Jack Dawson (Titanic)",
+        "Šef policije Brody (Ralje)",
+        "Kapetan Ahab (Moby Dick)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-051",
+      "prompt": "„Iskreno, draga moja, živo mi se fućka.”",
+      "image": null,
+      "answer": "Rhett Butler (Zameo ih vjetar)",
+      "accepted": null,
+      "options": [
+        "Rick Blaine (Casablanca)",
+        "Rhett Butler (Zameo ih vjetar)",
+        "James Bond",
+        "Vito Corleone (Kum)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-052",
+      "prompt": "„Drži prijatelje blizu, a neprijatelje još bliže.”",
+      "image": null,
+      "answer": "Michael Corleone",
+      "accepted": null,
+      "options": [
+        "Vito Corleone",
+        "Tony Soprano",
+        "Tony Montana",
+        "Michael Corleone"
+      ],
+      "funFact": "Kaže to u drugom dijelu „Kuma”.",
+      "placeholder": false
+    },
+    {
+      "id": "ws-053",
+      "prompt": "„Trči, Forreste, trči!”",
+      "image": null,
+      "answer": "Jenny",
+      "accepted": null,
+      "options": [
+        "Forrestova mama",
+        "Jenny",
+        "Poručnik Dan",
+        "Bubba"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-054",
+      "prompt": "„Kaže se leviOsa, a ne leviosA.”",
+      "image": null,
+      "answer": "Hermiona Granger",
+      "accepted": null,
+      "options": [
+        "Hermiona Granger",
+        "Profesorica McGonagall",
+        "Ron Weasley",
+        "Albus Dumbledore"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-055",
+      "prompt": "„Dracarys.”",
+      "image": null,
+      "answer": "Daenerys Targaryen",
+      "accepted": null,
+      "options": [
+        "Cersei Lannister",
+        "Jon Snow",
+        "Daenerys Targaryen",
+        "Tyrion Lannister"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-056",
+      "prompt": "„We were on a break!”",
+      "image": null,
+      "answer": "Ross Geller",
+      "accepted": null,
+      "options": [
+        "Chandler Bing",
+        "Ross Geller",
+        "Joey Tribbiani",
+        "Rachel Green"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-057",
+      "prompt": "„Reci «što» još jednom!”",
+      "image": null,
+      "answer": "Jules Winnfield (Pakleni šund)",
+      "accepted": null,
+      "options": [
+        "Vincent Vega (Pakleni šund)",
+        "Tony Montana (Lice s ožiljkom)",
+        "Jules Winnfield (Pakleni šund)",
+        "Tyler Durden (Klub boraca)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

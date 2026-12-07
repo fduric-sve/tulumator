@@ -1,0 +1,761 @@
+{
+  "roundType": "choice",
+  "id": "history-quiz",
+  "category": "Povijest",
+  "title": "Povijesni kviz",
+  "intro": "Četiri odgovora, jedan točan.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "hq-001",
+      "prompt": "Tko je bio prvi rimski car?",
+      "image": null,
+      "answer": "August",
+      "accepted": null,
+      "options": [
+        "Julije Cezar",
+        "Neron",
+        "August",
+        "Trajan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-002",
+      "prompt": "Koja je država prva dala ženama pravo glasa na nacionalnim izborima, 1893.?",
+      "image": null,
+      "answer": "Novi Zeland",
+      "accepted": null,
+      "options": [
+        "Finska",
+        "SAD",
+        "Švicarska",
+        "Novi Zeland"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-003",
+      "prompt": "Kako se zvao brod kojim je putovao Charles Darwin?",
+      "image": null,
+      "answer": "Beagle",
+      "accepted": null,
+      "options": [
+        "Beagle",
+        "Endeavour",
+        "Santa María",
+        "Victoria"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-004",
+      "prompt": "Koja je civilizacija izgradila Machu Picchu?",
+      "image": null,
+      "answer": "Inke",
+      "accepted": null,
+      "options": [
+        "Maje",
+        "Inke",
+        "Asteci",
+        "Olmeci"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-005",
+      "prompt": "Koji je rat trajao od 1618. do 1648.?",
+      "image": null,
+      "answer": "Tridesetogodišnji rat",
+      "accepted": null,
+      "options": [
+        "Stogodišnji rat",
+        "Sedmogodišnji rat",
+        "Tridesetogodišnji rat",
+        "Rat ruža"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-006",
+      "prompt": "Tko je vodio SSSR za vrijeme Kubanske raketne krize?",
+      "image": null,
+      "answer": "Nikita Hruščov",
+      "accepted": null,
+      "options": [
+        "Josif Staljin",
+        "Nikita Hruščov",
+        "Leonid Brežnjev",
+        "Mihail Gorbačov"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-007",
+      "prompt": "Koji je faraon vladao oko 66 godina?",
+      "image": null,
+      "answer": "Ramzes II.",
+      "accepted": null,
+      "options": [
+        "Ramzes II.",
+        "Tutankamon",
+        "Keops",
+        "Ehnaton"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-008",
+      "prompt": "Kako se zvao prvi umjetni satelit?",
+      "image": null,
+      "answer": "Sputnik 1",
+      "accepted": null,
+      "options": [
+        "Explorer 1",
+        "Vostok 1",
+        "Apollo 1",
+        "Sputnik 1"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-009",
+      "prompt": "Koje je godine Hrvatska ušla u Europsku uniju?",
+      "image": null,
+      "answer": "2013.",
+      "accepted": null,
+      "options": [
+        "2004.",
+        "2007.",
+        "2013.",
+        "2015."
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-010",
+      "prompt": "Koji je američki predsjednik potpisao Proklamaciju o emancipaciji?",
+      "image": null,
+      "answer": "Abraham Lincoln",
+      "accepted": null,
+      "options": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Thomas Jefferson",
+        "Ulysses S. Grant"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-011",
+      "prompt": "Koji je ban 1848. proglasio ukidanje kmetstva u Hrvatskoj?",
+      "image": null,
+      "answer": "Josip Jelačić",
+      "accepted": null,
+      "options": [
+        "Ivan Mažuranić",
+        "Petar Zrinski",
+        "Josip Jelačić",
+        "Károly Khuen-Héderváry"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-012",
+      "prompt": "Koga nazivamo „ocem domovine”?",
+      "image": null,
+      "answer": "Antu Starčevića",
+      "accepted": null,
+      "options": [
+        "Stjepana Radića",
+        "Ljudevita Gaja",
+        "Antu Starčevića",
+        "Josipa Jurja Strossmayera"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-013",
+      "prompt": "Tko je bio vođa Huna poznat kao „Bič Božji”?",
+      "image": null,
+      "answer": "Atila",
+      "accepted": null,
+      "options": [
+        "Alarik",
+        "Atila",
+        "Džingis-kan",
+        "Hanibal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-014",
+      "prompt": "Koji je rimski car sagradio palaču u današnjem Splitu?",
+      "image": null,
+      "answer": "Dioklecijan",
+      "accepted": null,
+      "options": [
+        "Konstantin",
+        "Trajan",
+        "Hadrijan",
+        "Dioklecijan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-015",
+      "prompt": "Čija je ekspedicija prva oplovila svijet?",
+      "image": null,
+      "answer": "Magellanova",
+      "accepted": null,
+      "options": [
+        "Kolumbova",
+        "Drakeova",
+        "Magellanova",
+        "Da Gamina"
+      ],
+      "funFact": "Magellan je poginuo na Filipinima, a put je dovršio Elcano.",
+      "placeholder": false
+    },
+    {
+      "id": "hq-016",
+      "prompt": "U kojoj je bitki 1815. Napoleon konačno poražen?",
+      "image": null,
+      "answer": "Kod Waterlooa",
+      "accepted": null,
+      "options": [
+        "Kod Austerlitza",
+        "Kod Leipziga",
+        "Kod Waterlooa",
+        "Kod Trafalgara"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-017",
+      "prompt": "Tko je bio britanski premijer veći dio Drugog svjetskog rata?",
+      "image": null,
+      "answer": "Winston Churchill",
+      "accepted": null,
+      "options": [
+        "Neville Chamberlain",
+        "Clement Attlee",
+        "Winston Churchill",
+        "Anthony Eden"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-018",
+      "prompt": "Kako se zvala atomska bomba bačena na Hirošimu?",
+      "image": null,
+      "answer": "Little Boy",
+      "accepted": null,
+      "options": [
+        "Fat Man",
+        "Little Boy",
+        "Trinity",
+        "Enola Gay"
+      ],
+      "funFact": "Enola Gay bio je zrakoplov koji ju je bacio.",
+      "placeholder": false
+    },
+    {
+      "id": "hq-019",
+      "prompt": "Kojim je carstvom vladao Sulejman Veličanstveni?",
+      "image": null,
+      "answer": "Osmanskim",
+      "accepted": null,
+      "options": [
+        "Perzijskim",
+        "Mogulskim",
+        "Osmanskim",
+        "Bizantskim"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-020",
+      "prompt": "Koja je dinastija vladala Rusijom do 1917.?",
+      "image": null,
+      "answer": "Romanovi",
+      "accepted": null,
+      "options": [
+        "Habsburgovci",
+        "Rjurikoviči",
+        "Hohenzollerni",
+        "Romanovi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-021",
+      "prompt": "Kojem je hrvatskom kralju papa Grgur VII. poslao krunu 1075.?",
+      "image": null,
+      "answer": "Dmitru Zvonimiru",
+      "accepted": null,
+      "options": [
+        "Tomislavu",
+        "Dmitru Zvonimiru",
+        "Petru Krešimiru IV.",
+        "Stjepanu Držislavu"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-022",
+      "prompt": "Tko je 1671. pogubljen zajedno s Petrom Zrinskim?",
+      "image": null,
+      "answer": "Fran Krsto Frankopan",
+      "accepted": null,
+      "options": [
+        "Nikola Šubić Zrinski",
+        "Matija Gubec",
+        "Nikola Jurišić",
+        "Fran Krsto Frankopan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-023",
+      "prompt": "Koji je narod stvorio klinasto pismo?",
+      "image": null,
+      "answer": "Sumerani",
+      "accepted": null,
+      "options": [
+        "Egipćani",
+        "Feničani",
+        "Sumerani",
+        "Hetiti"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-024",
+      "prompt": "Kako se zove najstarije slavensko pismo?",
+      "image": null,
+      "answer": "Glagoljica",
+      "accepted": null,
+      "options": [
+        "Ćirilica",
+        "Latinica",
+        "Glagoljica",
+        "Bosančica"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-025",
+      "prompt": "Kojim su brodom engleski doseljenici 1620. stigli u Ameriku?",
+      "image": null,
+      "answer": "Mayflower",
+      "accepted": null,
+      "options": [
+        "Endeavour",
+        "Mayflower",
+        "Bounty",
+        "Discovery"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-026",
+      "prompt": "Tko je bio prvi predsjednik SAD-a?",
+      "image": null,
+      "answer": "George Washington",
+      "accepted": null,
+      "options": [
+        "John Adams",
+        "George Washington",
+        "Thomas Jefferson",
+        "Benjamin Franklin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-027",
+      "prompt": "Koji je grad zatrpala erupcija Vezuva 79. godine?",
+      "image": null,
+      "answer": "Pompeje",
+      "accepted": null,
+      "options": [
+        "Pompeje",
+        "Sirakuzu",
+        "Kartagu",
+        "Ostiju"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-028",
+      "prompt": "Tko je bio prvi predsjednik Republike Hrvatske?",
+      "image": null,
+      "answer": "Franjo Tuđman",
+      "accepted": null,
+      "options": [
+        "Stjepan Mesić",
+        "Ivica Račan",
+        "Josip Manolić",
+        "Franjo Tuđman"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-029",
+      "prompt": "Tko je pobijedio u bitki kod Hastingsa 1066.?",
+      "image": null,
+      "answer": "Vilim Osvajač",
+      "accepted": null,
+      "options": [
+        "Harold Godwinson",
+        "Rikard Lavljeg Srca",
+        "Vilim Osvajač",
+        "Knut Veliki"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-030",
+      "prompt": "Koja je kraljica vladala Engleskom kad je 1588. poražena španjolska Armada?",
+      "image": null,
+      "answer": "Elizabeta I.",
+      "accepted": null,
+      "options": [
+        "Marija I. Tudor",
+        "Elizabeta I.",
+        "Viktorija",
+        "Marija Stuart"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-031",
+      "prompt": "U kojoj je palači 1919. potpisan mirovni ugovor s Njemačkom?",
+      "image": null,
+      "answer": "Versailles",
+      "accepted": null,
+      "options": [
+        "Versailles",
+        "Schönbrunn",
+        "Sanssouci",
+        "Fontainebleau"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-032",
+      "prompt": "Koji je kartaški vojskovođa sa slonovima prešao Alpe?",
+      "image": null,
+      "answer": "Hanibal",
+      "accepted": null,
+      "options": [
+        "Hamilkar",
+        "Scipion",
+        "Pir",
+        "Hanibal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-033",
+      "prompt": "Koga predaja smatra prvim hrvatskim kraljem?",
+      "image": null,
+      "answer": "Tomislava",
+      "accepted": null,
+      "options": [
+        "Trpimira",
+        "Branimira",
+        "Tomislava",
+        "Domagoja"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-034",
+      "prompt": "Koja se država, u čijem je sastavu bila i Hrvatska, raspala 1918.?",
+      "image": null,
+      "answer": "Austro-Ugarska",
+      "accepted": null,
+      "options": [
+        "Osmansko Carstvo",
+        "Austro-Ugarska",
+        "Njemačko Carstvo",
+        "Rusko Carstvo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-035",
+      "prompt": "Tko je s Friedrichom Engelsom napisao „Komunistički manifest”?",
+      "image": null,
+      "answer": "Karl Marx",
+      "accepted": null,
+      "options": [
+        "Karl Marx",
+        "Vladimir Lenjin",
+        "Lav Trocki",
+        "Mihail Bakunjin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-036",
+      "prompt": "Kako se zvao američki plan pomoći Europi nakon Drugog svjetskog rata?",
+      "image": null,
+      "answer": "Marshallov plan",
+      "accepted": null,
+      "options": [
+        "Trumanova doktrina",
+        "New Deal",
+        "Monroeova doktrina",
+        "Marshallov plan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-037",
+      "prompt": "Kojeg su francuskog kralja zvali „Kralj Sunce”?",
+      "image": null,
+      "answer": "Luja XIV.",
+      "accepted": null,
+      "options": [
+        "Luja XVI.",
+        "Luja XIII.",
+        "Luja XIV.",
+        "Franju I."
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-038",
+      "prompt": "Koji je grad bio prijestolnica Bizantskog Carstva?",
+      "image": null,
+      "answer": "Carigrad",
+      "accepted": null,
+      "options": [
+        "Atena",
+        "Carigrad",
+        "Solun",
+        "Antiohija"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-039",
+      "prompt": "Tko je sredinom 15. stoljeća u Europi uveo tisak pomičnim slovima?",
+      "image": null,
+      "answer": "Johannes Gutenberg",
+      "accepted": null,
+      "options": [
+        "Johannes Gutenberg",
+        "Martin Luther",
+        "Aldo Manuzio",
+        "William Caxton"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-040",
+      "prompt": "Tko je 1429. predvodio Francuze u oslobađanju Orléansa?",
+      "image": null,
+      "answer": "Ivana Orleanska",
+      "accepted": null,
+      "options": [
+        "Katarina Medici",
+        "Eleonora Akvitanska",
+        "Marija Antoaneta",
+        "Ivana Orleanska"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-041",
+      "prompt": "Tko je 1566. poginuo braneći Siget od Osmanlija?",
+      "image": null,
+      "answer": "Nikola Šubić Zrinski",
+      "accepted": null,
+      "options": [
+        "Petar Zrinski",
+        "Krsto Frankopan",
+        "Nikola Šubić Zrinski",
+        "Toma Erdődy"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-042",
+      "prompt": "Tko je prvi čovjek koji je stao na Mjesec?",
+      "image": null,
+      "answer": "Neil Armstrong",
+      "accepted": null,
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Michael Collins",
+        "Jurij Gagarin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-043",
+      "prompt": "Koji je državnik proveo 27 godina u zatvoru pa postao predsjednik Južnoafričke Republike?",
+      "image": null,
+      "answer": "Nelson Mandela",
+      "accepted": null,
+      "options": [
+        "Nelson Mandela",
+        "Desmond Tutu",
+        "Kofi Annan",
+        "Robert Mugabe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-044",
+      "prompt": "Tko je 1914. u Sarajevu ubio nadvojvodu Franju Ferdinanda?",
+      "image": null,
+      "answer": "Gavrilo Princip",
+      "accepted": null,
+      "options": [
+        "Nedeljko Čabrinović",
+        "Dragutin Dimitrijević Apis",
+        "Puniša Račić",
+        "Gavrilo Princip"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-045",
+      "prompt": "Kojim je mirom 1699. Osmansko Carstvo izgubilo veći dio Ugarske i Slavonije?",
+      "image": null,
+      "answer": "Mirom u Srijemskim Karlovcima",
+      "accepted": null,
+      "options": [
+        "Požarevačkim mirom",
+        "Svištovskim mirom",
+        "Mirom u Srijemskim Karlovcima",
+        "Mirom na ušću Žitve"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-046",
+      "prompt": "Tko je 1835. pokrenuo „Novine horvatske” i prilog „Danicu”?",
+      "image": null,
+      "answer": "Ljudevit Gaj",
+      "accepted": null,
+      "options": [
+        "Janko Drašković",
+        "Ljudevit Gaj",
+        "Ivan Mažuranić",
+        "Petar Preradović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-047",
+      "prompt": "Kako se zvao glavni grad Astečkog Carstva?",
+      "image": null,
+      "answer": "Tenochtitlán",
+      "accepted": null,
+      "options": [
+        "Tenochtitlán",
+        "Cuzco",
+        "Teotihuacán",
+        "Tikal"
+      ],
+      "funFact": "Na njegovim je ruševinama izgrađen današnji Ciudad de México.",
+      "placeholder": false
+    },
+    {
+      "id": "hq-048",
+      "prompt": "Tko je ujedinio mongolska plemena i osnovao Mongolsko Carstvo?",
+      "image": null,
+      "answer": "Džingis-kan",
+      "accepted": null,
+      "options": [
+        "Kublaj-kan",
+        "Timur",
+        "Batu-kan",
+        "Džingis-kan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-049",
+      "prompt": "Kojim je sporazumom 1995. okončan rat u Bosni i Hercegovini?",
+      "image": null,
+      "answer": "Daytonskim",
+      "accepted": null,
+      "options": [
+        "Erdutskim",
+        "Washingtonskim",
+        "Daytonskim",
+        "Vance-Owenovim planom"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-050",
+      "prompt": "Tko je bio prvi kancelar ujedinjene Njemačke 1871.?",
+      "image": null,
+      "answer": "Otto von Bismarck",
+      "accepted": null,
+      "options": [
+        "Paul von Hindenburg",
+        "Otto von Bismarck",
+        "Helmuth von Moltke",
+        "Klemens von Metternich"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

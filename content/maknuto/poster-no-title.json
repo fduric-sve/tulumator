@@ -1,0 +1,71 @@
+{
+  "roundType": "text-guess",
+  "id": "poster-no-title",
+  "category": "Slike",
+  "title": "Poster bez naslova",
+  "intro": "Poster je tu, naslova nema. Koji je to film?",
+  "timeLimitSeconds": 30,
+  "questions": [
+    {
+      "id": "pn-001",
+      "prompt": "Koji je ovo film?",
+      "image": "poster-1.svg",
+      "answer": "Titanic",
+      "accepted": [
+        "titanik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "pn-002",
+      "prompt": "Koji je ovo film?",
+      "image": "poster-2.svg",
+      "answer": "Alien",
+      "accepted": [
+        "osmi putnik",
+        "alien osmi putnik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "pn-003",
+      "prompt": "Koji je ovo film?",
+      "image": "poster-3.svg",
+      "answer": "Jurski park",
+      "accepted": [
+        "jurassic park"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "pn-004",
+      "prompt": "Koji je ovo film?",
+      "image": "poster-4.svg",
+      "answer": "Ralje",
+      "accepted": [
+        "jaws"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "pn-005",
+      "prompt": "Koji je ovo film?",
+      "image": "poster-5.svg",
+      "answer": "Shrek",
+      "accepted": [
+        "šrek"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    }
+  ]
+}

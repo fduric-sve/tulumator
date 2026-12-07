@@ -1,0 +1,563 @@
+{
+  "roundType": "order",
+  "id": "history-order",
+  "category": "Povijest",
+  "title": "Što je bilo prije",
+  "intro": "Poredaj od najstarijeg prema najnovijem.",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "ho-001",
+      "prompt": "Poredaj izume od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Tiskarski stroj",
+        "Wattov parni stroj",
+        "Telefon",
+        "Televizija",
+        "World Wide Web"
+      ],
+      "values": [
+        "oko 1450.",
+        "1769.",
+        "1876.",
+        "1920-e",
+        "1989."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-002",
+      "prompt": "Poredaj događaje od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Pad Zapadnog Rimskog Carstva",
+        "Krunidba Karla Velikog",
+        "Prvi križarski rat",
+        "Kolumbo stiže u Ameriku",
+        "Francuska revolucija"
+      ],
+      "values": [
+        "476.",
+        "800.",
+        "1096.",
+        "1492.",
+        "1789."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-003",
+      "prompt": "Poredaj događaje 20. stoljeća od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Potonuće Titanica",
+        "Oktobarska revolucija",
+        "Slom burze na Wall Streetu",
+        "Napad na Pearl Harbor",
+        "Slijetanje na Mjesec"
+      ],
+      "values": [
+        "1912.",
+        "1917.",
+        "1929.",
+        "1941.",
+        "1969."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-004",
+      "prompt": "Poredaj događaje iz hrvatske povijesti od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Krunidba kralja Tomislava",
+        "Zlatna bula Bele IV.",
+        "Sigetska bitka",
+        "Početak ilirskog pokreta",
+        "Međunarodno priznanje Hrvatske"
+      ],
+      "values": [
+        "925.",
+        "1242.",
+        "1566.",
+        "1835.",
+        "1992."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-005",
+      "prompt": "Poredaj građevine od najstarije.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Keopsova piramida",
+        "Partenon",
+        "Koloseum",
+        "Aja Sofija",
+        "Taj Mahal"
+      ],
+      "values": [
+        "oko 2560. pr. Kr.",
+        "438. pr. Kr.",
+        "80.",
+        "537.",
+        "1653."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-006",
+      "prompt": "Poredaj od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Prvi e-mail",
+        "Prvi poziv mobitelom",
+        "Game Boy",
+        "Google",
+        "iPhone"
+      ],
+      "values": [
+        "1971.",
+        "1973.",
+        "1989.",
+        "1998.",
+        "2007."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-007",
+      "prompt": "Poredaj ratove po godini početka, od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Peloponeski rat",
+        "Prvi punski rat",
+        "Stogodišnji rat",
+        "Tridesetogodišnji rat",
+        "Krimski rat"
+      ],
+      "values": [
+        "431. pr. Kr.",
+        "264. pr. Kr.",
+        "1337.",
+        "1618.",
+        "1853."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-008",
+      "prompt": "Poredaj umjetnička djela od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Mona Lisa",
+        "Noćna straža",
+        "Zvjezdana noć",
+        "Guernica",
+        "Warholove limenke juhe Campbell"
+      ],
+      "values": [
+        "oko 1503.",
+        "1642.",
+        "1889.",
+        "1937.",
+        "1962."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-009",
+      "prompt": "Poredaj osobe po godini rođenja, od najstarije.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Aristotel",
+        "Julije Cezar",
+        "Leonardo da Vinci",
+        "Galileo Galilei",
+        "Napoleon Bonaparte"
+      ],
+      "values": [
+        "384. pr. Kr.",
+        "100. pr. Kr.",
+        "1452.",
+        "1564.",
+        "1769."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-010",
+      "prompt": "Poredaj događaje iz hrvatske povijesti od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Bitka na Krbavskom polju",
+        "Bitka kod Siska",
+        "Hrvatsko-ugarska nagodba",
+        "Hrvatsko proljeće",
+        "Ulazak u Europsku uniju"
+      ],
+      "values": [
+        "1493.",
+        "1593.",
+        "1868.",
+        "1971.",
+        "2013."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-011",
+      "prompt": "Poredaj putovanja i otkrića od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Marco Polo kreće u Kinu",
+        "Vasco da Gama stiže u Indiju",
+        "Magellan kreće na put oko svijeta",
+        "James Cook stiže do Australije",
+        "Amundsen osvaja Južni pol"
+      ],
+      "values": [
+        "1271.",
+        "1498.",
+        "1519.",
+        "1770.",
+        "1911."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-012",
+      "prompt": "Poredaj svemirske pothvate od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Sputnik 1",
+        "Gagarinov let",
+        "Apollo 11 na Mjesecu",
+        "Prvi let Space Shuttlea",
+        "Lansiranje teleskopa Hubble"
+      ],
+      "values": [
+        "1957.",
+        "1961.",
+        "1969.",
+        "1981.",
+        "1990."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-013",
+      "prompt": "Poredaj vladare po početku vladavine, od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Aleksandar Veliki",
+        "August",
+        "Karlo Veliki",
+        "Luj XIV.",
+        "Kraljica Viktorija"
+      ],
+      "values": [
+        "336. pr. Kr.",
+        "27. pr. Kr.",
+        "768.",
+        "1643.",
+        "1837."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-014",
+      "prompt": "Poredaj događaje iz hrvatske kulture od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Bašćanska ploča",
+        "Tiskana Marulićeva „Judita”",
+        "Osnutak Sveučilišta u Zagrebu",
+        "Hrvatski postaje službeni jezik Sabora",
+        "Otvorenje zgrade HNK-a u Zagrebu"
+      ],
+      "values": [
+        "oko 1100.",
+        "1521.",
+        "1669.",
+        "1847.",
+        "1895."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-015",
+      "prompt": "Poredaj znanstvena otkrića i djela od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Kopernikov heliocentrični sustav",
+        "Newtonova „Principia”",
+        "Darwinovo „Podrijetlo vrsta”",
+        "Mendeljejevljev periodni sustav",
+        "Einsteinova opća teorija relativnosti"
+      ],
+      "values": [
+        "1543.",
+        "1687.",
+        "1859.",
+        "1869.",
+        "1915."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-016",
+      "prompt": "Poredaj izume i otkrića 19. i 20. stoljeća od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Dagerotipija",
+        "Edisonova žarulja",
+        "Benzov automobil",
+        "Prva kinoprojekcija braće Lumière",
+        "Otkriće penicilina"
+      ],
+      "values": [
+        "1839.",
+        "1879.",
+        "1886.",
+        "1895.",
+        "1928."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-017",
+      "prompt": "Poredaj događaje Hladnog rata od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Osnutak NATO-a",
+        "Početak Korejskog rata",
+        "Gradnja Berlinskog zida",
+        "Kubanska raketna kriza",
+        "Pad Berlinskog zida"
+      ],
+      "values": [
+        "1949.",
+        "1950.",
+        "1961.",
+        "1962.",
+        "1989."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-018",
+      "prompt": "Poredaj događaje iz hrvatske povijesti 20. stoljeća od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Atentat na Stjepana Radića",
+        "Osnutak Banovine Hrvatske",
+        "Univerzijada u Zagrebu",
+        "Prvi višestranački izbori",
+        "Operacija Oluja"
+      ],
+      "values": [
+        "1928.",
+        "1939.",
+        "1987.",
+        "1990.",
+        "1995."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-019",
+      "prompt": "Poredaj književna djela od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Božanstvena komedija",
+        "Don Quijote",
+        "Robinson Crusoe",
+        "Zločin i kazna",
+        "1984."
+      ],
+      "values": [
+        "oko 1320.",
+        "1605.",
+        "1719.",
+        "1866.",
+        "1949."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-020",
+      "prompt": "Poredaj događaje staroga vijeka od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Hamurabijev zakonik",
+        "Prve antičke olimpijske igre",
+        "Maratonska bitka",
+        "Smrt Aleksandra Velikog",
+        "Ubojstvo Julija Cezara"
+      ],
+      "values": [
+        "oko 1750. pr. Kr.",
+        "776. pr. Kr.",
+        "490. pr. Kr.",
+        "323. pr. Kr.",
+        "44. pr. Kr."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-021",
+      "prompt": "Poredaj sportske događaje od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Prve moderne Olimpijske igre",
+        "Prvo svjetsko nogometno prvenstvo",
+        "Zimske olimpijske igre u Sarajevu",
+        "Ivaniševićev naslov u Wimbledonu",
+        "Hrvatsko srebro na SP-u u Rusiji"
+      ],
+      "values": [
+        "1896.",
+        "1930.",
+        "1984.",
+        "2001.",
+        "2018."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-022",
+      "prompt": "Poredaj događaje iz povijesti glazbe od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Prvi album Beatlesa",
+        "Festival Woodstock",
+        "Početak emitiranja MTV-a",
+        "Koncert Live Aid",
+        "Pokretanje Spotifyja"
+      ],
+      "values": [
+        "1963.",
+        "1969.",
+        "1981.",
+        "1985.",
+        "2008."
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "ho-023",
+      "prompt": "Poredaj srednjovjekovne događaje od najstarijeg.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Muhamedova hidžra",
+        "Veliki crkveni raskol",
+        "Magna Carta",
+        "Crna smrt stiže u Europu",
+        "Pad Carigrada"
+      ],
+      "values": [
+        "622.",
+        "1054.",
+        "1215.",
+        "1347.",
+        "1453."
+      ],
+      "placeholder": false
+    }
+  ]
+}

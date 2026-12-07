@@ -1,0 +1,716 @@
+{
+  "roundType": "describe-badly",
+  "id": "describe-badly",
+  "mode": "solo",
+  "category": "Film i serije",
+  "title": "Loše opiši sam",
+  "intro": "Svatko dobije film i opiše ga što lošije. Ostali pogađaju.",
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 1,
+  "questions": [
+    {
+      "id": "db-001",
+      "prompt": null,
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "titanik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-002",
+      "prompt": null,
+      "image": null,
+      "answer": "Matrix",
+      "accepted": [
+        "the matrix"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-003",
+      "prompt": null,
+      "image": null,
+      "answer": "Shrek",
+      "accepted": [
+        "šrek"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-004",
+      "prompt": null,
+      "image": null,
+      "answer": "Kum",
+      "accepted": [
+        "the godfather",
+        "godfather"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-005",
+      "prompt": null,
+      "image": null,
+      "answer": "Ralje",
+      "accepted": [
+        "jaws"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-006",
+      "prompt": null,
+      "image": null,
+      "answer": "Sam u kući",
+      "accepted": [
+        "home alone"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-007",
+      "prompt": null,
+      "image": null,
+      "answer": "Kralj lavova",
+      "accepted": [
+        "lion king",
+        "the lion king"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-008",
+      "prompt": null,
+      "image": null,
+      "answer": "Gospodar prstenova",
+      "accepted": [
+        "lotr",
+        "lord of the rings"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-009",
+      "prompt": null,
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [
+        "hari poter"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-010",
+      "prompt": null,
+      "image": null,
+      "answer": "Ratovi zvijezda",
+      "accepted": [
+        "star wars",
+        "zvjezdani ratovi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-011",
+      "prompt": null,
+      "image": null,
+      "answer": "Jurski park",
+      "accepted": [
+        "jurassic park"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-012",
+      "prompt": null,
+      "image": null,
+      "answer": "Forrest Gump",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-013",
+      "prompt": null,
+      "image": null,
+      "answer": "Avatar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-014",
+      "prompt": null,
+      "image": null,
+      "answer": "Rocky",
+      "accepted": [
+        "roki"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-015",
+      "prompt": null,
+      "image": null,
+      "answer": "Terminator",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-016",
+      "prompt": null,
+      "image": null,
+      "answer": "Povratak u budućnost",
+      "accepted": [
+        "back to the future"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "db-017",
+      "prompt": null,
+      "image": null,
+      "answer": "Gladijator",
+      "accepted": [
+        "gladiator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-018",
+      "prompt": null,
+      "image": null,
+      "answer": "Pirati s Kariba",
+      "accepted": [
+        "pirates of the caribbean"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-019",
+      "prompt": null,
+      "image": null,
+      "answer": "Mamurluk",
+      "accepted": [
+        "hangover",
+        "the hangover"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-020",
+      "prompt": null,
+      "image": null,
+      "answer": "Potraga za Nemom",
+      "accepted": [
+        "finding nemo",
+        "nemo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-021",
+      "prompt": null,
+      "image": null,
+      "answer": "Spider-Man",
+      "accepted": [
+        "spiderman",
+        "čovjek pauk"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-022",
+      "prompt": null,
+      "image": null,
+      "answer": "Snježno kraljevstvo",
+      "accepted": [
+        "frozen"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-023",
+      "prompt": null,
+      "image": null,
+      "answer": "Tko pjeva zlo ne misli",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-024",
+      "prompt": null,
+      "image": null,
+      "answer": "Maratonci trče počasni krug",
+      "accepted": [
+        "maratonci"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-025",
+      "prompt": null,
+      "image": null,
+      "answer": "Vuk s Wall Streeta",
+      "accepted": [
+        "wolf of wall street",
+        "the wolf of wall street"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-026",
+      "prompt": null,
+      "image": null,
+      "answer": "Indiana Jones",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-027",
+      "prompt": null,
+      "image": null,
+      "answer": "Batman",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-028",
+      "prompt": null,
+      "image": null,
+      "answer": "Joker",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-029",
+      "prompt": null,
+      "image": null,
+      "answer": "Priča o igračkama",
+      "accepted": [
+        "toy story"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-030",
+      "prompt": null,
+      "image": null,
+      "answer": "Pakleni šund",
+      "accepted": [
+        "pulp fiction"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-031",
+      "prompt": null,
+      "image": null,
+      "answer": "Klub boraca",
+      "accepted": [
+        "fight club"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-032",
+      "prompt": null,
+      "image": null,
+      "answer": "Umri muški",
+      "accepted": [
+        "die hard"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-033",
+      "prompt": null,
+      "image": null,
+      "answer": "Osmi putnik",
+      "accepted": [
+        "alien"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-034",
+      "prompt": null,
+      "image": null,
+      "answer": "E.T.",
+      "accepted": [
+        "et"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-035",
+      "prompt": null,
+      "image": null,
+      "answer": "King Kong",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-036",
+      "prompt": null,
+      "image": null,
+      "answer": "Ljepotica i zvijer",
+      "accepted": [
+        "beauty and the beast"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-037",
+      "prompt": null,
+      "image": null,
+      "answer": "Pepeljuga",
+      "accepted": [
+        "cinderella"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-038",
+      "prompt": null,
+      "image": null,
+      "answer": "Aladin",
+      "accepted": [
+        "aladdin"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-039",
+      "prompt": null,
+      "image": null,
+      "answer": "Kung Fu Panda",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-040",
+      "prompt": null,
+      "image": null,
+      "answer": "Ledeno doba",
+      "accepted": [
+        "ice age"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-041",
+      "prompt": null,
+      "image": null,
+      "answer": "Madagaskar",
+      "accepted": [
+        "madagascar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-042",
+      "prompt": null,
+      "image": null,
+      "answer": "Početak",
+      "accepted": [
+        "inception"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-043",
+      "prompt": null,
+      "image": null,
+      "answer": "Interstellar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-044",
+      "prompt": null,
+      "image": null,
+      "answer": "Prljavi ples",
+      "accepted": [
+        "dirty dancing"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-045",
+      "prompt": null,
+      "image": null,
+      "answer": "Briljantin",
+      "accepted": [
+        "grease"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-046",
+      "prompt": null,
+      "image": null,
+      "answer": "Zgodna žena",
+      "accepted": [
+        "pretty woman"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-047",
+      "prompt": null,
+      "image": null,
+      "answer": "Top Gun",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-048",
+      "prompt": null,
+      "image": null,
+      "answer": "Nemoguća misija",
+      "accepted": [
+        "mission impossible"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-049",
+      "prompt": null,
+      "image": null,
+      "answer": "James Bond",
+      "accepted": [
+        "007",
+        "bond"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-050",
+      "prompt": null,
+      "image": null,
+      "answer": "Istjerivači duhova",
+      "accepted": [
+        "ghostbusters"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-051",
+      "prompt": null,
+      "image": null,
+      "answer": "Ljudi u crnom",
+      "accepted": [
+        "men in black"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-052",
+      "prompt": null,
+      "image": null,
+      "answer": "Iskupljenje u Shawshanku",
+      "accepted": [
+        "shawshank",
+        "the shawshank redemption"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-053",
+      "prompt": null,
+      "image": null,
+      "answer": "Parazit",
+      "accepted": [
+        "parasite"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-054",
+      "prompt": null,
+      "image": null,
+      "answer": "Igre gladi",
+      "accepted": [
+        "hunger games",
+        "the hunger games"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-055",
+      "prompt": null,
+      "image": null,
+      "answer": "Isijavanje",
+      "accepted": [
+        "shining",
+        "the shining"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-056",
+      "prompt": null,
+      "image": null,
+      "answer": "Ratatouille",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-057",
+      "prompt": null,
+      "image": null,
+      "answer": "Nebesa",
+      "accepted": [
+        "up"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-058",
+      "prompt": null,
+      "image": null,
+      "answer": "Tko to tamo peva",
+      "accepted": [
+        "ko to tamo peva"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-059",
+      "prompt": null,
+      "image": null,
+      "answer": "Balkanski špijun",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "db-060",
+      "prompt": null,
+      "image": null,
+      "answer": "Kako je počeo rat na mom otoku",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

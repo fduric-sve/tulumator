@@ -1,0 +1,632 @@
+{
+  "roundType": "whose-answer",
+  "id": "whose-answer",
+  "mode": "solo",
+  "category": "The gang",
+  "title": "Whose answer",
+  "intro": "Everyone answers anonymously, then you guess who wrote what.",
+  "timeLimitSeconds": 45,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "wa-001",
+      "prompt": "What is your worst habit?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-002",
+      "prompt": "What would be the first thing you'd buy after winning the lottery?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-003",
+      "prompt": "What is your funniest moment from school?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-004",
+      "prompt": "Which superpower would you choose?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-005",
+      "prompt": "What is the strangest food you love?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-006",
+      "prompt": "What would the title of your autobiography be?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-007",
+      "prompt": "Which little thing would you ban by law?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-008",
+      "prompt": "What do you spend more money on than you'd like to admit?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-009",
+      "prompt": "Which film or series could you watch for the hundredth time?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-010",
+      "prompt": "What did you want to be when you grew up?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-011",
+      "prompt": "What was your worst haircut or fashion phase?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-012",
+      "prompt": "What would you take to a desert island that is completely useless?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-013",
+      "prompt": "Which song do you secretly know by heart?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-014",
+      "prompt": "What is your best excuse for cancelling plans?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-015",
+      "prompt": "What can make you angry in three seconds?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-016",
+      "prompt": "What job would you do if pay didn't matter?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-017",
+      "prompt": "What is the strangest thing you have at home?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-018",
+      "prompt": "What do you always order at a restaurant?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-019",
+      "prompt": "What is the worst present you have ever received?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-020",
+      "prompt": "What are you convinced you're above average at?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-021",
+      "prompt": "What do you do when you're home alone and nobody's watching?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-022",
+      "prompt": "Which celebrity would you invite for a coffee?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-023",
+      "prompt": "What is the first thing you do when you get a day off?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-024",
+      "prompt": "What is your most useless skill?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-025",
+      "prompt": "What were you afraid of as a child?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-026",
+      "prompt": "Which smell would you put in a bottle?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-027",
+      "prompt": "What would be written on a T-shirt you had to wear for a whole year?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-028",
+      "prompt": "Which word or phrase would you remove from the language?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-029",
+      "prompt": "What is the silliest thing you've done to avoid an awkward conversation?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-030",
+      "prompt": "What would your café be called?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-031",
+      "prompt": "What is your favourite mild \"swear word\" you can say in front of Grandma?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-032",
+      "prompt": "What would you abolish first if you were prime minister for a day?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-033",
+      "prompt": "What was the silliest purchase of your life?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-034",
+      "prompt": "What would your band be called?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-035",
+      "prompt": "What do you always have in your pocket or bag?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-036",
+      "prompt": "Which little thing can fix your whole day?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-037",
+      "prompt": "Which food would you never, ever eat?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-038",
+      "prompt": "What would your dating app profile say in five words?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-039",
+      "prompt": "What is the worst job you've ever had?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-040",
+      "prompt": "What would you do if you were invisible for a day?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-041",
+      "prompt": "Which conspiracy theory do you half believe?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-042",
+      "prompt": "Which sound do you find the most disgusting?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-043",
+      "prompt": "What would you order for your last supper?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-044",
+      "prompt": "Which cartoon character describes you best?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-045",
+      "prompt": "What would you say to yourself ten years ago?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-046",
+      "prompt": "What is your unpopular opinion about food?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-047",
+      "prompt": "Which animal would you keep as a pet if there were no rules?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-048",
+      "prompt": "What is your favourite excuse for skipping the gym?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-049",
+      "prompt": "Which song would play every time you walk into a room?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-050",
+      "prompt": "What would you invent to make your life easier?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-051",
+      "prompt": "Which lie did you believe the longest as a child?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-052",
+      "prompt": "What does your perfect Sunday look like?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-053",
+      "prompt": "What would you never lend to anyone?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-054",
+      "prompt": "What good advice did you get and completely ignore?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-055",
+      "prompt": "What little thing are you unreasonably proud of?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-056",
+      "prompt": "What would be written on your statue in the town park?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-057",
+      "prompt": "Which Olympic event would you invent so you could win gold in it?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-058",
+      "prompt": "Which app on your phone steals the most of your time?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-059",
+      "prompt": "What annoys you most about other drivers?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-060",
+      "prompt": "What would you call your boat?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-061",
+      "prompt": "What would you do if your internet was cut off for a month from tomorrow?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-062",
+      "prompt": "What would be the first law on your own island?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

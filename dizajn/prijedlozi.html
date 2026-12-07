@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Party večer: tri smjera dizajna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Barlow:wght@500;700&family=Big+Shoulders+Display:wght@700;900&family=Caveat+Brush&family=Patrick+Hand&family=Rubik:wght@500;800&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; padding: 32px 24px 80px; background: #1b1b1f; color: #eee; font: 16px/1.5 system-ui, sans-serif; }
+  .dir { max-width: 1500px; margin: 0 auto 72px; }
+  .dir > h2 { margin: 0; font-size: 28px; }
+  .dir > p { margin: 4px 0 20px; max-width: 70ch; color: #b9b9c2; }
+  .row { display: grid; grid-template-columns: 1fr 1fr 190px; gap: 20px; align-items: start; }
+  @media (max-width: 1000px) { .row { grid-template-columns: 1fr; } .phone { max-width: 220px; } }
+
+  /* Shared skeleton. Sizes inside a screen are in cqw so the mock scales with its frame. */
+  .tv, .phone { container-type: inline-size; position: relative; overflow: hidden; border-radius: 10px; }
+  .tv { aspect-ratio: 16 / 9; }
+  .phone { aspect-ratio: 9 / 18; }
+  .tv > div, .phone > div { position: absolute; inset: 0; display: flex; flex-direction: column; box-sizing: border-box; }
+  ul, ol { list-style: none; margin: 0; padding: 0; }
+  .home { padding: 5cqw 6cqw; }
+  .home { padding: 3.5cqw 6cqw; }
+  .home .title { font-size: 9cqw; line-height: 0.95; }
+  .home nav { display: flex; flex-direction: column; gap: 1.1cqw; width: 34cqw; margin-top: 2.4cqw; }
+  .home nav b { padding: 0.9cqw 2.2cqw; font-size: 2.6cqw; }
+  .join { position: absolute; right: 6cqw; top: 6cqw; width: 19cqw; text-align: center; font-size: 1.8cqw; }
+  .qr { aspect-ratio: 1; margin-bottom: 1cqw; background: repeating-conic-gradient(currentColor 0 25%, transparent 0 50%) 0 0 / 2.4cqw 2.4cqw; }
+  .join strong { display: block; font-size: 4.6cqw; letter-spacing: 0.12em; line-height: 1.1; }
+  .players { position: absolute; right: 6cqw; bottom: 5cqw; display: flex; gap: 1cqw; font-size: 1.8cqw; }
+  .players li { padding: 0.5cqw 1.4cqw; }
+  .q { padding: 4cqw 6cqw; }
+  .q .meta { font-size: 2cqw; }
+  .q .timer { position: absolute; right: 6cqw; top: 3.4cqw; width: 8cqw; height: 8cqw; display: grid; place-items: center; font-size: 4.2cqw; }
+  .q h3 { margin: 3cqw 12cqw 0 0; font-size: 5.2cqw; line-height: 1.08; font-weight: inherit; }
+  .q ol { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6cqw; margin-top: auto; }
+  .q ol li { padding: 1.5cqw 2.2cqw; font-size: 3cqw; }
+  .scores { display: flex; gap: 3cqw; margin-top: 2.6cqw; font-size: 1.9cqw; }
+  .ph { padding: 9cqw 8cqw; gap: 5cqw; }
+  .ph header { display: flex; justify-content: space-between; font-size: 7cqw; }
+  .ph p { margin: 0; font-size: 9.5cqw; line-height: 1.15; }
+  .ph ol { display: flex; flex-direction: column; gap: 4.5cqw; margin-top: auto; }
+  .ph ol li { padding: 6cqw 7cqw; font-size: 8.5cqw; }
+
+  /* 1. Studio: a quiz show at night. */
+  .studio .tv > div, .studio .phone > div { color: #fff; font-family: Barlow, sans-serif; font-weight: 500;
+    background: conic-gradient(from 200deg at 20% -10%, #0000 0 8deg, #35d6ff26 9deg 15deg, #0000 16deg 30deg, #ffc62e22 31deg 36deg, #0000 37deg), radial-gradient(120% 90% at 50% 0%, #1c2f9a, #060b2a 70%); }
+  .studio .title, .studio h3, .studio nav b, .studio .timer, .studio .join strong, .studio ol li, .studio .ph p { font-family: 'Big Shoulders Display', sans-serif; font-weight: 900; text-transform: uppercase; }
+  .studio .title { color: #ffc62e; text-shadow: 0 0 4cqw #ffc62e66; }
+  .studio nav b, .studio ol li { background: linear-gradient(#2a46d8, #14218a); border: 0.25cqw solid #35d6ff; clip-path: polygon(3% 0, 100% 0, 97% 100%, 0 100%); padding-left: 3.4cqw; }
+  .studio nav b:first-child, .studio ol li.pick { background: linear-gradient(#ffd75e, #f0a400); border-color: #fff3c4; color: #1a1200; }
+  .studio .qr { color: #fff; } .studio .join strong { color: #35d6ff; }
+  .studio .players li { border-bottom: 0.4cqw solid #ff3d6e; }
+  .studio .meta, .studio .scores { color: #9db4ff; }
+  .studio .timer { border-radius: 50%; border: 0.6cqw solid #ff3d6e; box-shadow: 0 0 2.4cqw #ff3d6e; }
+  .studio .ph ol li { clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%); padding-left: 10cqw; }
+
+  /* 2. Ambalaža: flat colour blocks, thick outline, like an old sweets wrapper. */
+  .pack .tv > div, .pack .phone > div { background: #e8412c; color: #17130f; font-family: Rubik, sans-serif; font-weight: 500; }
+  .pack .q, .pack .ph { background: #0f8b8d !important; }
+  .pack .title { font-family: 'Bagel Fat One', sans-serif; color: #fff3d6; text-shadow: 0.7cqw 0.7cqw 0 #17130f; transform: rotate(-3deg); transform-origin: left; }
+  .pack nav b, .pack ol li, .pack .join, .pack .players li, .pack .timer { background: #fff3d6; border: 0.5cqw solid #17130f; border-radius: 1.6cqw; box-shadow: 0.6cqw 0.6cqw 0 #17130f; font-weight: 800; }
+  .pack nav b:first-child { background: #f7b500; }
+  .pack .join { padding: 1.4cqw; width: 17cqw; rotate: 3deg; }
+  .pack .players li:nth-child(odd) { background: #f7b500; }
+  .pack .meta, .pack .scores { color: #fff3d6; font-weight: 800; }
+  .pack h3, .pack .ph p { font-family: 'Bagel Fat One', sans-serif; color: #fff3d6; }
+  .pack .timer { border-radius: 50%; background: #f7b500; }
+  .pack ol li:nth-child(2) { background: #f7b500; } .pack ol li:nth-child(3) { background: #ff9ab0; } .pack ol li:nth-child(4) { background: #9fd8ff; }
+  .pack ol li.pick { translate: 0.4cqw 0.4cqw; box-shadow: 0.2cqw 0.2cqw 0 #17130f; outline: 0.5cqw solid #fff3d6; }
+  .pack .ph ol li, .pack .ph .join { border-width: 1.6cqw; border-radius: 5cqw; box-shadow: 1.8cqw 1.8cqw 0 #17130f; }
+  .pack .ph header { color: #fff3d6; font-weight: 800; }
+
+  /* 3. Bilježnica: a squared school notebook, pen and highlighter, like a pub quiz answer sheet. */
+  .note .tv > div, .note .phone > div { color: #1f3fae; font-family: 'Patrick Hand', cursive;
+    background: linear-gradient(90deg, #0000 4.6cqw, #e0313188 4.6cqw 4.9cqw, #0000 4.9cqw), linear-gradient(#9db8e855 1px, #0000 1px) 0 0 / 3cqw 3cqw, linear-gradient(90deg, #9db8e855 1px, #0000 1px) 0 0 / 3cqw 3cqw, #fbfbf4; }
+  .note .phone > div { background-size: auto, 8cqw 8cqw, 8cqw 8cqw, auto; }
+  .note .title, .note h3, .note .timer, .note .join strong, .note .ph p { font-family: 'Caveat Brush', cursive; }
+  .note .title { rotate: -2deg; transform-origin: left; text-decoration: underline wavy #e03131 0.5cqw; text-underline-offset: 1.4cqw; }
+  .note nav b, .note ol li, .note .players li { border: 0.35cqw solid #1f3fae; border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; font-weight: 400; background: #fbfbf4; }
+  .note nav b:first-child, .note ol li.pick { background: #fff04d; }
+  .note .join { color: #1f3fae; rotate: 2deg; padding: 1.4cqw; background: #fff; box-shadow: 0 0.6cqw 1.6cqw #0003; }
+  .note .join strong { color: #e03131; }
+  .note .timer { color: #e03131; border: 0.5cqw solid #e03131; border-radius: 48% 52% 55% 45% / 52% 46% 54% 48%; rotate: -6deg; }
+  .note .meta, .note .scores { color: #56627a; }
+  .note .scores li:first-child { background: linear-gradient(#0000 55%, #fff04d 55%); }
+  .note .ph ol li { border-width: 1cqw; }
+</style>
+</head>
+<body>
+<script>
+  const dirs = [
+    ['studio', '1. Studio', 'Kviz u TV studiju noću: reflektori, zlato i plavo, zbijena velika slova. Najviše „showa”, napeto i svečano.'],
+    ['pack', '2. Ambalaža', 'Ravne jake boje, debela crna linija i tvrda sjena, kao omot starih slatkiša. Najglasnije i najzaigranije; svaka polica igara može imati svoju boju.'],
+    ['note', '3. Bilježnica', 'Bilježnica na kockice, kemijska i marker, kao listić s pub kviza. Najtoplije i najosobnije; likovi i ikone bili bi crtani rukom.'],
+  ]
+  const answers = (pick) => ['Dinara', 'Sveti Jure', 'Vaganski vrh', 'Kamešnica'].map((a, i) => `<li${i === pick ? ' class="pick"' : ''}>${a}</li>`).join('')
+  document.body.innerHTML = dirs.map(([cls, name, text]) => `
+    <section class="dir ${cls}">
+      <h2>${name}</h2><p>${text}</p>
+      <div class="row">
+        <div class="tv"><div class="home">
+          <div class="title">Party<br>večer</div>
+          <nav><b>Remix party</b><b>Custom party</b><b>Single party</b><b>Postavke</b></nav>
+          <aside class="join"><div class="qr"></div>Soba<strong>KVRT</strong></aside>
+          <ul class="players"><li>Ana</li><li>Marko</li><li>Iva</li><li>Luka</li></ul>
+        </div></div>
+        <div class="tv"><div class="q">
+          <div class="meta">Zemljopis, pitanje 3 od 5</div><div class="timer">12</div>
+          <h3>Koji je najviši vrh Hrvatske?</h3>
+          <ol>${answers(-1)}</ol>
+          <ul class="scores"><li>Ana 2400</li><li>Marko 1900</li><li>Iva 1750</li><li>Luka 900</li></ul>
+        </div></div>
+        <div class="phone"><div class="ph">
+          <header><span>Iva</span><span>1750</span></header>
+          <p>Koji je najviši vrh Hrvatske?</p>
+          <ol>${answers(0)}</ol>
+        </div></div>
+      </div>
+    </section>`).join('')
+</script>
+</body>
+</html>

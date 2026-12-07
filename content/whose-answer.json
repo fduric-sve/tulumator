@@ -1,0 +1,632 @@
+{
+  "roundType": "whose-answer",
+  "id": "whose-answer",
+  "mode": "solo",
+  "category": "Ekipa",
+  "title": "Čiji je odgovor",
+  "intro": "Svi odgovaraju anonimno, a zatim se pogađa tko je što napisao.",
+  "timeLimitSeconds": 45,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "wa-001",
+      "prompt": "Koja ti je najgora navika?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-002",
+      "prompt": "Što bi bila tvoja prva kupnja nakon dobitka na lotu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-003",
+      "prompt": "Koji ti je najsmješniji trenutak iz škole?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-004",
+      "prompt": "Koju bi supermoć odabrao?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-005",
+      "prompt": "Koje je najčudnije jelo koje voliš?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-006",
+      "prompt": "Kako bi glasio naslov tvoje autobiografije?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-007",
+      "prompt": "Koju bi sitnicu zabranio zakonom?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-008",
+      "prompt": "Na što trošiš više novca nego što želiš priznati?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-009",
+      "prompt": "Koji film ili seriju možeš gledati po stoti put?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-010",
+      "prompt": "Što si kao dijete htio biti kad odrasteš?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-011",
+      "prompt": "Koja ti je bila najgora frizura ili modna faza?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-012",
+      "prompt": "Što bi ponio na pusti otok, a da je potpuno beskorisno?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-013",
+      "prompt": "Koju pjesmu potajno znaš napamet?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-014",
+      "prompt": "Koji ti je najbolji izgovor za otkazivanje dogovora?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-015",
+      "prompt": "Što te može razljutiti u tri sekunde?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-016",
+      "prompt": "Koji bi posao radio da plaća nije bitna?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-017",
+      "prompt": "Koja je najčudnija stvar koju imaš kod kuće?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-018",
+      "prompt": "Što uvijek naručiš u restoranu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-019",
+      "prompt": "Koji je najgori poklon koji si ikad dobio?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-020",
+      "prompt": "U čemu si uvjeren da si iznadprosječno dobar?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-021",
+      "prompt": "Što radiš kad si sam kod kuće i nitko ne gleda?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-022",
+      "prompt": "Koju bi slavnu osobu pozvao na kavu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-023",
+      "prompt": "Što prvo napraviš kad dobiješ slobodan dan?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-024",
+      "prompt": "Koja ti je najbeskorisnija vještina?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-025",
+      "prompt": "Čega si se bojao kao dijete?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-026",
+      "prompt": "Koji bi miris spremio u bočicu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-027",
+      "prompt": "Što bi pisalo na majici koju moraš nositi godinu dana?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-028",
+      "prompt": "Koju bi riječ ili frazu izbacio iz hrvatskog jezika?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-029",
+      "prompt": "Što je najgluplje što si napravio da izbjegneš neugodan razgovor?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-030",
+      "prompt": "Kako bi se zvao tvoj kafić?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-031",
+      "prompt": "Koja ti je najdraža psovka koja se smije reći pred bakom?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-032",
+      "prompt": "Što bi prvo ukinuo da si premijer na jedan dan?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-033",
+      "prompt": "Koja ti je bila najgluplja kupnja u životu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-034",
+      "prompt": "Kako bi se zvao tvoj bend?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-035",
+      "prompt": "Što uvijek imaš u džepu ili torbi?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-036",
+      "prompt": "Koja ti sitnica može popraviti cijeli dan?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-037",
+      "prompt": "Koje jelo nikad, ali baš nikad ne bi pojeo?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-038",
+      "prompt": "Kako bi u pet riječi glasio tvoj oglas na aplikaciji za upoznavanje?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-039",
+      "prompt": "Koji ti je najgori posao koji si ikad radio?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-040",
+      "prompt": "Što bi napravio da si na jedan dan nevidljiv?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-041",
+      "prompt": "U koju teoriju zavjere napola vjeruješ?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-042",
+      "prompt": "Koji ti je zvuk najodvratniji?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-043",
+      "prompt": "Što bi naručio za posljednju večeru?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-044",
+      "prompt": "Koji te lik iz crtića najbolje opisuje?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-045",
+      "prompt": "Što bi poručio sebi od prije deset godina?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-046",
+      "prompt": "Koje je tvoje nepopularno mišljenje o hrani?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-047",
+      "prompt": "Koju bi životinju držao kao ljubimca da nema nikakvih pravila?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-048",
+      "prompt": "Koji ti je najdraži izgovor da ne odeš u teretanu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-049",
+      "prompt": "Koja bi pjesma svirala svaki put kad uđeš u prostoriju?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-050",
+      "prompt": "Što bi izumio da si olakšaš život?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-051",
+      "prompt": "U koju si laž kao dijete najdulje vjerovao?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-052",
+      "prompt": "Kako izgleda tvoja savršena nedjelja?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-053",
+      "prompt": "Što nikad nikome ne bi posudio?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-054",
+      "prompt": "Koji si dobar savjet dobio i potpuno ignorirao?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-055",
+      "prompt": "Na koju si sitnicu neopravdano ponosan?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-056",
+      "prompt": "Što bi pisalo na tvom spomeniku u gradskom parku?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-057",
+      "prompt": "Koju bi olimpijsku disciplinu izmislio da u njoj osvojiš zlato?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-058",
+      "prompt": "Koja ti aplikacija na mobitelu krade najviše vremena?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-059",
+      "prompt": "Što te kod drugih vozača najviše živcira?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-060",
+      "prompt": "Kako bi nazvao svoj brod?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-061",
+      "prompt": "Što bi radio da ti sutra ukinu internet na mjesec dana?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wa-062",
+      "prompt": "Koji bi ti bio prvi zakon na vlastitom otoku?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

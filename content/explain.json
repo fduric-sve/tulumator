@@ -1,0 +1,1949 @@
+{
+  "roundType": "explain",
+  "id": "explain",
+  "mode": "pairs",
+  "title": "Objasni riječ",
+  "intro": "Jedan iz tima objašnjava riječ s mobitela, partner je upisuje. Zabranjeno je reći riječ ili njezin korijen. Što više riječi dok sat teče!",
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 2,
+  "verb": "objašnjava",
+  "questions": [
+    {
+      "id": "ex-001",
+      "prompt": null,
+      "image": null,
+      "answer": "Semafor",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-002",
+      "prompt": null,
+      "image": null,
+      "answer": "Burek",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-003",
+      "prompt": null,
+      "image": null,
+      "answer": "Tramvaj",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-004",
+      "prompt": null,
+      "image": null,
+      "answer": "Hladnjak",
+      "accepted": [
+        "frižider"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-005",
+      "prompt": null,
+      "image": null,
+      "answer": "Kišobran",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-006",
+      "prompt": null,
+      "image": null,
+      "answer": "Svjetionik",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-007",
+      "prompt": null,
+      "image": null,
+      "answer": "Sladoled",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-008",
+      "prompt": null,
+      "image": null,
+      "answer": "Maslina",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-009",
+      "prompt": null,
+      "image": null,
+      "answer": "Trajekt",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-010",
+      "prompt": null,
+      "image": null,
+      "answer": "Planinar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-011",
+      "prompt": null,
+      "image": null,
+      "answer": "Zubar",
+      "accepted": [
+        "stomatolog"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-012",
+      "prompt": null,
+      "image": null,
+      "answer": "Budilica",
+      "accepted": [
+        "alarm"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-013",
+      "prompt": null,
+      "image": null,
+      "answer": "Roštilj",
+      "accepted": [
+        "gradele"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-014",
+      "prompt": null,
+      "image": null,
+      "answer": "Kravata",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-015",
+      "prompt": null,
+      "image": null,
+      "answer": "Susjed",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-016",
+      "prompt": null,
+      "image": null,
+      "answer": "Autocesta",
+      "accepted": [
+        "autoput"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-017",
+      "prompt": null,
+      "image": null,
+      "answer": "Paprika",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-018",
+      "prompt": null,
+      "image": null,
+      "answer": "Zmaj",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-019",
+      "prompt": null,
+      "image": null,
+      "answer": "Knjižnica",
+      "accepted": [
+        "biblioteka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-020",
+      "prompt": null,
+      "image": null,
+      "answer": "Vatrogasac",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-021",
+      "prompt": null,
+      "image": null,
+      "answer": "Šator",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-022",
+      "prompt": null,
+      "image": null,
+      "answer": "Dalmatinac",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-023",
+      "prompt": null,
+      "image": null,
+      "answer": "Lubenica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-024",
+      "prompt": null,
+      "image": null,
+      "answer": "Nogometaš",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-025",
+      "prompt": null,
+      "image": null,
+      "answer": "Dizalo",
+      "accepted": [
+        "lift"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-026",
+      "prompt": null,
+      "image": null,
+      "answer": "Kaktus",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-027",
+      "prompt": null,
+      "image": null,
+      "answer": "Čokolada",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-028",
+      "prompt": null,
+      "image": null,
+      "answer": "Poštar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-029",
+      "prompt": null,
+      "image": null,
+      "answer": "Ručnik",
+      "accepted": [
+        "šugaman"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-030",
+      "prompt": null,
+      "image": null,
+      "answer": "Vulkan",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-031",
+      "prompt": null,
+      "image": null,
+      "answer": "Karneval",
+      "accepted": [
+        "maškare",
+        "fašnik"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-032",
+      "prompt": null,
+      "image": null,
+      "answer": "Gitara",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-033",
+      "prompt": null,
+      "image": null,
+      "answer": "Usisavač",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-034",
+      "prompt": null,
+      "image": null,
+      "answer": "Pingvin",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-035",
+      "prompt": null,
+      "image": null,
+      "answer": "Jastuk",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-036",
+      "prompt": null,
+      "image": null,
+      "answer": "Benzinska postaja",
+      "accepted": [
+        "benzinska",
+        "pumpa"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-037",
+      "prompt": null,
+      "image": null,
+      "answer": "Naočale",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-038",
+      "prompt": null,
+      "image": null,
+      "answer": "Rođendan",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-039",
+      "prompt": null,
+      "image": null,
+      "answer": "Mjesec",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-040",
+      "prompt": null,
+      "image": null,
+      "answer": "Snjegović",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-041",
+      "prompt": null,
+      "image": null,
+      "answer": "Pekara",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-042",
+      "prompt": null,
+      "image": null,
+      "answer": "Komarac",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-043",
+      "prompt": null,
+      "image": null,
+      "answer": "Kovčeg",
+      "accepted": [
+        "kofer"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-044",
+      "prompt": null,
+      "image": null,
+      "answer": "Daljinski upravljač",
+      "accepted": [
+        "daljinski"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-045",
+      "prompt": null,
+      "image": null,
+      "answer": "Kruna",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-046",
+      "prompt": null,
+      "image": null,
+      "answer": "Zagreb",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-047",
+      "prompt": null,
+      "image": null,
+      "answer": "Punica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-048",
+      "prompt": null,
+      "image": null,
+      "answer": "Ponedjeljak",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-049",
+      "prompt": null,
+      "image": null,
+      "answer": "Kredit",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-050",
+      "prompt": null,
+      "image": null,
+      "answer": "Selfie",
+      "accepted": [
+        "selfi"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-051",
+      "prompt": null,
+      "image": null,
+      "answer": "Mamurluk",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-052",
+      "prompt": null,
+      "image": null,
+      "answer": "Šef",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-053",
+      "prompt": null,
+      "image": null,
+      "answer": "Kladionica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-054",
+      "prompt": null,
+      "image": null,
+      "answer": "Godišnji odmor",
+      "accepted": [
+        "godišnji"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-055",
+      "prompt": null,
+      "image": null,
+      "answer": "Pršut",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-056",
+      "prompt": null,
+      "image": null,
+      "answer": "Bura",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-057",
+      "prompt": null,
+      "image": null,
+      "answer": "Lozinka",
+      "accepted": [
+        "šifra"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-058",
+      "prompt": null,
+      "image": null,
+      "answer": "Teretana",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-059",
+      "prompt": null,
+      "image": null,
+      "answer": "Kukuruz",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-060",
+      "prompt": null,
+      "image": null,
+      "answer": "Plaža",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-061",
+      "prompt": null,
+      "image": null,
+      "answer": "Frizer",
+      "accepted": [
+        "frizerka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-062",
+      "prompt": null,
+      "image": null,
+      "answer": "Šalabahter",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-063",
+      "prompt": null,
+      "image": null,
+      "answer": "Konobar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-064",
+      "prompt": null,
+      "image": null,
+      "answer": "Sarma",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-065",
+      "prompt": null,
+      "image": null,
+      "answer": "Pauk-služba",
+      "accepted": [
+        "pauk"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-066",
+      "prompt": null,
+      "image": null,
+      "answer": "Gužva",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-067",
+      "prompt": null,
+      "image": null,
+      "answer": "Rakija",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-068",
+      "prompt": null,
+      "image": null,
+      "answer": "Baka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-069",
+      "prompt": null,
+      "image": null,
+      "answer": "Svadba",
+      "accepted": [
+        "vjenčanje"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-070",
+      "prompt": null,
+      "image": null,
+      "answer": "Trač",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-071",
+      "prompt": null,
+      "image": null,
+      "answer": "Radijator",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-072",
+      "prompt": null,
+      "image": null,
+      "answer": "Puž",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-073",
+      "prompt": null,
+      "image": null,
+      "answer": "Ležaljka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-074",
+      "prompt": null,
+      "image": null,
+      "answer": "Suncobran",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-075",
+      "prompt": null,
+      "image": null,
+      "answer": "Kum",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-076",
+      "prompt": null,
+      "image": null,
+      "answer": "Plaća",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-077",
+      "prompt": null,
+      "image": null,
+      "answer": "Stanarina",
+      "accepted": [
+        "najamnina",
+        "najam"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-078",
+      "prompt": null,
+      "image": null,
+      "answer": "Parking",
+      "accepted": [
+        "parkiralište"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-079",
+      "prompt": null,
+      "image": null,
+      "answer": "Hrkanje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-080",
+      "prompt": null,
+      "image": null,
+      "answer": "Štucanje",
+      "accepted": [
+        "štucavica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-081",
+      "prompt": null,
+      "image": null,
+      "answer": "Dijeta",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-082",
+      "prompt": null,
+      "image": null,
+      "answer": "Horoskop",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-083",
+      "prompt": null,
+      "image": null,
+      "answer": "Lutrija",
+      "accepted": [
+        "loto"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-084",
+      "prompt": null,
+      "image": null,
+      "answer": "Bankomat",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-085",
+      "prompt": null,
+      "image": null,
+      "answer": "Brucoš",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-086",
+      "prompt": null,
+      "image": null,
+      "answer": "Influencer",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-087",
+      "prompt": null,
+      "image": null,
+      "answer": "Vikendica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-088",
+      "prompt": null,
+      "image": null,
+      "answer": "Putovnica",
+      "accepted": [
+        "pasoš"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-089",
+      "prompt": null,
+      "image": null,
+      "answer": "Jež",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-090",
+      "prompt": null,
+      "image": null,
+      "answer": "Galeb",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-091",
+      "prompt": null,
+      "image": null,
+      "answer": "Klokan",
+      "accepted": [
+        "kengur"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-092",
+      "prompt": null,
+      "image": null,
+      "answer": "Duga",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-093",
+      "prompt": null,
+      "image": null,
+      "answer": "Potres",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-094",
+      "prompt": null,
+      "image": null,
+      "answer": "Jeka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-095",
+      "prompt": null,
+      "image": null,
+      "answer": "Mikrovalna pećnica",
+      "accepted": [
+        "mikrovalna"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-096",
+      "prompt": null,
+      "image": null,
+      "answer": "Ljestve",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-097",
+      "prompt": null,
+      "image": null,
+      "answer": "Čekić",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-098",
+      "prompt": null,
+      "image": null,
+      "answer": "Metla",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-099",
+      "prompt": null,
+      "image": null,
+      "answer": "Slavina",
+      "accepted": [
+        "pipa"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-100",
+      "prompt": null,
+      "image": null,
+      "answer": "Tepih",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-101",
+      "prompt": null,
+      "image": null,
+      "answer": "Čačkalica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-102",
+      "prompt": null,
+      "image": null,
+      "answer": "Kokice",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-103",
+      "prompt": null,
+      "image": null,
+      "answer": "Krafna",
+      "accepted": [
+        "krafne"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-104",
+      "prompt": null,
+      "image": null,
+      "answer": "Ajvar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-105",
+      "prompt": null,
+      "image": null,
+      "answer": "Vegeta",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-106",
+      "prompt": null,
+      "image": null,
+      "answer": "Kviz",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-107",
+      "prompt": null,
+      "image": null,
+      "answer": "Navijač",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-108",
+      "prompt": null,
+      "image": null,
+      "answer": "Sudac",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-109",
+      "prompt": null,
+      "image": null,
+      "answer": "Jedanaesterac",
+      "accepted": [
+        "penal"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-110",
+      "prompt": null,
+      "image": null,
+      "answer": "Maraton",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-111",
+      "prompt": null,
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-112",
+      "prompt": null,
+      "image": null,
+      "answer": "Velebit",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-113",
+      "prompt": null,
+      "image": null,
+      "answer": "Nikola Tesla",
+      "accepted": [
+        "Tesla"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-114",
+      "prompt": null,
+      "image": null,
+      "answer": "Djed Mraz",
+      "accepted": [
+        "Djed Božićnjak"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-115",
+      "prompt": null,
+      "image": null,
+      "answer": "Vampir",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-116",
+      "prompt": null,
+      "image": null,
+      "answer": "Gusar",
+      "accepted": [
+        "pirat"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-117",
+      "prompt": null,
+      "image": null,
+      "answer": "Astronaut",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-118",
+      "prompt": null,
+      "image": null,
+      "answer": "Detektiv",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-119",
+      "prompt": null,
+      "image": null,
+      "answer": "Carina",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-120",
+      "prompt": null,
+      "image": null,
+      "answer": "Sjena",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-121",
+      "prompt": null,
+      "image": null,
+      "answer": "Kontrolor",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-122",
+      "prompt": null,
+      "image": null,
+      "answer": "Punjač",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-123",
+      "prompt": null,
+      "image": null,
+      "answer": "Tava",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-124",
+      "prompt": null,
+      "image": null,
+      "answer": "Bunar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-125",
+      "prompt": null,
+      "image": null,
+      "answer": "Dimnjak",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-126",
+      "prompt": null,
+      "image": null,
+      "answer": "Stepenice",
+      "accepted": [
+        "stube"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-127",
+      "prompt": null,
+      "image": null,
+      "answer": "Križaljka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-128",
+      "prompt": null,
+      "image": null,
+      "answer": "Razglednica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-129",
+      "prompt": null,
+      "image": null,
+      "answer": "Suvenir",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-130",
+      "prompt": null,
+      "image": null,
+      "answer": "Napojnica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-131",
+      "prompt": null,
+      "image": null,
+      "answer": "Popust",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-132",
+      "prompt": null,
+      "image": null,
+      "answer": "Rasprodaja",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-133",
+      "prompt": null,
+      "image": null,
+      "answer": "Mirovina",
+      "accepted": [
+        "penzija"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-134",
+      "prompt": null,
+      "image": null,
+      "answer": "Štrajk",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-135",
+      "prompt": null,
+      "image": null,
+      "answer": "Otkaz",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-136",
+      "prompt": null,
+      "image": null,
+      "answer": "Bolovanje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-137",
+      "prompt": null,
+      "image": null,
+      "answer": "Životopis",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-138",
+      "prompt": null,
+      "image": null,
+      "answer": "Gradonačelnik",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-139",
+      "prompt": null,
+      "image": null,
+      "answer": "Izbori",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-140",
+      "prompt": null,
+      "image": null,
+      "answer": "Kružni tok",
+      "accepted": [
+        "rotor"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-141",
+      "prompt": null,
+      "image": null,
+      "answer": "Cestarina",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-142",
+      "prompt": null,
+      "image": null,
+      "answer": "Autostoper",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-143",
+      "prompt": null,
+      "image": null,
+      "answer": "Traktor",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-144",
+      "prompt": null,
+      "image": null,
+      "answer": "Strašilo",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-145",
+      "prompt": null,
+      "image": null,
+      "answer": "Vinograd",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-146",
+      "prompt": null,
+      "image": null,
+      "answer": "Tavan",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-147",
+      "prompt": null,
+      "image": null,
+      "answer": "Utičnica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-148",
+      "prompt": null,
+      "image": null,
+      "answer": "Žarulja",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-149",
+      "prompt": null,
+      "image": null,
+      "answer": "Glačalo",
+      "accepted": [
+        "pegla"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-150",
+      "prompt": null,
+      "image": null,
+      "answer": "Vješalica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-151",
+      "prompt": null,
+      "image": null,
+      "answer": "Papuče",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-152",
+      "prompt": null,
+      "image": null,
+      "answer": "Japanke",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-153",
+      "prompt": null,
+      "image": null,
+      "answer": "Pidžama",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-154",
+      "prompt": null,
+      "image": null,
+      "answer": "Patentni zatvarač",
+      "accepted": [
+        "zatvarač",
+        "ciferšlus"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-155",
+      "prompt": null,
+      "image": null,
+      "answer": "Perika",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-156",
+      "prompt": null,
+      "image": null,
+      "answer": "Žulj",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-157",
+      "prompt": null,
+      "image": null,
+      "answer": "Flaster",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-158",
+      "prompt": null,
+      "image": null,
+      "answer": "Alergija",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-159",
+      "prompt": null,
+      "image": null,
+      "answer": "Nesanica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-160",
+      "prompt": null,
+      "image": null,
+      "answer": "Škakljanje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-161",
+      "prompt": null,
+      "image": null,
+      "answer": "Kompliment",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-162",
+      "prompt": null,
+      "image": null,
+      "answer": "Oklada",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-163",
+      "prompt": null,
+      "image": null,
+      "answer": "Nadimak",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-164",
+      "prompt": null,
+      "image": null,
+      "answer": "Blizanci",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-165",
+      "prompt": null,
+      "image": null,
+      "answer": "Svekrva",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-166",
+      "prompt": null,
+      "image": null,
+      "answer": "Medeni mjesec",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-167",
+      "prompt": null,
+      "image": null,
+      "answer": "Krtica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-168",
+      "prompt": null,
+      "image": null,
+      "answer": "Šišmiš",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-169",
+      "prompt": null,
+      "image": null,
+      "answer": "Roda",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-170",
+      "prompt": null,
+      "image": null,
+      "answer": "Meduza",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-171",
+      "prompt": null,
+      "image": null,
+      "answer": "Lijenčina",
+      "accepted": [
+        "ljenjivac"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-172",
+      "prompt": null,
+      "image": null,
+      "answer": "Bubamara",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-173",
+      "prompt": null,
+      "image": null,
+      "answer": "Krpelj",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-174",
+      "prompt": null,
+      "image": null,
+      "answer": "Magla",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-175",
+      "prompt": null,
+      "image": null,
+      "answer": "Lavina",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-176",
+      "prompt": null,
+      "image": null,
+      "answer": "Pomrčina",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-177",
+      "prompt": null,
+      "image": null,
+      "answer": "Špilja",
+      "accepted": [
+        "pećina"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-178",
+      "prompt": null,
+      "image": null,
+      "answer": "Slap",
+      "accepted": [
+        "vodopad"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-179",
+      "prompt": null,
+      "image": null,
+      "answer": "Ekvator",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-180",
+      "prompt": null,
+      "image": null,
+      "answer": "Venecija",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-181",
+      "prompt": null,
+      "image": null,
+      "answer": "Plitvička jezera",
+      "accepted": [
+        "plitvice"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-182",
+      "prompt": null,
+      "image": null,
+      "answer": "Luka Modrić",
+      "accepted": [
+        "modrić"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-183",
+      "prompt": null,
+      "image": null,
+      "answer": "Autogol",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-184",
+      "prompt": null,
+      "image": null,
+      "answer": "Poluvrijeme",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-185",
+      "prompt": null,
+      "image": null,
+      "answer": "Žičara",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-186",
+      "prompt": null,
+      "image": null,
+      "answer": "Trampolin",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-187",
+      "prompt": null,
+      "image": null,
+      "answer": "Vatromet",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-188",
+      "prompt": null,
+      "image": null,
+      "answer": "Harmonika",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-189",
+      "prompt": null,
+      "image": null,
+      "answer": "Klapa",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-190",
+      "prompt": null,
+      "image": null,
+      "answer": "Titlovi",
+      "accepted": [
+        "titl"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-191",
+      "prompt": null,
+      "image": null,
+      "answer": "Sapunica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-192",
+      "prompt": null,
+      "image": null,
+      "answer": "Vremenska prognoza",
+      "accepted": [
+        "prognoza"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-193",
+      "prompt": null,
+      "image": null,
+      "answer": "Kaskader",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-194",
+      "prompt": null,
+      "image": null,
+      "answer": "Sirena",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-195",
+      "prompt": null,
+      "image": null,
+      "answer": "Jednorog",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-196",
+      "prompt": null,
+      "image": null,
+      "answer": "Mumija",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-197",
+      "prompt": null,
+      "image": null,
+      "answer": "Vremeplov",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-198",
+      "prompt": null,
+      "image": null,
+      "answer": "Globus",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-199",
+      "prompt": null,
+      "image": null,
+      "answer": "Ekskurzija",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-200",
+      "prompt": null,
+      "image": null,
+      "answer": "Cimer",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-201",
+      "prompt": null,
+      "image": null,
+      "answer": "Čvarci",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-202",
+      "prompt": null,
+      "image": null,
+      "answer": "Kremšnita",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-203",
+      "prompt": null,
+      "image": null,
+      "answer": "Gulaš",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-204",
+      "prompt": null,
+      "image": null,
+      "answer": "Češnjak",
+      "accepted": [
+        "bijeli luk"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-205",
+      "prompt": null,
+      "image": null,
+      "answer": "Gemišt",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    }
+  ]
+}

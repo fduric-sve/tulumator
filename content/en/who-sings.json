@@ -1,0 +1,911 @@
+{
+  "roundType": "choice",
+  "id": "who-sings",
+  "category": "Music",
+  "title": "Who sings it",
+  "intro": "The song title is on screen. Who performs it?",
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "sg-001",
+      "prompt": "Who wrote and first recorded the song “Hallelujah”?",
+      "image": null,
+      "answer": "Leonard Cohen",
+      "accepted": null,
+      "options": [
+        "Jeff Buckley",
+        "Bob Dylan",
+        "Leonard Cohen",
+        "Nick Cave"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "sg-002",
+      "prompt": "Who sings the song “Cesarica”?",
+      "image": null,
+      "answer": "Oliver Dragojević",
+      "accepted": null,
+      "options": [
+        "Gibonni",
+        "Mišo Kovač",
+        "Oliver Dragojević",
+        "Petar Grašo"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "sg-003",
+      "prompt": "Who sings the song “Balkan”?",
+      "image": null,
+      "answer": "Azra",
+      "accepted": null,
+      "options": [
+        "Film",
+        "Haustor",
+        "Prljavo kazalište",
+        "Azra"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "sg-004",
+      "prompt": "Who sings the song “Mi plešemo”?",
+      "image": null,
+      "answer": "Prljavo kazalište",
+      "accepted": null,
+      "options": [
+        "Azra",
+        "Film",
+        "Prljavo kazalište",
+        "Parni valjak"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "sg-005",
+      "prompt": "Who sings the song “Ena”?",
+      "image": null,
+      "answer": "Haustor",
+      "accepted": null,
+      "options": [
+        "Azra",
+        "Idoli",
+        "Haustor",
+        "Film"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "sg-006",
+      "prompt": "Who made the song “Respect” famous in 1967?",
+      "image": null,
+      "answer": "Aretha Franklin",
+      "accepted": null,
+      "options": [
+        "Otis Redding",
+        "Tina Turner",
+        "Diana Ross",
+        "Aretha Franklin"
+      ],
+      "funFact": "The song was written and first recorded by Otis Redding.",
+      "placeholder": true
+    },
+    {
+      "id": "sg-007",
+      "prompt": "Who had a worldwide hit in 1990 with the song “Nothing Compares 2 U”?",
+      "image": null,
+      "answer": "Sinéad O’Connor",
+      "accepted": null,
+      "options": [
+        "Prince",
+        "Sinéad O’Connor",
+        "Annie Lennox",
+        "Kate Bush"
+      ],
+      "funFact": "The song was written by Prince.",
+      "placeholder": true
+    },
+    {
+      "id": "sg-008",
+      "prompt": "Who sings the song “Space Oddity”?",
+      "image": null,
+      "answer": "David Bowie",
+      "accepted": null,
+      "options": [
+        "David Bowie",
+        "Elton John",
+        "Lou Reed",
+        "Pink Floyd"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "sg-009",
+      "prompt": "Who sings the song “Zombie”?",
+      "image": null,
+      "answer": "The Cranberries",
+      "accepted": null,
+      "options": [
+        "The Cranberries",
+        "Garbage",
+        "No Doubt",
+        "Alanis Morissette"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "sg-010",
+      "prompt": "Who sings the song “Wonderwall”?",
+      "image": null,
+      "answer": "Oasis",
+      "accepted": null,
+      "options": [
+        "Blur",
+        "Oasis",
+        "Coldplay",
+        "The Verve"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "sg-011",
+      "prompt": "Who sings the song “Moja štikla”?",
+      "image": null,
+      "answer": "Severina",
+      "accepted": null,
+      "options": [
+        "Jelena Rozga",
+        "Severina",
+        "Nina Badrić",
+        "Vanna"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-012",
+      "prompt": "Who sings the song “Ostala si uvijek ista”?",
+      "image": null,
+      "answer": "Mišo Kovač",
+      "accepted": null,
+      "options": [
+        "Mišo Kovač",
+        "Oliver Dragojević",
+        "Zlatko Pejaković",
+        "Tomislav Ivčić"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-013",
+      "prompt": "Who sings the song “Jesen u meni”?",
+      "image": null,
+      "answer": "Parni valjak",
+      "accepted": null,
+      "options": [
+        "Prljavo kazalište",
+        "Crvena jabuka",
+        "Novi fosili",
+        "Parni valjak"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-014",
+      "prompt": "Who sings the song “Milena”?",
+      "image": null,
+      "answer": "Novi fosili",
+      "accepted": null,
+      "options": [
+        "Magazin",
+        "Srebrna krila",
+        "Novi fosili",
+        "Riva"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-015",
+      "prompt": "Who sings the song “Lipe cvatu”?",
+      "image": null,
+      "answer": "Bijelo dugme",
+      "accepted": null,
+      "options": [
+        "Riblja čorba",
+        "Bijelo dugme",
+        "Parni valjak",
+        "Crvena jabuka"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-016",
+      "prompt": "Who sings the song “Sve bi seke ljubile mornare”?",
+      "image": null,
+      "answer": "Magazin",
+      "accepted": null,
+      "options": [
+        "Magazin",
+        "Novi fosili",
+        "Srebrna krila",
+        "Đavoli"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-017",
+      "prompt": "Who sings the song “Moji drugovi”?",
+      "image": null,
+      "answer": "Bajaga i Instruktori",
+      "accepted": null,
+      "options": [
+        "Riblja čorba",
+        "Plavi orkestar",
+        "Zabranjeno pušenje",
+        "Bajaga i Instruktori"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-018",
+      "prompt": "Who sings the song “Bolje biti pijan nego star”?",
+      "image": null,
+      "answer": "Plavi orkestar",
+      "accepted": null,
+      "options": [
+        "Crvena jabuka",
+        "Zabranjeno pušenje",
+        "Plavi orkestar",
+        "Hari Mata Hari"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-019",
+      "prompt": "Who sings the song “Činim pravu stvar”?",
+      "image": null,
+      "answer": "Gibonni",
+      "accepted": null,
+      "options": [
+        "Petar Grašo",
+        "Gibonni",
+        "Tony Cetinski",
+        "Massimo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-020",
+      "prompt": "Who sings the song “Čarobno jutro”?",
+      "image": null,
+      "answer": "Nina Badrić",
+      "accepted": null,
+      "options": [
+        "Nina Badrić",
+        "Vanna",
+        "Severina",
+        "Josipa Lisac"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-021",
+      "prompt": "Who sings the song “Rolling in the Deep”?",
+      "image": null,
+      "answer": "Adele",
+      "accepted": null,
+      "options": [
+        "Amy Winehouse",
+        "Duffy",
+        "Lana Del Rey",
+        "Adele"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-022",
+      "prompt": "Who sings the song “Like a Prayer”?",
+      "image": null,
+      "answer": "Madonna",
+      "accepted": null,
+      "options": [
+        "Cyndi Lauper",
+        "Whitney Houston",
+        "Madonna",
+        "Kylie Minogue"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-023",
+      "prompt": "Who sings the song “Purple Rain”?",
+      "image": null,
+      "answer": "Prince",
+      "accepted": null,
+      "options": [
+        "Michael Jackson",
+        "Prince",
+        "Lenny Kravitz",
+        "Stevie Wonder"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-024",
+      "prompt": "Who sings the song “Sweet Child o' Mine”?",
+      "image": null,
+      "answer": "Guns N' Roses",
+      "accepted": null,
+      "options": [
+        "Guns N' Roses",
+        "Aerosmith",
+        "Bon Jovi",
+        "Metallica"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-025",
+      "prompt": "Who sings the song “I Want It That Way”?",
+      "image": null,
+      "answer": "Backstreet Boys",
+      "accepted": null,
+      "options": [
+        "NSYNC",
+        "Take That",
+        "Westlife",
+        "Backstreet Boys"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-026",
+      "prompt": "Who sings the song “Bad Romance”?",
+      "image": null,
+      "answer": "Lady Gaga",
+      "accepted": null,
+      "options": [
+        "Katy Perry",
+        "Rihanna",
+        "Lady Gaga",
+        "Kesha"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-027",
+      "prompt": "Who sings the song “Zaustavite Zemlju”?",
+      "image": null,
+      "answer": "Prljavo kazalište",
+      "accepted": null,
+      "options": [
+        "Dino Merlin",
+        "Boris Novković",
+        "Prljavo kazalište",
+        "Jasmin Stavros"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-028",
+      "prompt": "Who sings the song “Ti si mi u krvi”?",
+      "image": null,
+      "answer": "Zdravko Čolić",
+      "accepted": null,
+      "options": [
+        "Zdravko Čolić",
+        "Kemal Monteno",
+        "Dino Merlin",
+        "Oliver Dragojević"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-029",
+      "prompt": "Who sings the song “Hajde da ludujemo”?",
+      "image": null,
+      "answer": "Tajči",
+      "accepted": null,
+      "options": [
+        "Severina",
+        "Tajči",
+        "Doris Dragović",
+        "Josipa Lisac"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-030",
+      "prompt": "Who sings the song “Zamisli život u ritmu muzike za ples”?",
+      "image": null,
+      "answer": "Film",
+      "accepted": null,
+      "options": [
+        "Haustor",
+        "Azra",
+        "Električni orgazam",
+        "Film"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-031",
+      "prompt": "Who sings the song “Lutka sa naslovne strane”?",
+      "image": null,
+      "answer": "Riblja čorba",
+      "accepted": null,
+      "options": [
+        "Bijelo dugme",
+        "Riblja čorba",
+        "Bajaga i Instruktori",
+        "Azra"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-032",
+      "prompt": "Who sings the song “Krivo je more”?",
+      "image": null,
+      "answer": "Divlje jagode",
+      "accepted": null,
+      "options": [
+        "Crvena jabuka",
+        "Parni valjak",
+        "Divlje jagode",
+        "Plavi orkestar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-033",
+      "prompt": "Who sings the song “Stranac u noći”?",
+      "image": null,
+      "answer": "Massimo",
+      "accepted": null,
+      "options": [
+        "Massimo",
+        "Tony Cetinski",
+        "Gibonni",
+        "Jacques Houdek"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-034",
+      "prompt": "Who sings the song “Tek je 12 sati”?",
+      "image": null,
+      "answer": "ET",
+      "accepted": null,
+      "options": [
+        "Divas",
+        "Magazin",
+        "Feminnem",
+        "ET"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-035",
+      "prompt": "Who sings the song “Nije u šoldima sve”?",
+      "image": null,
+      "answer": "Mladen Grdović",
+      "accepted": null,
+      "options": [
+        "Mišo Kovač",
+        "Mladen Grdović",
+        "Jasmin Stavros",
+        "Zlatko Pejaković"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-036",
+      "prompt": "Who sings the song “Tvoja zemlja”?",
+      "image": null,
+      "answer": "Vice Vukov",
+      "accepted": null,
+      "options": [
+        "Ivo Robić",
+        "Arsen Dedić",
+        "Vice Vukov",
+        "Krunoslav Kićo Slabinac"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-037",
+      "prompt": "Who sings the song “Bižuterija”?",
+      "image": null,
+      "answer": "Jelena Rozga",
+      "accepted": null,
+      "options": [
+        "Jelena Rozga",
+        "Severina",
+        "Lana Jurčević",
+        "Maja Šuput"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-038",
+      "prompt": "Who sings the song “Željo moja”?",
+      "image": null,
+      "answer": "Doris Dragović",
+      "accepted": null,
+      "options": [
+        "Tereza Kesovija",
+        "Neda Ukraden",
+        "Josipa Lisac",
+        "Doris Dragović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-039",
+      "prompt": "Who sings the song “Zimmer frei”?",
+      "image": null,
+      "answer": "Hladno pivo",
+      "accepted": null,
+      "options": [
+        "Let 3",
+        "Hladno pivo",
+        "Psihomodo pop",
+        "TBF"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-040",
+      "prompt": "Who sings the song “Nostalgična”?",
+      "image": null,
+      "answer": "TBF",
+      "accepted": null,
+      "options": [
+        "Elemental",
+        "Hladno pivo",
+        "TBF",
+        "Dubioza kolektiv"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-041",
+      "prompt": "Who sings the song “Ja sam budućnost”?",
+      "image": null,
+      "answer": "Majke",
+      "accepted": null,
+      "options": [
+        "Majke",
+        "Psihomodo pop",
+        "Let 3",
+        "Hladno pivo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-042",
+      "prompt": "Who sings the song “Ako te pitaju”?",
+      "image": null,
+      "answer": "Petar Grašo",
+      "accepted": null,
+      "options": [
+        "Tony Cetinski",
+        "Goran Karan",
+        "Gibonni",
+        "Petar Grašo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-043",
+      "prompt": "Who sings the song “Tonka”?",
+      "image": null,
+      "answer": "Daleka obala",
+      "accepted": null,
+      "options": [
+        "Đavoli",
+        "Daleka obala",
+        "Crvena jabuka",
+        "Novi fosili"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-044",
+      "prompt": "Who sings the song “Mile voli disko”?",
+      "image": null,
+      "answer": "Lepa Brena",
+      "accepted": null,
+      "options": [
+        "Vesna Zmijanac",
+        "Zorica Brunclik",
+        "Lepa Brena",
+        "Neda Ukraden"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-045",
+      "prompt": "Who sings the song “Ne lomite mi bagrenje”?",
+      "image": null,
+      "answer": "Đorđe Balašević",
+      "accepted": null,
+      "options": [
+        "Đorđe Balašević",
+        "Zdravko Čolić",
+        "Kemal Monteno",
+        "Arsen Dedić"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-046",
+      "prompt": "Who sings the song “Molitva”?",
+      "image": null,
+      "answer": "Marija Šerifović",
+      "accepted": null,
+      "options": [
+        "Jelena Tomašević",
+        "Marija Šerifović",
+        "Željko Joksimović",
+        "Hari Mata Hari"
+      ],
+      "funFact": "The winning song of Eurovision 2007.",
+      "placeholder": false
+    },
+    {
+      "id": "sg-047",
+      "prompt": "Who sings the song “Billie Jean”?",
+      "image": null,
+      "answer": "Michael Jackson",
+      "accepted": null,
+      "options": [
+        "Prince",
+        "Stevie Wonder",
+        "Michael Jackson",
+        "Lionel Richie"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-048",
+      "prompt": "Who sings the song “Smells Like Teen Spirit”?",
+      "image": null,
+      "answer": "Nirvana",
+      "accepted": null,
+      "options": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Foo Fighters",
+        "Nirvana"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-049",
+      "prompt": "Who sings the song “Dancing Queen”?",
+      "image": null,
+      "answer": "ABBA",
+      "accepted": null,
+      "options": [
+        "ABBA",
+        "Boney M.",
+        "Bee Gees",
+        "Baccara"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-050",
+      "prompt": "Who sings the song “Paint It Black”?",
+      "image": null,
+      "answer": "The Rolling Stones",
+      "accepted": null,
+      "options": [
+        "The Beatles",
+        "The Rolling Stones",
+        "The Doors",
+        "The Animals"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-051",
+      "prompt": "Who sings the song “Another One Bites the Dust”?",
+      "image": null,
+      "answer": "Queen",
+      "accepted": null,
+      "options": [
+        "Kiss",
+        "The Police",
+        "Queen",
+        "Bee Gees"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-052",
+      "prompt": "Who sings the song “Livin' on a Prayer”?",
+      "image": null,
+      "answer": "Bon Jovi",
+      "accepted": null,
+      "options": [
+        "Europe",
+        "Def Leppard",
+        "Aerosmith",
+        "Bon Jovi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-053",
+      "prompt": "Who sings the song “Thunderstruck”?",
+      "image": null,
+      "answer": "AC/DC",
+      "accepted": null,
+      "options": [
+        "AC/DC",
+        "Metallica",
+        "Iron Maiden",
+        "Deep Purple"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-054",
+      "prompt": "Who sings the song “Losing My Religion”?",
+      "image": null,
+      "answer": "R.E.M.",
+      "accepted": null,
+      "options": [
+        "U2",
+        "R.E.M.",
+        "Radiohead",
+        "Pearl Jam"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-055",
+      "prompt": "Who sings the song “Toxic”?",
+      "image": null,
+      "answer": "Britney Spears",
+      "accepted": null,
+      "options": [
+        "Christina Aguilera",
+        "Kylie Minogue",
+        "Britney Spears",
+        "Shakira"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-056",
+      "prompt": "Who sings the song “Umbrella”?",
+      "image": null,
+      "answer": "Rihanna",
+      "accepted": null,
+      "options": [
+        "Beyoncé",
+        "Alicia Keys",
+        "Nelly Furtado",
+        "Rihanna"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-057",
+      "prompt": "Who sings the song “Shake It Off”?",
+      "image": null,
+      "answer": "Taylor Swift",
+      "accepted": null,
+      "options": [
+        "Taylor Swift",
+        "Katy Perry",
+        "Ariana Grande",
+        "Selena Gomez"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-058",
+      "prompt": "Who sings the song “Viva la Vida”?",
+      "image": null,
+      "answer": "Coldplay",
+      "accepted": null,
+      "options": [
+        "Keane",
+        "Coldplay",
+        "The Killers",
+        "Muse"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-059",
+      "prompt": "Who sings the song “Blinding Lights”?",
+      "image": null,
+      "answer": "The Weeknd",
+      "accepted": null,
+      "options": [
+        "Bruno Mars",
+        "Drake",
+        "The Weeknd",
+        "Post Malone"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sg-060",
+      "prompt": "Who sings the song “Flowers”?",
+      "image": null,
+      "answer": "Miley Cyrus",
+      "accepted": null,
+      "options": [
+        "Dua Lipa",
+        "Olivia Rodrigo",
+        "Ariana Grande",
+        "Miley Cyrus"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

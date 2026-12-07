@@ -1,0 +1,2200 @@
+{
+  "roundType": "impostor",
+  "id": "impostor",
+  "mode": "solo",
+  "title": "Varalica",
+  "intro": "Svi na mobitelu vide isti tajni pojam, osim varalice. Svatko redom kaže jednu riječ povezanu s pojmom, pa se glasa tko blefira.",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "im-001",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Zračna luka",
+      "accepted": [
+        "aerodrom"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-002",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Bolnica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-003",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Kino",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-004",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Tržnica",
+      "accepted": [
+        "plac",
+        "pijaca"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-005",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Teretana",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-006",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Plaža",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-007",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Svadba",
+      "accepted": [
+        "vjenčanje"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-008",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Škola",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-009",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Autobusni kolodvor",
+      "accepted": [
+        "kolodvor"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-010",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Kamp",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-011",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Pizza",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-012",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Sarma",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-013",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Sladoled",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-014",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Ćevapi",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-015",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Palačinke",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-016",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Burek",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-017",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Zubar",
+      "accepted": [
+        "stomatolog"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-018",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Pilot",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-019",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Konobar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-020",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Učitelj",
+      "accepted": [
+        "učiteljica",
+        "nastavnik"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-021",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Vatrogasac",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-022",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Frizer",
+      "accepted": [
+        "frizerka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-023",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Dupin",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-024",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Jež",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-025",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Papiga",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-026",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Medvjed",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-027",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Vaterpolo",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-028",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Skijanje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-029",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Rukomet",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-030",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Šah",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-031",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Kišobran",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-032",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Usisavač",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-033",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Daljinski upravljač",
+      "accepted": [
+        "daljinski"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-034",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Ruksak",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-035",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Doček Nove godine",
+      "accepted": [
+        "Nova godina"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-036",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Maturalna večer",
+      "accepted": [
+        "matura",
+        "maturalna"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-037",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Koncert",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-038",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Utakmica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-039",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Zoološki vrt",
+      "accepted": [
+        "zoo"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-040",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Frizerski salon",
+      "accepted": [
+        "frizer"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-041",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Knjižnica",
+      "accepted": [
+        "biblioteka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-042",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Crkva",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-043",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Muzej",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-044",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Trgovački centar",
+      "accepted": [
+        "šoping centar"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-045",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Benzinska postaja",
+      "accepted": [
+        "benzinska",
+        "pumpa"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-046",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Kafić",
+      "accepted": [
+        "kafana"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-047",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Ljekarna",
+      "accepted": [
+        "apoteka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-048",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Stadion",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-049",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Trajekt",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-050",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Skijalište",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-051",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Lunapark",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-052",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Kazalište",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-053",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Autopraonica",
+      "accepted": [
+        "praonica automobila"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-054",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Dječje igralište",
+      "accepted": [
+        "igralište"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-055",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Dječji vrtić",
+      "accepted": [
+        "vrtić"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-056",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Lazanje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-057",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Grah",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-058",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Pršut",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-059",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Kokice",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-060",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Čokolada",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-061",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Lubenica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-062",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Krafne",
+      "accepted": [
+        "krafna"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-063",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Štrukli",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-064",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Pomfrit",
+      "accepted": [
+        "krumpirići"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-065",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Hamburger",
+      "accepted": [
+        "burger"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-066",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Sushi",
+      "accepted": [
+        "suši"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-067",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Fritule",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-068",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Kebab",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-069",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Špageti",
+      "accepted": [
+        "tjestenina"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-070",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Kulen",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-071",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Hot-dog",
+      "accepted": [
+        "hot dog",
+        "hrenovka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-072",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Policajac",
+      "accepted": [
+        "policajka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-073",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Kuhar",
+      "accepted": [
+        "kuharica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-074",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Vozač autobusa",
+      "accepted": [
+        "vozač"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-075",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Automehaničar",
+      "accepted": [
+        "mehaničar"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-076",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Odvjetnik",
+      "accepted": [
+        "odvjetnica",
+        "advokat"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-077",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Glumac",
+      "accepted": [
+        "glumica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-078",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Poštar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-079",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Programer",
+      "accepted": [
+        "programerka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-080",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Liječnik",
+      "accepted": [
+        "doktor",
+        "liječnica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-081",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Spasilac na plaži",
+      "accepted": [
+        "spasilac"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-082",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Taksist",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-083",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Vodoinstalater",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-084",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Fotograf",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-085",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Ribar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-086",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Političar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-087",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Influencer",
+      "accepted": [
+        "influencerica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-088",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Slon",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-089",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Pingvin",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-090",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Komarac",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-091",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Žirafa",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-092",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Magarac",
+      "accepted": [
+        "tovar"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-093",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Galeb",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-094",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Hobotnica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-095",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Klokan",
+      "accepted": [
+        "kengur"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-096",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Kornjača",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-097",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Vuk",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-098",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Kokoš",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-099",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Morski pas",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-100",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Nogomet",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-101",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Košarka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-102",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Tenis",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-103",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Boks",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-104",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Plivanje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-105",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Stolni tenis",
+      "accepted": [
+        "ping-pong"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-106",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Kuglanje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-107",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Formula 1",
+      "accepted": [
+        "formula"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-108",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Picigin",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-109",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Boćanje",
+      "accepted": [
+        "balote"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-110",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Mobitel",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-111",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Hladnjak",
+      "accepted": [
+        "frižider"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-112",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Budilica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-113",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Naočale",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-114",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Novčanik",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-115",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Perilica rublja",
+      "accepted": [
+        "veš-mašina",
+        "perilica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-116",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Zrcalo",
+      "accepted": [
+        "ogledalo"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-117",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Ključevi",
+      "accepted": [
+        "ključ"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-118",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Punjač",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-119",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Četkica za zube",
+      "accepted": [
+        "četkica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-120",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Roštilj",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-121",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Kofer",
+      "accepted": [
+        "kovčeg"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-122",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Rođendan",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-123",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Maškare",
+      "accepted": [
+        "karneval",
+        "fašnik"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-124",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Prvi dan škole",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-125",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Selidba",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-126",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Razgovor za posao",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-127",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Ispit iz vožnje",
+      "accepted": [
+        "vozački ispit"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-128",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Roditeljski sastanak",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-129",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Godišnji odmor",
+      "accepted": [
+        "godišnji"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-130",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Kolinje",
+      "accepted": [
+        "svinjokolja"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-131",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Pub-kviz",
+      "accepted": [
+        "kviz"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-132",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Momačka večer",
+      "accepted": [
+        "momačka"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-133",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Pošta",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-134",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Banka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-135",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Pekara",
+      "accepted": [
+        "pekarnica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-136",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Hotel",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-137",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Sauna",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-138",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Vinograd",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-139",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Planinarski dom",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-140",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Noćni klub",
+      "accepted": [
+        "klub",
+        "disko"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-141",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Sudnica",
+      "accepted": [
+        "sud"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-142",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Čekaonica",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-143",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Tavan",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-144",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Marina",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-145",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Kasino",
+      "accepted": [
+        "kockarnica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-146",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Granični prijelaz",
+      "accepted": [
+        "granica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-147",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Bazen",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-148",
+      "prompt": "Mjesto",
+      "image": null,
+      "answer": "Špilja",
+      "accepted": [
+        "pećina"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-149",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Gulaš",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-150",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Pašticada",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-151",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Čvarci",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-152",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Punjene paprike",
+      "accepted": [
+        "punjena paprika"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-153",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Juha",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-154",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Rižoto",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-155",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Kiseli krastavci",
+      "accepted": [
+        "krastavci"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-156",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Ajvar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-157",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Torta",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-158",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Sendvič",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-159",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Kesteni",
+      "accepted": [
+        "kesten"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-160",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Kremšnita",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-161",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Jaja na oko",
+      "accepted": [
+        "jaje na oko"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-162",
+      "prompt": "Hrana",
+      "image": null,
+      "answer": "Češnjak",
+      "accepted": [
+        "bijeli luk"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-163",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Pekar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-164",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Stjuardesa",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-165",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Veterinar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-166",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Novinar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-167",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Dimnjačar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-168",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Zidar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-169",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Blagajnik",
+      "accepted": [
+        "blagajnica"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-170",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Dostavljač",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-171",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Turistički vodič",
+      "accepted": [
+        "vodič"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-172",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Astronaut",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-173",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Mesar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-174",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Trener",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-175",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Kontrolor u tramvaju",
+      "accepted": [
+        "kontrolor"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-176",
+      "prompt": "Zanimanje",
+      "image": null,
+      "answer": "Električar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-177",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Mačka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-178",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Krava",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-179",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Zmija",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-180",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Lav",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-181",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Majmun",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-182",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Deva",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-183",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Sova",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-184",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Šišmiš",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-185",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Golub",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-186",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Pauk",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-187",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Pčela",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-188",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Krokodil",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-189",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Roda",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-190",
+      "prompt": "Životinja",
+      "image": null,
+      "answer": "Meduza",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-191",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Odbojka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-192",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Golf",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-193",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Biciklizam",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-194",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Hokej na ledu",
+      "accepted": [
+        "hokej"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-195",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Veslanje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-196",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Maraton",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-197",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Pikado",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-198",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Biljar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-199",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Gimnastika",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-200",
+      "prompt": "Sport",
+      "image": null,
+      "answer": "Curling",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-201",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Televizor",
+      "accepted": [
+        "tv"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-202",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Upaljač",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-203",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Ljestve",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-204",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Jastuk",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-205",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Škare",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-206",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Fen",
+      "accepted": [
+        "sušilo za kosu"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-207",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Mikrovalna pećnica",
+      "accepted": [
+        "mikrovalna"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-208",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Toaletni papir",
+      "accepted": [
+        "wc papir"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-209",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Slušalice",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-210",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Tava",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-211",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Metla",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-212",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Vaga",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-213",
+      "prompt": "Predmet",
+      "image": null,
+      "answer": "Ležaljka",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-214",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Krštenje",
+      "accepted": [
+        "krstitke"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-215",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Izbori",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-216",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Tehnički pregled",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-217",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Božićni ručak",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-218",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Rasprodaja",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-219",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Nestanak struje",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-220",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Team building",
+      "accepted": [
+        "teambuilding"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-221",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Berba grožđa",
+      "accepted": [
+        "berba"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-222",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Advent",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-223",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Prvi spoj",
+      "accepted": [
+        "spoj"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-224",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Doček nogometaša",
+      "accepted": [
+        "doček"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "im-225",
+      "prompt": "Događaj",
+      "image": null,
+      "answer": "Ribarska večer",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    }
+  ]
+}

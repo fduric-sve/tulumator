@@ -1,0 +1,653 @@
+{
+  "roundType": "text-guess",
+  "id": "google-autocomplete",
+  "category": "Internet i riječi",
+  "title": "Google nastavak",
+  "intro": "Kako Google najčešće dovrši ovu pretragu?",
+  "timeLimitSeconds": 25,
+  "questions": [
+    {
+      "id": "ga-001",
+      "prompt": "zašto je nebo ___",
+      "image": null,
+      "answer": "plavo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ga-002",
+      "prompt": "kako skuhati ___",
+      "image": null,
+      "answer": "jaje",
+      "accepted": [
+        "jaja"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ga-003",
+      "prompt": "zašto mačke ___",
+      "image": null,
+      "answer": "predu",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ga-004",
+      "prompt": "kako zavezati ___",
+      "image": null,
+      "answer": "kravatu",
+      "accepted": [
+        "kravata"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ga-005",
+      "prompt": "koliko košta ___",
+      "image": null,
+      "answer": "putovnica",
+      "accepted": [
+        "putovnicu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ga-006",
+      "prompt": "kako smršavjeti ___",
+      "image": null,
+      "answer": "brzo",
+      "accepted": [
+        "na brzinu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-007",
+      "prompt": "zašto psi jedu ___",
+      "image": null,
+      "answer": "travu",
+      "accepted": [
+        "trava"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-008",
+      "prompt": "kako napraviti ___",
+      "image": null,
+      "answer": "palačinke",
+      "accepted": [
+        "palačinka",
+        "palacinke"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-009",
+      "prompt": "kako se riješiti ___",
+      "image": null,
+      "answer": "mrava",
+      "accepted": [
+        "mravi",
+        "mrave"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-010",
+      "prompt": "zašto je more ___",
+      "image": null,
+      "answer": "slano",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-011",
+      "prompt": "što skuhati za ___",
+      "image": null,
+      "answer": "ručak",
+      "accepted": [
+        "rucak"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-012",
+      "prompt": "kako zaraditi ___",
+      "image": null,
+      "answer": "novac",
+      "accepted": [
+        "novce",
+        "pare",
+        "lovu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-013",
+      "prompt": "kako prestati ___",
+      "image": null,
+      "answer": "pušiti",
+      "accepted": [
+        "pusiti"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-014",
+      "prompt": "smiju li psi jesti ___",
+      "image": null,
+      "answer": "čokoladu",
+      "accepted": [
+        "čokolada",
+        "cokoladu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-015",
+      "prompt": "je li rajčica voće ili ___",
+      "image": null,
+      "answer": "povrće",
+      "accepted": [
+        "povrce"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-016",
+      "prompt": "kako se piše ___",
+      "image": null,
+      "answer": "ne znam",
+      "accepted": [
+        "neznam"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-017",
+      "prompt": "što znači kad te svrbi ___",
+      "image": null,
+      "answer": "dlan",
+      "accepted": [
+        "lijevi dlan",
+        "desni dlan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-018",
+      "prompt": "koliko kalorija ima ___",
+      "image": null,
+      "answer": "banana",
+      "accepted": [
+        "banane"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-019",
+      "prompt": "kako očistiti ___",
+      "image": null,
+      "answer": "pećnicu",
+      "accepted": [
+        "pećnica",
+        "pecnicu",
+        "rernu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-020",
+      "prompt": "kako se igra ___",
+      "image": null,
+      "answer": "bela",
+      "accepted": [
+        "belot",
+        "belu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-021",
+      "prompt": "zašto bebe ___",
+      "image": null,
+      "answer": "plaču",
+      "accepted": [
+        "placu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-022",
+      "prompt": "kako naučiti ___",
+      "image": null,
+      "answer": "engleski",
+      "accepted": [
+        "engleski jezik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-023",
+      "prompt": "zašto mi se stalno ___",
+      "image": null,
+      "answer": "spava",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-024",
+      "prompt": "koliko čovjek ima ___",
+      "image": null,
+      "answer": "kostiju",
+      "accepted": [
+        "kosti"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-025",
+      "prompt": "kako znati da ti se netko ___",
+      "image": null,
+      "answer": "sviđa",
+      "accepted": [
+        "svidja",
+        "svida"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-026",
+      "prompt": "zašto mačke mrze ___",
+      "image": null,
+      "answer": "vodu",
+      "accepted": [
+        "voda"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-027",
+      "prompt": "zašto je zijevanje ___",
+      "image": null,
+      "answer": "zarazno",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-028",
+      "prompt": "kako ispeći ___",
+      "image": null,
+      "answer": "kruh",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-029",
+      "prompt": "kako se kuha ___",
+      "image": null,
+      "answer": "riža",
+      "accepted": [
+        "rižu",
+        "riza",
+        "rizu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-030",
+      "prompt": "zašto plačemo kad režemo ___",
+      "image": null,
+      "answer": "luk",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-031",
+      "prompt": "kako skinuti salo s ___",
+      "image": null,
+      "answer": "trbuha",
+      "accepted": [
+        "trbuh",
+        "stomaka"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-032",
+      "prompt": "kako brzo ___",
+      "image": null,
+      "answer": "zaspati",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-033",
+      "prompt": "zašto psi mašu ___",
+      "image": null,
+      "answer": "repom",
+      "accepted": [
+        "rep"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-034",
+      "prompt": "koliko je sati u ___",
+      "image": null,
+      "answer": "New Yorku",
+      "accepted": [
+        "new york",
+        "njujorku"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-035",
+      "prompt": "zašto zebre imaju ___",
+      "image": null,
+      "answer": "pruge",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-036",
+      "prompt": "zašto flamingosi stoje na jednoj ___",
+      "image": null,
+      "answer": "nozi",
+      "accepted": [
+        "noga"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-037",
+      "prompt": "kako napisati ___",
+      "image": null,
+      "answer": "životopis",
+      "accepted": [
+        "zivotopis",
+        "cv"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-038",
+      "prompt": "što kupiti dečku za ___",
+      "image": null,
+      "answer": "rođendan",
+      "accepted": [
+        "rodjendan",
+        "rodendan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-039",
+      "prompt": "kako izliječiti ___",
+      "image": null,
+      "answer": "prehladu",
+      "accepted": [
+        "prehlada"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-040",
+      "prompt": "kako zaustaviti ___",
+      "image": null,
+      "answer": "štucanje",
+      "accepted": [
+        "stucanje",
+        "štucavicu",
+        "stucavicu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-041",
+      "prompt": "zašto je trava ___",
+      "image": null,
+      "answer": "zelena",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-042",
+      "prompt": "zašto je snijeg ___",
+      "image": null,
+      "answer": "bijel",
+      "accepted": [
+        "bijeli",
+        "bijele boje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-043",
+      "prompt": "koliko dana ima prijestupna ___",
+      "image": null,
+      "answer": "godina",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-044",
+      "prompt": "koliko je stara ___",
+      "image": null,
+      "answer": "Zemlja",
+      "accepted": [
+        "planeta zemlja"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-045",
+      "prompt": "kako oprati ___ u perilici",
+      "image": null,
+      "answer": "tenisice",
+      "accepted": [
+        "patike",
+        "tenisice u perilici"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-046",
+      "prompt": "kako posaditi ___",
+      "image": null,
+      "answer": "rajčicu",
+      "accepted": [
+        "rajčice",
+        "rajcicu",
+        "rajcice",
+        "paradajz",
+        "pomidore"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-047",
+      "prompt": "smiju li mačke piti ___",
+      "image": null,
+      "answer": "mlijeko",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-048",
+      "prompt": "kako ukloniti mrlje od ___",
+      "image": null,
+      "answer": "vina",
+      "accepted": [
+        "crnog vina",
+        "crvenog vina",
+        "vino"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-049",
+      "prompt": "kako odčepiti ___",
+      "image": null,
+      "answer": "sudoper",
+      "accepted": [
+        "odvod",
+        "nos"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-050",
+      "prompt": "kako otvoriti vino bez ___",
+      "image": null,
+      "answer": "vadičepa",
+      "accepted": [
+        "vadicepa",
+        "otvarača",
+        "otvaraca"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-051",
+      "prompt": "koliko vode treba piti ___",
+      "image": null,
+      "answer": "dnevno",
+      "accepted": [
+        "na dan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-052",
+      "prompt": "kako složiti Rubikovu ___",
+      "image": null,
+      "answer": "kocku",
+      "accepted": [
+        "kocka"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ga-053",
+      "prompt": "zašto se lišće u jesen ___",
+      "image": null,
+      "answer": "žuti",
+      "accepted": [
+        "zuti",
+        "požuti",
+        "pozuti"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

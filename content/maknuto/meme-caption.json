@@ -1,0 +1,62 @@
+{
+  "roundType": "caption",
+  "id": "meme-caption",
+  "mode": "solo",
+  "category": "Slike",
+  "title": "Natpis za meme",
+  "intro": "Svi pišu natpis za sliku, a zatim se glasa za najbolji.",
+  "timeLimitSeconds": 45,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "mc-001",
+      "prompt": "Napiši natpis za ovu sliku.",
+      "image": "caption-1.svg",
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mc-002",
+      "prompt": "Napiši natpis za ovu sliku.",
+      "image": "caption-2.svg",
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mc-003",
+      "prompt": "Napiši natpis za ovu sliku.",
+      "image": "caption-3.svg",
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mc-004",
+      "prompt": "Napiši natpis za ovu sliku.",
+      "image": "caption-4.svg",
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mc-005",
+      "prompt": "Napiši natpis za ovu sliku.",
+      "image": "caption-5.svg",
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    }
+  ]
+}

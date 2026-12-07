@@ -1,0 +1,670 @@
+/*
+ * "Party večer", the "Ambalaža" look: flat loud colour like an old sweets wrapper. Every surface is a cream sticker
+ * with a thick ink outline and a hard offset shadow (--pop); headlines are set in a fat display face straight on the
+ * coloured room. The room is tomato in the lobby and teal during a game. Answer colours A–F are --c via .c0–.c5;
+ * player and game colours come from the server and art.tsx.
+ */
+:root {
+  --ink: #17130f;
+  --card: #fff3d6;
+  --soft: #f8e2ae;
+  --line: #17130f;
+  --muted: #6a5c45;
+  --bg: #0b7375; /* emphasis on cream: codes, picked answers, progress */
+  --accent: #f7b500;
+  --good: #4fd08a;
+  --bad: #c9102e;
+  --shade: 23 19 15;
+  /* The sticker edge: an outline and a hard shadow, both drawn as shadows so nothing changes size. */
+  --pop: 0 0 0 0.45cqh var(--ink), 0.9cqh 0.9cqh 0 0.45cqh var(--ink);
+  --pop-s: 0 0 0 0.35cqh var(--ink), 0.55cqh 0.55cqh 0 0.35cqh var(--ink);
+  --pop-px: 0 0 0 3px var(--ink), 5px 5px 0 3px var(--ink);
+  --display: 'Bagel Fat One', 'Rubik', system-ui, sans-serif;
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* overshoots: a sticker slapped on */
+  color-scheme: light;
+  font-family: 'Rubik', system-ui, sans-serif;
+  font-weight: 700;
+}
+.c0 { --c: #ff5a4a; }
+.c1 { --c: #6fc3ff; }
+.c2 { --c: #f7b500; }
+.c3 { --c: #4fd08a; }
+.c4 { --c: #ff9ab0; }
+.c5 { --c: #ff8a1f; }
+
+* { box-sizing: border-box; scrollbar-color: var(--line) transparent; }
+html, body, #root { height: 100%; margin: 0; }
+/*
+ * The TV is always a 16:9 picture, whatever the shape of the window: the stage is the largest 16:9 box that fits, in the
+ * middle, and everything on it is measured in cqh and cqw (hundredths of the stage, not of the window). The phone has
+ * no such box, so there the same units fall back to the size of the screen.
+ */
+body:has(.host) { display: grid; place-items: center; }
+#root:has(> .host) { container-type: size; width: min(100vw, 177.78vh); height: min(100vh, 56.25vw); }
+body {
+  --room: #0f8b8d;
+  overflow: hidden; color: var(--ink); -webkit-tap-highlight-color: transparent;
+  background: var(--room);
+  transition: background-color 0.4s;
+}
+body:has(.lobby, form.phone) { --room: #e8412c; }
+h1, h2, h3, p { margin: 0; }
+button, input { font: inherit; color: inherit; border: 0; border-radius: 0; }
+button { cursor: pointer; background: none; }
+button:disabled { opacity: 0.45; cursor: default; }
+input { caret-color: var(--bg); }
+input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
+::selection { background: var(--accent); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.offline { opacity: 0.45; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(3cqh) scale(0.85) rotate(-2deg); } }
+@keyframes look { 0%, 40%, 100% { transform: translate(0); } 50%, 70% { transform: translate(-45%, 10%); } 80%, 92% { transform: translate(30%, -15%); } }
+@keyframes jitter { 0%, 100% { translate: 0; } 25% { translate: -0.5cqh 0.2cqh; } 75% { translate: 0.5cqh -0.2cqh; } }
+@keyframes fly { to { transform: translateY(-115cqh) rotate(10deg); } }
+@keyframes hop { 0% { translate: 0; } 40% { translate: 0 -5cqh; } 100% { translate: 0; } }
+
+.splash { height: 100%; display: grid; place-items: center; font-size: 2rem; font-weight: 900; color: var(--card); }
+.overlay { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; background: #17130fd9; color: var(--card); font-size: 14cqh; font-weight: 900; }
+.toast {
+  position: fixed; top: 12px; left: 50%; transform: translateX(-50%); z-index: 20; white-space: nowrap;
+  padding: 8px 20px; border-radius: 999px; background: var(--bad); color: var(--card); font-size: 18px;
+}
+.error { color: var(--bad); }
+
+/* The shared surfaces: a white card with a soft shadow, and the character of the game on air. */
+.sheet { border-radius: 2.4cqh; background: var(--card); box-shadow: var(--pop); }
+.mark { display: block; width: 100%; height: 100%; }
+/* The character of the game on air: drawn in art.tsx, coloured and animated here. */
+.buddy { display: block; flex: none; width: 24cqh; height: 24cqh; overflow: visible; filter: drop-shadow(0.6cqh 0.6cqh 0 var(--ink)); }
+.buddy .skin { fill: var(--c); stroke: var(--c); stroke-width: 10; }
+.buddy .pupil { transform-box: fill-box; animation: look 7s ease-in-out infinite; }
+.buddy .brow, .buddy .m-low, .buddy .m-win { display: none; }
+.buddy.low .brow, .buddy.low .m-low, .buddy.reveal .m-win { display: block; }
+.buddy.low .m-calm, .buddy.reveal .m-calm { display: none; }
+.buddy.face { width: 1.5em; height: 1.5em; filter: none; }
+/* overflow: an img that inherits "visible" from .buddy is not clipped to its round corners. */
+.buddy.face.photo { border-radius: 50%; overflow: clip; object-fit: cover; box-shadow: 0 0 0 0.12em var(--c); }
+.buddy.low { animation: jitter 0.28s linear infinite; }
+.buddy.reveal { animation: hop 0.55s var(--out); }
+
+
+/* ---------- TV (host): sized in vh so it reads from across the room and never scrolls ---------- */
+
+.host {
+  height: 100cqh; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto minmax(0, 1fr);
+  gap: 3cqh 2.4cqw; padding: 4.5cqh 3.4cqw 8.5cqh; font-size: 2.8cqh;
+}
+.host main { position: relative; grid-column: 1; grid-row: 2; min-height: 0; display: flex; flex-direction: column; gap: 2.4cqh; }
+.host main > * { position: relative; }
+.intro, .board { margin-block: auto; }
+
+/* Where the evening is, and the clock. */
+.bug { grid-column: 1; justify-self: start; display: flex; align-items: center; gap: 0.8cqw; height: 8cqh; font-size: 3cqh; white-space: nowrap; }
+.bug span { display: grid; place-items: center; height: 6cqh; padding: 0 1.6cqw; border-radius: 999px; background: var(--ink); color: var(--card); }
+.bug span:first-child { background: var(--card); color: var(--ink); font-weight: 900; box-shadow: var(--pop-s); }
+.bug .hot { background: var(--accent); color: var(--ink); font-weight: 900; box-shadow: var(--pop-s); }
+.bug .clock { height: 8cqh; min-width: 8.5cqw; background: var(--accent); color: var(--ink); font-size: 4.6cqh; font-weight: 900; font-variant-numeric: tabular-nums; box-shadow: var(--pop-s); }
+.bug .clock.low { background: var(--bad); color: var(--card); }
+
+/* The players: always on air, with their points; the dot fills when the answer is in. */
+.lineup { grid-column: 2; grid-row: 1 / -1; align-self: start; width: 26cqw; padding: 2.2cqh 1.2cqw; border-radius: 2.4cqh; background: var(--card); box-shadow: var(--pop); }
+.lineup p { display: flex; justify-content: space-between; align-items: baseline; padding: 0 0.6cqw 0.6cqh; font-size: 2.4cqh; color: var(--muted); }
+.lineup div {
+  display: grid; grid-template-columns: 3.4cqh minmax(0, 1fr) auto 2.8cqh; align-items: center; gap: 0.8cqw;
+  height: min(8.6cqh, calc(70cqh / var(--n, 8))); margin-top: 1cqh; padding: 0 1cqw; border-radius: 2.2cqh; background: var(--soft);
+  font-size: 3.3cqh; font-weight: 900; transition: background-color 0.2s;
+}
+.lineup div.lead { background: var(--accent); }
+.lineup .face { width: 4.6cqh; height: 4.6cqh; margin: 0 -0.6cqh; }
+.lineup em.hot { background: var(--bad); }
+.lineup em.fans { background: var(--bg); }
+.lineup span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lineup em { margin-left: 0.4em; padding: 0.1em 0.5em; border-radius: 999px; background: var(--ink); color: var(--card); font-size: 0.5em; font-style: normal; vertical-align: middle; }
+.lineup u { display: flex; align-items: baseline; gap: 0.5cqw; text-decoration: none; font-variant-numeric: tabular-nums; }
+.lineup u small { font-size: 0.62em; color: #0a7a52; }
+.lineup .lead u small { color: var(--ink); }
+.lineup u small.loss { color: var(--bad); }
+.lineup b { grid-column: 4; width: 2.8cqh; height: 2.8cqh; border-radius: 50%; box-shadow: inset 0 0 0 0.4cqh var(--line); }
+.lineup .in b { background: var(--good); box-shadow: none; }
+
+.intro { display: flex; align-items: center; gap: 3cqw; padding: 5cqh 3.4cqw; border-radius: 2.4cqh; background: var(--card); box-shadow: var(--pop); animation: rise 0.45s var(--spring) backwards; }
+.intro h1 { font-size: 10cqh; font-weight: 900; line-height: 0.98; letter-spacing: -0.02em; text-wrap: balance; }
+.intro .meta { margin-top: 1.6cqh; font-size: 3.2cqh; color: var(--bg); }
+.intro .about { margin-top: 1.2cqh; max-width: 44ch; font-size: 3.4cqh; font-weight: 500; color: var(--muted); }
+
+/* Generic question parts (QuestionView). The character peeks over the question card. */
+.host main > .buddy { position: absolute; right: 3cqw; top: -13cqh; width: 15cqh; height: 15cqh; rotate: 8deg; }
+.prompt {
+  padding: 1cqh 0 1.6cqh; color: var(--card); text-shadow: 0.5cqh 0.5cqh 0 var(--ink);
+  font-size: 7cqh; font-weight: 900; line-height: 1.06; text-wrap: balance; white-space: pre-line;
+  animation: rise 0.45s var(--spring) backwards;
+}
+.prompt.small { font-size: 4.8cqh; text-shadow: 0.35cqh 0.35cqh 0 var(--ink); }
+.prompt.tiny { font-size: 3cqh; font-weight: 700; line-height: 1.25; text-shadow: none; }
+
+/* Answers as white pills with a coloured letter. */
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 2cqh 1.2cqw; }
+.option {
+  display: flex; align-items: center; gap: 1.2cqw; min-height: 15cqh; padding: 1.4cqh 1.6cqw; border-radius: 2.6cqh; background: var(--card);
+  box-shadow: var(--pop); font-size: 3.9cqh; font-weight: 900; line-height: 1.05;
+  animation: rise 0.45s var(--spring) backwards; transition: background-color 0.2s, opacity 0.2s;
+}
+.option:nth-child(2) { animation-delay: 0.05s; }
+.option:nth-child(3) { animation-delay: 0.1s; }
+.option:nth-child(4) { animation-delay: 0.15s; }
+.option:nth-child(n + 5) { animation-delay: 0.2s; }
+.option .letter { flex: none; display: grid; place-items: center; width: 9cqh; height: 9cqh; border-radius: 50%; background: var(--c); color: var(--ink); box-shadow: 0 0 0 0.45cqh var(--ink); }
+.option .text { flex: 1; min-width: 0; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.option small { margin-top: 0.3cqh; font-size: 2.3cqh; font-weight: 700; color: var(--muted); }
+.options.compact .option { min-height: 8.4cqh; padding-block: 0.9cqh; font-size: 3.1cqh; }
+.options.compact .letter { width: 6cqh; height: 6cqh; }
+.option.correct { background: var(--good); }
+.option.correct .letter { background: var(--card); }
+.option.correct small { color: var(--ink); }
+.option.wrong { background: #dccfae; box-shadow: none; color: var(--muted); }
+.option.wrong .letter { background: #c4b693; color: var(--muted); }
+.picks { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.4cqw; max-width: 45%; }
+.pick { padding: 0.15em 0.7em; border-radius: 999px; color: var(--ink); font-size: 2.2cqh; font-weight: 900; }
+
+.stage { flex: 1; min-height: 0; display: flex; gap: 2cqw; }
+.picture { flex: 0 1 auto; min-width: 0; height: 100%; display: flex; }
+/* Once there is a result to show, the picture gives up part of the width to it. */
+.stage:has(.beside:not(:empty)) .picture { max-width: 58%; }
+.beside:empty { display: none; }
+.beside { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 2cqh; }
+.beside .answers { flex-direction: column; flex-wrap: nowrap; align-items: stretch; max-width: 30cqw; }
+.beside .ans { justify-content: space-between; font-variant-numeric: tabular-nums; }
+.frame { position: relative; height: 100%; overflow: hidden; border-radius: 2cqh; background: var(--card); box-shadow: var(--pop); }
+.frame img { display: block; height: 100%; width: auto; max-width: 100%; object-fit: contain; }
+.frame .cover { position: absolute; background: var(--accent); }
+.answer { align-self: flex-start; padding: 0.2em 0.9em; border-radius: 999px; background: var(--good); font-size: 4.6cqh; font-weight: 900; box-shadow: var(--pop); }
+.answers { display: flex; flex-wrap: wrap; gap: 1cqh 0.8cqw; }
+.ans { display: flex; align-items: center; gap: 0.6em; padding: 0.35em 0.9em; border-radius: 999px; background: var(--card); font-size: 3cqh; text-align: left; box-shadow: var(--pop-s); }
+.ans:disabled { opacity: 1; }
+.ans:not(:disabled):hover { background: var(--soft); }
+.ans.good { box-shadow: inset 0 0 0 0.5cqh var(--good), var(--pop-s); }
+.ans.bad { color: var(--muted); }
+.ans.bad > span:first-child { text-decoration: line-through; }
+.ans small { font-size: 2.2cqh; color: var(--muted); }
+.answers.many .ans { font-size: 2.5cqh; }
+.note { font-size: 3cqh; font-weight: 900; color: var(--accent); }
+.funfact { min-height: 2.5em; max-width: 70ch; font-size: 2.7cqh; font-weight: 500; line-height: 1.25; color: var(--card); }
+
+/* The main menu: the games on the left, the way in (QR code and room code) as a full column on the right. */
+.host main.lobby { grid-column: 1 / -1; grid-row: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) 25cqw; grid-template-rows: minmax(0, 1fr); gap: 2.4cqw; }
+.menu { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 2.4cqh; }
+.crew { display: flex; flex-wrap: wrap; gap: 0.8cqh 0.5cqw; font-size: 2.5cqh; }
+.crew span { display: flex; align-items: center; gap: 0.5cqw; padding: 0.6cqh 1cqw 0.6cqh 0.5cqw; border-radius: 999px; background: var(--card); box-shadow: 0 0 0 0.35cqh var(--ink); white-space: nowrap; animation: rise 0.45s var(--spring) backwards; }
+.crew .face { width: 4cqh; height: 4cqh; margin: -0.5cqh 0; }
+.crew b { font-weight: 900; color: var(--bg); font-variant-numeric: tabular-nums; }
+.crew em { padding: 0 0.5em; border-radius: 999px; background: var(--ink); color: var(--card); font-size: 0.75em; font-style: normal; }
+.crew .wait { background: none; box-shadow: none; color: var(--card); font-weight: 500; }
+/* The front of the menu: the title, who is in the room, and four big choices. */
+.hero { display: grid; gap: 2cqh; }
+.hero h1 { justify-self: start; font-size: min(20cqh, 10cqw); font-weight: 900; line-height: 0.95; color: var(--card); text-shadow: 1cqh 1cqh 0 var(--ink); rotate: -2deg; transform-origin: left; margin-bottom: 2.4cqh; }
+.modes { flex: 1; min-height: 0; display: grid; grid-auto-rows: minmax(0, 1fr); gap: 1.8cqh; }
+.mode {
+  display: grid; grid-template-columns: auto 24cqw minmax(0, 1fr); align-items: center; column-gap: 1.8cqw; min-height: 0;
+  padding: 1cqh 2cqw 1.8cqh; border-radius: 2.4cqh; background: var(--c); color: var(--on, #fff); text-align: left;
+  box-shadow: var(--pop); transition: transform 0.15s var(--out);
+}
+.mode:hover, .mode:focus-visible { transform: translate(-0.4cqh, -0.4cqh); }
+.mode .mark { width: 7.5cqh; height: 7.5cqh; }
+.mode b { font-size: 5.4cqh; font-weight: 900; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+.mode span { font-size: 2.5cqh; font-weight: 500; line-height: 1.2; }
+/* Inside a choice: the way back, its name, and the button that starts it. */
+.subhead { display: flex; align-items: center; gap: 1cqw; }
+.subhead h1 { margin-right: auto; font-size: 6cqh; font-weight: 900; color: var(--card); text-shadow: 0.5cqh 0.5cqh 0 var(--ink); }
+.subhead button { padding: 1.2cqh 1.6cqw; border-radius: 999px; background: var(--card); font-size: 2.6cqh; font-weight: 900; box-shadow: var(--pop-s); }
+.subhead .go { background: var(--accent); box-shadow: var(--pop-s); }
+.subhead .go:disabled { opacity: 1; background: var(--ink); color: #fff3d6b3; box-shadow: none; }
+/* Remix party: how many games and how many rounds in each. */
+.dials { display: flex; flex-wrap: wrap; gap: 1cqh 1.2cqw; }
+.dial { display: flex; align-items: center; gap: 0.7cqw; padding: 0.7cqh 0.7cqw 0.7cqh 1.4cqw; border-radius: 999px; background: var(--ink); color: var(--card); font-size: 2.4cqh; }
+.dial b { min-width: 2ch; text-align: center; font-size: 3cqh; font-weight: 900; font-variant-numeric: tabular-nums; }
+.dial button { display: grid; place-items: center; width: 4.6cqh; height: 4.6cqh; border-radius: 50%; background: var(--card); color: var(--bg); font-size: 3.4cqh; font-weight: 900; line-height: 1; }
+.dial button:disabled { opacity: 0.35; }
+/* Picking games (Custom and Single party): the shelves as a stack of labels on the left, the shelf's games beside. */
+.deck { display: contents; }
+.deck.picker { flex: none; display: grid; grid-template-columns: 15cqw minmax(0, 1fr); align-items: start; gap: 2.2cqw; }
+.shelves { display: grid; gap: 1.1cqh; padding-top: 0.4cqh; }
+.shelves button {
+  display: flex; align-items: center; gap: 0.6cqw; height: 4.3cqh; padding: 0 0.6cqw 0 0.3cqw; border-radius: 1.2cqh; background: var(--card);
+  box-shadow: 0 0 0 0.35cqh var(--ink); font-size: 2cqh; text-align: left; white-space: nowrap; transition: transform 0.25s var(--spring), background-color 0.15s;
+}
+.shelves button:hover { transform: translateX(0.5cqw); }
+/* The open shelf: a label in the shelf's own colour, pulled out towards its games. */
+.shelves .on, .shelves .on:hover { background: var(--c); color: var(--on, #fff); font-weight: 900; box-shadow: var(--pop-s); transform: translateX(1cqw) rotate(-1.5deg); }
+.shelves .chip { flex: none; width: 3.5cqh; height: 3.5cqh; padding: 0.6cqh; border-radius: 1cqh; background: var(--c); color: var(--on, #fff); box-shadow: 0 0 0 0.25cqh var(--ink); }
+.shelves .on .chip { background: var(--card); color: var(--ink); }
+.shelves span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.shelves i, .order i { flex: none; display: grid; place-items: center; min-width: 3cqh; height: 3cqh; border-radius: 50%; background: var(--accent); color: var(--ink); font-size: 1.9cqh; font-weight: 900; font-style: normal; box-shadow: 0 0 0 0.25cqh var(--ink); }
+/* A game: a wrapper in the game's colour with a printed pattern, its name, and its character peeking out of the corner. */
+.tiles { flex: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: 15.4cqh; gap: 2.6cqh 1.5cqw; }
+.picker .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 14.4cqh; gap: 2.6cqh 1.4cqw; }
+.tile {
+  position: relative; overflow: hidden; min-height: 0; display: flex; align-items: flex-start; padding: 1.3cqh 0.9cqw; border-radius: 2.2cqh;
+  background-color: var(--c); color: var(--on, #fff); text-align: left; box-shadow: var(--pop);
+  transition: transform 0.25s var(--spring), box-shadow 0.15s; animation: rise 0.4s var(--spring) backwards;
+}
+.tile:nth-child(odd) { rotate: -0.7deg; }
+.tile:nth-child(even) { rotate: 0.7deg; }
+.tile:nth-child(3n + 1) { background-image: repeating-linear-gradient(-45deg, #ffffff1f 0 1.2cqh, #0000 1.2cqh 2.8cqh); }
+.tile:nth-child(3n + 2) { background-image: radial-gradient(#ffffff2e 22%, #0000 24%); background-size: 2.6cqh 2.6cqh; }
+.tile:nth-child(3n) { background-image: radial-gradient(circle at 100% 100%, #ffffff2e 0 10cqh, #0000 10.1cqh); }
+.tile:nth-child(2) { animation-delay: 0.03s; }
+.tile:nth-child(3) { animation-delay: 0.06s; }
+.tile:nth-child(4) { animation-delay: 0.09s; }
+.tile:nth-child(5) { animation-delay: 0.12s; }
+.tile:nth-child(6) { animation-delay: 0.15s; }
+.tile:nth-child(7) { animation-delay: 0.18s; }
+.tile:nth-child(8) { animation-delay: 0.21s; }
+.tile:nth-child(9) { animation-delay: 0.24s; }
+.tile:nth-child(10) { animation-delay: 0.27s; }
+.tile:nth-child(11) { animation-delay: 0.30s; }
+.tile:nth-child(12) { animation-delay: 0.33s; }
+.tile:nth-child(13) { animation-delay: 0.36s; }
+.tile:nth-child(14) { animation-delay: 0.39s; }
+.tile:nth-child(15) { animation-delay: 0.42s; }
+.tile:nth-child(16) { animation-delay: 0.45s; }
+.tile:nth-child(17) { animation-delay: 0.48s; }
+.tile:nth-child(18) { animation-delay: 0.51s; }
+.tile:nth-child(19) { animation-delay: 0.54s; }
+.tile:nth-child(20) { animation-delay: 0.57s; }
+.tile b { position: relative; max-width: 66%; font-family: var(--display); font-synthesis: none; font-size: 2.5cqh; font-weight: 900; line-height: 1.04; text-shadow: 0.3cqh 0.3cqh 0 rgb(0 0 0 / 0.35); }
+.tile .buddy { position: absolute; right: 1.2cqh; bottom: -2.8cqh; width: 11cqh; height: 11cqh; rotate: 8deg; filter: none; transition: transform 0.3s var(--spring); }
+.tile .buddy .skin { fill: var(--card); stroke: var(--card); }
+.tile .buddy circle[fill='#fff'] { stroke: var(--ink); stroke-width: 4; }
+.tile:hover:not(:disabled) .buddy, .tile:focus-visible .buddy { transform: translateY(-1.8cqh) rotate(-12deg); }
+.tile small { padding: 0.4cqh 0.7cqw; border-radius: 1.2cqh; background: var(--card); color: var(--ink); font-size: 1.8cqh; font-weight: 700; line-height: 1.15; text-align: center; }
+.tile em { position: absolute; left: 0.9cqw; bottom: 1cqh; padding: 0.2cqh 0.7cqw; border-radius: 999px; background: var(--card); color: var(--ink); font-size: 1.6cqh; font-style: normal; }
+.tile i { position: absolute; top: 0.9cqh; right: 0.6cqw; z-index: 1; display: grid; place-items: center; width: 4.6cqh; height: 4.6cqh; border-radius: 50%; background: var(--accent); color: var(--ink); font-size: 2.8cqh; font-weight: 900; font-style: normal; box-shadow: 0 0 0 0.35cqh var(--ink); animation: rise 0.3s var(--spring); }
+.tile:hover:not(:disabled), .tile:focus-visible { z-index: 1; transform: translate(-0.3cqh, -0.6cqh) scale(1.04); }
+.tile.on { box-shadow: 0 0 0 0.45cqh var(--ink), 0 0 0 1cqh var(--accent), 0 0 0 1.3cqh var(--ink); }
+/* A game that cannot start yet: greyed, with its name and what is missing. */
+.tile:disabled { opacity: 1; flex-direction: column; align-items: center; justify-content: center; gap: 0.8cqh; background-color: color-mix(in srgb, var(--c) 30%, #5b5348); background-image: none; color: #fff3d6b3; text-align: center; }
+.tile:disabled .buddy, .tile:disabled em { display: none; }
+.tile:disabled b { order: -1; max-width: none; font-size: 2.3cqh; text-shadow: none; }
+.info { display: flex; align-items: center; gap: 1.6cqw; min-height: 9.4cqh; margin-top: auto; padding: 1.2cqh 2cqw; box-shadow: var(--pop); }
+.info h2 { flex: none; font-size: 4cqh; font-weight: 900; }
+.info p { font-size: 2.5cqh; font-weight: 500; line-height: 1.2; color: var(--muted); }
+/* Custom party: the games picked so far, in playing order; a click throws one out. */
+.order { flex: 1; min-width: 0; display: flex; align-items: center; gap: 0.8cqw; margin: 0; padding: 0; list-style: none; }
+.order li { flex: 0 1 auto; min-width: 0; animation: rise 0.35s var(--spring) backwards; }
+.order button { display: flex; align-items: center; gap: 0.5cqw; max-width: 100%; height: 4.8cqh; padding: 0 1cqw 0 0.4cqw; border-radius: 999px; background: var(--c); color: var(--on, #fff); font-size: 2cqh; white-space: nowrap; box-shadow: var(--pop-s); }
+.order span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.door { display: flex; flex-direction: column; gap: 1.6cqh; padding: 2.6cqh 1.6cqw; text-align: center; }
+.qr { display: block; width: 100%; aspect-ratio: 1; border-radius: 2.4cqh; }
+.door p { font-size: 2.4cqh; font-weight: 500; color: var(--muted); }
+.door .url { font-size: 2.6cqh; font-weight: 900; color: var(--ink); overflow-wrap: anywhere; }
+.door .code { font-size: 12cqh; font-weight: 900; line-height: 1; letter-spacing: 0.06em; color: var(--bg); }
+.door .hall { margin-top: auto; font-size: 2.1cqh; line-height: 1.25; }
+.door .hall b { color: var(--ink); font-weight: 900; }
+.door .hall + .plan { margin-top: 0; }
+.door .plan { margin-top: auto; padding: 1.4cqh 1cqw; border-radius: 2.2cqh; background: var(--soft); font-size: 2.2cqh; }
+
+/* Emoji from the phones. */
+.reactions { position: fixed; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; }
+.reactions span { position: absolute; bottom: -14cqh; display: grid; justify-items: center; gap: 0.4cqh; font-size: 9cqh; line-height: 1; animation: fly 3.1s cubic-bezier(0.3, 0.6, 0.6, 1) forwards; }
+.reactions small { padding: 0.3cqh 0.9cqw; border-radius: 999px; background: var(--card); color: var(--ink); font-size: 2cqh; font-weight: 900; }
+/* What last place has to do, under the table. */
+.dare { align-self: flex-start; max-width: 150cqh; padding: 2cqh 2cqw; border-radius: 2cqh; background: var(--accent); font-size: 3.2cqh; font-weight: 500; box-shadow: var(--pop); animation: rise 0.45s var(--spring) 0.9s backwards; }
+.dare b { margin-right: 0.6em; font-weight: 900; }
+/* The small QR code during a game, in the bottom right corner. */
+.rejoin { position: fixed; right: 1.6cqw; bottom: 2cqh; z-index: 2; display: grid; justify-items: center; gap: 0.4cqh; padding: 1cqh; border-radius: 2cqh; background: var(--card); box-shadow: var(--pop-s); font-size: 1.7cqh; font-weight: 500; line-height: 1; }
+.rejoin .qr { display: block; width: 10cqh; height: 10cqh; }
+.rejoin b { font-weight: 900; color: var(--bg); letter-spacing: 0.06em; }
+/* The mini-game strip: quiet while everybody waits, loud the moment the button opens. */
+.dare.mini { background: var(--card); animation: none; }
+.dare.mini.go { background: var(--good); animation: pulse 0.35s ease-in-out infinite alternate; }
+@keyframes pulse { to { transform: scale(1.03); } }
+/* Strips above or below the table take room, so its rows get lower. */
+.host main:has(.dare, .teamrow, .awards) .board ol { --row: min(8.6cqh, calc(44cqh / var(--n, 8))); }
+.host main:has(.teamrow):has(.dare, .awards) .board ol { --row: min(8.6cqh, calc(34cqh / var(--n, 8))); }
+/* A party in teams: the teams above the players' table. */
+.teamrow { display: flex; flex-wrap: wrap; gap: 1.2cqh 1cqw; }
+.teamrow span { position: relative; display: flex; align-items: baseline; gap: 0.8cqw; padding: 1.4cqh 1.6cqw; border-radius: 2cqh; background: var(--card); font-size: 3cqh; box-shadow: var(--pop); }
+.teamrow .win { background: var(--accent); }
+.teamrow b { font-weight: 900; }
+.teamrow u { font-size: 3.6cqh; font-weight: 900; text-decoration: none; font-variant-numeric: tabular-nums; }
+.teamrow small { font-size: 2.2cqh; font-weight: 500; color: var(--muted); }
+.teamrow .win small { color: var(--ink); }
+.teamrow .crown { position: absolute; left: -1cqw; top: -3.4cqh; width: 6cqh; rotate: -14deg; }
+/* The titles handed out with the final table. */
+.awards { display: flex; flex-wrap: wrap; gap: 1.4cqh 1cqw; width: min(100%, 150cqh); }
+.awards div { flex: 1 1 0; min-width: 22cqh; display: grid; gap: 0.3cqh; padding: 1.6cqh 1.2cqw; border-radius: 2cqh; background: var(--card); border-bottom: 1cqh solid var(--c); box-shadow: var(--pop); animation: rise 0.45s var(--spring) backwards; }
+.awards b { font-size: 2.1cqh; font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em; color: var(--bg); }
+.awards span { font-size: 3.4cqh; font-weight: 900; line-height: 1; }
+.awards small { font-size: 2cqh; font-weight: 500; color: var(--muted); }
+/* The memory game: four pads on the TV, lit one at a time; on the phone, four big pads to tap. */
+.flash { align-self: flex-start; display: grid; grid-template-columns: repeat(2, 21cqh); gap: 2cqh; }
+.flash i { height: 21cqh; border-radius: 2.4cqh; background: color-mix(in srgb, var(--c) 28%, #17130f); box-shadow: var(--pop); }
+.flash .lit { background: var(--c); animation: flash 0.9s ease-out both; }
+@keyframes flash { 0% { transform: scale(1.08); filter: brightness(1.5); } 70% { transform: none; filter: none; } 100% { background: color-mix(in srgb, var(--c) 28%, #17130f); } }
+.flash.row { display: flex; flex-wrap: wrap; gap: 1.4cqh; }
+.flash.row i { display: grid; place-items: center; width: 9cqh; height: 9cqh; border-radius: 2.4cqh; color: var(--card); font-size: 3.4cqh; font-weight: 900; font-style: normal; text-shadow: 0 0.2cqh 0.4cqh #0006; }
+.pads-entry { justify-content: flex-start; }
+.pads { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pads button { min-height: 110px; border-radius: 20px; box-shadow: inset 0 0 0 3px var(--ink); touch-action: manipulation; }
+.pads button:active { transform: scale(0.96); filter: brightness(1.25); }
+.taps { flex: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.taps i { width: 22px; height: 22px; border-radius: 50%; background: var(--soft); }
+/* The path puzzle: on the TV as a picture, on the phone as the thing you draw on. */
+.pathgrid { display: block; height: 100%; max-width: 100%; aspect-ratio: 1; border-radius: 2cqh; background: var(--card); touch-action: none; user-select: none; -webkit-user-select: none; }
+.pathgrid .cell { fill: var(--soft); }
+.pathgrid .cell.on { fill: #ffd76a; }
+.pathgrid .line { fill: none; stroke: var(--bg); stroke-width: 0.34; stroke-linecap: round; stroke-linejoin: round; }
+.pathgrid .dot { fill: var(--ink); }
+.pathgrid text { fill: #fff; font-weight: 900; pointer-events: none; }
+.picture .pathgrid { padding: 1.4cqh; box-shadow: var(--pop); }
+.path-entry { justify-content: flex-start; }
+.path-entry .pathgrid { height: auto; width: 100%; border-radius: 18px; }
+/* The "best drawing" gallery. */
+.gallery { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: 2cqh 1.2cqw; }
+.gallery figure { min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 1cqh; margin: 0; padding: 1.4cqh 1cqw; border-radius: 2cqh; background: var(--card); box-shadow: var(--pop); }
+.gallery figure.correct { box-shadow: 0 0 0 0.45cqh var(--ink), 0 0 0 1cqh var(--accent), 0 0 0 1.3cqh var(--ink); }
+.gallery .sketch { justify-self: center; height: 100%; width: auto; box-shadow: none; object-fit: contain; }
+.gallery figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6cqh 0.5cqw; font-size: 2.6cqh; }
+.gallery figcaption b { display: grid; place-items: center; width: 4.4cqh; height: 4.4cqh; border-radius: 50%; background: var(--bg); color: var(--card); font-weight: 900; }
+.gallery figcaption span:not(.pick) { font-weight: 900; }
+.board .face { width: 5.4cqh; height: 5.4cqh; margin: 0 0.4cqw 0 -0.6cqw; }
+/* The table after a game, and the final one with the crown. */
+.board { --row: 8.6cqh; width: min(100%, 150cqh); padding: 3cqh 2cqw; border-radius: 2.4cqh; background: var(--card); box-shadow: var(--pop); }
+.board h1 { margin-bottom: 2cqh; font-size: 4.6cqh; font-weight: 900; letter-spacing: -0.02em; }
+.board ol { --row: min(8.6cqh, calc(58cqh / var(--n, 8))); position: relative; margin: 0; padding: 0; list-style: none; }
+.board li {
+  position: absolute; top: 0; left: 0; right: 0; height: calc(var(--row) - 1cqh); overflow: hidden;
+  display: grid; grid-template-columns: 3ch 1fr 5ch 5ch; align-items: center; gap: 1.2cqw; padding-right: 1.5cqw;
+  border-radius: 2.2cqh; background: var(--soft); font-size: 3.8cqh; font-weight: 900; transition: transform 0.5s var(--out);
+}
+.board .rank { text-align: center; color: var(--muted); }
+.board .lane { align-self: stretch; display: flex; padding: 0.8cqh 0; }
+.board .bar { position: relative; display: flex; align-items: center; padding: 0 1.2cqw; border-radius: 999px; color: var(--ink); white-space: nowrap; transition: width 0.5s var(--out); }
+.board .gain { text-align: right; color: #0f8f61; font-variant-numeric: tabular-nums; }
+.board .gain.loss { color: var(--bad); }
+.board .score { text-align: right; font-variant-numeric: tabular-nums; }
+.board .winner { background: var(--accent); overflow: visible; z-index: 1; }
+.crown { position: absolute; left: -1.4cqw; top: -2.4cqh; width: 6cqh; rotate: -18deg; animation: rise 0.45s var(--spring) backwards; filter: drop-shadow(0.6cqh 0.6cqh 0 var(--ink)); }
+.board .winner .rank { color: var(--ink); }
+
+/* Host controls: for the laptop, deliberately quiet so they do not compete with the game on the TV. */
+.controls {
+  position: fixed; left: 50%; bottom: 1.5cqh; transform: translateX(-50%); z-index: 10;
+  display: flex; gap: 6px; font-size: 15px; opacity: 0.75; transition: opacity 0.15s;
+}
+.controls:hover, .controls:focus-within { opacity: 1; }
+.controls button, .panel button { padding: 8px 16px; border-radius: 999px; background: var(--soft); white-space: nowrap; }
+.controls button { background: var(--card); box-shadow: var(--pop-px); }
+.controls button:hover:not(:disabled), .panel button:hover:not(:disabled) { background: var(--accent); }
+.controls .primary, .panel .primary, .panel .on,
+.controls .primary:hover:not(:disabled), .panel .primary:hover:not(:disabled), .panel .on:hover:not(:disabled) { background: var(--accent); color: var(--ink); }
+.controls .danger, .controls .danger:hover:not(:disabled) { background: var(--bad); color: var(--card); }
+.panel {
+  position: fixed; right: 2cqw; bottom: 8cqh; z-index: 10; display: grid; gap: 10px; padding: 18px;
+  border-radius: 22px; background: var(--card); font-size: 16px; box-shadow: var(--pop-px);
+}
+.adjust > div { display: grid; grid-template-columns: 14px 1fr 4em auto auto; align-items: center; gap: 10px; }
+.adjust .dot { width: 14px; height: 14px; border-radius: 50%; }
+.adjust b { text-align: right; font-variant-numeric: tabular-nums; }
+
+/*
+ * Settings: a page of the menu. The topics are big bars down the left, like the choices on the front page, each with
+ * a line saying how things stand; the open topic fills the sheet on the right.
+ */
+.settings { flex: 1; min-height: 0; display: grid; grid-template-columns: 21cqw minmax(0, 1fr); gap: 2.2cqw; padding-bottom: 1.2cqh; }
+.settings nav { min-height: 0; display: grid; grid-auto-rows: minmax(0, 1fr); gap: 1.6cqh; }
+.settings nav button {
+  display: grid; align-content: center; gap: 0.3cqh; padding: 0 1.3cqw; border-radius: 2.2cqh; background: var(--c); color: #fff; text-align: left;
+  box-shadow: var(--pop); transition: transform 0.25s var(--spring); animation: slidein 0.45s var(--spring) backwards;
+}
+.settings nav button:nth-child(2) { animation-delay: 0.04s; }
+.settings nav button:nth-child(3) { animation-delay: 0.08s; }
+.settings nav button:nth-child(4) { animation-delay: 0.12s; }
+.settings nav button:nth-child(5) { animation-delay: 0.16s; }
+.settings nav button:nth-child(6) { animation-delay: 0.2s; }
+.settings nav b { font-family: var(--display); font-synthesis: none; font-size: 3.2cqh; font-weight: 900; line-height: 1; }
+.settings nav small { font-size: 1.7cqh; font-weight: 500; line-height: 1.15; color: #ffffffe0; }
+.settings nav button:hover { transform: translateX(0.5cqw); }
+/* The open topic: pulled out towards its sheet, with a cream edge. */
+.settings nav .on, .settings nav .on:hover { transform: translateX(1cqw) rotate(-1deg); outline: 0.6cqh solid var(--card); outline-offset: 0.45cqh; }
+.settings .sheet { min-height: 0; display: flex; flex-direction: column; gap: 1.6cqh; padding: 2.4cqh 1.8cqw; animation: rise 0.4s var(--spring) backwards; }
+.settings h2 { font-family: var(--display); font-synthesis: none; font-size: 5cqh; font-weight: 900; line-height: 1; }
+.settings .row {
+  flex: 1; min-height: min-content; max-height: 15cqh; display: flex; align-items: center; gap: 1.6cqw; padding: 1cqh 1.6cqw; border-radius: 2cqh; background: var(--soft);
+  box-shadow: 0 0 0 0.35cqh var(--ink); text-align: left; transition: background-color 0.15s;
+}
+.settings .row > span:first-child { flex: 1; min-width: 0; display: grid; gap: 0.3cqh; }
+.settings .row b { font-size: 2.9cqh; font-weight: 900; line-height: 1.05; }
+.settings small { font-size: 2cqh; font-weight: 500; line-height: 1.2; color: var(--muted); }
+.settings button.row:hover:not(:disabled) { background: #f3d68f; }
+.settings .row:disabled { opacity: 0.5; }
+/* The switch: the knob slides and the track turns green. */
+.settings .knob { flex: none; width: 10cqh; height: 5.4cqh; padding: 0.8cqh; border-radius: 999px; background: var(--card); box-shadow: inset 0 0 0 0.4cqh var(--ink); transition: background-color 0.2s; }
+.settings .knob::before { content: ''; display: block; width: 3.8cqh; height: 3.8cqh; border-radius: 50%; background: var(--ink); transition: transform 0.25s var(--spring); }
+.settings [aria-checked='true'] .knob { background: var(--good); }
+.settings [aria-checked='true'] .knob::before { transform: translateX(4.6cqh); }
+.settings .seg { flex: none; display: flex; gap: 0.6cqw; }
+.settings .seg button { padding: 1.2cqh 1.4cqw; border-radius: 999px; background: var(--card); box-shadow: 0 0 0 0.35cqh var(--ink); font-size: 2.3cqh; white-space: nowrap; transition: transform 0.2s var(--spring); }
+.settings .seg button:hover { transform: translateY(-0.3cqh); }
+.settings .seg .on { background: var(--accent); font-weight: 900; box-shadow: var(--pop-s); }
+.settings .row input { flex: 1.2; min-width: 0; height: 4cqh; }
+.settings .row em { min-width: 4.6em; font-size: 2.6cqh; font-weight: 900; font-style: normal; font-variant-numeric: tabular-nums; text-align: right; }
+.settings .dares { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 1cqh; }
+.settings textarea { flex: 1; min-height: 6cqh; padding: 1.4cqh 1.2cqw; border: 0; border-radius: 2cqh; background: var(--soft); box-shadow: inset 0 0 0 0.35cqh var(--ink); font: inherit; font-size: 2.4cqh; font-weight: 500; resize: none; }
+/* Taking a bot out of the room. */
+.crew button { display: grid; place-items: center; width: 3cqh; height: 3cqh; margin-right: -0.5cqw; border-radius: 50%; background: var(--ink); color: var(--card); font-size: 2.2cqh; font-weight: 900; line-height: 1; }
+.crew button:hover { background: var(--bad); }
+
+/* ---------- Phone (player): one hand, big targets, no scrolling ---------- */
+
+.phone { height: 100dvh; display: flex; flex-direction: column; gap: 12px; padding: 14px; padding-top: max(14px, env(safe-area-inset-top)); padding-bottom: max(18px, env(safe-area-inset-bottom)); font-size: 20px; }
+.phone header { flex: none; display: flex; align-items: center; gap: 10px; padding: 0 4px; color: var(--card); font-size: 1.5rem; font-weight: 900; }
+.phone header .face { width: 40px; height: 40px; margin: -6px 0; }
+.phone header b { margin-left: auto; padding: 2px 16px; border-radius: 999px; background: var(--accent); color: var(--ink); font-size: 1.25rem; font-variant-numeric: tabular-nums; box-shadow: 0 0 0 3px var(--ink); }
+.phone .body {
+  position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 16px;
+  border-radius: 20px; background: var(--card); box-shadow: var(--pop-px);
+}
+.phone .label { font-size: 1.3rem; font-weight: 900; line-height: 1.1; }
+.phone .overlay { font-size: 4rem; }
+.track { flex: none; height: 10px; border-radius: 999px; background: var(--soft); overflow: hidden; }
+.track i { display: block; height: 100%; border-radius: 999px; background: var(--bg); transition: width 0.1s linear; }
+.track.low i { background: var(--bad); }
+
+.asking { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
+.choices { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; }
+.choice {
+  flex: 1; min-height: 0; display: flex; align-items: center; gap: 14px; padding: 6px 16px; border-radius: 18px; background: var(--card);
+  box-shadow: inset 0 0 0 3px var(--line); font-size: 1.5rem; font-weight: 900; line-height: 1.05; text-align: left;
+  touch-action: manipulation; transition: transform 0.08s, opacity 0.2s, background-color 0.15s, color 0.15s;
+}
+.choice > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.choice .letter { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--c); color: var(--ink); font-size: 1.6rem; box-shadow: 0 0 0 3px var(--ink); }
+.choice.colored { background: var(--c); }
+.choice:active { transform: scale(0.98); }
+.choice.picked, .choice.placed { background: var(--bg); color: var(--card); }
+.choice.placed .letter, .choice.picked .letter { background: var(--accent); }
+.choice:disabled { opacity: 1; }
+.choice.dim { opacity: 0.4; }
+.choice.removed { opacity: 0.2; text-decoration: line-through; }
+
+.status { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 12px; border-radius: 20px; text-align: center; }
+.status h1 { font-size: 2.8rem; font-weight: 900; line-height: 1; letter-spacing: -0.02em; text-wrap: balance; }
+.status p { font-size: 1.3rem; font-weight: 500; color: var(--muted); }
+.status.good { background: var(--good); }
+.kept .choice { pointer-events: none; }
+.status.good p { color: var(--ink); }
+.status.bad h1 { color: var(--bad); }
+
+form.phone { justify-content: center; gap: 18px; padding: 24px; color: var(--card); }
+.form h1 { font-size: 3.2rem; font-weight: 900; line-height: 1; letter-spacing: -0.02em; }
+.form label { display: grid; gap: 8px; }
+.form input, .entry input:not([type='range']) {
+  width: 100%; min-width: 0; padding: 14px 18px; border-radius: 18px; background: var(--soft); box-shadow: inset 0 0 0 2.5px var(--line);
+  color: var(--ink); font-size: 1.6rem; font-weight: 900;
+}
+.form input { background: var(--card); box-shadow: var(--pop-px); }
+.form input.code { text-align: center; text-transform: uppercase; letter-spacing: 0.25em; }
+.form .error { padding: 6px 14px; border-radius: 12px; background: var(--card); }
+.big { flex: none; padding: 16px; border-radius: 16px; background: var(--accent); color: var(--ink); font-size: 1.5rem; font-weight: 900; box-shadow: var(--pop-px); }
+.big.quiet, .big:disabled { opacity: 1; background: var(--soft); box-shadow: inset 0 0 0 3px var(--ink); }
+.big:disabled { color: var(--muted); }
+.form .big:disabled { background: #fff3d666; color: var(--ink); }
+
+/* Phone inputs beyond the big buttons. */
+.entry { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.with-unit { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; color: var(--muted); }
+.slider-value { font-size: 4rem; font-weight: 900; line-height: 1; text-align: center; font-variant-numeric: tabular-nums; }
+.slider-row { display: flex; align-items: center; gap: 10px; }
+.slider-row input { flex: 1; height: 44px; }
+.slider-ends { display: flex; justify-content: space-between; margin-top: -10px; padding: 0 58px; color: var(--muted); }
+.nudge { flex: none; width: 48px; height: 48px; border-radius: 50%; background: var(--soft); font-size: 1.8rem; font-weight: 900; }
+.truths > div { display: flex; gap: 8px; }
+.truths > div button { flex: none; width: 4.4em; border-radius: 18px; background: var(--soft); color: var(--muted); }
+.truths > div.lie button { background: var(--bad); color: var(--card); }
+.truths input { font-size: 1.2rem !important; }
+.entries { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; overflow: hidden; }
+.entries li { padding: 3px 12px; border-radius: 999px; background: var(--soft); }
+.word > p:first-child { font-size: 3.2rem; font-weight: 900; line-height: 1; letter-spacing: -0.02em; text-align: center; text-wrap: balance; overflow-wrap: anywhere; }
+
+/* The menu on a phone: this one screen may scroll. */
+.pmenu { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; }
+.teams { flex: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.games { flex: none; display: grid; gap: 8px; }
+.games .mix { margin-bottom: 4px; }
+.games .mix b, .games .mix span { color: var(--ink); }
+.games h2 { margin-top: 6px; font-size: 1rem; font-weight: 700; color: var(--muted); }
+.teams button, .games button { display: grid; gap: 2px; min-height: 60px; padding: 9px 14px; border-radius: 18px; background: var(--soft); text-align: left; touch-action: manipulation; }
+.games button { grid-template-columns: 44px 1fr; align-items: center; column-gap: 12px; }
+.games .mark { grid-row: span 2; width: 44px; height: 44px; padding: 9px; border-radius: 50%; background: var(--c); color: var(--on, #fff); }
+.teams b, .games b { font-size: 1.25rem; font-weight: 900; line-height: 1.05; }
+.teams span, .games span { font-size: 0.95rem; font-weight: 500; color: var(--muted); }
+.teams .on { background: var(--bg); color: var(--card); }
+.teams .on span { color: var(--card); }
+.games button:disabled { opacity: 1; color: var(--muted); }
+.games button:disabled .mark { filter: saturate(0.3); }
+.games button:disabled span { color: var(--bad); }
+/* Points at work: buying a superpower back, and betting on another player. */
+.shop { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 18px; background: var(--soft); font-size: 1rem; }
+.shop span { flex: 1 0 100%; color: var(--muted); }
+.shop button { flex: 1; display: grid; gap: 2px; min-height: 48px; padding: 6px 4px; border-radius: 14px; background: var(--card); font-size: 0.95rem; line-height: 1.1; }
+.shop b { font-size: 1.1rem; font-weight: 900; color: var(--bg); }
+.big.bet { padding: 10px; font-size: 1.1rem; }
+.bets { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 20px; background: var(--card); overflow-y: auto; }
+.bets p { font-size: 1.05rem; font-weight: 500; color: var(--muted); }
+.bets div { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 8px; padding: 8px 8px 8px 14px; border-radius: 18px; background: var(--soft); }
+.bets div button { min-height: 44px; padding: 8px 16px; border-radius: 999px; background: var(--card); font-size: 1.05rem; }
+.bets .big { margin-top: auto; }
+.faces { flex: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.faces button { display: grid; place-items: center; padding: 4px; border-radius: 16px; background: var(--soft); }
+.faces .face { width: 100%; height: auto; aspect-ratio: 1; }
+.faces .on { background: var(--card); box-shadow: inset 0 0 0 3px var(--bg); }
+.upload { display: block; padding: 10px; font-size: 1.1rem; text-align: center; cursor: pointer; }
+.upload input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.upload:focus-within { outline: 3px solid var(--accent); outline-offset: 3px; }
+.react { flex: none; display: flex; gap: 6px; }
+.react button { flex: 1; min-height: 46px; border-radius: 14px; background: var(--soft); font-size: 1.6rem; line-height: 1; touch-action: manipulation; }
+.react button:active { transform: scale(0.9); }
+.choice .face { flex: none; width: 52px; height: 52px; }
+.bets div span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.pens { flex: none; display: flex; gap: 8px; justify-content: space-between; }
+.pens button { flex: 1; max-width: 44px; aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 0 0 2.5px var(--line); }
+.pens .on { box-shadow: inset 0 0 0 2.5px var(--line), 0 0 0 3px var(--card), 0 0 0 6px var(--bg); }
+.jokers { flex: none; display: flex; gap: 8px; }
+.jokers button { flex: 1; min-height: 44px; padding: 10px 4px; border-radius: 999px; background: var(--soft); font-size: 1rem; }
+.jokers button.active { background: var(--accent); }
+.hint { text-align: center; font-weight: 500; color: var(--muted); }
+/* The mini-game's button. */
+.tapper { flex: none; min-height: 28cqh; background: var(--soft); color: var(--muted); font-size: 1.5rem; touch-action: manipulation; }
+.tapper.go { background: var(--good); color: var(--ink); font-size: 3rem; font-weight: 900; }
+
+/* Map and drawing (both screens). */
+.map { display: block; width: 100%; height: 100%; border-radius: 18px; touch-action: none; }
+.map .sea { fill: #9fd8ff; }
+.map .land { fill: var(--card); stroke: var(--ink); stroke-width: 0.6px; vector-effect: non-scaling-stroke; }
+.map .dart text { fill: var(--ink); font-weight: 900; paint-order: stroke; stroke: #fff; stroke-width: 0.35em; stroke-linejoin: round; }
+.map .pin { filter: drop-shadow(0 0.3px 0.4px #0006); }
+.zoom { flex: none; display: flex; align-items: center; gap: 10px; }
+.zoom span { flex: 1; text-align: center; font-size: 0.95rem; font-weight: 500; color: var(--muted); }
+.zoom button { flex: none; width: 52px; height: 52px; border-radius: 50%; background: var(--soft); font-size: 1.8rem; font-weight: 900; line-height: 1; touch-action: manipulation; }
+.zoom button:disabled { opacity: 0.4; }
+.map .miss { stroke-width: 2px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
+/* A map gets the whole width; its results go in a row underneath. */
+.stage:has(.map) { flex-direction: column; gap: 2cqh; }
+.stage:has(.map) .picture:has(.map) { flex: 1 1 0; min-height: 0; height: auto; max-width: none; }
+.stage:has(.map) .beside { flex: none; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 1.2cqh 1cqw; }
+.stage:has(.map) .beside .answers { flex-direction: row; flex-wrap: wrap; max-width: none; }
+.stage:has(.map) .answer { align-self: center; font-size: 3.6cqh; }
+.picture .map { width: 100%; height: 100%; box-shadow: var(--pop); }
+.sketch { display: block; max-width: 100%; max-height: 100%; border-radius: 18px; background: #fff; box-shadow: inset 0 0 0 2.5px var(--line); touch-action: none; }
+.picture .sketch { height: 100%; width: auto; box-shadow: var(--pop); }
+.map-entry, .draw-entry { justify-content: flex-start; }
+.map-entry .map { flex: 1; min-height: 0; }
+.draw-entry .sketch { width: 100%; }
+
+/* ---------- Motion: things arrive like stickers being slapped on, and what waits never stands quite still ---------- */
+@keyframes spin { to { rotate: 1turn; } }
+@keyframes bob { 50% { translate: 0 -1.2cqh; } }
+@keyframes wobble { 50% { rotate: -0.5deg; } }
+@keyframes drop { from { opacity: 0; transform: translateY(-24cqh) rotate(-9deg); } 60% { transform: translateY(1.5cqh) rotate(1.5deg); } }
+@keyframes slidein { from { opacity: 0; transform: translateX(-8cqw) rotate(-2deg); } }
+@keyframes tick { from { transform: scale(1.14); } }
+@keyframes cheer { 40% { transform: scale(1.07) rotate(-1.5deg); } 70% { transform: scale(0.98) rotate(1deg); } }
+@keyframes shake { 20% { translate: -6px 0; } 40% { translate: 6px 0; } 60% { translate: -4px 0; } 80% { translate: 4px 0; } }
+@keyframes confetti { to { background-position: 0 31cqh, 7cqh 54cqh, 13cqh 37cqh; } }
+/* The rays of the wrapper, turning slowly behind everything. */
+body::before {
+  content: ''; position: fixed; left: 50%; top: 50%; z-index: -1; width: 150vmax; height: 150vmax; margin: -75vmax;
+  background: repeating-conic-gradient(#ffffff12 0 5deg, #0000 5deg 10deg); animation: spin 240s linear infinite;
+}
+.hero h1 { animation: drop 0.7s var(--spring) backwards, wobble 5s ease-in-out 0.7s infinite; }
+.mode { animation: slidein 0.5s var(--spring) backwards; }
+.mode:nth-child(2) { animation-delay: 0.08s; }
+.mode:nth-child(3) { animation-delay: 0.16s; }
+.mode:nth-child(4) { animation-delay: 0.24s; }
+.mode:hover .mark, .shelves button:hover .chip { animation: cheer 0.5s; }
+.door, .subhead h1, .shelves button, .board, .teamrow span, .answer, .ans, .lineup u small, .gallery figure { animation: rise 0.45s var(--spring) backwards; }
+/* Pressed: the sticker goes down onto its shadow. */
+.mode:active, .tile:active:not(:disabled), .subhead button:active:not(:disabled) { transform: translate(0.5cqh, 0.5cqh); box-shadow: 0 0 0 0.45cqh var(--ink); }
+.intro .buddy, .host main > .buddy:not(.low, .reveal) { animation: bob 3.2s ease-in-out infinite; }
+.bug .clock.low { animation: tick 1s var(--out) infinite; }
+.option.correct, .gallery figure.correct { animation: cheer 0.6s; }
+.lineup .in b { animation: rise 0.3s var(--spring); }
+/* The final table: confetti falls for the winner. */
+.host main:has(.awards)::before {
+  content: ''; position: fixed; inset: 0; z-index: 3; pointer-events: none;
+  background-image: radial-gradient(#f7b500 0.7cqh, #0000 0.75cqh), radial-gradient(#fff3d6 0.6cqh, #0000 0.65cqh), radial-gradient(#ff9ab0 0.8cqh, #0000 0.85cqh);
+  background-size: 23cqh 31cqh, 17cqh 27cqh, 29cqh 37cqh; background-position: 0 0, 7cqh 0, 13cqh 0; animation: confetti 6s linear infinite;
+}
+/* The phone. */
+.choice { animation: rise 0.35s var(--spring) backwards; }
+.choice:nth-child(2) { animation-delay: 0.05s; }
+.choice:nth-child(3) { animation-delay: 0.1s; }
+.choice:nth-child(n + 4) { animation-delay: 0.15s; }
+.choice.picked { animation: cheer 0.4s; }
+.status { animation: rise 0.4s var(--spring); }
+.status.good h1 { animation: cheer 0.6s 0.2s; }
+.status.bad { animation: shake 0.4s; }
+.toast { animation: shake 0.4s; }
+
+/* Headlines in the fat display face. It has one weight, so never fake a bolder one; the fallback keeps its 900. */
+.hero h1, .subhead h1, .intro h1, .prompt:not(.tiny), .board h1, .info h2, .door .code, .status h1, .form h1, .mode b,
+.setup h2, .splash, .overlay, .word > p:first-child { font-family: var(--display); font-synthesis: none; letter-spacing: 0.01em; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* ---- Later additions: door help, time estimate, the look back, extras ---- */
+.door .help { margin-top: auto; font-size: 1.9cqh; line-height: 1.25; }
+.door .help + .plan { margin-top: 0; }
+.subhead .eta { padding: 0.8cqh 1.2cqw; border-radius: 999px; background: var(--ink); color: var(--card); font-size: 2.3cqh; font-weight: 500; white-space: nowrap; }
+.settings .lead { font-size: 2.2cqh; font-weight: 500; line-height: 1.25; color: var(--muted); }
+.settings nav button:nth-child(7) { animation-delay: 0.24s; }
+.hits { flex: 1; min-height: 0; display: flex; flex-direction: column; margin-block: 0; }
+.hits .gallery figure { background: var(--soft); box-shadow: 0 0 0 0.35cqh var(--ink); }
+.hits blockquote { align-self: center; margin: 0; font-family: var(--display); font-synthesis: none; font-size: clamp(3cqh, 26cqw / var(--n, 4), 6cqh); line-height: 1.1; text-align: center; overflow-wrap: anywhere; }
+.hits figcaption { flex-direction: column; align-items: flex-start; }
+.hits figcaption small { font-size: 2cqh; font-weight: 500; line-height: 1.2; color: var(--muted); }

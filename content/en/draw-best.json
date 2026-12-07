@@ -1,0 +1,219 @@
+{
+  "roundType": "gallery",
+  "id": "draw-best",
+  "mode": "solo",
+  "title": "Best drawing",
+  "intro": "Everyone draws the same thing on their phone. The drawings are shown without names and you vote for the best one.",
+  "timeLimitSeconds": 40,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "g1",
+      "prompt": "a cat riding a bicycle"
+    },
+    {
+      "id": "g2",
+      "prompt": "your boss on holiday"
+    },
+    {
+      "id": "g3",
+      "prompt": "Monday morning"
+    },
+    {
+      "id": "g4",
+      "prompt": "a fish on a skiing trip"
+    },
+    {
+      "id": "g5",
+      "prompt": "grandma as a superhero"
+    },
+    {
+      "id": "g6",
+      "prompt": "a dog cooking lunch"
+    },
+    {
+      "id": "g7",
+      "prompt": "an alien at the seaside"
+    },
+    {
+      "id": "g8",
+      "prompt": "the worst haircut in the world"
+    },
+    {
+      "id": "g9",
+      "prompt": "a cow in space"
+    },
+    {
+      "id": "g10",
+      "prompt": "a packed tram"
+    },
+    {
+      "id": "g11",
+      "prompt": "a dinosaur at a birthday party"
+    },
+    {
+      "id": "g12",
+      "prompt": "runaway ćevapi (grilled kebabs)"
+    },
+    {
+      "id": "g13",
+      "prompt": "a witch on a scooter"
+    },
+    {
+      "id": "g14",
+      "prompt": "an elephant in a lift"
+    },
+    {
+      "id": "g15",
+      "prompt": "a penguin on the beach"
+    },
+    {
+      "id": "g16",
+      "prompt": "a robot dancing a folk dance"
+    },
+    {
+      "id": "g17",
+      "prompt": "a king without a crown"
+    },
+    {
+      "id": "g18",
+      "prompt": "a dragon at the dentist"
+    },
+    {
+      "id": "g19",
+      "prompt": "dad at the barbecue"
+    },
+    {
+      "id": "g20",
+      "prompt": "a ghost afraid of the dark"
+    },
+    {
+      "id": "g21",
+      "prompt": "a hen on a motorbike"
+    },
+    {
+      "id": "g22",
+      "prompt": "Santa on a summer holiday"
+    },
+    {
+      "id": "g23",
+      "prompt": "an octopus playing drums"
+    },
+    {
+      "id": "g24",
+      "prompt": "a giraffe in a tiny car"
+    },
+    {
+      "id": "g25",
+      "prompt": "a snowman in a sauna"
+    },
+    {
+      "id": "g26",
+      "prompt": "a seagull stealing a sandwich"
+    },
+    {
+      "id": "g27",
+      "prompt": "a bear doing yoga"
+    },
+    {
+      "id": "g28",
+      "prompt": "a crocodile at the hairdresser"
+    },
+    {
+      "id": "g29",
+      "prompt": "the neighbour drilling on a Sunday"
+    },
+    {
+      "id": "g30",
+      "prompt": "a burek (cheese pie) with legs"
+    },
+    {
+      "id": "g31",
+      "prompt": "a donkey on a skateboard"
+    },
+    {
+      "id": "g32",
+      "prompt": "a vampire sunbathing"
+    },
+    {
+      "id": "g33",
+      "prompt": "a shark in a bathtub"
+    },
+    {
+      "id": "g34",
+      "prompt": "a snail at a Formula 1 race"
+    },
+    {
+      "id": "g35",
+      "prompt": "a cactus hugging a balloon"
+    },
+    {
+      "id": "g36",
+      "prompt": "a waiter with ten arms"
+    },
+    {
+      "id": "g37",
+      "prompt": "a frog as a DJ"
+    },
+    {
+      "id": "g38",
+      "prompt": "a sheep on a catwalk"
+    },
+    {
+      "id": "g39",
+      "prompt": "a phone on 1% battery"
+    },
+    {
+      "id": "g40",
+      "prompt": "a pirate on a pedalo"
+    },
+    {
+      "id": "g41",
+      "prompt": "a knight on a tram"
+    },
+    {
+      "id": "g42",
+      "prompt": "grandma on a motorbike"
+    },
+    {
+      "id": "g43",
+      "prompt": "a cat chairing a meeting"
+    },
+    {
+      "id": "g44",
+      "prompt": "a dog at a job interview"
+    },
+    {
+      "id": "g45",
+      "prompt": "a hedgehog in a balloon shop"
+    },
+    {
+      "id": "g46",
+      "prompt": "a whale in a paddling pool"
+    },
+    {
+      "id": "g47",
+      "prompt": "a sarma (cabbage roll) on holiday"
+    },
+    {
+      "id": "g48",
+      "prompt": "a watermelon wearing glasses"
+    },
+    {
+      "id": "g49",
+      "prompt": "an ostrich at the gym"
+    },
+    {
+      "id": "g50",
+      "prompt": "the monster under the bed that is scared of you"
+    },
+    {
+      "id": "g51",
+      "prompt": "dad looking for the remote"
+    },
+    {
+      "id": "g52",
+      "prompt": "a mosquito on a diet"
+    }
+  ]
+}

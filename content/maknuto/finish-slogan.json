@@ -1,0 +1,415 @@
+{
+  "roundType": "text-guess",
+  "id": "finish-slogan",
+  "category": "Internet i riječi",
+  "title": "Završi slogan",
+  "intro": "Dopuni slogan iz reklame.",
+  "timeLimitSeconds": 25,
+  "questions": [
+    {
+      "id": "fs-001",
+      "prompt": "Red Bull daje ti ___",
+      "image": null,
+      "answer": "krila",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fs-004",
+      "prompt": "Nokia: Connecting ___",
+      "image": null,
+      "answer": "people",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fs-006",
+      "prompt": "Nike: Just do ___",
+      "image": null,
+      "answer": "it",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-007",
+      "prompt": "McDonald's: I'm lovin' ___",
+      "image": null,
+      "answer": "it",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-008",
+      "prompt": "Ožujsko: Žuja je ___",
+      "image": null,
+      "answer": "zakon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-011",
+      "prompt": "Gillette: Najbolje za ___",
+      "image": null,
+      "answer": "muškarca",
+      "accepted": [
+        "muškarce",
+        "muskarca"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-013",
+      "prompt": "Adidas: Impossible is ___",
+      "image": null,
+      "answer": "nothing",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-014",
+      "prompt": "Apple: Think ___",
+      "image": null,
+      "answer": "different",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-015",
+      "prompt": "BMW: Užitak u ___",
+      "image": null,
+      "answer": "vožnji",
+      "accepted": [
+        "voznji"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-016",
+      "prompt": "Volkswagen: Das ___",
+      "image": null,
+      "answer": "Auto",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-017",
+      "prompt": "Audi: Vorsprung durch ___",
+      "image": null,
+      "answer": "Technik",
+      "accepted": [
+        "tehnik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-018",
+      "prompt": "Hrvatska, puna ___",
+      "image": null,
+      "answer": "života",
+      "accepted": [
+        "zivota"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-019",
+      "prompt": "Hrvatska: Mediteran kakav je nekad ___",
+      "image": null,
+      "answer": "bio",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-020",
+      "prompt": "Carlsberg: Vjerojatno najbolje ___ na svijetu",
+      "image": null,
+      "answer": "pivo",
+      "accepted": [
+        "piva"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-021",
+      "prompt": "dm: Tu sam čovjek, tu ___",
+      "image": null,
+      "answer": "kupujem",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-024",
+      "prompt": "Bronhi: Lakše se ___",
+      "image": null,
+      "answer": "diše",
+      "accepted": [
+        "dise"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-025",
+      "prompt": "Nespresso: What ___?",
+      "image": null,
+      "answer": "else",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-027",
+      "prompt": "Coca-Cola: Taste the ___",
+      "image": null,
+      "answer": "feeling",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-029",
+      "prompt": "Škoda: Simply ___",
+      "image": null,
+      "answer": "clever",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-030",
+      "prompt": "Opel: Wir leben ___",
+      "image": null,
+      "answer": "Autos",
+      "accepted": [
+        "auto"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-031",
+      "prompt": "Mercedes-Benz: The best or ___",
+      "image": null,
+      "answer": "nothing",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-032",
+      "prompt": "Peugeot: Motion & ___",
+      "image": null,
+      "answer": "Emotion",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-033",
+      "prompt": "Kia: The Power to ___",
+      "image": null,
+      "answer": "Surprise",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-034",
+      "prompt": "Philips: Sense and ___",
+      "image": null,
+      "answer": "simplicity",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-035",
+      "prompt": "LG: Life's ___",
+      "image": null,
+      "answer": "good",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-036",
+      "prompt": "Burger King: Have it your ___",
+      "image": null,
+      "answer": "way",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-037",
+      "prompt": "KFC: Finger lickin' ___",
+      "image": null,
+      "answer": "good",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-038",
+      "prompt": "Subway: Eat ___",
+      "image": null,
+      "answer": "fresh",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-039",
+      "prompt": "Pringles: Once you pop, you can't ___",
+      "image": null,
+      "answer": "stop",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-040",
+      "prompt": "Heineken: Open your ___",
+      "image": null,
+      "answer": "world",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-041",
+      "prompt": "Rimmel: Get the ___ look",
+      "image": null,
+      "answer": "London",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-043",
+      "prompt": "Hrvatski Telekom: Živjeti ___",
+      "image": null,
+      "answer": "zajedno",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-044",
+      "prompt": "Podravka: Kompanija sa ___",
+      "image": null,
+      "answer": "srcem",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-046",
+      "prompt": "Skittles: Taste the ___",
+      "image": null,
+      "answer": "rainbow",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-049",
+      "prompt": "Intel ___",
+      "image": null,
+      "answer": "inside",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-050",
+      "prompt": "Panasonic: Ideas for ___",
+      "image": null,
+      "answer": "life",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-051",
+      "prompt": "YouTube: Broadcast ___",
+      "image": null,
+      "answer": "Yourself",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-052",
+      "prompt": "EA Sports: It's in the ___",
+      "image": null,
+      "answer": "game",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fs-053",
+      "prompt": "Cockta: Piće naše i vaše ___",
+      "image": null,
+      "answer": "mladosti",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

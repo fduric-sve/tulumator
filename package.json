@@ -1,0 +1,11 @@
+{
+  "name": "tulumator",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix web install --no-audit --no-fund && npm --prefix web run build",
+    "start": "npm run build && dotnet run --project server -- --urls http://0.0.0.0:5000",
+    "dev": "npm run build && dotnet run --project server -- --urls http://0.0.0.0:5000 --DevMode=true",
+    "test": "dotnet test server.Tests",
+    "package": "node paket/pakiraj.js"
+  }
+}

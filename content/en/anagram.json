@@ -1,0 +1,1121 @@
+{
+  "roundType": "text-guess",
+  "id": "anagram",
+  "category": "Logic",
+  "title": "Anagram",
+  "intro": "The letters are jumbled. What is the word?",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "id": "an-001",
+      "prompt": "K E N T I T",
+      "image": null,
+      "answer": "kitten",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-002",
+      "prompt": "S R A G S",
+      "image": null,
+      "answer": "grass",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-003",
+      "prompt": "Y G L A A X",
+      "image": null,
+      "answer": "galaxy",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-004",
+      "prompt": "L U B A R L M E",
+      "image": null,
+      "answer": "umbrella",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-005",
+      "prompt": "M N I T O U A N",
+      "image": null,
+      "answer": "mountain",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-006",
+      "prompt": "L A E P P",
+      "image": null,
+      "answer": "apple",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-007",
+      "prompt": "W N D O I W",
+      "image": null,
+      "answer": "window",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-008",
+      "prompt": "A L A S D N",
+      "image": null,
+      "answer": "sandal",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-009",
+      "prompt": "K A C E",
+      "image": null,
+      "answer": "cake",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-010",
+      "prompt": "U S E I N S H N",
+      "image": null,
+      "answer": "sunshine",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-011",
+      "prompt": "V W S A E",
+      "image": null,
+      "answer": "waves",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-012",
+      "prompt": "O L S C O H",
+      "image": null,
+      "answer": "school",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-013",
+      "prompt": "I Z A Z P",
+      "image": null,
+      "answer": "pizza",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-014",
+      "prompt": "R T A G I U",
+      "image": null,
+      "answer": "guitar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-015",
+      "prompt": "L A B L",
+      "image": null,
+      "answer": "ball",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-016",
+      "prompt": "U T B E R T",
+      "image": null,
+      "answer": "butter",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-017",
+      "prompt": "P E N A L T",
+      "image": null,
+      "answer": "planet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-018",
+      "prompt": "I N R A T",
+      "image": null,
+      "answer": "train",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-019",
+      "prompt": "R A A E P I L N",
+      "image": null,
+      "answer": "airplane",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-020",
+      "prompt": "B O T A",
+      "image": null,
+      "answer": "boat",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-021",
+      "prompt": "A D C L P K O",
+      "image": null,
+      "answer": "padlock",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-022",
+      "prompt": "K B O O",
+      "image": null,
+      "answer": "book",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-023",
+      "prompt": "H I A C R",
+      "image": null,
+      "answer": "chair",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-024",
+      "prompt": "O L W I P L",
+      "image": null,
+      "answer": "pillow",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-025",
+      "prompt": "I M R R R O",
+      "image": null,
+      "answer": "mirror",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-026",
+      "prompt": "S I H D",
+      "image": null,
+      "answer": "dish",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-027",
+      "prompt": "F O K R",
+      "image": null,
+      "answer": "fork",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-028",
+      "prompt": "C H T O C E A L O",
+      "image": null,
+      "answer": "chocolate",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-029",
+      "prompt": "D S A E U N",
+      "image": null,
+      "answer": "sundae",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-030",
+      "prompt": "A N N B A A",
+      "image": null,
+      "answer": "banana",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-031",
+      "prompt": "R O E N A G",
+      "image": null,
+      "answer": "orange",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-032",
+      "prompt": "H R R C Y E",
+      "image": null,
+      "answer": "cherry",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-033",
+      "prompt": "T M O O A T",
+      "image": null,
+      "answer": "tomato",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-034",
+      "prompt": "T O T A O P",
+      "image": null,
+      "answer": "potato",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-035",
+      "prompt": "P P R E E P",
+      "image": null,
+      "answer": "pepper",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-036",
+      "prompt": "I K L M",
+      "image": null,
+      "answer": "milk",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-037",
+      "prompt": "F F E C O E",
+      "image": null,
+      "answer": "coffee",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-038",
+      "prompt": "N E P O H",
+      "image": null,
+      "answer": "phone",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-039",
+      "prompt": "O C E T R U P M",
+      "image": null,
+      "answer": "computer",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-040",
+      "prompt": "Y O B D R K A E",
+      "image": null,
+      "answer": "keyboard",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-041",
+      "prompt": "R M O O N I T",
+      "image": null,
+      "answer": "monitor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-042",
+      "prompt": "F G I E R D",
+      "image": null,
+      "answer": "fridge",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-043",
+      "prompt": "N O E V",
+      "image": null,
+      "answer": "oven",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-044",
+      "prompt": "C E L Y I C B",
+      "image": null,
+      "answer": "bicycle",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-045",
+      "prompt": "H C C O A",
+      "image": null,
+      "answer": "coach",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-046",
+      "prompt": "R T Y L L E O",
+      "image": null,
+      "answer": "trolley",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-047",
+      "prompt": "T A C F R I F",
+      "image": null,
+      "answer": "traffic",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-048",
+      "prompt": "R G I E B D",
+      "image": null,
+      "answer": "bridge",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-049",
+      "prompt": "P C L E A A",
+      "image": null,
+      "answer": "palace",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-050",
+      "prompt": "U N E J L G",
+      "image": null,
+      "answer": "jungle",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-051",
+      "prompt": "I V R E R",
+      "image": null,
+      "answer": "river",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-052",
+      "prompt": "A L O G O N",
+      "image": null,
+      "answer": "lagoon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-053",
+      "prompt": "S L I A D N",
+      "image": null,
+      "answer": "island",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-054",
+      "prompt": "A C E H B",
+      "image": null,
+      "answer": "beach",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-055",
+      "prompt": "D N S A",
+      "image": null,
+      "answer": "sand",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-056",
+      "prompt": "L O C D U",
+      "image": null,
+      "answer": "cloud",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-057",
+      "prompt": "Z L B R Z D A I",
+      "image": null,
+      "answer": "blizzard",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-058",
+      "prompt": "W N D I",
+      "image": null,
+      "answer": "wind",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-059",
+      "prompt": "G I N I N H T L G",
+      "image": null,
+      "answer": "lightning",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-060",
+      "prompt": "N W I R A B O",
+      "image": null,
+      "answer": "rainbow",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-061",
+      "prompt": "B L U R T E F Y T",
+      "image": null,
+      "answer": "butterfly",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-062",
+      "prompt": "T R H O N E",
+      "image": null,
+      "answer": "hornet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-063",
+      "prompt": "Z Z G Y I L R",
+      "image": null,
+      "answer": "grizzly",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-064",
+      "prompt": "J A K C A L",
+      "image": null,
+      "answer": "jackal",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-065",
+      "prompt": "H L E E P N T A",
+      "image": null,
+      "answer": "elephant",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-066",
+      "prompt": "F G I A E F R",
+      "image": null,
+      "answer": "giraffe",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-067",
+      "prompt": "O K N Y M E",
+      "image": null,
+      "answer": "monkey",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-068",
+      "prompt": "I L N O H D P",
+      "image": null,
+      "answer": "dolphin",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-069",
+      "prompt": "R E T U T L",
+      "image": null,
+      "answer": "turtle",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-070",
+      "prompt": "O R A R T P",
+      "image": null,
+      "answer": "parrot",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-071",
+      "prompt": "G O N P I E",
+      "image": null,
+      "answer": "pigeon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-072",
+      "prompt": "Y P O N",
+      "image": null,
+      "answer": "pony",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-073",
+      "prompt": "L T T C E A",
+      "image": null,
+      "answer": "cattle",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-074",
+      "prompt": "P E S E H",
+      "image": null,
+      "answer": "sheep",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-075",
+      "prompt": "I E L G P T",
+      "image": null,
+      "answer": "piglet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-076",
+      "prompt": "T O C O R D",
+      "image": null,
+      "answer": "doctor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-077",
+      "prompt": "N D T S U T E",
+      "image": null,
+      "answer": "student",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-078",
+      "prompt": "F E C H",
+      "image": null,
+      "answer": "chef",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-079",
+      "prompt": "E R V D R I",
+      "image": null,
+      "answer": "driver",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-080",
+      "prompt": "O P O N A R S",
+      "image": null,
+      "answer": "soprano",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-081",
+      "prompt": "R A T O C",
+      "image": null,
+      "answer": "actor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-082",
+      "prompt": "L T P O C S U R",
+      "image": null,
+      "answer": "sculptor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-083",
+      "prompt": "E H U B T R C",
+      "image": null,
+      "answer": "butcher",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-084",
+      "prompt": "I H E R F A S N M",
+      "image": null,
+      "answer": "fisherman",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-085",
+      "prompt": "I F M E N R A",
+      "image": null,
+      "answer": "fireman",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-086",
+      "prompt": "F O A L O B L T",
+      "image": null,
+      "answer": "football",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-087",
+      "prompt": "S E L A A L B B",
+      "image": null,
+      "answer": "baseball",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-088",
+      "prompt": "L A D A B L H N",
+      "image": null,
+      "answer": "handball",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-089",
+      "prompt": "S N N T I E",
+      "image": null,
+      "answer": "tennis",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-090",
+      "prompt": "S N M I I G M W",
+      "image": null,
+      "answer": "swimming",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-091",
+      "prompt": "K S I N G I",
+      "image": null,
+      "answer": "skiing",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-092",
+      "prompt": "R S A C D",
+      "image": null,
+      "answer": "cards",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-093",
+      "prompt": "B E C U",
+      "image": null,
+      "answer": "cube",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-094",
+      "prompt": "B N L A O O L",
+      "image": null,
+      "answer": "balloon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-095",
+      "prompt": "I T F G",
+      "image": null,
+      "answer": "gift",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-096",
+      "prompt": "R T A T",
+      "image": null,
+      "answer": "tart",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-097",
+      "prompt": "E N D L A C",
+      "image": null,
+      "answer": "candle",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-098",
+      "prompt": "R C T A E L B E",
+      "image": null,
+      "answer": "bracelet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-099",
+      "prompt": "F A R S C",
+      "image": null,
+      "answer": "scarf",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-100",
+      "prompt": "H E E M L T",
+      "image": null,
+      "answer": "helmet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-101",
+      "prompt": "O S E L V G",
+      "image": null,
+      "answer": "gloves",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-102",
+      "prompt": "C O S S K",
+      "image": null,
+      "answer": "socks",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-103",
+      "prompt": "S S R E D",
+      "image": null,
+      "answer": "dress",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-104",
+      "prompt": "I R T H S",
+      "image": null,
+      "answer": "shirt",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-105",
+      "prompt": "E T K C J A",
+      "image": null,
+      "answer": "jacket",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-106",
+      "prompt": "E W R A S E T",
+      "image": null,
+      "answer": "sweater",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-107",
+      "prompt": "S S S L A G E",
+      "image": null,
+      "answer": "glasses",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-108",
+      "prompt": "W L L T E A",
+      "image": null,
+      "answer": "wallet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-109",
+      "prompt": "U E I T C S A S",
+      "image": null,
+      "answer": "suitcase",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-110",
+      "prompt": "K C I E T T",
+      "image": null,
+      "answer": "ticket",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "an-111",
+      "prompt": "C S P S O A M",
+      "image": null,
+      "answer": "compass",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

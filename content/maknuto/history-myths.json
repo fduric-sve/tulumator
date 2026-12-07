@@ -1,0 +1,687 @@
+{
+  "roundType": "choice",
+  "id": "history-myths",
+  "category": "Povijest",
+  "title": "Mit ili istina",
+  "intro": "Povijesne tvrdnje: što je točno, a što samo zvuči dobro?",
+  "timeLimitSeconds": 10,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "id": "hm-001",
+      "prompt": "Napoleon je bio izrazito nizak za svoje doba.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bio je visok oko 169 cm, što je tada bio prosjek.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-002",
+      "prompt": "Vikinzi su u bitkama nosili kacige s rogovima.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Rogove su im dodali kostimografi u 19. stoljeću.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-003",
+      "prompt": "Kleopatra je živjela bliže slijetanju na Mjesec nego gradnji Keopsove piramide.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-004",
+      "prompt": "Sveučilište u Oxfordu starije je od Astečkog Carstva.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Na Oxfordu se predaje od 11. stoljeća, a Tenochtitlán je osnovan 1325.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-005",
+      "prompt": "U srednjem vijeku učeni su ljudi vjerovali da je Zemlja ravna ploča.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-006",
+      "prompt": "Posljednje pogubljenje giljotinom u Francuskoj izvršeno je nakon premijere prvih „Ratova zvijezda”.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bilo je to u rujnu 1977.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-007",
+      "prompt": "Albert Einstein je u školi pao matematiku.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-008",
+      "prompt": "Nintendo je osnovan prije potonuća Titanica.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Osnovan je 1889. kao proizvođač igraćih karata.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-009",
+      "prompt": "Marija Antoaneta rekla je: „Ako nemaju kruha, neka jedu kolače.”",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nema dokaza da je to ikad izgovorila.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-010",
+      "prompt": "U Salemu su osuđene „vještice” spaljivane na lomači.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bile su obješene.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-011",
+      "prompt": "Piramide u Gizi gradili su robovi.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Gradili su ih plaćeni radnici, koje su hranili i liječili.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-012",
+      "prompt": "Faks je izumljen prije telefona.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Alexander Bain patentirao ga je 1843., a telefon je stigao 1876.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-013",
+      "prompt": "Posljednji mamuti još su živjeli kad su građene piramide u Gizi.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Na Wrangelovu otoku preživjeli su do oko 2000. pr. Kr.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-014",
+      "prompt": "Neron je svirao violinu dok je Rim gorio.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Violina je nastala tek 1500 godina kasnije.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-015",
+      "prompt": "Dubrovačka Republika zabranila je trgovinu robljem još u 15. stoljeću.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Odluka je donesena 1416.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-016",
+      "prompt": "George Washington imao je drvene zube.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Proteze su mu bile od slonovače, metala i tuđih zubi.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-017",
+      "prompt": "Na Titanicu je bilo dovoljno čamaca za spašavanje za sve putnike.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bilo je mjesta za otprilike polovicu ljudi na brodu.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-018",
+      "prompt": "Coca-Cola je izvorno sadržavala ekstrakt lista koke.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-019",
+      "prompt": "Newton je otkrio gravitaciju kad mu je jabuka pala na glavu.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Jabuku je, prema vlastitoj priči, samo vidio kako pada.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-020",
+      "prompt": "Thomas Edison prvi je izumio električnu žarulju.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Žarulje su postojale i prije; Edison je napravio prvu praktičnu i isplativu.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-021",
+      "prompt": "Faust Vrančić objavio je nacrt padobrana prije 1700. godine.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Njegov „Homo volans” objavljen je početkom 17. stoljeća.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-022",
+      "prompt": "Zagrebačka uspinjača starija je od zagrebačkog tramvaja.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Uspinjača vozi od 1890., a konjski tramvaj krenuo je 1891.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-023",
+      "prompt": "Bizant je pao nakon što je Kolumbo stigao u Ameriku.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Carigrad je pao 1453., a Kolumbo je isplovio 1492.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-024",
+      "prompt": "Švicarke su pravo glasa na saveznim izborima dobile tek 1971.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-025",
+      "prompt": "Vitezove su u punom oklopu na konja morali dizati dizalicom.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bojni oklop težio je 20 do 25 kg i u njemu se moglo trčati.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-026",
+      "prompt": "Stogodišnji rat trajao je točno sto godina.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Trajao je, s prekidima, 116 godina: od 1337. do 1453.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-027",
+      "prompt": "Kip slobode dar je Francuske Sjedinjenim Američkim Državama.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Svečano je otkriven 1886.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-028",
+      "prompt": "Rimljani su nakon razaranja Kartage njezina polja posuli solju.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nijedan antički izvor to ne spominje; priča se pojavila tek u 19. stoljeću.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-029",
+      "prompt": "Julije Cezar rođen je carskim rezom.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Njegova majka Aurelija živjela je još desetljećima, što bi tada nakon takvog zahvata bilo nemoguće.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-030",
+      "prompt": "Na antičkim olimpijskim igrama atletičari su se natjecali goli.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-031",
+      "prompt": "Oktobarska revolucija dogodila se, po današnjem kalendaru, u studenome.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Rusija je tada još koristila julijanski kalendar, koji je kasnio 13 dana.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-032",
+      "prompt": "Na Božić 1914. vojnici na Zapadnom bojištu spontano su prekinuli borbe i družili se s neprijateljem.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Poznato je kao Božićno primirje.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-033",
+      "prompt": "Abraham Lincoln i Charles Darwin rođeni su istoga dana.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Obojica su rođena 12. veljače 1809.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-034",
+      "prompt": "Kleopatra je bila egipatskog podrijetla.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Potjecala je iz makedonsko-grčke dinastije Ptolemejevića.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-035",
+      "prompt": "Španjolska gripa prvo se pojavila u Španjolskoj.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Neutralna Španjolska nije cenzurirala vijesti o bolesti, pa se činilo da je ondje najgore.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-036",
+      "prompt": "Dubrovnik je još u 14. stoljeću uveo karantenu za putnike i brodove.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Odluka je donesena 1377. i smatra se prvom karantenom u svijetu.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-037",
+      "prompt": "Prve zagrebačke tramvaje vukli su konji.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Konjski tramvaj krenuo je 1891., a električni 1910.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-038",
+      "prompt": "Latinski je bio službeni jezik Hrvatskog sabora sve do 1847.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-039",
+      "prompt": "Jedan od pionira identifikacije po otiscima prstiju rođen je na Hvaru.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Ivan Vučetić razvio je svoj sustav daktiloskopije u Argentini.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-040",
+      "prompt": "Marko Polo donio je tjesteninu iz Kine u Italiju.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Tjestenina se u Italiji spominje i prije njegova povratka.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-041",
+      "prompt": "Galileo Galilei izumio je teleskop.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Patent je 1608. prijavio nizozemski optičar Hans Lippershey; Galileo ga je usavršio.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-042",
+      "prompt": "Kolumbo je bio prvi Europljanin koji je stigao do Amerike.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Vikinzi su do Sjeverne Amerike doplovili oko 1000. godine.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-043",
+      "prompt": "Željezna djevica bila je uobičajena srednjovjekovna sprava za mučenje.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nema dokaza da se koristila u srednjem vijeku; primjerci su sklopljeni stoljećima poslije.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-044",
+      "prompt": "Najkraći rat u povijesti trajao je manje od sat vremena.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Anglo-zanzibarski rat 1896. završio je za oko 40 minuta.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-045",
+      "prompt": "Eiffelov toranj bio je zamišljen kao privremena građevina.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Dozvola je vrijedila 20 godina, a spasila ga je uloga radijske antene.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-046",
+      "prompt": "Križari su suprugama pred odlazak u rat stavljali pojaseve nevinosti.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nema pouzdanih srednjovjekovnih dokaza; sačuvani primjerci uglavnom su iz 18. i 19. stoljeća.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-047",
+      "prompt": "Ruski car Petar Veliki uveo je porez na brade.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Tko je 1698. htio zadržati bradu, morao je platiti.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-048",
+      "prompt": "Sjedinjene Američke Države kupile su Aljasku od Rusije.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Platile su je 1867. godine 7,2 milijuna dolara.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-049",
+      "prompt": "Adolf Hitler rođen je u Njemačkoj.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Rođen je u Braunauu na Innu, u Austriji.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-050",
+      "prompt": "Benjamin Franklin bio je predsjednik SAD-a.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bio je državnik, diplomat i izumitelj, ali nikad predsjednik.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-051",
+      "prompt": "Vomitorij je u starom Rimu bio prostorija u kojoj se povraćalo tijekom gozbi.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Tako su se zvali prolazi kroz koje je publika izlazila iz amfiteatra.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-052",
+      "prompt": "Nikola Tesla i Thomas Edison podijelili su Nobelovu nagradu.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nijedan od njih nikad je nije dobio.",
+      "placeholder": false
+    }
+  ]
+}

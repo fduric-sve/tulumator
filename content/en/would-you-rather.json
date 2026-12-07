@@ -1,0 +1,830 @@
+{
+  "roundType": "majority",
+  "id": "would-you-rather",
+  "mode": "solo",
+  "title": "Would you rather",
+  "intro": "Two options, neither good. You score if you pick what the majority picks.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "always be half an hour late",
+        "always arrive two hours early"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-001",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "go a year without my phone",
+        "go a year without coffee"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-002",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "only ever holiday by the sea",
+        "only ever holiday in the mountains in winter"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-003",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "know every language in the world",
+        "know how to play every instrument"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-004",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "eat only burek for the rest of my life",
+        "eat only ćevapi for the rest of my life"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-005",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have everyone read my messages",
+        "have everyone see my search history"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-006",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "live without music",
+        "live without films and TV series"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-007",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "always tell the truth",
+        "never be allowed to talk about myself again"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-008",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have a boss who shouts",
+        "have a boss who never replies to messages"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-009",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "travel to the past",
+        "travel to the future"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-010",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "sing karaoke in front of a hundred people",
+        "give a speech at a stranger’s wedding"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-011",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "live in the city centre with no parking",
+        "live in the suburbs with no tram"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-012",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "always have wet socks",
+        "always have a pebble in my shoe"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-013",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "be able to read minds",
+        "be invisible"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-014",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "eat the same lunch every day",
+        "never eat the same dish twice again"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-015",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "live in a flat above a café",
+        "live in a flat above a nursery"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-016",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have hiccups my whole life",
+        "feel like I’m about to sneeze my whole life"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-017",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "spend the whole summer without air conditioning",
+        "spend the whole winter without heating"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-018",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "sing everything I want to say",
+        "dance whenever I walk anywhere"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-019",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have my eyes closed in every photo",
+        "have a squeaky voice in every recording"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-020",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "go on a seaside holiday with the whole extended family",
+        "stay home and work the whole summer"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-021",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have a personal chef",
+        "have a personal driver"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-022",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "stand for an hour in a packed tram",
+        "walk for an hour in the rain"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-023",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have my mum run my Instagram",
+        "have my boss read my private messages"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-024",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "always speak too loudly",
+        "only ever whisper"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-025",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "eat pineapple pizza every day",
+        "never eat pizza again"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-026",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "be the smartest one in the gang",
+        "be the funniest one in the gang"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-027",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "drink lukewarm coffee my whole life",
+        "drink warm beer my whole life"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-028",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have a neighbour who drills on Sunday mornings",
+        "have a neighbour who plays the accordion until midnight"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-029",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "step on a Lego brick every morning",
+        "stub my little toe on the bed every evening"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-030",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "live a year without sugar",
+        "live a year without salt"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-031",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "wear a suit every day",
+        "wear pyjamas every day"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-032",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "always have to say what I think",
+        "never be allowed to complain again"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-033",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have free burek for the rest of my life",
+        "have free coffee for the rest of my life"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-034",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "live on an island with no ferry",
+        "live in a city a hundred kilometres from the sea"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-035",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have a tail",
+        "have horns"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-036",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "spend my whole life driving behind a tractor",
+        "spend my whole life looking for parking"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-037",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "understand what dogs are barking",
+        "understand what babies want"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-038",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have a fanfare play whenever I enter a room",
+        "have everyone applaud whenever I leave a room"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-039",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "eat soup with a fork",
+        "eat spaghetti with a spoon"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-040",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "sleep without a pillow",
+        "sleep without a blanket"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-041",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have internet as slow as in 2003",
+        "have a phone whose battery lasts an hour"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-042",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "be famous but have no money",
+        "be rich without anyone knowing who I am"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-043",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "get up at five every morning",
+        "go to bed at eight every evening"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-044",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "always have sticky hands",
+        "always have a wet sleeve"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-045",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "watch only Turkish soaps",
+        "watch only the weather forecast"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-046",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have to sing on the tram every week",
+        "have to tell a stranger a joke every day"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-047",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have an aunt who pinches my cheek",
+        "have an uncle who explains politics to me"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-048",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "wear a winter jacket in summer",
+        "wear flip-flops in winter"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-049",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "repeat four years of secondary school",
+        "retake my driving test in front of the whole gang"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-050",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have a voice like a cartoon character",
+        "have a laugh like a donkey"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-051",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "eat only savoury food",
+        "eat only sweet food"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-052",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "sneeze glitter",
+        "cry fizzy drink"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-053",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "always sit in the middle seat on a plane",
+        "always stand on the bus"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-054",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have a phone that reads out all my messages aloud",
+        "have a TV that switches itself to the news"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-055",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "forget all my passwords",
+        "forget all birthdays"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-056",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "be able to pause time for a minute a day",
+        "be able to rewind the last ten seconds"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-057",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "cook for ten people every day",
+        "wash up for ten people every day"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-058",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "have a flatmate who never washes up",
+        "have a flatmate who never stops talking"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-059",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "get stuck in a lift with my boss",
+        "get stuck in a lift with a neighbour who complains about noise"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-060",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "be the first on the dance floor at every wedding",
+        "give the toast at every wedding"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-061",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "go everywhere on foot",
+        "go everywhere on a kid’s scooter"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-062",
+      "prompt": "I’d rather…"
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": [
+        "come to every meeting dressed as the mascot",
+        "sign every email with my primary-school nickname"
+      ],
+      "funFact": null,
+      "placeholder": false,
+      "id": "wr-063",
+      "prompt": "I’d rather…"
+    }
+  ]
+}

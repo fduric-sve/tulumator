@@ -1,0 +1,776 @@
+{
+  "roundType": "elimination",
+  "id": "elimination",
+  "category": "General knowledge",
+  "title": "Knockout",
+  "intro": "One wrong answer and you are out. Whoever survives to the end gets a bonus.",
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 6,
+  "questions": [
+    {
+      "id": "el-001",
+      "prompt": "What is the capital of Australia?",
+      "image": null,
+      "answer": "Canberra",
+      "accepted": null,
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-002",
+      "prompt": "What is the largest internal organ in the human body?",
+      "image": null,
+      "answer": "Liver",
+      "accepted": null,
+      "options": [
+        "Liver",
+        "Lungs",
+        "Brain",
+        "Heart"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-003",
+      "prompt": "How many sides does a heptagon have?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-004",
+      "prompt": "Which metal is liquid at room temperature?",
+      "image": null,
+      "answer": "Mercury",
+      "accepted": null,
+      "options": [
+        "Lead",
+        "Mercury",
+        "Tin",
+        "Zinc"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-005",
+      "prompt": "What is the longest bone in the human body?",
+      "image": null,
+      "answer": "Femur",
+      "accepted": null,
+      "options": [
+        "Femur",
+        "Tibia",
+        "Humerus",
+        "Fibula"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-006",
+      "prompt": "Which country produces the most coffee?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Vietnam",
+        "Colombia",
+        "Brazil",
+        "Ethiopia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-007",
+      "prompt": "Who painted \"Girl with a Pearl Earring\"?",
+      "image": null,
+      "answer": "Johannes Vermeer",
+      "accepted": null,
+      "options": [
+        "Rembrandt",
+        "Vincent van Gogh",
+        "Johannes Vermeer",
+        "Peter Paul Rubens"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-008",
+      "prompt": "What is the smallest planet in the Solar System?",
+      "image": null,
+      "answer": "Mercury",
+      "accepted": null,
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Neptune"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-009",
+      "prompt": "In which village was Nikola Tesla born?",
+      "image": null,
+      "answer": "Smiljan",
+      "accepted": null,
+      "options": [
+        "Gospić",
+        "Karlovac",
+        "Šibenik",
+        "Smiljan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-010",
+      "prompt": "How many bits are there in a byte?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "4",
+        "8",
+        "16",
+        "10"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-011",
+      "prompt": "What is the capital of New Zealand?",
+      "image": null,
+      "answer": "Wellington",
+      "accepted": null,
+      "options": [
+        "Auckland",
+        "Christchurch",
+        "Wellington",
+        "Hamilton"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-012",
+      "prompt": "What is the longest river in Europe?",
+      "image": null,
+      "answer": "Volga",
+      "accepted": null,
+      "options": [
+        "Danube",
+        "Dnieper",
+        "Volga",
+        "Rhine"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-013",
+      "prompt": "Which gas do plants take from the air for photosynthesis?",
+      "image": null,
+      "answer": "Carbon dioxide",
+      "accepted": null,
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-014",
+      "prompt": "Who wrote the novel \"1984\"?",
+      "image": null,
+      "answer": "George Orwell",
+      "accepted": null,
+      "options": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells",
+        "George Orwell"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-015",
+      "prompt": "In which city is the Sagrada Família?",
+      "image": null,
+      "answer": "Barcelona",
+      "accepted": null,
+      "options": [
+        "Madrid",
+        "Seville",
+        "Barcelona",
+        "Valencia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-016",
+      "prompt": "What is the chemical symbol for sodium?",
+      "image": null,
+      "answer": "Na",
+      "accepted": null,
+      "options": [
+        "N",
+        "Na",
+        "Nt",
+        "So"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-017",
+      "prompt": "Who was the first woman to win a Nobel Prize?",
+      "image": null,
+      "answer": "Marie Curie",
+      "accepted": null,
+      "options": [
+        "Marie Curie",
+        "Bertha von Suttner",
+        "Lise Meitner",
+        "Rosalind Franklin"
+      ],
+      "funFact": "She won it in 1903 for physics and again in 1911 for chemistry.",
+      "placeholder": false
+    },
+    {
+      "id": "el-018",
+      "prompt": "How many teeth does an adult human have, including wisdom teeth?",
+      "image": null,
+      "answer": "32",
+      "accepted": null,
+      "options": [
+        "28",
+        "32",
+        "30",
+        "36"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-019",
+      "prompt": "Which country do Lego bricks come from?",
+      "image": null,
+      "answer": "Denmark",
+      "accepted": null,
+      "options": [
+        "Sweden",
+        "Netherlands",
+        "Denmark",
+        "Germany"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-020",
+      "prompt": "What is the Japanese art of paper folding called?",
+      "image": null,
+      "answer": "Origami",
+      "accepted": null,
+      "options": [
+        "Ikebana",
+        "Bonsai",
+        "Kirigami",
+        "Origami"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-021",
+      "prompt": "What is the currency of Switzerland?",
+      "image": null,
+      "answer": "Franc",
+      "accepted": null,
+      "options": [
+        "Franc",
+        "Euro",
+        "Krone",
+        "Mark"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-022",
+      "prompt": "Which is the oldest national park in Croatia?",
+      "image": null,
+      "answer": "Plitvice Lakes",
+      "accepted": null,
+      "options": [
+        "Plitvice Lakes",
+        "Krka",
+        "Kornati",
+        "Mljet"
+      ],
+      "funFact": "It was declared in 1949.",
+      "placeholder": false
+    },
+    {
+      "id": "el-023",
+      "prompt": "What do the angles of a triangle add up to, in degrees?",
+      "image": null,
+      "answer": "180",
+      "accepted": null,
+      "options": [
+        "180",
+        "90",
+        "270",
+        "360"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-024",
+      "prompt": "Who composed the \"Ode to Joy\"?",
+      "image": null,
+      "answer": "Ludwig van Beethoven",
+      "accepted": null,
+      "options": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Franz Schubert"
+      ],
+      "funFact": "It is the final movement of his Ninth Symphony and the anthem of the European Union.",
+      "placeholder": false
+    },
+    {
+      "id": "el-025",
+      "prompt": "Which planet is known as the Red Planet?",
+      "image": null,
+      "answer": "Mars",
+      "accepted": null,
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Mercury"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-026",
+      "prompt": "What is the capital of Brazil?",
+      "image": null,
+      "answer": "Brasília",
+      "accepted": null,
+      "options": [
+        "Rio de Janeiro",
+        "Brasília",
+        "São Paulo",
+        "Salvador"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-027",
+      "prompt": "What is the largest land animal?",
+      "image": null,
+      "answer": "African elephant",
+      "accepted": null,
+      "options": [
+        "African elephant",
+        "White rhinoceros",
+        "Hippopotamus",
+        "Giraffe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-028",
+      "prompt": "Who wrote the novel \"War and Peace\"?",
+      "image": null,
+      "answer": "Leo Tolstoy",
+      "accepted": null,
+      "options": [
+        "Fyodor Dostoevsky",
+        "Nikolai Gogol",
+        "Alexander Pushkin",
+        "Leo Tolstoy"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-029",
+      "prompt": "What is the chemical symbol for copper?",
+      "image": null,
+      "answer": "Cu",
+      "accepted": null,
+      "options": [
+        "Ba",
+        "Co",
+        "Cu",
+        "Bk"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-030",
+      "prompt": "Which African country has the largest population?",
+      "image": null,
+      "answer": "Nigeria",
+      "accepted": null,
+      "options": [
+        "Egypt",
+        "Nigeria",
+        "Ethiopia",
+        "South Africa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-031",
+      "prompt": "What is 2 to the power of 10?",
+      "image": null,
+      "answer": "1024",
+      "accepted": null,
+      "options": [
+        "1024",
+        "512",
+        "1000",
+        "2048"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-032",
+      "prompt": "Which Croatian city lies on four rivers?",
+      "image": null,
+      "answer": "Karlovac",
+      "accepted": null,
+      "options": [
+        "Sisak",
+        "Ogulin",
+        "Slavonski Brod",
+        "Karlovac"
+      ],
+      "funFact": "They are the Kupa, Korana, Mrežnica and Dobra.",
+      "placeholder": false
+    },
+    {
+      "id": "el-033",
+      "prompt": "Which blood type is called the universal donor?",
+      "image": null,
+      "answer": "O negative",
+      "accepted": null,
+      "options": [
+        "AB positive",
+        "A negative",
+        "O negative",
+        "B positive"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-034",
+      "prompt": "On which planet is the Great Red Spot?",
+      "image": null,
+      "answer": "Jupiter",
+      "accepted": null,
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Mars",
+        "Neptune"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-035",
+      "prompt": "Who painted the ceiling of the Sistine Chapel?",
+      "image": null,
+      "answer": "Michelangelo",
+      "accepted": null,
+      "options": [
+        "Michelangelo",
+        "Raphael",
+        "Leonardo da Vinci",
+        "Botticelli"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-036",
+      "prompt": "What is the currency of Poland?",
+      "image": null,
+      "answer": "Zloty",
+      "accepted": null,
+      "options": [
+        "Krone",
+        "Forint",
+        "Lev",
+        "Zloty"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-037",
+      "prompt": "How many players from one team are on the pitch in football?",
+      "image": null,
+      "answer": "11",
+      "accepted": null,
+      "options": [
+        "10",
+        "12",
+        "11",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-038",
+      "prompt": "What is the largest string instrument in a symphony orchestra?",
+      "image": null,
+      "answer": "Double bass",
+      "accepted": null,
+      "options": [
+        "Cello",
+        "Double bass",
+        "Viola",
+        "Violin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-039",
+      "prompt": "Who wrote \"The Old Man and the Sea\"?",
+      "image": null,
+      "answer": "Ernest Hemingway",
+      "accepted": null,
+      "options": [
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "Jack London",
+        "Herman Melville"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-040",
+      "prompt": "Rabat is the capital of which country?",
+      "image": null,
+      "answer": "Morocco",
+      "accepted": null,
+      "options": [
+        "Tunisia",
+        "Algeria",
+        "Libya",
+        "Morocco"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-041",
+      "prompt": "What is the deepest known place in the world's oceans called?",
+      "image": null,
+      "answer": "Mariana Trench",
+      "accepted": null,
+      "options": [
+        "Puerto Rico Trench",
+        "Java Trench",
+        "Mariana Trench",
+        "Tonga Trench"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-042",
+      "prompt": "A lack of which vitamin causes scurvy?",
+      "image": null,
+      "answer": "Vitamin C",
+      "accepted": null,
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-043",
+      "prompt": "How many chromosomes does a human body cell have?",
+      "image": null,
+      "answer": "46",
+      "accepted": null,
+      "options": [
+        "46",
+        "23",
+        "44",
+        "48"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-044",
+      "prompt": "Who wrote \"The Goldsmith's Gold\"?",
+      "image": null,
+      "answer": "August Šenoa",
+      "accepted": null,
+      "options": [
+        "Ksaver Šandor Gjalski",
+        "Eugen Kumičić",
+        "Ante Kovačić",
+        "August Šenoa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-045",
+      "prompt": "What is the longest river in Asia?",
+      "image": null,
+      "answer": "Yangtze",
+      "accepted": null,
+      "options": [
+        "Mekong",
+        "Ganges",
+        "Yangtze",
+        "Yellow River"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-046",
+      "prompt": "What is the capital of Scotland?",
+      "image": null,
+      "answer": "Edinburgh",
+      "accepted": null,
+      "options": [
+        "Glasgow",
+        "Edinburgh",
+        "Aberdeen",
+        "Cardiff"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-047",
+      "prompt": "Which country has a maple leaf on its flag?",
+      "image": null,
+      "answer": "Canada",
+      "accepted": null,
+      "options": [
+        "Canada",
+        "Lebanon",
+        "Ireland",
+        "Cyprus"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-048",
+      "prompt": "In which sport did Janica Kostelić win Olympic gold?",
+      "image": null,
+      "answer": "Alpine skiing",
+      "accepted": null,
+      "options": [
+        "Biathlon",
+        "Cross-country skiing",
+        "Speed skating",
+        "Alpine skiing"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-049",
+      "prompt": "Who came up with the theory of relativity?",
+      "image": null,
+      "answer": "Albert Einstein",
+      "accepted": null,
+      "options": [
+        "Isaac Newton",
+        "Niels Bohr",
+        "Albert Einstein",
+        "Max Planck"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-050",
+      "prompt": "What is the fear of enclosed spaces called?",
+      "image": null,
+      "answer": "Claustrophobia",
+      "accepted": null,
+      "options": [
+        "Agoraphobia",
+        "Claustrophobia",
+        "Arachnophobia",
+        "Acrophobia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-051",
+      "prompt": "What is the main raw material used to make glass?",
+      "image": null,
+      "answer": "Quartz sand",
+      "accepted": null,
+      "options": [
+        "Quartz sand",
+        "Limestone",
+        "Clay",
+        "Table salt"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

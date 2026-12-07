@@ -1,0 +1,69 @@
+{
+  "roundType": "text-guess",
+  "id": "reveal-image",
+  "category": "Slike",
+  "title": "Slika koja se otkriva",
+  "intro": "Slika se polako izoštrava. Tko prije pogodi, dobiva više.",
+  "timeLimitSeconds": 25,
+  "effect": "blur",
+  "questions": [
+    {
+      "id": "ri-001",
+      "prompt": "Što je na slici?",
+      "image": "reveal-1.svg",
+      "answer": "Mačka",
+      "accepted": [
+        "maca",
+        "cat"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ri-002",
+      "prompt": "Što je na slici?",
+      "image": "reveal-2.svg",
+      "answer": "Pizza",
+      "accepted": [
+        "pica"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ri-003",
+      "prompt": "Što je na slici?",
+      "image": "reveal-3.svg",
+      "answer": "Bicikl",
+      "accepted": [
+        "bicikla",
+        "bajk"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ri-004",
+      "prompt": "Što je na slici?",
+      "image": "reveal-4.svg",
+      "answer": "Gitara",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ri-005",
+      "prompt": "Što je na slici?",
+      "image": "reveal-5.svg",
+      "answer": "Slon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    }
+  ]
+}

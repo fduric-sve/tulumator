@@ -1,0 +1,92 @@
+{
+  "roundType": "text-guess",
+  "id": "meme-finish",
+  "category": "Slike",
+  "title": "Meme: završi izreku",
+  "intro": "Dio teksta je prekriven. Što piše ispod?",
+  "timeLimitSeconds": 30,
+  "questions": [
+    {
+      "id": "mf-001",
+      "prompt": "Dovrši natpis.",
+      "image": "meme-finish-1.svg",
+      "answer": "ušetati u Mordor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "cover": {
+        "x": 4,
+        "y": 75,
+        "w": 92,
+        "h": 17
+      },
+      "placeholder": true
+    },
+    {
+      "id": "mf-002",
+      "prompt": "Dovrši natpis.",
+      "image": "meme-finish-2.svg",
+      "answer": "a neprijatelje još bliže",
+      "accepted": [
+        "neprijatelje još bliže"
+      ],
+      "options": null,
+      "funFact": null,
+      "cover": {
+        "x": 4,
+        "y": 75,
+        "w": 92,
+        "h": 17
+      },
+      "placeholder": true
+    },
+    {
+      "id": "mf-003",
+      "prompt": "Dovrši natpis.",
+      "image": "meme-finish-3.svg",
+      "answer": "imamo problem",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "cover": {
+        "x": 4,
+        "y": 75,
+        "w": 92,
+        "h": 17
+      },
+      "placeholder": true
+    },
+    {
+      "id": "mf-004",
+      "prompt": "Dovrši natpis.",
+      "image": "meme-finish-4.svg",
+      "answer": "bude s tobom",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "cover": {
+        "x": 4,
+        "y": 75,
+        "w": 92,
+        "h": 17
+      },
+      "placeholder": true
+    },
+    {
+      "id": "mf-005",
+      "prompt": "Dovrši natpis.",
+      "image": "meme-finish-5.svg",
+      "answer": "dolazi",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "cover": {
+        "x": 4,
+        "y": 75,
+        "w": 92,
+        "h": 17
+      },
+      "placeholder": true
+    }
+  ]
+}

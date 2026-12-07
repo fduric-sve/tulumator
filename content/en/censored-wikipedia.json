@@ -1,0 +1,773 @@
+{
+  "roundType": "text-guess",
+  "id": "censored-wikipedia",
+  "category": "Internet & words",
+  "title": "Censored Wikipedia",
+  "intro": "The intro of an article with blacked-out words. What is the article about?",
+  "timeLimitSeconds": 35,
+  "questions": [
+    {
+      "id": "cw-001",
+      "prompt": "████ is the capital and largest city of France, located on the River Seine.",
+      "image": null,
+      "answer": "Paris",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-002",
+      "prompt": "████ is a physicist born in Germany in 1879, best known for the theory of relativity.",
+      "image": null,
+      "answer": "Albert Einstein",
+      "accepted": [
+        "einstein",
+        "albert"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-003",
+      "prompt": "████ is the highest mountain on Earth, on the border between Nepal and China.",
+      "image": null,
+      "answer": "Mount Everest",
+      "accepted": [
+        "everest",
+        "mt everest",
+        "mt. everest",
+        "chomolungma",
+        "sagarmatha",
+        "qomolangma"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-004",
+      "prompt": "████ is an Italian dish of thin dough topped with tomato sauce and cheese, baked in a wood-fired oven.",
+      "image": null,
+      "answer": "Pizza",
+      "accepted": [
+        "a pizza",
+        "pizza margherita"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-005",
+      "prompt": "████ is a big cat recognisable by the male’s mane, often called the king of the beasts.",
+      "image": null,
+      "answer": "Lion",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-006",
+      "prompt": "████ is the capital and largest city of Croatia, located at the foot of ████ on the River Sava.",
+      "image": null,
+      "answer": "Zagreb",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-007",
+      "prompt": "████ is an inventor born in 1856 in Smiljan, credited with developing alternating current.",
+      "image": null,
+      "answer": "Nikola Tesla",
+      "accepted": [
+        "tesla",
+        "nicola tesla"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-008",
+      "prompt": "████ is a city in southern Croatia, known for its city walls and as the former centre of the ████ Republic.",
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-009",
+      "prompt": "████ is a Croatian footballer born in 1985 in ████, winner of the 2018 Ballon d’Or.",
+      "image": null,
+      "answer": "Luka Modrić",
+      "accepted": [
+        "modric",
+        "modrić",
+        "luka modric"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-010",
+      "prompt": "████ is the oldest national park in Croatia, known for sixteen lakes connected by waterfalls.",
+      "image": null,
+      "answer": "Plitvice Lakes",
+      "accepted": [
+        "plitvice",
+        "plitvice lakes national park",
+        "the plitvice lakes",
+        "plitvice national park",
+        "plitvička jezera",
+        "plitvicka jezera"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-011",
+      "prompt": "████ is a fashion accessory worn around the neck, whose name is owed to the Croats.",
+      "image": null,
+      "answer": "Cravat",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-012",
+      "prompt": "████ was a British passenger ship that hit ████ and sank on its maiden voyage in 1912.",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "the titanic",
+        "rms titanic",
+        "the rms titanic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-013",
+      "prompt": "████ is Earth’s only natural satellite, on which a human first set foot in 1969.",
+      "image": null,
+      "answer": "The Moon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-014",
+      "prompt": "████ is a drink made from roasted, ground seeds of the plant of the same name, rich in caffeine.",
+      "image": null,
+      "answer": "Coffee",
+      "accepted": [
+        "a coffee",
+        "cofee"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-015",
+      "prompt": "████ is a team sport in which two teams of eleven players try to put the ball into the opponent’s goal.",
+      "image": null,
+      "answer": "Football",
+      "accepted": [
+        "soccer",
+        "association football",
+        "the football"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-016",
+      "prompt": "████ is a breed of dog with a white coat and black or brown spots, named after a Croatian region.",
+      "image": null,
+      "answer": "Dalmatian",
+      "accepted": [
+        "the dalmatian",
+        "dalmatian dog",
+        "a dalmatian",
+        "dalmation"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-017",
+      "prompt": "████ is an iron structure about 330 metres tall, erected in ████ for the 1889 World’s Fair.",
+      "image": null,
+      "answer": "The Eiffel Tower",
+      "accepted": [
+        "eiffel tower",
+        "eiffel",
+        "the eiffel tower paris",
+        "tour eiffel"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-018",
+      "prompt": "████ was an Italian Renaissance painter and inventor, author of the “Mona Lisa” and “The Last Supper”.",
+      "image": null,
+      "answer": "Leonardo da Vinci",
+      "accepted": [
+        "da vinci",
+        "leonardo",
+        "leonardo davinci",
+        "davinci",
+        "leonardo di vinci"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-019",
+      "prompt": "████ is an English playwright born in 1564, author of “Hamlet” and “Romeo and Juliet”.",
+      "image": null,
+      "answer": "William Shakespeare",
+      "accepted": [
+        "shakespeare",
+        "will shakespeare",
+        "the bard",
+        "bard"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-020",
+      "prompt": "████ are a group of reptiles that ruled the land for millions of years and died out about 66 million years ago.",
+      "image": null,
+      "answer": "Dinosaurs",
+      "accepted": [
+        "dinosaur",
+        "the dinosaurs",
+        "a dinosaur"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-021",
+      "prompt": "████ is an amphitheatre in the centre of Rome, completed in AD 80, where gladiatorial fights were held.",
+      "image": null,
+      "answer": "The Colosseum",
+      "accepted": [
+        "colosseum",
+        "coliseum",
+        "the coliseum",
+        "colosseo",
+        "flavian amphitheatre",
+        "flavian amphitheater"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-022",
+      "prompt": "████ is a Roman amphitheatre in Istria from the 1st century, today a venue for concerts and a film festival.",
+      "image": null,
+      "answer": "Pula Arena",
+      "accepted": [
+        "the pula arena",
+        "arena in pula",
+        "pula amphitheatre",
+        "pula amphitheater",
+        "arena",
+        "amphitheatre in pula",
+        "the arena in pula",
+        "pula's arena",
+        "pulska arena"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-023",
+      "prompt": "████ are an international sporting competition held every four years; the first modern edition took place in Athens in 1896.",
+      "image": null,
+      "answer": "The Olympic Games",
+      "accepted": [
+        "olympic games",
+        "the olympics",
+        "olympics",
+        "olympic",
+        "summer olympics",
+        "the summer olympics",
+        "the olympic games",
+        "summer olympic games"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-024",
+      "prompt": "████ is an American singer and dancer known as the “King of Pop”, famous for the moonwalk.",
+      "image": null,
+      "answer": "Michael Jackson",
+      "accepted": [
+        "jackson",
+        "mj",
+        "michael jackson singer"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-025",
+      "prompt": "████ is a part of the Mediterranean Sea between the Apennine and Balkan peninsulas.",
+      "image": null,
+      "answer": "The Adriatic Sea",
+      "accepted": [
+        "adriatic sea",
+        "adriatic",
+        "the adriatic",
+        "adriatic sea mediterranean"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-026",
+      "prompt": "████ is a food seasoning from Koprivnica, on the market since 1959, developed by a team led by Zlata Bartl.",
+      "image": null,
+      "answer": "Vegeta",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-027",
+      "prompt": "████ is the largest planet in the Solar System, a gas giant recognisable by its Great Red Spot.",
+      "image": null,
+      "answer": "Jupiter",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-028",
+      "prompt": "████ is a river that rises in Slovenia, flows through Zagreb and joins the Danube in Belgrade.",
+      "image": null,
+      "answer": "The Sava",
+      "accepted": [
+        "sava",
+        "river sava",
+        "the sava river",
+        "sava river",
+        "the river sava"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-029",
+      "prompt": "████ is a mountain on the border of Croatia and Bosnia and Herzegovina with the highest Croatian peak, 1,831 metres tall.",
+      "image": null,
+      "answer": "Dinara",
+      "accepted": [
+        "mount dinara",
+        "the dinara",
+        "dinara mountain",
+        "sinjal"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-030",
+      "prompt": "████ is the largest city in Dalmatia, which grew in and around the palace of the Roman emperor ████.",
+      "image": null,
+      "answer": "Split",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-031",
+      "prompt": "████ is a city on the Kvarner Gulf, at the mouth of the Rječina, and the largest port in Croatia.",
+      "image": null,
+      "answer": "Rijeka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-032",
+      "prompt": "████ is a town at the confluence of the Vuka and the Danube, whose symbol is a war-damaged water tower.",
+      "image": null,
+      "answer": "Vukovar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-033",
+      "prompt": "████ is a sweet hazelnut and cocoa spread made by the Italian company Ferrero.",
+      "image": null,
+      "answer": "Nutella",
+      "accepted": [
+        "nutela"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-034",
+      "prompt": "████ is a social network launched at Harvard in 2004 by Mark ████.",
+      "image": null,
+      "answer": "Facebook",
+      "accepted": [
+        "fb",
+        "the facebook",
+        "face book"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-035",
+      "prompt": "████ is a free-content online encyclopaedia, launched in 2001, written and edited by volunteers.",
+      "image": null,
+      "answer": "Wikipedia",
+      "accepted": [
+        "wiki",
+        "the wikipedia"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-036",
+      "prompt": "████ is a series of seven novels by J. K. Rowling about a boy wizard and the school ████.",
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [
+        "harry potter series",
+        "harry potter books",
+        "the harry potter series",
+        "potter"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-037",
+      "prompt": "████ is a board game in which players buy streets, build houses and hotels, and charge each other rent.",
+      "image": null,
+      "answer": "Monopoly",
+      "accepted": [
+        "monopoly game",
+        "the monopoly"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-038",
+      "prompt": "████ is a two-player game on a board of 64 squares, where the goal is to checkmate the opponent’s king.",
+      "image": null,
+      "answer": "Chess",
+      "accepted": [
+        "the chess",
+        "game of chess",
+        "a chess"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-039",
+      "prompt": "████ is a composer born in Salzburg in 1756, author of “The Magic Flute” and “Eine kleine Nachtmusik”.",
+      "image": null,
+      "answer": "Wolfgang Amadeus Mozart",
+      "accepted": [
+        "mozart",
+        "wolfgang mozart",
+        "amadeus mozart",
+        "w a mozart",
+        "w. a. mozart",
+        "wolfgang amadeus mozart composer"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-040",
+      "prompt": "████ is a Dutch painter, author of “Sunflowers” and “The Starry Night”, also known for cutting off part of his ear.",
+      "image": null,
+      "answer": "Vincent van Gogh",
+      "accepted": [
+        "van gogh",
+        "vincent",
+        "vangogh",
+        "vincent vangogh",
+        "vincent willem van gogh"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-041",
+      "prompt": "████ was a French military commander and emperor born in 1769 on Corsica, finally defeated at Waterloo.",
+      "image": null,
+      "answer": "Napoleon Bonaparte",
+      "accepted": [
+        "napoleon",
+        "napoleon 1",
+        "napoleon i",
+        "bonaparte",
+        "napoleon the first"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-042",
+      "prompt": "████ was a navigator from Genoa who in 1492, sailing under the Spanish flag, reached the Americas.",
+      "image": null,
+      "answer": "Christopher Columbus",
+      "accepted": [
+        "columbus",
+        "cristoforo colombo",
+        "chris columbus",
+        "christopher colombus",
+        "colombus"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-043",
+      "prompt": "████ is the largest hot desert in the world, spreading across North Africa.",
+      "image": null,
+      "answer": "The Sahara",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-044",
+      "prompt": "████ is a South American river, the largest in the world by water volume, flowing through the largest tropical rainforest.",
+      "image": null,
+      "answer": "The Amazon",
+      "accepted": [
+        "amazon",
+        "amazon river",
+        "the amazon river",
+        "river amazon",
+        "the river amazon"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-045",
+      "prompt": "████ is a black-and-white bear from China that feeds almost exclusively on bamboo.",
+      "image": null,
+      "answer": "Giant panda",
+      "accepted": [
+        "panda",
+        "the giant panda",
+        "giant pandas",
+        "a giant panda",
+        "pandas",
+        "the panda"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-046",
+      "prompt": "████ is the largest animal that has ever lived, a marine mammal up to 30 metres long.",
+      "image": null,
+      "answer": "Blue whale",
+      "accepted": [
+        "the blue whale",
+        "whale",
+        "a blue whale",
+        "blue whales"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-047",
+      "prompt": "████ is a Croatian tennis player from Split who won Wimbledon in 2001 as a wildcard entry.",
+      "image": null,
+      "answer": "Goran Ivanišević",
+      "accepted": [
+        "ivanisevic",
+        "ivanišević",
+        "goran ivanisevic",
+        "goran"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-048",
+      "prompt": "████ was a Croatian basketball player born in Šibenik in 1964, nicknamed the “Mozart of basketball”, who died in 1993.",
+      "image": null,
+      "answer": "Dražen Petrović",
+      "accepted": [
+        "petrovic",
+        "petrović",
+        "drazen petrovic",
+        "drazen",
+        "dražen",
+        "the mozart of basketball"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-049",
+      "prompt": "████ is a Croatian skier, winner of four Olympic gold medals.",
+      "image": null,
+      "answer": "Janica Kostelić",
+      "accepted": [
+        "janica",
+        "kostelic",
+        "kostelić",
+        "janica kostelic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-050",
+      "prompt": "████ is a colourfully decorated red gingerbread heart, a traditional souvenir of Zagreb.",
+      "image": null,
+      "answer": "Licitar heart",
+      "accepted": [
+        "licitar",
+        "licitars",
+        "licitar hearts",
+        "the licitar heart",
+        "licitarsko srce",
+        "gingerbread heart",
+        "licitar gingerbread heart",
+        "a licitar heart"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-051",
+      "prompt": "████ is a knights’ tournament that has been held in Sinj every year since 1715.",
+      "image": null,
+      "answer": "Sinjska Alka",
+      "accepted": [
+        "alka",
+        "sinj alka",
+        "the alka",
+        "the sinjska alka",
+        "sinjska alka tournament",
+        "alka of sinj",
+        "the alka of sinj"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-052",
+      "prompt": "████ is a Slavonian pork sausage seasoned with red paprika, which matures for months.",
+      "image": null,
+      "answer": "Kulen",
+      "accepted": [
+        "kulin",
+        "slavonski kulen",
+        "slavonian kulen"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-053",
+      "prompt": "████ was the official currency of Croatia from 1994 until the introduction of the euro in 2023.",
+      "image": null,
+      "answer": "Kuna",
+      "accepted": [
+        "croatian kuna",
+        "the kuna",
+        "hrvatska kuna",
+        "kn"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-054",
+      "prompt": "████ is a Croatian writer, author of “Tales of Long Ago” and “The Brave Adventures of Lapitch”.",
+      "image": null,
+      "answer": "Ivana Brlić-Mažuranić",
+      "accepted": [
+        "ivana brlic mazuranic",
+        "ivana brlić mažuranić",
+        "brlić-mažuranić",
+        "brlic-mazuranic",
+        "ivana brlic-mazuranic",
+        "ivana brlić mazuranić"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

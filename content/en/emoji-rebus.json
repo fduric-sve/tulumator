@@ -1,0 +1,585 @@
+{
+  "roundType": "text-guess",
+  "id": "emoji-rebus",
+  "category": "Film & TV",
+  "title": "Emoji rebus",
+  "intro": "Which film or TV series is hiding behind the emojis?",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "er-001",
+      "prompt": "🐀👨‍🍳🇫🇷",
+      "image": null,
+      "answer": "Ratatouille",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-002",
+      "prompt": "👨‍🚀🌽🕳️⏰",
+      "image": null,
+      "answer": "Interstellar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-003",
+      "prompt": "🤡🎈⛵🌧️",
+      "image": null,
+      "answer": "It",
+      "accepted": [
+        "Stephen King's It"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-004",
+      "prompt": "🏝️🏐🧔",
+      "image": null,
+      "answer": "Cast Away",
+      "accepted": [
+        "Castaway"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-005",
+      "prompt": "🧪👨‍🏫🚐💎",
+      "image": null,
+      "answer": "Breaking Bad",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-006",
+      "prompt": "💊🔴🔵🕶️",
+      "image": null,
+      "answer": "The Matrix",
+      "accepted": [
+        "Matrix"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-007",
+      "prompt": "🦑🎮💰🔺",
+      "image": null,
+      "answer": "Squid Game",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-008",
+      "prompt": "🏠🎈👴",
+      "image": null,
+      "answer": "Up",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-009",
+      "prompt": "👩‍🦰🏹🔥🍞",
+      "image": null,
+      "answer": "The Hunger Games",
+      "accepted": [
+        "Hunger Games"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-010",
+      "prompt": "🚢🧊💔",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-011",
+      "prompt": "🦁👑",
+      "image": null,
+      "answer": "The Lion King",
+      "accepted": [
+        "Lion King"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-012",
+      "prompt": "💍🌋🧙‍♂️",
+      "image": null,
+      "answer": "The Lord of the Rings",
+      "accepted": [
+        "Lord of the Rings",
+        "LOTR"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-013",
+      "prompt": "🏠👦🎄😱",
+      "image": null,
+      "answer": "Home Alone",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-014",
+      "prompt": "🦈🏖️",
+      "image": null,
+      "answer": "Jaws",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-015",
+      "prompt": "👻🚫",
+      "image": null,
+      "answer": "Ghostbusters",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-016",
+      "prompt": "🧙‍♂️⚡👓",
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-017",
+      "prompt": "🐟🔍🤡",
+      "image": null,
+      "answer": "Finding Nemo",
+      "accepted": [
+        "Nemo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-018",
+      "prompt": "🦖🏞️",
+      "image": null,
+      "answer": "Jurassic Park",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-019",
+      "prompt": "❄️👸⛄",
+      "image": null,
+      "answer": "Frozen",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-020",
+      "prompt": "🍫🏃‍♂️🦐",
+      "image": null,
+      "answer": "Forrest Gump",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-021",
+      "prompt": "🐉👑⚔️",
+      "image": null,
+      "answer": "Game of Thrones",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-022",
+      "prompt": "💰🏦🎭🇪🇸",
+      "image": null,
+      "answer": "Money Heist",
+      "accepted": [
+        "La casa de papel"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-023",
+      "prompt": "🚗⚡⏰",
+      "image": null,
+      "answer": "Back to the Future",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-024",
+      "prompt": "☕🛋️👫👫👫",
+      "image": null,
+      "answer": "Friends",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-025",
+      "prompt": "🍩👨‍👩‍👧‍👦🟡",
+      "image": null,
+      "answer": "The Simpsons",
+      "accepted": [
+        "Simpsons"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-026",
+      "prompt": "🤖🕶️🏍️🔫",
+      "image": null,
+      "answer": "The Terminator",
+      "accepted": [
+        "Terminator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-027",
+      "prompt": "🕷️🕸️🧑🏙️",
+      "image": null,
+      "answer": "Spider-Man",
+      "accepted": [
+        "Spiderman",
+        "Spider Man"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-028",
+      "prompt": "🦇🧑🌃",
+      "image": null,
+      "answer": "Batman",
+      "accepted": [
+        "The Dark Knight"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-029",
+      "prompt": "🥊🇺🇸🥩",
+      "image": null,
+      "answer": "Rocky",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-030",
+      "prompt": "🧸🤠🚀",
+      "image": null,
+      "answer": "Toy Story",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-031",
+      "prompt": "🏴‍☠️⚓🏝️",
+      "image": null,
+      "answer": "Pirates of the Caribbean",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-032",
+      "prompt": "👽🚲🌕",
+      "image": null,
+      "answer": "E.T.",
+      "accepted": [
+        "ET",
+        "E.T. the Extra-Terrestrial"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-033",
+      "prompt": "🧟‍♂️🚶‍♂️",
+      "image": null,
+      "answer": "The Walking Dead",
+      "accepted": [
+        "Walking Dead"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-034",
+      "prompt": "🐼🥋",
+      "image": null,
+      "answer": "Kung Fu Panda",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-035",
+      "prompt": "🟢👹🐴🏰",
+      "image": null,
+      "answer": "Shrek",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-036",
+      "prompt": "👠🎃🕛👸",
+      "image": null,
+      "answer": "Cinderella",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-037",
+      "prompt": "🍎👸7️⃣⛏️",
+      "image": null,
+      "answer": "Snow White and the Seven Dwarfs",
+      "accepted": [
+        "Snow White"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-038",
+      "prompt": "🧞‍♂️🪔🐒",
+      "image": null,
+      "answer": "Aladdin",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-039",
+      "prompt": "🧜‍♀️🌊🦀",
+      "image": null,
+      "answer": "The Little Mermaid",
+      "accepted": [
+        "Little Mermaid"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-040",
+      "prompt": "🌹👸🐻",
+      "image": null,
+      "answer": "Beauty and the Beast",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-041",
+      "prompt": "🤥👃🪵",
+      "image": null,
+      "answer": "Pinocchio",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-042",
+      "prompt": "🦍🏙️✈️👩",
+      "image": null,
+      "answer": "King Kong",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-043",
+      "prompt": "⚔️🏟️🐅🇮🇹",
+      "image": null,
+      "answer": "Gladiator",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-044",
+      "prompt": "🔵👽🌳🏹",
+      "image": null,
+      "answer": "Avatar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-045",
+      "prompt": "🕶️👔👽🔦",
+      "image": null,
+      "answer": "Men in Black",
+      "accepted": [
+        "MIB"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-046",
+      "prompt": "🐺💵📈🏢",
+      "image": null,
+      "answer": "The Wolf of Wall Street",
+      "accepted": [
+        "Wolf of Wall Street"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-047",
+      "prompt": "🤠🐍🏺🗺️",
+      "image": null,
+      "answer": "Indiana Jones",
+      "accepted": [
+        "Raiders of the Lost Ark"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-048",
+      "prompt": "⭐⚔️🌌👨‍👦",
+      "image": null,
+      "answer": "Star Wars",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-049",
+      "prompt": "🧛‍♂️🐺💔🌲",
+      "image": null,
+      "answer": "Twilight",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-050",
+      "prompt": "🥶🐿️🌰🦣",
+      "image": null,
+      "answer": "Ice Age",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-051",
+      "prompt": "🦁🦓🦒🦛🏝️",
+      "image": null,
+      "answer": "Madagascar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-052",
+      "prompt": "🐢🥷🍕",
+      "image": null,
+      "answer": "Teenage Mutant Ninja Turtles",
+      "accepted": [
+        "Ninja Turtles",
+        "TMNT"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-053",
+      "prompt": "💍💍💍💍⚰️",
+      "image": null,
+      "answer": "Four Weddings and a Funeral",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

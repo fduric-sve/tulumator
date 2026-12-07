@@ -1,0 +1,74 @@
+{
+  "roundType": "text-guess",
+  "id": "meme-which-film",
+  "category": "Slike",
+  "title": "Meme: iz kojeg je filma",
+  "intro": "Prepoznaj film ili seriju iz koje je kadar.",
+  "timeLimitSeconds": 30,
+  "questions": [
+    {
+      "id": "mw-001",
+      "prompt": "Iz kojeg je filma ili serije?",
+      "image": "meme-film-1.svg",
+      "answer": "Gospodar prstenova",
+      "accepted": [
+        "lotr",
+        "lord of the rings"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mw-002",
+      "prompt": "Iz kojeg je filma ili serije?",
+      "image": "meme-film-2.svg",
+      "answer": "Igra prijestolja",
+      "accepted": [
+        "game of thrones"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mw-003",
+      "prompt": "Iz kojeg je filma ili serije?",
+      "image": "meme-film-3.svg",
+      "answer": "Ralje",
+      "accepted": [
+        "jaws"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mw-004",
+      "prompt": "Iz kojeg je filma ili serije?",
+      "image": "meme-film-4.svg",
+      "answer": "Vitez tame",
+      "accepted": [
+        "the dark knight",
+        "mračni vitez",
+        "batman"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mw-005",
+      "prompt": "Iz kojeg je filma ili serije?",
+      "image": "meme-film-5.svg",
+      "answer": "Terminator 2",
+      "accepted": [
+        "terminator",
+        "terminator 2 sudnji dan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    }
+  ]
+}

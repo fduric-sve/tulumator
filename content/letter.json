@@ -1,0 +1,251 @@
+{
+  "roundType": "letter",
+  "id": "letter",
+  "mode": "solo",
+  "title": "Kategorija i slovo",
+  "intro": "Kategorija i slovo: svatko upiše svoju riječ. Što nitko drugi nije napisao, nosi pune bodove.",
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "id": "kl-001",
+      "prompt": "Grad"
+    },
+    {
+      "id": "kl-002",
+      "prompt": "Država"
+    },
+    {
+      "id": "kl-003",
+      "prompt": "Životinja"
+    },
+    {
+      "id": "kl-004",
+      "prompt": "Hrana"
+    },
+    {
+      "id": "kl-005",
+      "prompt": "Piće"
+    },
+    {
+      "id": "kl-006",
+      "prompt": "Muško ime"
+    },
+    {
+      "id": "kl-007",
+      "prompt": "Žensko ime"
+    },
+    {
+      "id": "kl-008",
+      "prompt": "Zanimanje"
+    },
+    {
+      "id": "kl-009",
+      "prompt": "Biljka"
+    },
+    {
+      "id": "kl-010",
+      "prompt": "Voće ili povrće"
+    },
+    {
+      "id": "kl-011",
+      "prompt": "Nešto u kuhinji"
+    },
+    {
+      "id": "kl-012",
+      "prompt": "Nešto u kupaonici"
+    },
+    {
+      "id": "kl-013",
+      "prompt": "Nešto u školi"
+    },
+    {
+      "id": "kl-014",
+      "prompt": "Nešto na plaži"
+    },
+    {
+      "id": "kl-015",
+      "prompt": "Nešto u autu"
+    },
+    {
+      "id": "kl-016",
+      "prompt": "Odjeća ili obuća"
+    },
+    {
+      "id": "kl-017",
+      "prompt": "Sport"
+    },
+    {
+      "id": "kl-018",
+      "prompt": "Marka automobila"
+    },
+    {
+      "id": "kl-019",
+      "prompt": "Film"
+    },
+    {
+      "id": "kl-020",
+      "prompt": "Serija"
+    },
+    {
+      "id": "kl-021",
+      "prompt": "Pjevač, pjevačica ili bend"
+    },
+    {
+      "id": "kl-022",
+      "prompt": "Pjesma"
+    },
+    {
+      "id": "kl-023",
+      "prompt": "Lik iz crtića"
+    },
+    {
+      "id": "kl-024",
+      "prompt": "Poznata osoba"
+    },
+    {
+      "id": "kl-025",
+      "prompt": "Rijeka, jezero ili more"
+    },
+    {
+      "id": "kl-026",
+      "prompt": "Boja ili nijansa"
+    },
+    {
+      "id": "kl-027",
+      "prompt": "Dio tijela"
+    },
+    {
+      "id": "kl-028",
+      "prompt": "Nešto što se nosi na more"
+    },
+    {
+      "id": "kl-029",
+      "prompt": "Nešto u uredu"
+    },
+    {
+      "id": "kl-030",
+      "prompt": "Glazbeni instrument"
+    },
+    {
+      "id": "kl-031",
+      "prompt": "Nešto slatko"
+    },
+    {
+      "id": "kl-032",
+      "prompt": "Nešto slano"
+    },
+    {
+      "id": "kl-033",
+      "prompt": "Alat"
+    },
+    {
+      "id": "kl-034",
+      "prompt": "Namještaj"
+    },
+    {
+      "id": "kl-035",
+      "prompt": "Igra ili igračka"
+    },
+    {
+      "id": "kl-036",
+      "prompt": "Nešto što leti"
+    },
+    {
+      "id": "kl-037",
+      "prompt": "Nešto okruglo"
+    },
+    {
+      "id": "kl-038",
+      "prompt": "Nešto hladno"
+    },
+    {
+      "id": "kl-039",
+      "prompt": "Nešto skupo"
+    },
+    {
+      "id": "kl-040",
+      "prompt": "Nešto čega se ljudi boje"
+    },
+    {
+      "id": "kl-041",
+      "prompt": "Razlog za kašnjenje"
+    },
+    {
+      "id": "kl-042",
+      "prompt": "Nešto što se kupuje na benzinskoj"
+    },
+    {
+      "id": "kl-043",
+      "prompt": "Nešto u ruksaku"
+    },
+    {
+      "id": "kl-044",
+      "prompt": "Hobi"
+    },
+    {
+      "id": "kl-045",
+      "prompt": "Školski predmet"
+    },
+    {
+      "id": "kl-046",
+      "prompt": "Vozilo"
+    },
+    {
+      "id": "kl-047",
+      "prompt": "Mjesto za izlazak"
+    },
+    {
+      "id": "kl-048",
+      "prompt": "Nešto na pizzi"
+    },
+    {
+      "id": "kl-049",
+      "prompt": "Začin ili dodatak jelu"
+    },
+    {
+      "id": "kl-050",
+      "prompt": "Otok ili planina"
+    },
+    {
+      "id": "kl-051",
+      "prompt": "Nešto u ženskoj torbici"
+    },
+    {
+      "id": "kl-052",
+      "prompt": "Poklon za rođendan"
+    },
+    {
+      "id": "kl-053",
+      "prompt": "Nešto što smrdi"
+    },
+    {
+      "id": "kl-054",
+      "prompt": "Riječ od točno pet slova"
+    },
+    {
+      "id": "kl-055",
+      "prompt": "Glagol (radnja)"
+    },
+    {
+      "id": "kl-056",
+      "prompt": "Pridjev kojim bi opisao prijatelja"
+    },
+    {
+      "id": "kl-057",
+      "prompt": "Nešto u hladnjaku"
+    },
+    {
+      "id": "kl-058",
+      "prompt": "Kućni ljubimac ili njegovo ime"
+    },
+    {
+      "id": "kl-059",
+      "prompt": "Supermoć"
+    },
+    {
+      "id": "kl-060",
+      "prompt": "Izgovor za izostanak s posla"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "roundType": "two-truths",
+  "id": "two-truths",
+  "mode": "solo",
+  "category": "Ekipa",
+  "title": "Dvije istine i laž",
+  "intro": "Napiši tri tvrdnje i označi lažnu. Ostali je traže.",
+  "timeLimitSeconds": 90,
+  "defaultQuestions": 1,
+  "questions": [
+    {
+      "id": "tt-001",
+      "prompt": "Napiši dvije istine i jednu laž o sebi.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-002",
+      "prompt": "Napiši dvije istine i jednu laž o svom djetinjstvu.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-003",
+      "prompt": "Napiši dvije istine i jednu laž o svojim putovanjima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-004",
+      "prompt": "Napiši dvije istine i jednu laž o svom poslu ili školi.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-005",
+      "prompt": "Napiši dvije istine i jednu laž o hrani koju voliš ili ne podnosiš.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-006",
+      "prompt": "Napiši dvije istine i jednu laž o svojim strahovima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-007",
+      "prompt": "Napiši dvije istine i jednu laž o svojim skrivenim talentima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-008",
+      "prompt": "Napiši dvije istine i jednu laž o svom prvom poslu ili prvoj plaći.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-009",
+      "prompt": "Napiši dvije istine i jednu laž o svojim kućnim ljubimcima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-010",
+      "prompt": "Napiši dvije istine i jednu laž o slavnim osobama koje si sreo.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-011",
+      "prompt": "Napiši dvije istine i jednu laž o stvarima koje si izgubio ili razbio.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-012",
+      "prompt": "Napiši dvije istine i jednu laž o svojim srednjoškolskim danima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-013",
+      "prompt": "Napiši dvije istine i jednu laž o svojim ljetovanjima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-014",
+      "prompt": "Napiši dvije istine i jednu laž o sportovima kojima si se bavio.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-015",
+      "prompt": "Napiši dvije istine i jednu laž o svojim kuharskim uspjesima i katastrofama.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-016",
+      "prompt": "Napiši dvije istine i jednu laž o svojoj obitelji.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-017",
+      "prompt": "Napiši dvije istine i jednu laž o najčudnijim mjestima na kojima si spavao.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-018",
+      "prompt": "Napiši dvije istine i jednu laž o svom mobitelu i onome što je na njemu.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-019",
+      "prompt": "Napiši dvije istine i jednu laž o onome što radiš kad si sam kod kuće.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-020",
+      "prompt": "Napiši dvije istine i jednu laž o stvarima koje još nikad nisi probao.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-021",
+      "prompt": "Napiši dvije istine i jednu laž o svojim ozljedama i ožiljcima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-022",
+      "prompt": "Napiši dvije istine i jednu laž o sebi kao vozaču ili putniku.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-023",
+      "prompt": "Napiši dvije istine i jednu laž o glazbi koju slušaš.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-024",
+      "prompt": "Napiši dvije istine i jednu laž o svojim izlascima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-025",
+      "prompt": "Napiši dvije istine i jednu laž o stvarima koje skupljaš ili si skupljao.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-026",
+      "prompt": "Napiši dvije istine i jednu laž o svojim nagradama, diplomama i rekordima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-027",
+      "prompt": "Napiši dvije istine i jednu laž o stvarima koje potajno voliš.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-028",
+      "prompt": "Napiši dvije istine i jednu laž o svojim susjedima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-029",
+      "prompt": "Napiši dvije istine i jednu laž o svom prvom mobitelu, autu ili biciklu.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-030",
+      "prompt": "Napiši dvije istine i jednu laž o svom prošlom vikendu.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-031",
+      "prompt": "Napiši dvije istine i jednu laž o svojim rođendanima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-032",
+      "prompt": "Napiši dvije istine i jednu laž o svojim cimerima i stanovima u kojima si živio.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-033",
+      "prompt": "Napiši dvije istine i jednu laž o svojim jutarnjim navikama.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-034",
+      "prompt": "Napiši dvije istine i jednu laž o svojim kupnjama preko interneta.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-035",
+      "prompt": "Napiši dvije istine i jednu laž o svojim snovima i noćnim morama.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-036",
+      "prompt": "Napiši dvije istine i jednu laž o hobijima koje si brzo napustio.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-037",
+      "prompt": "Napiši dvije istine i jednu laž o koncertima i festivalima na kojima si bio.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-038",
+      "prompt": "Napiši dvije istine i jednu laž o svom odnosu s tehnologijom.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-039",
+      "prompt": "Napiši dvije istine i jednu laž o svojim nadimcima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-040",
+      "prompt": "Napiši dvije istine i jednu laž o svojim učiteljima i profesorima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-041",
+      "prompt": "Napiši dvije istine i jednu laž o jezicima koje govoriš ili misliš da govoriš.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-042",
+      "prompt": "Napiši dvije istine i jednu laž o svojim dočecima Nove godine.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-043",
+      "prompt": "Napiši dvije istine i jednu laž o svom polaganju vozačkog ispita.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-044",
+      "prompt": "Napiši dvije istine i jednu laž o svojim prvim simpatijama.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-045",
+      "prompt": "Napiši dvije istine i jednu laž o svojim susretima s policijom, kontrolorima ili zaštitarima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-046",
+      "prompt": "Napiši dvije istine i jednu laž o svojim bakama i djedovima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-047",
+      "prompt": "Napiši dvije istine i jednu laž o mjestu u kojem si odrastao.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-048",
+      "prompt": "Napiši dvije istine i jednu laž o svojim spojevima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-049",
+      "prompt": "Napiši dvije istine i jednu laž o svojim šefovima i kolegama.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-050",
+      "prompt": "Napiši dvije istine i jednu laž o stvarima koje si osvojio ili dobio na poklon.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-051",
+      "prompt": "Napiši dvije istine i jednu laž o svojim navikama spavanja.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-052",
+      "prompt": "Napiši dvije istine i jednu laž o svojim susretima sa životinjama.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-053",
+      "prompt": "Napiši dvije istine i jednu laž o filmovima i serijama koje jesi ili nisi gledao.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-054",
+      "prompt": "Napiši dvije istine i jednu laž o svojim prvim danima samostalnog života.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-055",
+      "prompt": "Napiši dvije istine i jednu laž o svojim izletima i planinarenjima.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-056",
+      "prompt": "Napiši dvije istine i jednu laž o svom ukusu za odjeću.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-057",
+      "prompt": "Napiši dvije istine i jednu laž o svojim uspjesima u kartanju, kvizovima i klađenju.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-058",
+      "prompt": "Napiši dvije istine i jednu laž o najneobičnijim ljudima koje poznaješ.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-059",
+      "prompt": "Napiši dvije istine i jednu laž o onome što si radio prošlog ljeta.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-060",
+      "prompt": "Napiši dvije istine i jednu laž o svadbama i tulumima na kojima si bio.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-061",
+      "prompt": "Napiši dvije istine i jednu laž o svojim dijetama i pokušajima vježbanja.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tt-062",
+      "prompt": "Napiši dvije istine i jednu laž o stvarima koje znaš popraviti ili si pokvario.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+bin/
+obj/
+node_modules/
+server/wwwroot/
+*.user
+.vs/
+.playwright-mcp/
+.impeccable/
+data/
+dist/
+TestResults/

@@ -1,0 +1,761 @@
+{
+  "roundType": "choice",
+  "id": "history-quiz",
+  "category": "History",
+  "title": "History quiz",
+  "intro": "Four answers, one correct.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "hq-001",
+      "prompt": "Who was the first Roman emperor?",
+      "image": null,
+      "answer": "Augustus",
+      "accepted": null,
+      "options": [
+        "Julius Caesar",
+        "Nero",
+        "Augustus",
+        "Trajan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-002",
+      "prompt": "Which country was the first to give women the right to vote in national elections, in 1893?",
+      "image": null,
+      "answer": "New Zealand",
+      "accepted": null,
+      "options": [
+        "Finland",
+        "USA",
+        "Switzerland",
+        "New Zealand"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-003",
+      "prompt": "What was the name of the ship Charles Darwin sailed on?",
+      "image": null,
+      "answer": "Beagle",
+      "accepted": null,
+      "options": [
+        "Beagle",
+        "Endeavour",
+        "Santa María",
+        "Victoria"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-004",
+      "prompt": "Which civilisation built Machu Picchu?",
+      "image": null,
+      "answer": "The Incas",
+      "accepted": null,
+      "options": [
+        "The Maya",
+        "The Incas",
+        "The Aztecs",
+        "The Olmecs"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-005",
+      "prompt": "Which war lasted from 1618 to 1648?",
+      "image": null,
+      "answer": "The Thirty Years’ War",
+      "accepted": null,
+      "options": [
+        "The Hundred Years’ War",
+        "The Seven Years’ War",
+        "The Thirty Years’ War",
+        "The Wars of the Roses"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-006",
+      "prompt": "Who led the USSR during the Cuban Missile Crisis?",
+      "image": null,
+      "answer": "Nikita Khrushchev",
+      "accepted": null,
+      "options": [
+        "Joseph Stalin",
+        "Nikita Khrushchev",
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-007",
+      "prompt": "Which pharaoh ruled for about 66 years?",
+      "image": null,
+      "answer": "Ramesses II",
+      "accepted": null,
+      "options": [
+        "Ramesses II",
+        "Tutankhamun",
+        "Khufu",
+        "Akhenaten"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-008",
+      "prompt": "What was the first artificial satellite called?",
+      "image": null,
+      "answer": "Sputnik 1",
+      "accepted": null,
+      "options": [
+        "Explorer 1",
+        "Vostok 1",
+        "Apollo 1",
+        "Sputnik 1"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-009",
+      "prompt": "In which year did Croatia join the European Union?",
+      "image": null,
+      "answer": "2013",
+      "accepted": null,
+      "options": [
+        "2004",
+        "2007",
+        "2013",
+        "2015"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-010",
+      "prompt": "Which American president signed the Emancipation Proclamation?",
+      "image": null,
+      "answer": "Abraham Lincoln",
+      "accepted": null,
+      "options": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Thomas Jefferson",
+        "Ulysses S. Grant"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-011",
+      "prompt": "Which ban proclaimed the abolition of serfdom in Croatia in 1848?",
+      "image": null,
+      "answer": "Josip Jelačić",
+      "accepted": null,
+      "options": [
+        "Ivan Mažuranić",
+        "Petar Zrinski",
+        "Josip Jelačić",
+        "Károly Khuen-Héderváry"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-012",
+      "prompt": "Whom do we call the “Father of the Homeland”?",
+      "image": null,
+      "answer": "Ante Starčević",
+      "accepted": null,
+      "options": [
+        "Stjepan Radić",
+        "Ljudevit Gaj",
+        "Ante Starčević",
+        "Josip Juraj Strossmayer"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-013",
+      "prompt": "Who was the leader of the Huns known as the “Scourge of God”?",
+      "image": null,
+      "answer": "Attila",
+      "accepted": null,
+      "options": [
+        "Alaric",
+        "Attila",
+        "Genghis Khan",
+        "Hannibal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-014",
+      "prompt": "Which Roman emperor built a palace in present-day Split?",
+      "image": null,
+      "answer": "Diocletian",
+      "accepted": null,
+      "options": [
+        "Constantine",
+        "Trajan",
+        "Hadrian",
+        "Diocletian"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-015",
+      "prompt": "Whose expedition was the first to sail around the world?",
+      "image": null,
+      "answer": "Magellan’s",
+      "accepted": null,
+      "options": [
+        "Columbus’s",
+        "Drake’s",
+        "Magellan’s",
+        "Da Gama’s"
+      ],
+      "funFact": "Magellan was killed in the Philippines, and Elcano completed the voyage.",
+      "placeholder": false
+    },
+    {
+      "id": "hq-016",
+      "prompt": "In which battle in 1815 was Napoleon finally defeated?",
+      "image": null,
+      "answer": "Waterloo",
+      "accepted": null,
+      "options": [
+        "Austerlitz",
+        "Leipzig",
+        "Waterloo",
+        "Trafalgar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-017",
+      "prompt": "Who was the British prime minister for most of the Second World War?",
+      "image": null,
+      "answer": "Winston Churchill",
+      "accepted": null,
+      "options": [
+        "Neville Chamberlain",
+        "Clement Attlee",
+        "Winston Churchill",
+        "Anthony Eden"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-018",
+      "prompt": "What was the atomic bomb dropped on Hiroshima called?",
+      "image": null,
+      "answer": "Little Boy",
+      "accepted": null,
+      "options": [
+        "Fat Man",
+        "Little Boy",
+        "Trinity",
+        "Enola Gay"
+      ],
+      "funFact": "The Enola Gay was the aircraft that dropped it.",
+      "placeholder": false
+    },
+    {
+      "id": "hq-019",
+      "prompt": "Which empire did Suleiman the Magnificent rule?",
+      "image": null,
+      "answer": "The Ottoman Empire",
+      "accepted": null,
+      "options": [
+        "The Persian Empire",
+        "The Mughal Empire",
+        "The Ottoman Empire",
+        "The Byzantine Empire"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-020",
+      "prompt": "Which dynasty ruled Russia until 1917?",
+      "image": null,
+      "answer": "The Romanovs",
+      "accepted": null,
+      "options": [
+        "The Habsburgs",
+        "The Rurikids",
+        "The Hohenzollerns",
+        "The Romanovs"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-021",
+      "prompt": "Which Croatian king was sent a crown by Pope Gregory VII in 1075?",
+      "image": null,
+      "answer": "Demetrius Zvonimir",
+      "accepted": null,
+      "options": [
+        "Tomislav",
+        "Demetrius Zvonimir",
+        "Petar Krešimir IV",
+        "Stjepan Držislav"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-022",
+      "prompt": "Who was executed together with Petar Zrinski in 1671?",
+      "image": null,
+      "answer": "Fran Krsto Frankopan",
+      "accepted": null,
+      "options": [
+        "Nikola Šubić Zrinski",
+        "Matija Gubec",
+        "Nikola Jurišić",
+        "Fran Krsto Frankopan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-023",
+      "prompt": "Which people created cuneiform writing?",
+      "image": null,
+      "answer": "The Sumerians",
+      "accepted": null,
+      "options": [
+        "The Egyptians",
+        "The Phoenicians",
+        "The Sumerians",
+        "The Hittites"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-024",
+      "prompt": "What is the oldest Slavic script called?",
+      "image": null,
+      "answer": "Glagolitic",
+      "accepted": null,
+      "options": [
+        "Cyrillic",
+        "Latin",
+        "Glagolitic",
+        "Bosnian Cyrillic (Bosančica)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-025",
+      "prompt": "Which ship did English settlers arrive in America on in 1620?",
+      "image": null,
+      "answer": "Mayflower",
+      "accepted": null,
+      "options": [
+        "Endeavour",
+        "Mayflower",
+        "Bounty",
+        "Discovery"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-026",
+      "prompt": "Who was the first president of the USA?",
+      "image": null,
+      "answer": "George Washington",
+      "accepted": null,
+      "options": [
+        "John Adams",
+        "George Washington",
+        "Thomas Jefferson",
+        "Benjamin Franklin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-027",
+      "prompt": "Which city was buried by the eruption of Vesuvius in AD 79?",
+      "image": null,
+      "answer": "Pompeii",
+      "accepted": null,
+      "options": [
+        "Pompeii",
+        "Syracuse",
+        "Carthage",
+        "Ostia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-028",
+      "prompt": "Who was the first president of the Republic of Croatia?",
+      "image": null,
+      "answer": "Franjo Tuđman",
+      "accepted": null,
+      "options": [
+        "Stjepan Mesić",
+        "Ivica Račan",
+        "Josip Manolić",
+        "Franjo Tuđman"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-029",
+      "prompt": "Who won the Battle of Hastings in 1066?",
+      "image": null,
+      "answer": "William the Conqueror",
+      "accepted": null,
+      "options": [
+        "Harold Godwinson",
+        "Richard the Lionheart",
+        "William the Conqueror",
+        "Cnut the Great"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-030",
+      "prompt": "Which queen ruled England when the Spanish Armada was defeated in 1588?",
+      "image": null,
+      "answer": "Elizabeth I",
+      "accepted": null,
+      "options": [
+        "Mary I",
+        "Elizabeth I",
+        "Victoria",
+        "Mary, Queen of Scots"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-031",
+      "prompt": "In which palace was the 1919 peace treaty with Germany signed?",
+      "image": null,
+      "answer": "Versailles",
+      "accepted": null,
+      "options": [
+        "Versailles",
+        "Schönbrunn",
+        "Sanssouci",
+        "Fontainebleau"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-032",
+      "prompt": "Which Carthaginian general crossed the Alps with elephants?",
+      "image": null,
+      "answer": "Hannibal",
+      "accepted": null,
+      "options": [
+        "Hamilcar",
+        "Scipio",
+        "Pyrrhus",
+        "Hannibal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-033",
+      "prompt": "Whom does tradition regard as the first Croatian king?",
+      "image": null,
+      "answer": "Tomislav",
+      "accepted": null,
+      "options": [
+        "Trpimir",
+        "Branimir",
+        "Tomislav",
+        "Domagoj"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-034",
+      "prompt": "Which state, which included Croatia, collapsed in 1918?",
+      "image": null,
+      "answer": "Austria-Hungary",
+      "accepted": null,
+      "options": [
+        "The Ottoman Empire",
+        "Austria-Hungary",
+        "The German Empire",
+        "The Russian Empire"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-035",
+      "prompt": "Who wrote “The Communist Manifesto” with Friedrich Engels?",
+      "image": null,
+      "answer": "Karl Marx",
+      "accepted": null,
+      "options": [
+        "Karl Marx",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "Mikhail Bakunin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-036",
+      "prompt": "What was the American plan to aid Europe after the Second World War called?",
+      "image": null,
+      "answer": "The Marshall Plan",
+      "accepted": null,
+      "options": [
+        "The Truman Doctrine",
+        "The New Deal",
+        "The Monroe Doctrine",
+        "The Marshall Plan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-037",
+      "prompt": "Which French king was called the “Sun King”?",
+      "image": null,
+      "answer": "Louis XIV",
+      "accepted": null,
+      "options": [
+        "Louis XVI",
+        "Louis XIII",
+        "Louis XIV",
+        "Francis I"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-038",
+      "prompt": "Which city was the capital of the Byzantine Empire?",
+      "image": null,
+      "answer": "Constantinople",
+      "accepted": null,
+      "options": [
+        "Athens",
+        "Constantinople",
+        "Thessaloniki",
+        "Antioch"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-039",
+      "prompt": "Who introduced printing with movable type in Europe in the mid-15th century?",
+      "image": null,
+      "answer": "Johannes Gutenberg",
+      "accepted": null,
+      "options": [
+        "Johannes Gutenberg",
+        "Martin Luther",
+        "Aldus Manutius",
+        "William Caxton"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-040",
+      "prompt": "Who led the French in the relief of Orléans in 1429?",
+      "image": null,
+      "answer": "Joan of Arc",
+      "accepted": null,
+      "options": [
+        "Catherine de’ Medici",
+        "Eleanor of Aquitaine",
+        "Marie Antoinette",
+        "Joan of Arc"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-041",
+      "prompt": "Who died defending Szigetvár (Siget) against the Ottomans in 1566?",
+      "image": null,
+      "answer": "Nikola Šubić Zrinski",
+      "accepted": null,
+      "options": [
+        "Petar Zrinski",
+        "Krsto Frankopan",
+        "Nikola Šubić Zrinski",
+        "Toma Erdődy"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-042",
+      "prompt": "Who was the first person to walk on the Moon?",
+      "image": null,
+      "answer": "Neil Armstrong",
+      "accepted": null,
+      "options": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "Michael Collins",
+        "Yuri Gagarin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-043",
+      "prompt": "Which statesman spent 27 years in prison and then became president of South Africa?",
+      "image": null,
+      "answer": "Nelson Mandela",
+      "accepted": null,
+      "options": [
+        "Nelson Mandela",
+        "Desmond Tutu",
+        "Kofi Annan",
+        "Robert Mugabe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-044",
+      "prompt": "Who assassinated Archduke Franz Ferdinand in Sarajevo in 1914?",
+      "image": null,
+      "answer": "Gavrilo Princip",
+      "accepted": null,
+      "options": [
+        "Nedeljko Čabrinović",
+        "Dragutin Dimitrijević Apis",
+        "Puniša Račić",
+        "Gavrilo Princip"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-045",
+      "prompt": "Which peace treaty in 1699 made the Ottoman Empire lose most of Hungary and Slavonia?",
+      "image": null,
+      "answer": "The Treaty of Karlowitz",
+      "accepted": null,
+      "options": [
+        "The Treaty of Požarevac",
+        "The Treaty of Sistova",
+        "The Treaty of Karlowitz",
+        "The Treaty of Zsitvatorok"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-046",
+      "prompt": "Who launched “Novine horvatske” and its supplement “Danica” in 1835?",
+      "image": null,
+      "answer": "Ljudevit Gaj",
+      "accepted": null,
+      "options": [
+        "Janko Drašković",
+        "Ljudevit Gaj",
+        "Ivan Mažuranić",
+        "Petar Preradović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-047",
+      "prompt": "What was the capital of the Aztec Empire called?",
+      "image": null,
+      "answer": "Tenochtitlán",
+      "accepted": null,
+      "options": [
+        "Tenochtitlán",
+        "Cuzco",
+        "Teotihuacán",
+        "Tikal"
+      ],
+      "funFact": "Today’s Mexico City was built on its ruins.",
+      "placeholder": false
+    },
+    {
+      "id": "hq-048",
+      "prompt": "Who united the Mongol tribes and founded the Mongol Empire?",
+      "image": null,
+      "answer": "Genghis Khan",
+      "accepted": null,
+      "options": [
+        "Kublai Khan",
+        "Timur",
+        "Batu Khan",
+        "Genghis Khan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-049",
+      "prompt": "Which agreement ended the war in Bosnia and Herzegovina in 1995?",
+      "image": null,
+      "answer": "The Dayton Agreement",
+      "accepted": null,
+      "options": [
+        "The Erdut Agreement",
+        "The Washington Agreement",
+        "The Dayton Agreement",
+        "The Vance-Owen Plan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hq-050",
+      "prompt": "Who was the first chancellor of united Germany in 1871?",
+      "image": null,
+      "answer": "Otto von Bismarck",
+      "accepted": null,
+      "options": [
+        "Paul von Hindenburg",
+        "Otto von Bismarck",
+        "Helmuth von Moltke",
+        "Klemens von Metternich"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

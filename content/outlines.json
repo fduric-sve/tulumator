@@ -1,0 +1,381 @@
+{
+  "roundType": "text-guess",
+  "id": "outlines",
+  "category": "Geografija",
+  "title": "Obris države",
+  "intro": "Prepoznaj državu po obrisu.",
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "ou-001",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-704.svg",
+      "answer": "Vijetnam",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-002",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-792.svg",
+      "answer": "Turska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-003",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-642.svg",
+      "answer": "Rumunjska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-004",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-764.svg",
+      "answer": "Tajland",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-005",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-620.svg",
+      "answer": "Portugal",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-006",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-246.svg",
+      "answer": "Finska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-007",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-348.svg",
+      "answer": "Mađarska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-008",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-040.svg",
+      "answer": "Austrija",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-009",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-192.svg",
+      "answer": "Kuba",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-010",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-554.svg",
+      "answer": "Novi Zeland",
+      "accepted": [
+        "N. Zeland"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-011",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-032.svg",
+      "answer": "Argentina",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-012",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-372.svg",
+      "answer": "Irska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-013",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-380.svg",
+      "answer": "Italija",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-014",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-392.svg",
+      "answer": "Japan",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-015",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-356.svg",
+      "answer": "Indija",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-016",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-152.svg",
+      "answer": "Čile",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-017",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-578.svg",
+      "answer": "Norveška",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-018",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-752.svg",
+      "answer": "Švedska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-019",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-826.svg",
+      "answer": "Ujedinjeno Kraljevstvo",
+      "accepted": [
+        "Velika Britanija",
+        "Britanija",
+        "UK"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-020",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-300.svg",
+      "answer": "Grčka",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-021",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-724.svg",
+      "answer": "Španjolska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-022",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-250.svg",
+      "answer": "Francuska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-023",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-191.svg",
+      "answer": "Hrvatska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-024",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-036.svg",
+      "answer": "Australija",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-025",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-076.svg",
+      "answer": "Brazil",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-026",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-484.svg",
+      "answer": "Meksiko",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-027",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-818.svg",
+      "answer": "Egipat",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-028",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-352.svg",
+      "answer": "Island",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-029",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-450.svg",
+      "answer": "Madagaskar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-030",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-276.svg",
+      "answer": "Njemačka",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-031",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-616.svg",
+      "answer": "Poljska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-032",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-124.svg",
+      "answer": "Kanada",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-033",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-410.svg",
+      "answer": "Južna Koreja",
+      "accepted": [
+        "Koreja",
+        "J. Koreja",
+        "Republika Koreja"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-034",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-144.svg",
+      "answer": "Šri Lanka",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-035",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-604.svg",
+      "answer": "Peru",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-036",
+      "prompt": "Koja je ovo država?",
+      "image": "outline-496.svg",
+      "answer": "Mongolija",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    }
+  ]
+}

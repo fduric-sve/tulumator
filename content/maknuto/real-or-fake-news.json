@@ -1,0 +1,673 @@
+{
+  "roundType": "choice",
+  "id": "real-or-fake-news",
+  "category": "Internet i riječi",
+  "title": "Prava ili lažna vijest",
+  "intro": "Bizaran naslov: je li se to stvarno dogodilo?",
+  "timeLimitSeconds": 15,
+  "questions": [
+    {
+      "id": "rfn-001",
+      "prompt": "Australska vojska 1932. izgubila je „rat” protiv ptica emua.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-002",
+      "prompt": "Finska uvela četverodnevni radni tjedan za sve zaposlene.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-003",
+      "prompt": "NASA izgubila sondu jer je jedan tim računao u metričkim, a drugi u angloameričkim jedinicama.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Mars Climate Orbiter, 1999.",
+      "placeholder": true
+    },
+    {
+      "id": "rfn-004",
+      "prompt": "Island ukinuo ponedjeljak kao radni dan.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-005",
+      "prompt": "U Švicarskoj je zabranjeno držati samo jednog zamorca.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Zamorci su društvene životinje pa moraju imati društvo.",
+      "placeholder": true
+    },
+    {
+      "id": "rfn-006",
+      "prompt": "Grad Cleveland 1986. pustio je milijun i pol balona odjednom i izazvao kaos.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Balloonfest: baloni su zatvorili zračnu luku i ometali spasioce na jezeru.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-007",
+      "prompt": "Italija zakonom zabranila ananas na pizzi.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-008",
+      "prompt": "Japanac je preživio obje atomske bombe, i u Hirošimi i u Nagasakiju.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Tsutomu Yamaguchi doživio je 93 godine.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-009",
+      "prompt": "Norveška uvela porez na selfije na najpoznatijim vidikovcima.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-010",
+      "prompt": "Pingvin iz zoološkog vrta u Edinburghu ima visoki čin u norveškoj vojsci.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Sir Nils Olav maskota je norveške Kraljevske garde.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-011",
+      "prompt": "Francuska zakonom ograničila duljinu bageta na 65 centimetara.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-012",
+      "prompt": "Mačak je dvadesetak godina bio počasni gradonačelnik mjesta na Aljasci.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Mačak Stubbs iz mjesta Talkeetna.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-013",
+      "prompt": "Znanstvenici potvrdili: Mjesec se svake godine približi Zemlji za jedan metar.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Zapravo se udaljava, oko 3,8 centimetara godišnje.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-014",
+      "prompt": "Norveški gradić postavio je golema zrcala na planinu da bi zimi imao sunca na trgu.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Rjukan, 2013.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-015",
+      "prompt": "Švedska zakonom propisala obaveznu pauzu za kavu svaka dva sata.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-016",
+      "prompt": "Britanci su na internetskom glasovanju za ime polarnog broda izabrali „Boaty McBoatface”.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Brod je ipak nazvan po Davidu Attenboroughu, a ime je dobila mala podmornica.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-017",
+      "prompt": "Belgijski gradić izabrao psa u gradsko vijeće.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-018",
+      "prompt": "Oxfordski rječnik za riječ godine 2015. proglasio je emoji.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Bio je to emoji koji plače od smijeha.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-019",
+      "prompt": "Vatikan otvorio prvi službeni noćni klub.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-020",
+      "prompt": "Na Olimpijskim igrama nekad su se dijelile medalje za slikarstvo i književnost.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Umjetnička natjecanja održavala su se od 1912. do 1948.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-021",
+      "prompt": "Grenland mijenja ime u „Zelenland” kako bi privukao turiste.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-022",
+      "prompt": "Švicarski vojnici 2007. zabunom su „napali” Lihtenštajn jer su noću zalutali preko granice.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-023",
+      "prompt": "Danska zamijenila sve semafore u državi kružnim tokovima.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-024",
+      "prompt": "U Kanadi je iz strateške rezerve ukradeno oko 3000 tona javorova sirupa.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Krađa u Quebecu otkrivena je 2012.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-025",
+      "prompt": "Novi Zeland jednoj je rijeci priznao status pravne osobe.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Rijeka Whanganui, 2017.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-026",
+      "prompt": "U Francuskoj se uz odobrenje predsjednika možete vjenčati s preminulom osobom.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Posmrtni brak postoji u francuskom građanskom zakoniku.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-027",
+      "prompt": "Američki čuvar parka preživio je sedam udara groma.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Roy Sullivan s time je ušao u Guinnessovu knjigu rekorda.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-028",
+      "prompt": "Kanadska pošta Djedu Mrazu dodijelila je vlastiti poštanski broj: H0H 0H0.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-029",
+      "prompt": "Izmet vombata ima oblik kocke.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-030",
+      "prompt": "Amerikanac je 1982. poletio u vrtnoj stolici s helijskim balonima i popeo se na više od četiri kilometra visine.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Larry Walters sa sobom je ponio i zračnu pušku da probuši balone za spuštanje.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-031",
+      "prompt": "Švedska je 1967. u jednom danu cijeli promet prebacila s lijeve na desnu stranu ceste.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Taj je dan poznat kao Dagen H.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-032",
+      "prompt": "Samoa je 2011. preskočila cijeli jedan dan u kalendaru.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Prešla je na drugu stranu datumske granice pa 30. prosinca nije postojao.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-033",
+      "prompt": "Prevarant je 1925. „prodao” Eiffelov toranj trgovcu starim željezom.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Zvao se Victor Lustig.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-035",
+      "prompt": "Pijetao kojem su odsjekli glavu živio je još godinu i pol.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Mike iz Colorada živio je bez glave od 1945. do 1947.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-036",
+      "prompt": "Banana zalijepljena ljepljivom trakom za zid prodana je na dražbi za više od šest milijuna dolara.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Djelo „Comedian” Maurizija Cattelana, 2024.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-037",
+      "prompt": "Japanska željeznica javno se ispričala jer je vlak krenuo 20 sekundi prerano.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Dogodilo se 2017. na liniji Tsukuba Express.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-038",
+      "prompt": "Nacionalna životinja Škotske je jednorog.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-039",
+      "prompt": "Belgija je više od 500 dana funkcionirala bez nove vlade.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Bilo je to 2010. i 2011.: od izbora do nove vlade prošao je 541 dan.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-040",
+      "prompt": "Policija je 1911. zbog krađe „Mona Lise” ispitivala Pabla Picassa.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Sliku je zapravo ukrao bivši radnik Louvrea Vincenzo Peruggia.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-042",
+      "prompt": "Japan zakonom uveo obavezno popodnevno spavanje u uredima.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-043",
+      "prompt": "Španjolska zakonom zabranila siestu.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-044",
+      "prompt": "Amsterdam zabranio vožnju bicikla u središtu grada.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-045",
+      "prompt": "Austrija uvela kaznu za jodlanje nakon 22 sata.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-046",
+      "prompt": "Grčka uvela porez na tanjure razbijene na svadbama.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-047",
+      "prompt": "Irska zabranila branje djeteline s četiri lista.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-048",
+      "prompt": "UNESCO uvrstio ćevape na popis svjetske baštine.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-049",
+      "prompt": "NASA potvrdila: Kineski zid jasno se vidi golim okom s Mjeseca.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "To je raširen mit; s Mjeseca se ne vidi nijedna građevina.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-050",
+      "prompt": "Kraljica Elizabeta II. imala je britansku putovnicu s brojem 1.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Nije imala putovnicu jer su se britanske putovnice izdavale u njezino ime.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-051",
+      "prompt": "Tokio uveo vagone podzemne željeznice u kojima je zakonom zabranjeno govoriti.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-052",
+      "prompt": "Rim uveo kaznu od 500 eura za bacanje novčića u Fontanu di Trevi.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Novčići se skupljaju i daju u dobrotvorne svrhe.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-053",
+      "prompt": "Kanada tiska novčanice koje mirišu na javorov sirup.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Glasina je bila toliko raširena da ju je središnja banka morala demantirati.",
+      "placeholder": false
+    }
+  ]
+}

@@ -1,0 +1,1287 @@
+{
+  "roundType": "choice",
+  "id": "finale",
+  "mode": "finale",
+  "category": "General knowledge",
+  "title": "Quick finale",
+  "intro": "Ten short questions, very little time, double points. Anyone can still win.",
+  "timeLimitSeconds": 8,
+  "defaultQuestions": 10,
+  "questions": [
+    {
+      "id": "fi-001",
+      "prompt": "Capital of Hungary?",
+      "image": null,
+      "answer": "Budapest",
+      "accepted": null,
+      "options": [
+        "Bucharest",
+        "Bratislava",
+        "Vienna",
+        "Budapest"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-002",
+      "prompt": "Capital of Egypt?",
+      "image": null,
+      "answer": "Cairo",
+      "accepted": null,
+      "options": [
+        "Cairo",
+        "Alexandria",
+        "Tunis",
+        "Luxor"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-003",
+      "prompt": "Capital of Argentina?",
+      "image": null,
+      "answer": "Buenos Aires",
+      "accepted": null,
+      "options": [
+        "Santiago",
+        "Lima",
+        "Montevideo",
+        "Buenos Aires"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-004",
+      "prompt": "Capital of Spain?",
+      "image": null,
+      "answer": "Madrid",
+      "accepted": null,
+      "options": [
+        "Barcelona",
+        "Madrid",
+        "Seville",
+        "Valencia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-005",
+      "prompt": "Chemical symbol for oxygen?",
+      "image": null,
+      "answer": "O",
+      "accepted": null,
+      "options": [
+        "O",
+        "K",
+        "Ki",
+        "Ox"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-006",
+      "prompt": "Chemical symbol for silver?",
+      "image": null,
+      "answer": "Ag",
+      "accepted": null,
+      "options": [
+        "Au",
+        "Sr",
+        "Si",
+        "Ag"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-007",
+      "prompt": "The hardest natural mineral?",
+      "image": null,
+      "answer": "Diamond",
+      "accepted": null,
+      "options": [
+        "Corundum",
+        "Diamond",
+        "Topaz",
+        "Quartz"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-008",
+      "prompt": "Square root of 144?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "12",
+        "11",
+        "13",
+        "14"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-009",
+      "prompt": "How many minutes are there in a day?",
+      "image": null,
+      "answer": "1440",
+      "accepted": null,
+      "options": [
+        "1440",
+        "1240",
+        "1400",
+        "1640"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-010",
+      "prompt": "Who painted \"The Starry Night\"?",
+      "image": null,
+      "answer": "Van Gogh",
+      "accepted": null,
+      "options": [
+        "Monet",
+        "Picasso",
+        "Van Gogh",
+        "Dalí"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-011",
+      "prompt": "Who wrote \"The Little Prince\"?",
+      "image": null,
+      "answer": "Saint-Exupéry",
+      "accepted": null,
+      "options": [
+        "Verne",
+        "Hugo",
+        "Camus",
+        "Saint-Exupéry"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-012",
+      "prompt": "Who wrote \"Anna Karenina\"?",
+      "image": null,
+      "answer": "Tolstoy",
+      "accepted": null,
+      "options": [
+        "Dostoevsky",
+        "Tolstoy",
+        "Chekhov",
+        "Pushkin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-013",
+      "prompt": "The highest mountain in the world?",
+      "image": null,
+      "answer": "Mount Everest",
+      "accepted": null,
+      "options": [
+        "K2",
+        "Mont Blanc",
+        "Kilimanjaro",
+        "Mount Everest"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-014",
+      "prompt": "Which river is Osijek on?",
+      "image": null,
+      "answer": "Drava",
+      "accepted": null,
+      "options": [
+        "Sava",
+        "Danube",
+        "Drava",
+        "Kupa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-015",
+      "prompt": "Which river is Vienna on?",
+      "image": null,
+      "answer": "Danube",
+      "accepted": null,
+      "options": [
+        "Rhine",
+        "Danube",
+        "Sava",
+        "Elbe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-016",
+      "prompt": "In which city is the Arena?",
+      "image": null,
+      "answer": "Pula",
+      "accepted": null,
+      "options": [
+        "Zadar",
+        "Split",
+        "Poreč",
+        "Pula"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-017",
+      "prompt": "Where is the Sea Organ?",
+      "image": null,
+      "answer": "Zadar",
+      "accepted": null,
+      "options": [
+        "Šibenik",
+        "Rijeka",
+        "Zadar",
+        "Dubrovnik"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-018",
+      "prompt": "Currency of Japan?",
+      "image": null,
+      "answer": "Yen",
+      "accepted": null,
+      "options": [
+        "Yuan",
+        "Won",
+        "Rupee",
+        "Yen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-019",
+      "prompt": "Currency of Hungary?",
+      "image": null,
+      "answer": "Forint",
+      "accepted": null,
+      "options": [
+        "Koruna",
+        "Forint",
+        "Zloty",
+        "Lev"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-020",
+      "prompt": "How many volleyball players per team are on the court?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-021",
+      "prompt": "How many rings does the Olympic symbol have?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-022",
+      "prompt": "Which sport is played at Wimbledon?",
+      "image": null,
+      "answer": "Tennis",
+      "accepted": null,
+      "options": [
+        "Golf",
+        "Cricket",
+        "Tennis",
+        "Rugby"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-023",
+      "prompt": "The largest continent?",
+      "image": null,
+      "answer": "Asia",
+      "accepted": null,
+      "options": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-024",
+      "prompt": "The smallest ocean?",
+      "image": null,
+      "answer": "Arctic",
+      "accepted": null,
+      "options": [
+        "Indian",
+        "Arctic",
+        "Atlantic",
+        "Southern"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-025",
+      "prompt": "The tallest animal?",
+      "image": null,
+      "answer": "Giraffe",
+      "accepted": null,
+      "options": [
+        "Elephant",
+        "Ostrich",
+        "Camel",
+        "Giraffe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-026",
+      "prompt": "How many legs does an insect have?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "4",
+        "8",
+        "10",
+        "6"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-027",
+      "prompt": "A baby horse is called a...?",
+      "image": null,
+      "answer": "Foal",
+      "accepted": null,
+      "options": [
+        "Calf",
+        "Foal",
+        "Lamb",
+        "Kid"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-028",
+      "prompt": "Lead singer of Queen?",
+      "image": null,
+      "answer": "Freddie Mercury",
+      "accepted": null,
+      "options": [
+        "Mick Jagger",
+        "Bono",
+        "Sting",
+        "Freddie Mercury"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-029",
+      "prompt": "Who sings \"Thriller\"?",
+      "image": null,
+      "answer": "Michael Jackson",
+      "accepted": null,
+      "options": [
+        "Michael Jackson",
+        "Prince",
+        "Madonna",
+        "Stevie Wonder"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-030",
+      "prompt": "Which country is ABBA from?",
+      "image": null,
+      "answer": "Sweden",
+      "accepted": null,
+      "options": [
+        "Sweden",
+        "Norway",
+        "Denmark",
+        "Netherlands"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-031",
+      "prompt": "Who sings \"Moja štikla\"?",
+      "image": null,
+      "answer": "Severina",
+      "accepted": null,
+      "options": [
+        "Jelena Rozga",
+        "Nina Badrić",
+        "Vanna",
+        "Severina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-032",
+      "prompt": "Which film is \"I'll be back\" from?",
+      "image": null,
+      "answer": "The Terminator",
+      "accepted": null,
+      "options": [
+        "Rambo",
+        "The Terminator",
+        "Rocky",
+        "Predator"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-033",
+      "prompt": "Which planet has the most noticeable rings?",
+      "image": null,
+      "answer": "Saturn",
+      "accepted": null,
+      "options": [
+        "Mars",
+        "Venus",
+        "Saturn",
+        "Mercury"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-034",
+      "prompt": "Roman numeral for 50?",
+      "image": null,
+      "answer": "L",
+      "accepted": null,
+      "options": [
+        "X",
+        "C",
+        "D",
+        "L"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-035",
+      "prompt": "The main ingredient of guacamole?",
+      "image": null,
+      "answer": "Avocado",
+      "accepted": null,
+      "options": [
+        "Peas",
+        "Cucumber",
+        "Lime",
+        "Avocado"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-036",
+      "prompt": "Which pasta is shaped like a butterfly?",
+      "image": null,
+      "answer": "Farfalle",
+      "accepted": null,
+      "options": [
+        "Farfalle",
+        "Penne",
+        "Fusilli",
+        "Rigatoni"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-037",
+      "prompt": "In which year did World War II begin?",
+      "image": null,
+      "answer": "1939",
+      "accepted": null,
+      "options": [
+        "1914",
+        "1936",
+        "1939",
+        "1941"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-038",
+      "prompt": "The first human in space?",
+      "image": null,
+      "answer": "Yuri Gagarin",
+      "accepted": null,
+      "options": [
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "John Glenn"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-039",
+      "prompt": "Which organ produces insulin?",
+      "image": null,
+      "answer": "Pancreas",
+      "accepted": null,
+      "options": [
+        "Liver",
+        "Kidney",
+        "Pancreas",
+        "Spleen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-040",
+      "prompt": "The star closest to Earth?",
+      "image": null,
+      "answer": "The Sun",
+      "accepted": null,
+      "options": [
+        "The Sun",
+        "Sirius",
+        "Polaris",
+        "Alpha Centauri"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-041",
+      "prompt": "Capital of Italy?",
+      "image": null,
+      "answer": "Rome",
+      "accepted": null,
+      "options": [
+        "Milan",
+        "Rome",
+        "Naples",
+        "Turin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-042",
+      "prompt": "Capital of Germany?",
+      "image": null,
+      "answer": "Berlin",
+      "accepted": null,
+      "options": [
+        "Berlin",
+        "Munich",
+        "Bonn",
+        "Hamburg"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-043",
+      "prompt": "Capital of Japan?",
+      "image": null,
+      "answer": "Tokyo",
+      "accepted": null,
+      "options": [
+        "Kyoto",
+        "Osaka",
+        "Seoul",
+        "Tokyo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-044",
+      "prompt": "Capital of Serbia?",
+      "image": null,
+      "answer": "Belgrade",
+      "accepted": null,
+      "options": [
+        "Novi Sad",
+        "Niš",
+        "Belgrade",
+        "Podgorica"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-045",
+      "prompt": "Capital of the Czech Republic?",
+      "image": null,
+      "answer": "Prague",
+      "accepted": null,
+      "options": [
+        "Brno",
+        "Prague",
+        "Bratislava",
+        "Warsaw"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-046",
+      "prompt": "Capital of Sweden?",
+      "image": null,
+      "answer": "Stockholm",
+      "accepted": null,
+      "options": [
+        "Stockholm",
+        "Oslo",
+        "Gothenburg",
+        "Copenhagen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-047",
+      "prompt": "Capital of Slovenia?",
+      "image": null,
+      "answer": "Ljubljana",
+      "accepted": null,
+      "options": [
+        "Maribor",
+        "Koper",
+        "Celje",
+        "Ljubljana"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-048",
+      "prompt": "Chemical symbol for carbon?",
+      "image": null,
+      "answer": "C",
+      "accepted": null,
+      "options": [
+        "U",
+        "Ca",
+        "C",
+        "Cu"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-049",
+      "prompt": "Chemical symbol for helium?",
+      "image": null,
+      "answer": "He",
+      "accepted": null,
+      "options": [
+        "H",
+        "He",
+        "Hl",
+        "Hi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-050",
+      "prompt": "What is 7 × 8?",
+      "image": null,
+      "answer": "56",
+      "accepted": null,
+      "options": [
+        "56",
+        "54",
+        "58",
+        "64"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-051",
+      "prompt": "How many degrees is a right angle?",
+      "image": null,
+      "answer": "90",
+      "accepted": null,
+      "options": [
+        "45",
+        "180",
+        "60",
+        "90"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-052",
+      "prompt": "How many seconds are there in an hour?",
+      "image": null,
+      "answer": "3600",
+      "accepted": null,
+      "options": [
+        "360",
+        "6000",
+        "3600",
+        "1440"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-053",
+      "prompt": "Roman numeral for 100?",
+      "image": null,
+      "answer": "C",
+      "accepted": null,
+      "options": [
+        "L",
+        "C",
+        "D",
+        "M"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-054",
+      "prompt": "Who wrote the \"Iliad\"?",
+      "image": null,
+      "answer": "Homer",
+      "accepted": null,
+      "options": [
+        "Homer",
+        "Virgil",
+        "Sophocles",
+        "Ovid"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-055",
+      "prompt": "Who wrote \"Judita\" (Judith)?",
+      "image": null,
+      "answer": "Marko Marulić",
+      "accepted": null,
+      "options": [
+        "Marin Držić",
+        "Ivan Gundulić",
+        "Petar Hektorović",
+        "Marko Marulić"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-056",
+      "prompt": "Who painted \"Guernica\"?",
+      "image": null,
+      "answer": "Picasso",
+      "accepted": null,
+      "options": [
+        "Dalí",
+        "Miró",
+        "Picasso",
+        "Goya"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-057",
+      "prompt": "Who painted \"The Last Supper\"?",
+      "image": null,
+      "answer": "Leonardo da Vinci",
+      "accepted": null,
+      "options": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Raphael",
+        "Titian"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-058",
+      "prompt": "The largest natural lake in Croatia?",
+      "image": null,
+      "answer": "Lake Vrana",
+      "accepted": null,
+      "options": [
+        "Lake Vrana",
+        "Peruća",
+        "Lake Prokljan",
+        "Kozjak"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-059",
+      "prompt": "Which river is Paris on?",
+      "image": null,
+      "answer": "Seine",
+      "accepted": null,
+      "options": [
+        "Loire",
+        "Rhône",
+        "Thames",
+        "Seine"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-060",
+      "prompt": "In which city is the Euphrasian Basilica?",
+      "image": null,
+      "answer": "Poreč",
+      "accepted": null,
+      "options": [
+        "Pula",
+        "Rovinj",
+        "Poreč",
+        "Zadar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-061",
+      "prompt": "In which city is the Stradun?",
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": null,
+      "options": [
+        "Split",
+        "Dubrovnik",
+        "Zadar",
+        "Šibenik"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-062",
+      "prompt": "Currency of the Czech Republic?",
+      "image": null,
+      "answer": "Koruna",
+      "accepted": null,
+      "options": [
+        "Koruna",
+        "Zloty",
+        "Forint",
+        "Euro"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-063",
+      "prompt": "How many handball players per team are on the court?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-064",
+      "prompt": "How many sets must you win to win a volleyball match?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-065",
+      "prompt": "Sandra Perković's event?",
+      "image": null,
+      "answer": "Discus throw",
+      "accepted": null,
+      "options": [
+        "Javelin throw",
+        "Discus throw",
+        "High jump",
+        "Shot put"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-066",
+      "prompt": "Blanka Vlašić's event?",
+      "image": null,
+      "answer": "High jump",
+      "accepted": null,
+      "options": [
+        "High jump",
+        "Long jump",
+        "Discus throw",
+        "Triple jump"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-067",
+      "prompt": "The largest country in South America?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Argentina",
+        "Peru",
+        "Colombia",
+        "Brazil"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-068",
+      "prompt": "The coldest continent?",
+      "image": null,
+      "answer": "Antarctica",
+      "accepted": null,
+      "options": [
+        "Asia",
+        "Europe",
+        "Antarctica",
+        "North America"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-069",
+      "prompt": "The largest bird in the world?",
+      "image": null,
+      "answer": "Ostrich",
+      "accepted": null,
+      "options": [
+        "Emu",
+        "Ostrich",
+        "Condor",
+        "Albatross"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-070",
+      "prompt": "A baby sheep is called a...?",
+      "image": null,
+      "answer": "Lamb",
+      "accepted": null,
+      "options": [
+        "Lamb",
+        "Kid",
+        "Calf",
+        "Foal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-071",
+      "prompt": "Lead singer of U2?",
+      "image": null,
+      "answer": "Bono",
+      "accepted": null,
+      "options": [
+        "Sting",
+        "Chris Martin",
+        "Mick Jagger",
+        "Bono"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-072",
+      "prompt": "Who sings \"Skalinada\"?",
+      "image": null,
+      "answer": "Oliver Dragojević",
+      "accepted": null,
+      "options": [
+        "Mišo Kovač",
+        "Gibonni",
+        "Oliver Dragojević",
+        "Tedi Spalato"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-073",
+      "prompt": "Which country is AC/DC from?",
+      "image": null,
+      "answer": "Australia",
+      "accepted": null,
+      "options": [
+        "USA",
+        "Australia",
+        "England",
+        "Canada"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-074",
+      "prompt": "Who sings \"Like a Virgin\"?",
+      "image": null,
+      "answer": "Madonna",
+      "accepted": null,
+      "options": [
+        "Madonna",
+        "Cyndi Lauper",
+        "Whitney Houston",
+        "Kylie Minogue"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-075",
+      "prompt": "Which film is \"May the Force be with you\" from?",
+      "image": null,
+      "answer": "Star Wars",
+      "accepted": null,
+      "options": [
+        "Star Trek",
+        "The Matrix",
+        "Dune",
+        "Star Wars"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-076",
+      "prompt": "Who plays Jack in \"Titanic\"?",
+      "image": null,
+      "answer": "Leonardo DiCaprio",
+      "accepted": null,
+      "options": [
+        "Brad Pitt",
+        "Johnny Depp",
+        "Leonardo DiCaprio",
+        "Matt Damon"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-077",
+      "prompt": "How many planets are in the Solar System?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-078",
+      "prompt": "The main ingredient of pesto genovese?",
+      "image": null,
+      "answer": "Basil",
+      "accepted": null,
+      "options": [
+        "Basil",
+        "Parsley",
+        "Spinach",
+        "Rocket"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-079",
+      "prompt": "What is tofu made from?",
+      "image": null,
+      "answer": "Soy",
+      "accepted": null,
+      "options": [
+        "Rice",
+        "Chickpeas",
+        "Milk",
+        "Soy"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-080",
+      "prompt": "In which year did World War II end?",
+      "image": null,
+      "answer": "1945",
+      "accepted": null,
+      "options": [
+        "1943",
+        "1944",
+        "1945",
+        "1946"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-081",
+      "prompt": "In which year did Croatia declare independence?",
+      "image": null,
+      "answer": "1991",
+      "accepted": null,
+      "options": [
+        "1990",
+        "1991",
+        "1992",
+        "1995"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-082",
+      "prompt": "Which organ produces urine?",
+      "image": null,
+      "answer": "Kidney",
+      "accepted": null,
+      "options": [
+        "Kidney",
+        "Liver",
+        "Spleen",
+        "Pancreas"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-083",
+      "prompt": "How many pairs of ribs does a human have?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "10",
+        "11",
+        "14",
+        "12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-084",
+      "prompt": "Which animal is on the WWF logo?",
+      "image": null,
+      "answer": "Panda",
+      "accepted": null,
+      "options": [
+        "Tiger",
+        "Elephant",
+        "Panda",
+        "Koala"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-085",
+      "prompt": "How many squares are on a tic-tac-toe grid?",
+      "image": null,
+      "answer": "9",
+      "accepted": null,
+      "options": [
+        "6",
+        "9",
+        "12",
+        "16"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

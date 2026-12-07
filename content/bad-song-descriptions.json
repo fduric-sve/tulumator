@@ -1,0 +1,583 @@
+{
+  "roundType": "text-guess",
+  "id": "bad-song-descriptions",
+  "category": "Glazba",
+  "title": "Loše opisana pjesma",
+  "intro": "Pogodi pjesmu iz najgoreg mogućeg opisa.",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "bs-001",
+      "prompt": "Mladić prizna majci ubojstvo, a onda krene opera.",
+      "image": null,
+      "answer": "Bohemian Rhapsody",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-002",
+      "prompt": "Tip nabraja što sve nikad neće učiniti: odustati, iznevjeriti, pobjeći.",
+      "image": null,
+      "answer": "Never Gonna Give You Up",
+      "accepted": [
+        "Never Gonna Give U Up"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-003",
+      "prompt": "Žena moli ljepšu ženu da joj ne uzme muškarca samo zato što može.",
+      "image": null,
+      "answer": "Jolene",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-004",
+      "prompt": "Hotel iz kojeg se možeš odjaviti, ali ne i otići.",
+      "image": null,
+      "answer": "Hotel California",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-005",
+      "prompt": "Hvalospjev jednom omladinskom hostelu, s koreografijom od četiri slova.",
+      "image": null,
+      "answer": "Y.M.C.A.",
+      "accepted": [
+        "YMCA"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-006",
+      "prompt": "Čovjek bi propješačio 500 milja, pa još 500, samo da padne pred njezina vrata.",
+      "image": null,
+      "answer": "I'm Gonna Be (500 Miles)",
+      "accepted": [
+        "500 Miles",
+        "I'm Gonna Be",
+        "Im Gonna Be"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-007",
+      "prompt": "Astronaut gubi vezu s kontrolom leta i ostaje lebdjeti u limenci.",
+      "image": null,
+      "answer": "Space Oddity",
+      "accepted": [
+        "Major Tom"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-008",
+      "prompt": "Čovjek tvrdi da dijete nije njegovo, iako njezina majka tvrdi suprotno.",
+      "image": null,
+      "answer": "Billie Jean",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-009",
+      "prompt": "Žena tri minute objašnjava bivšem da je preživjela prekid i da može slobodno izaći.",
+      "image": null,
+      "answer": "I Will Survive",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-010",
+      "prompt": "Čovjek blagoslivlja kišu na jednom kontinentu i tvrdi da ga od nje ne može odvući ni stotinu ljudi.",
+      "image": null,
+      "answer": "Africa",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-011",
+      "prompt": "Kraljica pobjegne u planine, sagradi dvorac od leda i tvrdi da joj hladnoća ionako ne smeta.",
+      "image": null,
+      "answer": "Let It Go",
+      "accepted": [
+        "Puštam sve"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-012",
+      "prompt": "Čovjek moli slušatelje da zamisle svijet bez država, religija i imovine.",
+      "image": null,
+      "answer": "Imagine",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-013",
+      "prompt": "Djevojka se zabavlja dok joj je dečko u vojsci, a cijeli svijet na to pleše istu koreografiju.",
+      "image": null,
+      "answer": "Macarena",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-014",
+      "prompt": "Plastična lutka hvali život u plastičnom svijetu i zove Kena na zabavu.",
+      "image": null,
+      "answer": "Barbie Girl",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-015",
+      "prompt": "Cijela obitelj morskih pasa predstavlja se član po član. Zauvijek.",
+      "image": null,
+      "answer": "Baby Shark",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-016",
+      "prompt": "Čovjek želi sve raditi polako. Pjesma je unatoč tome obišla svijet rekordnom brzinom.",
+      "image": null,
+      "answer": "Despacito",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-017",
+      "prompt": "Ima sedamnaest godina, petak je navečer i najbolja je plesačica u dvorani.",
+      "image": null,
+      "answer": "Dancing Queen",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-018",
+      "prompt": "Gospođa je uvjerena da je sve što sja zlato pa kupuje stepenice za onaj svijet.",
+      "image": null,
+      "answer": "Stairway to Heaven",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-019",
+      "prompt": "Cijelo društvo živi u podmornici neobične boje.",
+      "image": null,
+      "answer": "Yellow Submarine",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-020",
+      "prompt": "Pjevačica nabraja što sve ima na nogama, a publika viče „Afrika, paprika”.",
+      "image": null,
+      "answer": "Moja štikla",
+      "accepted": [
+        "Štikla"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-021",
+      "prompt": "Proljeće stiže, svi slave, samo on nije s onom koju voli.",
+      "image": null,
+      "answer": "Đurđevdan",
+      "accepted": [
+        "Đurđevdan je"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-022",
+      "prompt": "Pjevač priznaje da ima samo jednu ljubav i da je svako jutro vidi u ogledalu.",
+      "image": null,
+      "answer": "Ja volim samo sebe",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-023",
+      "prompt": "U prirodi je sve isto kao lani, drveće cvjeta, samo se njoj ne da.",
+      "image": null,
+      "answer": "Lipe cvatu",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-024",
+      "prompt": "Mladić prodaje kravu i odlazi iz sela u veliki grad. Najviše će mu nedostajati mačka.",
+      "image": null,
+      "answer": "Rim Tim Tagi Dim",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-025",
+      "prompt": "Brkati rokeri u kaputima pjevaju mami o traktoru i jednom malom psihopatu.",
+      "image": null,
+      "answer": "Mama ŠČ!",
+      "accepted": [
+        "Mama ŠČ",
+        "Mama šč"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-026",
+      "prompt": "Pjevačica uporno tvrdi da ispod njezina kišobrana ima mjesta za dvoje.",
+      "image": null,
+      "answer": "Umbrella",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-027",
+      "prompt": "Ako ti se sviđalo, trebao si staviti prsten. Sad je kasno, a ona pleše s prijateljicama.",
+      "image": null,
+      "answer": "Single Ladies",
+      "accepted": [
+        "Single Ladies (Put a Ring on It)"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-028",
+      "prompt": "Tip prati svaki tvoj udah i svaki korak. Svi misle da je to ljubavna pjesma.",
+      "image": null,
+      "answer": "Every Breath You Take",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-029",
+      "prompt": "Žena zove bivšeg barem tisuću puta, ali on se ne javlja. Pozdravlja ga „s druge strane”.",
+      "image": null,
+      "answer": "Hello",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-030",
+      "prompt": "Mladić je u baru upoznao djevojku i sad je zaljubljen u njezin oblik.",
+      "image": null,
+      "answer": "Shape of You",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-031",
+      "prompt": "Borac se vraća na ulicu i ima pogled jedne velike prugaste mačke.",
+      "image": null,
+      "answer": "Eye of the Tiger",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-032",
+      "prompt": "Bend odlazi sa Zemlje, možda na Veneru, i pritom broji unatrag.",
+      "image": null,
+      "answer": "The Final Countdown",
+      "accepted": [
+        "Final Countdown"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-033",
+      "prompt": "Čovjek pokušava i pokušava, ali nikako da bude zadovoljan.",
+      "image": null,
+      "answer": "(I Can't Get No) Satisfaction",
+      "accepted": [
+        "Satisfaction",
+        "I Can't Get No Satisfaction",
+        "I Cant Get No Satisfaction"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-034",
+      "prompt": "Djevojka iz malog grada i dečko iz Detroita sjednu na ponoćni vlak. Važno je samo ne prestati vjerovati.",
+      "image": null,
+      "answer": "Don't Stop Believin'",
+      "accepted": [
+        "Dont Stop Believin",
+        "Don't Stop Believing",
+        "Dont Stop Believing"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-035",
+      "prompt": "Kad završi radni dan, djevojke žele samo jedno, i to nije ozbiljna veza.",
+      "image": null,
+      "answer": "Girls Just Want to Have Fun",
+      "accepted": [
+        "Girls Just Wanna Have Fun"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-036",
+      "prompt": "Ona priznaje da je to opet učinila i da nije baš tako nevina.",
+      "image": null,
+      "answer": "Oops!... I Did It Again",
+      "accepted": [
+        "Oops I Did It Again",
+        "Oops"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-037",
+      "prompt": "Pjevačica uvjerava publiku da njezini kukovi uvijek govore istinu.",
+      "image": null,
+      "answer": "Hips Don't Lie",
+      "accepted": [
+        "Hips Dont Lie"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-038",
+      "prompt": "Čovjek u šeširu poziva te da plješćeš ako se osjećaš kao soba bez krova.",
+      "image": null,
+      "answer": "Happy",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-039",
+      "prompt": "Pet djevojaka objašnjava da im se prvo moraš svidjeti prijateljicama.",
+      "image": null,
+      "answer": "Wannabe",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-040",
+      "prompt": "U ponoć se pojavi nešto zlo, a mrtvaci u crvenoj kožnoj jakni otplešu koreografiju.",
+      "image": null,
+      "answer": "Thriller",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-041",
+      "prompt": "Pjevač moli da ga se probudi tek kad završi jedan mjesec u godini.",
+      "image": null,
+      "answer": "Wake Me Up When September Ends",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-042",
+      "prompt": "Bend bez kočnica vozi autocestom na kojoj nema znakova stop ni ograničenja brzine. Odredište je vruće.",
+      "image": null,
+      "answer": "Highway to Hell",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-043",
+      "prompt": "Netko raketnim pištoljem zapali kasino na jezeru, a bend o tome snimi najpoznatiji gitarski rif.",
+      "image": null,
+      "answer": "Smoke on the Water",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-044",
+      "prompt": "Bend obavještava prijatelje da su pobijedili i da za gubitnike nema vremena.",
+      "image": null,
+      "answer": "We Are the Champions",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-045",
+      "prompt": "Ribar bi sve zlato i slavu dao za jednu ženu koju zove vladaricom.",
+      "image": null,
+      "answer": "Cesarica",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-046",
+      "prompt": "Životni savjet: od dva loša stanja biraj ono koje prođe do jutra.",
+      "image": null,
+      "answer": "Bolje biti pijan nego star",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-047",
+      "prompt": "Sve sestre imaju isti ukus za muškarce: mora ploviti.",
+      "image": null,
+      "answer": "Sve bi seke ljubile mornare",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-048",
+      "prompt": "Brkati Šibenčanin nakon mnogo godina sretne bivšu i zaključi da se nije nimalo promijenila.",
+      "image": null,
+      "answer": "Ostala si uvijek ista",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-049",
+      "prompt": "Djevojka predlaže da se barem ove noći nitko ne ponaša normalno. Europa gleda iz Zagreba.",
+      "image": null,
+      "answer": "Hajde da ludujemo",
+      "accepted": [
+        "Hajde da ludujemo ove noći"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-050",
+      "prompt": "Svi spavaju, budni su samo jedan čovjek i jedna morska ptica.",
+      "image": null,
+      "answer": "Galeb i ja",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-051",
+      "prompt": "Dalmatinac strpljivo objašnjava da novac nije najvažniji u životu.",
+      "image": null,
+      "answer": "Nije u šoldima sve",
+      "accepted": [
+        "Nije u soldima sve"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-052",
+      "prompt": "Čovjeku je dosta svega pa traži da se planet zakoči kako bi mogao sići.",
+      "image": null,
+      "answer": "Zaustavite Zemlju",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-053",
+      "prompt": "Pjevač tvrdi da mu jedna žena već godinama kola krvotokom.",
+      "image": null,
+      "answer": "Ti si mi u krvi",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

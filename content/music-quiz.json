@@ -1,0 +1,851 @@
+{
+  "roundType": "choice",
+  "id": "music-quiz",
+  "category": "Glazba",
+  "title": "Glazbeni kviz",
+  "intro": "Četiri odgovora, jedan točan.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "mq-001",
+      "prompt": "S kojom je pjesmom Riva 1989. pobijedila na Euroviziji?",
+      "image": null,
+      "answer": "Rock Me",
+      "accepted": null,
+      "options": [
+        "Džuli",
+        "Ja sam za ples",
+        "Rock Me",
+        "Hajde da ludujemo"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mq-002",
+      "prompt": "Tko je bio pjevač i autor grupe Azra?",
+      "image": null,
+      "answer": "Branimir „Johnny” Štulić",
+      "accepted": null,
+      "options": [
+        "Jura Stublić",
+        "Darko Rundek",
+        "Branimir „Johnny” Štulić",
+        "Jasenko Houra"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mq-003",
+      "prompt": "Tko je skladao operu „Nikola Šubić Zrinjski”?",
+      "image": null,
+      "answer": "Ivan Zajc",
+      "accepted": null,
+      "options": [
+        "Vatroslav Lisinski",
+        "Ivan Zajc",
+        "Jakov Gotovac",
+        "Blagoje Bersa"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mq-004",
+      "prompt": "Koja se opera smatra prvom hrvatskom operom?",
+      "image": null,
+      "answer": "Ljubav i zloba",
+      "accepted": null,
+      "options": [
+        "Porin",
+        "Ero s onoga svijeta",
+        "Ljubav i zloba",
+        "Nikola Šubić Zrinjski"
+      ],
+      "funFact": "Skladao ju je Vatroslav Lisinski, a praizvedena je 1846.",
+      "placeholder": true
+    },
+    {
+      "id": "mq-005",
+      "prompt": "Koja glazbena oznaka znači „postupno glasnije”?",
+      "image": null,
+      "answer": "Crescendo",
+      "accepted": null,
+      "options": [
+        "Diminuendo",
+        "Allegro",
+        "Crescendo",
+        "Staccato"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mq-006",
+      "prompt": "Tko je snimio album „The Dark Side of the Moon”?",
+      "image": null,
+      "answer": "Pink Floyd",
+      "accepted": null,
+      "options": [
+        "Led Zeppelin",
+        "Genesis",
+        "Pink Floyd",
+        "The Who"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mq-007",
+      "prompt": "Koji je najprodavaniji album svih vremena?",
+      "image": null,
+      "answer": "Thriller",
+      "accepted": null,
+      "options": [
+        "Back in Black",
+        "Thriller",
+        "The Dark Side of the Moon",
+        "Abbey Road"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mq-008",
+      "prompt": "Koliko crta ima notno crtovlje?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mq-009",
+      "prompt": "Koliko žica ima standardna bas-gitara?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "mq-010",
+      "prompt": "S kojom je pjesmom ABBA 1974. pobijedila na Euroviziji?",
+      "image": null,
+      "answer": "Waterloo",
+      "accepted": null,
+      "options": [
+        "Mamma Mia",
+        "Waterloo",
+        "Dancing Queen",
+        "SOS"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-011",
+      "prompt": "Tko je 2024. Hrvatskoj donio drugo mjesto na Euroviziji?",
+      "image": null,
+      "answer": "Baby Lasagna",
+      "accepted": null,
+      "options": [
+        "Baby Lasagna",
+        "Let 3",
+        "Albina",
+        "Mia Dimšić"
+      ],
+      "funFact": "Pjesma se zove „Rim Tim Tagi Dim”.",
+      "placeholder": false
+    },
+    {
+      "id": "mq-012",
+      "prompt": "Tko je bio dugogodišnji pjevač Parnog valjka?",
+      "image": null,
+      "answer": "Aki Rahimovski",
+      "accepted": null,
+      "options": [
+        "Husein Hasanefendić Hus",
+        "Davorin Bogović",
+        "Jasenko Houra",
+        "Aki Rahimovski"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-013",
+      "prompt": "Tko je osnivač i gitarist Bijelog dugmeta?",
+      "image": null,
+      "answer": "Goran Bregović",
+      "accepted": null,
+      "options": [
+        "Željko Bebek",
+        "Alen Islamović",
+        "Goran Bregović",
+        "Mladen Vojičić Tifa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-014",
+      "prompt": "U kojem se gradu održava festival Ultra Europe?",
+      "image": null,
+      "answer": "Split",
+      "accepted": null,
+      "options": [
+        "Zagreb",
+        "Split",
+        "Zadar",
+        "Pula"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-015",
+      "prompt": "Na kojem je otoku plaža Zrće, poznata po ljetnim festivalima?",
+      "image": null,
+      "answer": "Pag",
+      "accepted": null,
+      "options": [
+        "Pag",
+        "Hvar",
+        "Brač",
+        "Krk"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-016",
+      "prompt": "Koliko tipki ima standardni klavir?",
+      "image": null,
+      "answer": "88",
+      "accepted": null,
+      "options": [
+        "76",
+        "85",
+        "92",
+        "88"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-017",
+      "prompt": "Tko je skladao „Četiri godišnja doba”?",
+      "image": null,
+      "answer": "Antonio Vivaldi",
+      "accepted": null,
+      "options": [
+        "Johann Sebastian Bach",
+        "Wolfgang Amadeus Mozart",
+        "Antonio Vivaldi",
+        "Giuseppe Verdi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-018",
+      "prompt": "Tko je skladao „Odu radosti”, današnju himnu Europske unije?",
+      "image": null,
+      "answer": "Ludwig van Beethoven",
+      "accepted": null,
+      "options": [
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Johann Strauss",
+        "Richard Wagner"
+      ],
+      "funFact": "To je završni stavak njegove Devete simfonije.",
+      "placeholder": false
+    },
+    {
+      "id": "mq-019",
+      "prompt": "Tko je uglazbio hrvatsku himnu „Lijepa naša domovino”?",
+      "image": null,
+      "answer": "Josip Runjanin",
+      "accepted": null,
+      "options": [
+        "Josip Runjanin",
+        "Ivan Zajc",
+        "Vatroslav Lisinski",
+        "Antun Mihanović"
+      ],
+      "funFact": "Antun Mihanović napisao je stihove.",
+      "placeholder": false
+    },
+    {
+      "id": "mq-020",
+      "prompt": "Iz koje zemlje dolazi grupa AC/DC?",
+      "image": null,
+      "answer": "Australija",
+      "accepted": null,
+      "options": [
+        "SAD",
+        "Velika Britanija",
+        "Kanada",
+        "Australija"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-021",
+      "prompt": "Iz koje zemlje dolazi grupa U2?",
+      "image": null,
+      "answer": "Irska",
+      "accepted": null,
+      "options": [
+        "Škotska",
+        "Engleska",
+        "Irska",
+        "SAD"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-022",
+      "prompt": "Iz kojeg je grada Mišo Kovač?",
+      "image": null,
+      "answer": "Šibenik",
+      "accepted": null,
+      "options": [
+        "Split",
+        "Šibenik",
+        "Zadar",
+        "Dubrovnik"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-023",
+      "prompt": "Iz kojeg je mjesta na Korčuli potjecao Oliver Dragojević?",
+      "image": null,
+      "answer": "Vela Luka",
+      "accepted": null,
+      "options": [
+        "Vela Luka",
+        "Blato",
+        "Lumbarda",
+        "Grad Korčula"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-024",
+      "prompt": "S kojom je pjesmom Doris Dragović 1999. predstavljala Hrvatsku na Euroviziji?",
+      "image": null,
+      "answer": "Marija Magdalena",
+      "accepted": null,
+      "options": [
+        "Željo moja",
+        "Neka mi ne svane",
+        "Sveta ljubav",
+        "Marija Magdalena"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-025",
+      "prompt": "Koji reper glumi glavnu ulogu u filmu „8 milja”?",
+      "image": null,
+      "answer": "Eminem",
+      "accepted": null,
+      "options": [
+        "50 Cent",
+        "Snoop Dogg",
+        "Eminem",
+        "Jay-Z"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-026",
+      "prompt": "Tko je bio pjevač i gitarist Nirvane?",
+      "image": null,
+      "answer": "Kurt Cobain",
+      "accepted": null,
+      "options": [
+        "Dave Grohl",
+        "Kurt Cobain",
+        "Eddie Vedder",
+        "Chris Cornell"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-027",
+      "prompt": "Tko je bio pjevač grupe Queen?",
+      "image": null,
+      "answer": "Freddie Mercury",
+      "accepted": null,
+      "options": [
+        "David Bowie",
+        "Freddie Mercury",
+        "Brian May",
+        "Elton John"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-028",
+      "prompt": "Iz kojeg grada dolaze The Beatles?",
+      "image": null,
+      "answer": "Liverpool",
+      "accepted": null,
+      "options": [
+        "London",
+        "Manchester",
+        "Liverpool",
+        "Birmingham"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-029",
+      "prompt": "Iz koje zemlje dolazi ABBA?",
+      "image": null,
+      "answer": "Švedska",
+      "accepted": null,
+      "options": [
+        "Norveška",
+        "Danska",
+        "Nizozemska",
+        "Švedska"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-030",
+      "prompt": "Koliko je članova imala ABBA?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-031",
+      "prompt": "Koji instrument svira Stjepan Hauser?",
+      "image": null,
+      "answer": "Violončelo",
+      "accepted": null,
+      "options": [
+        "Violinu",
+        "Violončelo",
+        "Klavir",
+        "Gitaru"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-032",
+      "prompt": "Tko je gitarist i autor većine pjesama Prljavog kazališta?",
+      "image": null,
+      "answer": "Jasenko Houra",
+      "accepted": null,
+      "options": [
+        "Jasenko Houra",
+        "Husein Hasanefendić Hus",
+        "Davorin Bogović",
+        "Neno Belan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-033",
+      "prompt": "Iz kojeg grada dolazi grupa Let 3?",
+      "image": null,
+      "answer": "Rijeka",
+      "accepted": null,
+      "options": [
+        "Pula",
+        "Zagreb",
+        "Rijeka",
+        "Osijek"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-034",
+      "prompt": "Iz kojeg je grada bio Dino Dvornik?",
+      "image": null,
+      "answer": "Split",
+      "accepted": null,
+      "options": [
+        "Zadar",
+        "Split",
+        "Dubrovnik",
+        "Zagreb"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-035",
+      "prompt": "Koga zovu „kraljem rock and rolla”?",
+      "image": null,
+      "answer": "Elvis Presley",
+      "accepted": null,
+      "options": [
+        "Chuck Berry",
+        "Elvis Presley",
+        "Little Richard",
+        "Jerry Lee Lewis"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-036",
+      "prompt": "Kako se zove imanje Elvisa Presleyja u Memphisu?",
+      "image": null,
+      "answer": "Graceland",
+      "accepted": null,
+      "options": [
+        "Neverland",
+        "Graceland",
+        "Paisley Park",
+        "Heartbreak Hotel"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-037",
+      "prompt": "Tko je skladao „Malu noćnu muziku”?",
+      "image": null,
+      "answer": "Wolfgang Amadeus Mozart",
+      "accepted": null,
+      "options": [
+        "Johann Sebastian Bach",
+        "Franz Schubert",
+        "Wolfgang Amadeus Mozart",
+        "Joseph Haydn"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-038",
+      "prompt": "Tko je skladao operu „Ero s onoga svijeta”?",
+      "image": null,
+      "answer": "Jakov Gotovac",
+      "accepted": null,
+      "options": [
+        "Ivan Zajc",
+        "Vatroslav Lisinski",
+        "Blagoje Bersa",
+        "Jakov Gotovac"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-039",
+      "prompt": "Koji je hrvatski pijanist poznat po skladbi „Croatian Rhapsody”?",
+      "image": null,
+      "answer": "Maksim Mrvica",
+      "accepted": null,
+      "options": [
+        "Ivo Pogorelić",
+        "Maksim Mrvica",
+        "Matija Dedić",
+        "Tonči Huljić"
+      ],
+      "funFact": "Skladbu je napisao Tonči Huljić.",
+      "placeholder": false
+    },
+    {
+      "id": "mq-040",
+      "prompt": "Koliko žica ima standardna gitara?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-041",
+      "prompt": "Koliko žica ima violina?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-042",
+      "prompt": "U kojoj se zemlji održava festival Sanremo?",
+      "image": null,
+      "answer": "Italija",
+      "accepted": null,
+      "options": [
+        "Španjolska",
+        "Francuska",
+        "Italija",
+        "Portugal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-043",
+      "prompt": "Tko je pjevač Rolling Stonesa?",
+      "image": null,
+      "answer": "Mick Jagger",
+      "accepted": null,
+      "options": [
+        "Keith Richards",
+        "Robert Plant",
+        "Roger Daltrey",
+        "Mick Jagger"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-044",
+      "prompt": "Tko je pjevač grupe Hladno pivo?",
+      "image": null,
+      "answer": "Mile Kekin",
+      "accepted": null,
+      "options": [
+        "Mile Kekin",
+        "Davor Gobac",
+        "Goran Bare",
+        "Damir Urban"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-045",
+      "prompt": "Tko je bio pjevač grupe Film?",
+      "image": null,
+      "answer": "Jura Stublić",
+      "accepted": null,
+      "options": [
+        "Darko Rundek",
+        "Jura Stublić",
+        "Davorin Bogović",
+        "Massimo Savić"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-046",
+      "prompt": "Tko je pjevač grupe Majke?",
+      "image": null,
+      "answer": "Goran Bare",
+      "accepted": null,
+      "options": [
+        "Mile Kekin",
+        "Zlatan Stipišić",
+        "Goran Bare",
+        "Davor Gobac"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-047",
+      "prompt": "Kojeg glazbenika zovu „The Boss”?",
+      "image": null,
+      "answer": "Bruce Springsteen",
+      "accepted": null,
+      "options": [
+        "Bob Dylan",
+        "Bruce Springsteen",
+        "Bon Jovi",
+        "Tom Petty"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-048",
+      "prompt": "Tko je pjevač grupe Coldplay?",
+      "image": null,
+      "answer": "Chris Martin",
+      "accepted": null,
+      "options": [
+        "Chris Martin",
+        "Thom Yorke",
+        "Brandon Flowers",
+        "Adam Levine"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-049",
+      "prompt": "Koja je grupa snimila album „Abbey Road”?",
+      "image": null,
+      "answer": "The Beatles",
+      "accepted": null,
+      "options": [
+        "The Rolling Stones",
+        "The Who",
+        "The Beatles",
+        "Led Zeppelin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-050",
+      "prompt": "U kojem se gradu održava festival Exit?",
+      "image": null,
+      "answer": "Novi Sad",
+      "accepted": null,
+      "options": [
+        "Beograd",
+        "Novi Sad",
+        "Sarajevo",
+        "Ljubljana"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-051",
+      "prompt": "U kojem se gradu održava INmusic festival?",
+      "image": null,
+      "answer": "Zagreb",
+      "accepted": null,
+      "options": [
+        "Zagreb",
+        "Pula",
+        "Šibenik",
+        "Rijeka"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-052",
+      "prompt": "Koji je žičani instrument zaštitni znak slavonske glazbe?",
+      "image": null,
+      "answer": "Tamburica",
+      "accepted": null,
+      "options": [
+        "Mandolina",
+        "Gusle",
+        "Tamburica",
+        "Citra"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-053",
+      "prompt": "Koja glazbena oznaka znači „tiho”?",
+      "image": null,
+      "answer": "Piano",
+      "accepted": null,
+      "options": [
+        "Forte",
+        "Allegro",
+        "Piano",
+        "Staccato"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-054",
+      "prompt": "Tko je 2023. predstavljao Hrvatsku na Euroviziji s pjesmom „Mama ŠČ!”?",
+      "image": null,
+      "answer": "Let 3",
+      "accepted": null,
+      "options": [
+        "Hladno pivo",
+        "Let 3",
+        "Psihomodo pop",
+        "TBF"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-055",
+      "prompt": "Tko je bio pjevač grupe The Doors?",
+      "image": null,
+      "answer": "Jim Morrison",
+      "accepted": null,
+      "options": [
+        "Jim Morrison",
+        "Jimi Hendrix",
+        "Lou Reed",
+        "Iggy Pop"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "mq-056",
+      "prompt": "Tko je bio pjevač Riblje čorbe?",
+      "image": null,
+      "answer": "Bora Đorđević",
+      "accepted": null,
+      "options": [
+        "Momčilo Bajagić",
+        "Đorđe Balašević",
+        "Željko Bebek",
+        "Bora Đorđević"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

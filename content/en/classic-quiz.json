@@ -1,0 +1,806 @@
+{
+  "roundType": "choice",
+  "id": "classic-quiz",
+  "category": "General knowledge",
+  "title": "Classic quiz",
+  "intro": "Four answers, one correct. A faster answer earns more points.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "cq-001",
+      "prompt": "What is the chemical symbol for tungsten?",
+      "image": null,
+      "answer": "W",
+      "accepted": null,
+      "options": [
+        "V",
+        "Wo",
+        "Tu",
+        "W"
+      ],
+      "funFact": "W comes from its German name, Wolfram.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-002",
+      "prompt": "What is the smallest bone in the human body?",
+      "image": null,
+      "answer": "Stirrup",
+      "accepted": null,
+      "options": [
+        "Anvil",
+        "Hammer",
+        "Tailbone",
+        "Stirrup"
+      ],
+      "funFact": "It is in the middle ear and is about 3 mm long.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-003",
+      "prompt": "Which planet has the most known moons?",
+      "image": null,
+      "answer": "Saturn",
+      "accepted": null,
+      "options": [
+        "Jupiter",
+        "Uranus",
+        "Neptune",
+        "Saturn"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-004",
+      "prompt": "Which country has the most time zones, counting overseas territories?",
+      "image": null,
+      "answer": "France",
+      "accepted": null,
+      "options": [
+        "Russia",
+        "France",
+        "USA",
+        "United Kingdom"
+      ],
+      "funFact": "France has 12, Russia 11.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-005",
+      "prompt": "Which city was the first capital of the USA after the Constitution was adopted?",
+      "image": null,
+      "answer": "New York",
+      "accepted": null,
+      "options": [
+        "Philadelphia",
+        "Boston",
+        "New York",
+        "Washington"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-006",
+      "prompt": "In which city is the International Court of Justice based?",
+      "image": null,
+      "answer": "The Hague",
+      "accepted": null,
+      "options": [
+        "Geneva",
+        "Bruxelles",
+        "The Hague",
+        "Strasbourg"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-007",
+      "prompt": "Who painted the triptych “The Garden of Earthly Delights”?",
+      "image": null,
+      "answer": "Hieronymus Bosch",
+      "accepted": null,
+      "options": [
+        "Pieter Bruegel",
+        "Albrecht Dürer",
+        "Hieronymus Bosch",
+        "Jan van Eyck"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-008",
+      "prompt": "Which is the smallest country in Africa by area?",
+      "image": null,
+      "answer": "Seychelles",
+      "accepted": null,
+      "options": [
+        "Seychelles",
+        "The Gambia",
+        "Mauritius",
+        "Comoros"
+      ],
+      "funFact": "The Gambia is the smallest country on the African mainland.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-009",
+      "prompt": "Which gas is the most abundant in Earth’s atmosphere?",
+      "image": null,
+      "answer": "Nitrogen",
+      "accepted": null,
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "funFact": "Nitrogen makes up about 78% of the atmosphere.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-010",
+      "prompt": "What does the Scoville scale measure?",
+      "image": null,
+      "answer": "The heat of chilli peppers",
+      "accepted": null,
+      "options": [
+        "The heat of chilli peppers",
+        "The strength of earthquakes",
+        "The hardness of minerals",
+        "Wind speed"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-011",
+      "prompt": "Who wrote the novel “One Hundred Years of Solitude”?",
+      "image": null,
+      "answer": "Gabriel García Márquez",
+      "accepted": null,
+      "options": [
+        "Jorge Luis Borges",
+        "Mario Vargas Llosa",
+        "Pablo Neruda",
+        "Gabriel García Márquez"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-012",
+      "prompt": "Which lake is the deepest in the world?",
+      "image": null,
+      "answer": "Lake Baikal",
+      "accepted": null,
+      "options": [
+        "Lake Tanganyika",
+        "The Caspian Sea",
+        "Lake Baikal",
+        "Lake Victoria"
+      ],
+      "funFact": "It is more than 1,600 metres deep.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-013",
+      "prompt": "Which people gave the cravat its name?",
+      "image": null,
+      "answer": "The Croats",
+      "accepted": null,
+      "options": [
+        "The Croats",
+        "The Corsicans",
+        "The Cossacks",
+        "The Catalans"
+      ],
+      "funFact": "In the 17th century the French called the scarves of Croatian soldiers “cravates”.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-014",
+      "prompt": "Who invented the mechanical pencil and patented it in Zagreb in 1906?",
+      "image": null,
+      "answer": "Slavoljub Penkala",
+      "accepted": null,
+      "options": [
+        "Faust Vrančić",
+        "Nikola Tesla",
+        "Slavoljub Penkala",
+        "David Schwarz"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-015",
+      "prompt": "What is the highest peak in Croatia?",
+      "image": null,
+      "answer": "Dinara",
+      "accepted": null,
+      "options": [
+        "Vaganski vrh",
+        "Dinara",
+        "Sveti Jure",
+        "Bjelolasica"
+      ],
+      "funFact": "Sinjal peak on Dinara is 1,831 metres high.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-016",
+      "prompt": "How many hearts does an octopus have?",
+      "image": null,
+      "answer": "Three",
+      "accepted": null,
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-017",
+      "prompt": "In which country is the Angkor Wat temple complex?",
+      "image": null,
+      "answer": "Cambodia",
+      "accepted": null,
+      "options": [
+        "Thailand",
+        "Vietnam",
+        "Laos",
+        "Cambodia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-018",
+      "prompt": "Which language does the word “robot” come from?",
+      "image": null,
+      "answer": "Czech",
+      "accepted": null,
+      "options": [
+        "Czech",
+        "Russian",
+        "German",
+        "English"
+      ],
+      "funFact": "It was popularised by Karel Čapek’s 1920 play “R.U.R.”",
+      "placeholder": false
+    },
+    {
+      "id": "cq-019",
+      "prompt": "Which concert instrument has 47 strings and seven pedals?",
+      "image": null,
+      "answer": "Harp",
+      "accepted": null,
+      "options": [
+        "Harpsichord",
+        "Harp",
+        "Zither",
+        "Lute"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-020",
+      "prompt": "Which canal, opened in 1869, connects the Mediterranean and the Red Sea?",
+      "image": null,
+      "answer": "Suez Canal",
+      "accepted": null,
+      "options": [
+        "Suez Canal",
+        "Panama Canal",
+        "Corinth Canal",
+        "Kiel Canal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-021",
+      "prompt": "Who wrote the play “The Glembays”?",
+      "image": null,
+      "answer": "Miroslav Krleža",
+      "accepted": null,
+      "options": [
+        "August Šenoa",
+        "Ivo Andrić",
+        "Miroslav Krleža",
+        "Tin Ujević"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-022",
+      "prompt": "What is the name of Saturn’s largest moon?",
+      "image": null,
+      "answer": "Titan",
+      "accepted": null,
+      "options": [
+        "Europa",
+        "Ganymede",
+        "Titan",
+        "Triton"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-023",
+      "prompt": "Which band recorded the album “The Dark Side of the Moon”?",
+      "image": null,
+      "answer": "Pink Floyd",
+      "accepted": null,
+      "options": [
+        "Led Zeppelin",
+        "The Doors",
+        "Pink Floyd",
+        "Queen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-024",
+      "prompt": "In which year did Croatia adopt the euro?",
+      "image": null,
+      "answer": "2023",
+      "accepted": null,
+      "options": [
+        "2020",
+        "2023",
+        "2022",
+        "2024"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-025",
+      "prompt": "Which animal was on the five-kuna coin?",
+      "image": null,
+      "answer": "Brown bear",
+      "accepted": null,
+      "options": [
+        "Nightingale",
+        "Tuna",
+        "Marten",
+        "Brown bear"
+      ],
+      "funFact": "The nightingale was on the one-kuna coin, and the tuna on the two-kuna coin.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-026",
+      "prompt": "Which archipelago does Tenerife belong to?",
+      "image": null,
+      "answer": "The Canary Islands",
+      "accepted": null,
+      "options": [
+        "The Balearic Islands",
+        "The Azores",
+        "The Canary Islands",
+        "Cape Verde"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-027",
+      "prompt": "Who directed the film “The Godfather”?",
+      "image": null,
+      "answer": "Francis Ford Coppola",
+      "accepted": null,
+      "options": [
+        "Francis Ford Coppola",
+        "Martin Scorsese",
+        "Stanley Kubrick",
+        "Sergio Leone"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-028",
+      "prompt": "What is the hardest substance in the human body?",
+      "image": null,
+      "answer": "Tooth enamel",
+      "accepted": null,
+      "options": [
+        "Bone",
+        "Tooth enamel",
+        "Fingernail",
+        "Cartilage"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-029",
+      "prompt": "In which country is the city of Timbuktu?",
+      "image": null,
+      "answer": "Mali",
+      "accepted": null,
+      "options": [
+        "Mali",
+        "Niger",
+        "Chad",
+        "Sudan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-030",
+      "prompt": "Who wrote the novel “Crime and Punishment”?",
+      "image": null,
+      "answer": "Fyodor Dostoevsky",
+      "accepted": null,
+      "options": [
+        "Leo Tolstoy",
+        "Anton Chekhov",
+        "Ivan Turgenev",
+        "Fyodor Dostoevsky"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-031",
+      "prompt": "Which element has atomic number 1?",
+      "image": null,
+      "answer": "Hydrogen",
+      "accepted": null,
+      "options": [
+        "Helium",
+        "Oxygen",
+        "Hydrogen",
+        "Carbon"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-032",
+      "prompt": "Which Croatian island had the largest population in the 2021 census?",
+      "image": null,
+      "answer": "Krk",
+      "accepted": null,
+      "options": [
+        "Korčula",
+        "Krk",
+        "Brač",
+        "Hvar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-033",
+      "prompt": "Who made the sculpture “The Thinker”?",
+      "image": null,
+      "answer": "Auguste Rodin",
+      "accepted": null,
+      "options": [
+        "Auguste Rodin",
+        "Michelangelo",
+        "Ivan Meštrović",
+        "Donatello"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-034",
+      "prompt": "Who made the monument to Gregory of Nin in Split?",
+      "image": null,
+      "answer": "Ivan Meštrović",
+      "accepted": null,
+      "options": [
+        "Antun Augustinčić",
+        "Ivan Rendić",
+        "Vanja Radauš",
+        "Ivan Meštrović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-035",
+      "prompt": "What is the unit of electrical resistance?",
+      "image": null,
+      "answer": "Ohm",
+      "accepted": null,
+      "options": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-036",
+      "prompt": "In which city is the Cathedral of St James, a UNESCO World Heritage site?",
+      "image": null,
+      "answer": "Šibenik",
+      "accepted": null,
+      "options": [
+        "Zadar",
+        "Šibenik",
+        "Trogir",
+        "Split"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-037",
+      "prompt": "Which is the only mammal that can actively fly?",
+      "image": null,
+      "answer": "Bat",
+      "accepted": null,
+      "options": [
+        "Bat",
+        "Flying squirrel",
+        "Platypus",
+        "Lemur"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-038",
+      "prompt": "How many minutes does one quarter last in the NBA?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "10",
+        "15",
+        "8",
+        "12"
+      ],
+      "funFact": "In European basketball a quarter lasts 10 minutes.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-039",
+      "prompt": "Who wrote “The Trial” and “The Metamorphosis”?",
+      "image": null,
+      "answer": "Franz Kafka",
+      "accepted": null,
+      "options": [
+        "Thomas Mann",
+        "Hermann Hesse",
+        "Franz Kafka",
+        "Stefan Zweig"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-040",
+      "prompt": "Which instrument did Miles Davis play?",
+      "image": null,
+      "answer": "Trumpet",
+      "accepted": null,
+      "options": [
+        "Saxophone",
+        "Trumpet",
+        "Piano",
+        "Double bass"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-041",
+      "prompt": "In which country does the Atacama Desert mostly lie?",
+      "image": null,
+      "answer": "Chile",
+      "accepted": null,
+      "options": [
+        "Chile",
+        "Peru",
+        "Argentina",
+        "Bolivia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-042",
+      "prompt": "What is vitamin C also called?",
+      "image": null,
+      "answer": "Ascorbic acid",
+      "accepted": null,
+      "options": [
+        "Folic acid",
+        "Citric acid",
+        "Lactic acid",
+        "Ascorbic acid"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-043",
+      "prompt": "Which town is famous for the knights’ tournament called the Alka?",
+      "image": null,
+      "answer": "Sinj",
+      "accepted": null,
+      "options": [
+        "Knin",
+        "Imotski",
+        "Sinj",
+        "Trogir"
+      ],
+      "funFact": "The Alka has been run since 1715 to commemorate the victory over the Ottomans.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-044",
+      "prompt": "In which city is the Špancirfest street festival held?",
+      "image": null,
+      "answer": "Varaždin",
+      "accepted": null,
+      "options": [
+        "Čakovec",
+        "Varaždin",
+        "Koprivnica",
+        "Karlovac"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-045",
+      "prompt": "Who directed the film “Pulp Fiction”?",
+      "image": null,
+      "answer": "Quentin Tarantino",
+      "accepted": null,
+      "options": [
+        "Quentin Tarantino",
+        "David Fincher",
+        "Guy Ritchie",
+        "Martin Scorsese"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-046",
+      "prompt": "Which continent is the smallest by area?",
+      "image": null,
+      "answer": "Australija",
+      "accepted": null,
+      "options": [
+        "Europe",
+        "Antarctica",
+        "South America",
+        "Australija"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-047",
+      "prompt": "What does ornithology study?",
+      "image": null,
+      "answer": "Birds",
+      "accepted": null,
+      "options": [
+        "Insects",
+        "Fish",
+        "Birds",
+        "Reptiles"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-048",
+      "prompt": "Which strait separates Europe and Africa?",
+      "image": null,
+      "answer": "The Strait of Gibraltar",
+      "accepted": null,
+      "options": [
+        "The Bosporus",
+        "The Strait of Gibraltar",
+        "The Strait of Messina",
+        "The Strait of Otranto"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-049",
+      "prompt": "Which is the longest river in South America?",
+      "image": null,
+      "answer": "The Amazon",
+      "accepted": null,
+      "options": [
+        "The Amazon",
+        "The Paraná",
+        "Orinoco",
+        "Magdalena"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-050",
+      "prompt": "Which metal is the main component of bronze?",
+      "image": null,
+      "answer": "Copper",
+      "accepted": null,
+      "options": [
+        "Iron",
+        "Zinc",
+        "Aluminium",
+        "Copper"
+      ],
+      "funFact": "Bronze is an alloy of copper and tin.",
+      "placeholder": false
+    },
+    {
+      "id": "cq-051",
+      "prompt": "Who wrote “The Brave Adventures of Lapitch”?",
+      "image": null,
+      "answer": "Ivana Brlić-Mažuranić",
+      "accepted": null,
+      "options": [
+        "Mato Lovrak",
+        "Vladimir Nazor",
+        "Ivana Brlić-Mažuranić",
+        "Dragutin Tadijanović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-052",
+      "prompt": "What is the main ingredient of hummus?",
+      "image": null,
+      "answer": "Chickpeas",
+      "accepted": null,
+      "options": [
+        "Lentils",
+        "Chickpeas",
+        "Beans",
+        "Aubergine"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cq-053",
+      "prompt": "Which country does feta cheese come from?",
+      "image": null,
+      "answer": "Greece",
+      "accepted": null,
+      "options": [
+        "Greece",
+        "Turkey",
+        "Italy",
+        "Bulgaria"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

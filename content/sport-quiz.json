@@ -1,0 +1,881 @@
+{
+  "roundType": "choice",
+  "id": "sport-quiz",
+  "category": "Sport",
+  "title": "Sportski kviz",
+  "intro": "Četiri odgovora, jedan točan.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "sp-001",
+      "prompt": "Koliko igrača jedne momčadi je na terenu u odbojci?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-002",
+      "prompt": "Koliko minuta traje jedna četvrtina u NBA ligi?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "10",
+        "15",
+        "12",
+        "20"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-003",
+      "prompt": "Koje je godine Goran Ivanišević osvojio Wimbledon?",
+      "image": null,
+      "answer": "2001.",
+      "accepted": null,
+      "options": [
+        "1998.",
+        "2001.",
+        "2000.",
+        "2003."
+      ],
+      "funFact": "Na turnir je ušao s pozivnicom, kao 125. igrač svijeta.",
+      "placeholder": false
+    },
+    {
+      "id": "sp-004",
+      "prompt": "Koliko je dug maraton?",
+      "image": null,
+      "answer": "42,195 km",
+      "accepted": null,
+      "options": [
+        "40 km",
+        "41,5 km",
+        "42,195 km",
+        "43,2 km"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-005",
+      "prompt": "Koliko bodova vrijedi crna kugla u snookeru?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-006",
+      "prompt": "Na kojoj je visini obruč koša?",
+      "image": null,
+      "answer": "3,05 m",
+      "accepted": null,
+      "options": [
+        "3,05 m",
+        "2,95 m",
+        "3,15 m",
+        "3,25 m"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-007",
+      "prompt": "U kojoj je disciplini Sandra Perković osvojila dva olimpijska zlata?",
+      "image": null,
+      "answer": "Bacanje diska",
+      "accepted": null,
+      "options": [
+        "Bacanje koplja",
+        "Bacanje diska",
+        "Bacanje kugle",
+        "Bacanje kladiva"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-008",
+      "prompt": "U kojem su gradu hrvatski rukometaši 2004. osvojili olimpijsko zlato?",
+      "image": null,
+      "answer": "Atena",
+      "accepted": null,
+      "options": [
+        "Atena",
+        "Atlanta",
+        "Sydney",
+        "Peking"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-009",
+      "prompt": "Koliko rundi najviše traje profesionalni boksački meč za naslov prvaka?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "12",
+        "10",
+        "15",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-010",
+      "prompt": "U kojem se sportu osvaja Stanleyjev kup?",
+      "image": null,
+      "answer": "Hokej na ledu",
+      "accepted": null,
+      "options": [
+        "Američki nogomet",
+        "Bejzbol",
+        "Hokej na ledu",
+        "Golf"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-011",
+      "prompt": "Koliko igrača jedne momčadi, s vratarom, istodobno igra u vaterpolu?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-012",
+      "prompt": "Koliko minuta traje rukometna utakmica bez produžetaka?",
+      "image": null,
+      "answer": "60",
+      "accepted": null,
+      "options": [
+        "40",
+        "50",
+        "60",
+        "70"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-013",
+      "prompt": "Na kojoj se podlozi igra Roland Garros?",
+      "image": null,
+      "answer": "Zemlja",
+      "accepted": null,
+      "options": [
+        "Trava",
+        "Beton",
+        "Tepih",
+        "Zemlja"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-014",
+      "prompt": "U kojem je gradu rođen Luka Modrić?",
+      "image": null,
+      "answer": "Zadar",
+      "accepted": null,
+      "options": [
+        "Split",
+        "Šibenik",
+        "Zadar",
+        "Zagreb"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-015",
+      "prompt": "Tko je bio izbornik hrvatske nogometne reprezentacije na Svjetskom prvenstvu 1998.?",
+      "image": null,
+      "answer": "Miroslav Blažević",
+      "accepted": null,
+      "options": [
+        "Otto Barić",
+        "Miroslav Blažević",
+        "Tomislav Ivić",
+        "Zlatko Kranjčar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-016",
+      "prompt": "Tko je bio najbolji strijelac Svjetskog nogometnog prvenstva 1998.?",
+      "image": null,
+      "answer": "Davor Šuker",
+      "accepted": null,
+      "options": [
+        "Ronaldo",
+        "Gabriel Batistuta",
+        "Zinédine Zidane",
+        "Davor Šuker"
+      ],
+      "funFact": "Šuker je zabio šest golova i osvojio Zlatnu kopačku.",
+      "placeholder": false
+    },
+    {
+      "id": "sp-017",
+      "prompt": "Koliko je olimpijskih zlata u karijeri osvojila Janica Kostelić?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "funFact": "Tri u Salt Lake Cityju 2002. i jedno u Torinu 2006.",
+      "placeholder": false
+    },
+    {
+      "id": "sp-018",
+      "prompt": "Koji sport igra reprezentacija poznata kao All Blacks?",
+      "image": null,
+      "answer": "Ragbi",
+      "accepted": null,
+      "options": [
+        "Kriket",
+        "Ragbi",
+        "Košarka",
+        "Hokej na travi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-019",
+      "prompt": "Koliko rupa ima standardno igralište za golf?",
+      "image": null,
+      "answer": "18",
+      "accepted": null,
+      "options": [
+        "9",
+        "12",
+        "18",
+        "21"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-020",
+      "prompt": "Koji je najveći zbroj koji se u pikadu može postići s tri strelice?",
+      "image": null,
+      "answer": "180",
+      "accepted": null,
+      "options": [
+        "150",
+        "160",
+        "180",
+        "200"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-021",
+      "prompt": "Koje je boje majica vodećeg u ukupnom poretku Tour de Francea?",
+      "image": null,
+      "answer": "Žuta",
+      "accepted": null,
+      "options": [
+        "Žuta",
+        "Ružičasta",
+        "Zelena",
+        "Crvena"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-022",
+      "prompt": "Koliko je dugačak olimpijski bazen?",
+      "image": null,
+      "answer": "50 m",
+      "accepted": null,
+      "options": [
+        "25 m",
+        "50 m",
+        "75 m",
+        "100 m"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-023",
+      "prompt": "Iz koje države potječe judo?",
+      "image": null,
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "Kina",
+        "Južna Koreja",
+        "Japan",
+        "Tajland"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-024",
+      "prompt": "Koje su godine održane prve moderne Olimpijske igre?",
+      "image": null,
+      "answer": "1896.",
+      "accepted": null,
+      "options": [
+        "1888.",
+        "1896.",
+        "1900.",
+        "1912."
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-025",
+      "prompt": "U kojoj je disciplini Blanka Vlašić bila svjetska prvakinja?",
+      "image": null,
+      "answer": "Skok u vis",
+      "accepted": null,
+      "options": [
+        "Skok u dalj",
+        "Troskok",
+        "Skok s motkom",
+        "Skok u vis"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-026",
+      "prompt": "Protiv koje su reprezentacije hrvatski košarkaši igrali olimpijsko finale 1992.?",
+      "image": null,
+      "answer": "SAD",
+      "accepted": null,
+      "options": [
+        "Litva",
+        "SAD",
+        "Španjolska",
+        "Australija"
+      ],
+      "funFact": "Bio je to prvi američki „Dream Team” s Jordanom, Birdom i Magicom Johnsonom.",
+      "placeholder": false
+    },
+    {
+      "id": "sp-027",
+      "prompt": "Koje je mjesto Hrvatska osvojila na Svjetskom nogometnom prvenstvu 2022.?",
+      "image": null,
+      "answer": "Treće",
+      "accepted": null,
+      "options": [
+        "Drugo",
+        "Treće",
+        "Četvrto",
+        "Ispala je u četvrtfinalu"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-028",
+      "prompt": "Koji se Grand Slam turnir igra na travi?",
+      "image": null,
+      "answer": "Wimbledon",
+      "accepted": null,
+      "options": [
+        "US Open",
+        "Australian Open",
+        "Wimbledon",
+        "Roland Garros"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-029",
+      "prompt": "Koji je broj Dražen Petrović nosio u New Jersey Netsima?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "3",
+        "4",
+        "10",
+        "44"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-030",
+      "prompt": "U kojem je sportu Mate Parlov bio olimpijski, europski i svjetski prvak?",
+      "image": null,
+      "answer": "Boks",
+      "accepted": null,
+      "options": [
+        "Hrvanje",
+        "Judo",
+        "Boks",
+        "Dizanje utega"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-031",
+      "prompt": "Koliko je metara bijela točka za jedanaesterac udaljena od gola?",
+      "image": null,
+      "answer": "11",
+      "accepted": null,
+      "options": [
+        "9",
+        "11",
+        "12",
+        "16"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-032",
+      "prompt": "Koliko setova treba osvojiti za pobjedu u muškom meču na Grand Slam turniru?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-033",
+      "prompt": "Kako se u golfu zove rezultat jedan udarac ispod para?",
+      "image": null,
+      "answer": "Birdie",
+      "accepted": null,
+      "options": [
+        "Eagle",
+        "Bogey",
+        "Birdie",
+        "Albatros"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-034",
+      "prompt": "Na kojem stadionu domaće utakmice igra Liverpool?",
+      "image": null,
+      "answer": "Anfield",
+      "accepted": null,
+      "options": [
+        "Anfield",
+        "Old Trafford",
+        "Stamford Bridge",
+        "Goodison Park"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-035",
+      "prompt": "Koliko je dug jedan krug atletske staze na otvorenom stadionu?",
+      "image": null,
+      "answer": "400 m",
+      "accepted": null,
+      "options": [
+        "200 m",
+        "300 m",
+        "500 m",
+        "400 m"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-036",
+      "prompt": "Koji je hrvatski skijaš osvojio četiri olimpijska srebra?",
+      "image": null,
+      "answer": "Ivica Kostelić",
+      "accepted": null,
+      "options": [
+        "Filip Zubčić",
+        "Ivica Kostelić",
+        "Natko Zrnčić-Dim",
+        "Samuel Kolega"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-037",
+      "prompt": "U kojem su sportu braća Sinković olimpijski pobjednici?",
+      "image": null,
+      "answer": "Veslanje",
+      "accepted": null,
+      "options": [
+        "Jedrenje",
+        "Kajak",
+        "Veslanje",
+        "Plivanje"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-038",
+      "prompt": "Koji je hrvatski rukometni klub 1992. i 1993. bio prvak Europe?",
+      "image": null,
+      "answer": "RK Zagreb",
+      "accepted": null,
+      "options": [
+        "RK Zagreb",
+        "RK Metković",
+        "RK Medveščak",
+        "RK Nexe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-039",
+      "prompt": "Koji je košarkaš poznat pod nadimkom „košarkaški Mozart”?",
+      "image": null,
+      "answer": "Dražen Petrović",
+      "accepted": null,
+      "options": [
+        "Toni Kukoč",
+        "Dino Rađa",
+        "Krešimir Ćosić",
+        "Dražen Petrović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-040",
+      "prompt": "S kojim je NBA klubom Toni Kukoč osvojio tri naslova prvaka?",
+      "image": null,
+      "answer": "Chicago Bulls",
+      "accepted": null,
+      "options": [
+        "Los Angeles Lakers",
+        "Chicago Bulls",
+        "Boston Celtics",
+        "Detroit Pistons"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-041",
+      "prompt": "Koliko bodova u američkom nogometu vrijedi touchdown, bez dodatnog udarca?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-042",
+      "prompt": "U kojem je gradu sjedište Međunarodnog olimpijskog odbora?",
+      "image": null,
+      "answer": "Lausanne",
+      "accepted": null,
+      "options": [
+        "Ženeva",
+        "Zürich",
+        "Pariz",
+        "Lausanne"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-043",
+      "prompt": "Koja je jedina reprezentacija nastupila na svim Svjetskim nogometnim prvenstvima do 2022.?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Njemačka",
+        "Brazil",
+        "Italija",
+        "Argentina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-044",
+      "prompt": "Koliko polja ima šahovska ploča?",
+      "image": null,
+      "answer": "64",
+      "accepted": null,
+      "options": [
+        "36",
+        "49",
+        "64",
+        "81"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-045",
+      "prompt": "Koliko igrača jedne momčadi, s vratarom, istodobno igra u hokeju na ledu?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-046",
+      "prompt": "Koliko je visok nogometni gol?",
+      "image": null,
+      "answer": "2,44 m",
+      "accepted": null,
+      "options": [
+        "2,00 m",
+        "2,24 m",
+        "2,64 m",
+        "2,44 m"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-047",
+      "prompt": "Koji je sportaš do 2024. osvojio najviše olimpijskih zlata u povijesti?",
+      "image": null,
+      "answer": "Michael Phelps",
+      "accepted": null,
+      "options": [
+        "Usain Bolt",
+        "Michael Phelps",
+        "Carl Lewis",
+        "Mark Spitz"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-048",
+      "prompt": "U kojem se sportu proslavio Dragutin Šurbek?",
+      "image": null,
+      "answer": "Stolni tenis",
+      "accepted": null,
+      "options": [
+        "Stolni tenis",
+        "Rukomet",
+        "Boks",
+        "Tenis"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-049",
+      "prompt": "U kojem se hrvatskom gradu od 1990. igra ATP turnir Croatia Open?",
+      "image": null,
+      "answer": "Umag",
+      "accepted": null,
+      "options": [
+        "Poreč",
+        "Split",
+        "Umag",
+        "Zadar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-050",
+      "prompt": "U kojem se francuskom gradu vozi čuvena utrka „24 sata”?",
+      "image": null,
+      "answer": "Le Mans",
+      "accepted": null,
+      "options": [
+        "Reims",
+        "Le Mans",
+        "Nica",
+        "Lyon"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-051",
+      "prompt": "Koliko minuta traje jedna trećina u hokeju na ledu?",
+      "image": null,
+      "answer": "20",
+      "accepted": null,
+      "options": [
+        "15",
+        "25",
+        "20",
+        "30"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-052",
+      "prompt": "Tko je prvi istrčao milju za manje od četiri minute?",
+      "image": null,
+      "answer": "Roger Bannister",
+      "accepted": null,
+      "options": [
+        "Emil Zátopek",
+        "Jesse Owens",
+        "Sebastian Coe",
+        "Roger Bannister"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-053",
+      "prompt": "Tko je bio izbornik hrvatske nogometne reprezentacije na Svjetskom prvenstvu 2018.?",
+      "image": null,
+      "answer": "Zlatko Dalić",
+      "accepted": null,
+      "options": [
+        "Slaven Bilić",
+        "Zlatko Dalić",
+        "Niko Kovač",
+        "Ante Čačić"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-054",
+      "prompt": "U kojoj je disciplini Sergej Bubka rušio svjetske rekorde?",
+      "image": null,
+      "answer": "Skok s motkom",
+      "accepted": null,
+      "options": [
+        "Skok u vis",
+        "Troskok",
+        "Skok s motkom",
+        "Bacanje koplja"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-055",
+      "prompt": "Koji je tenisač zbog 14 naslova na Roland Garrosu prozvan „kraljem zemlje”?",
+      "image": null,
+      "answer": "Rafael Nadal",
+      "accepted": null,
+      "options": [
+        "Rafael Nadal",
+        "Björn Borg",
+        "Novak Đoković",
+        "Roger Federer"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-056",
+      "prompt": "Koliko minuta traje jedna četvrtina vaterpolske utakmice?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-057",
+      "prompt": "Na kojoj biciklističkoj utrci vodeći u ukupnom poretku nosi ružičastu majicu?",
+      "image": null,
+      "answer": "Giro d'Italia",
+      "accepted": null,
+      "options": [
+        "Vuelta a España",
+        "Tour de France",
+        "Giro d'Italia",
+        "Tour de Suisse"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-058",
+      "prompt": "Koji je hrvatski gimnastičar 2008. u Pekingu osvojio olimpijsko srebro na konju s hvataljkama?",
+      "image": null,
+      "answer": "Filip Ude",
+      "accepted": null,
+      "options": [
+        "Tin Srbić",
+        "Marijo Možnik",
+        "Robert Seligman",
+        "Filip Ude"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

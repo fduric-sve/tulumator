@@ -1,0 +1,83 @@
+{
+  "roundType": "path",
+  "id": "path",
+  "category": "Logika",
+  "title": "Spoji put",
+  "intro": "Jednom crtom spoji brojeve redom, od 1 do zadnjeg, tako da prođeš kroz svako polje.",
+  "timeLimitSeconds": 75,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "sp-001",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 4,
+      "dots": 4
+    },
+    {
+      "id": "sp-002",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 5,
+      "dots": 5
+    },
+    {
+      "id": "sp-003",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 5,
+      "dots": 6
+    },
+    {
+      "id": "sp-004",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 5,
+      "dots": 4
+    },
+    {
+      "id": "sp-005",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 6,
+      "dots": 6
+    },
+    {
+      "id": "sp-006",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 6,
+      "dots": 7
+    },
+    {
+      "id": "sp-007",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 4,
+      "dots": 3
+    },
+    {
+      "id": "sp-008",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 5,
+      "dots": 5
+    },
+    {
+      "id": "sp-009",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 6,
+      "dots": 5
+    },
+    {
+      "id": "sp-010",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 5,
+      "dots": 7
+    },
+    {
+      "id": "sp-011",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 6,
+      "dots": 8
+    },
+    {
+      "id": "sp-012",
+      "prompt": "Spoji brojeve redom i prođi kroz svako polje.",
+      "size": 4,
+      "dots": 5
+    }
+  ]
+}

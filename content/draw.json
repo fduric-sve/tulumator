@@ -1,0 +1,1314 @@
+{
+  "roundType": "draw",
+  "id": "draw",
+  "mode": "solo",
+  "category": "Slike",
+  "title": "Crtanje",
+  "intro": "Jedan crta na mobitelu, ostali pogađaju. Crtači se izmjenjuju.",
+  "timeLimitSeconds": 40,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "dr-001",
+      "prompt": null,
+      "image": null,
+      "answer": "Kuća",
+      "accepted": [
+        "kućica"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-002",
+      "prompt": null,
+      "image": null,
+      "answer": "Mačka",
+      "accepted": [
+        "maca"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-003",
+      "prompt": null,
+      "image": null,
+      "answer": "Bicikl",
+      "accepted": [
+        "bicikla"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-004",
+      "prompt": null,
+      "image": null,
+      "answer": "Sunce",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-005",
+      "prompt": null,
+      "image": null,
+      "answer": "Pizza",
+      "accepted": [
+        "pica"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-006",
+      "prompt": null,
+      "image": null,
+      "answer": "Svjetionik",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-007",
+      "prompt": null,
+      "image": null,
+      "answer": "Jedrilica",
+      "accepted": [
+        "jedrenjak",
+        "brod"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-008",
+      "prompt": null,
+      "image": null,
+      "answer": "Sladoled",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-009",
+      "prompt": null,
+      "image": null,
+      "answer": "Snjegović",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-010",
+      "prompt": null,
+      "image": null,
+      "answer": "Kišobran",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-011",
+      "prompt": null,
+      "image": null,
+      "answer": "Hobotnica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-012",
+      "prompt": null,
+      "image": null,
+      "answer": "Žirafa",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-013",
+      "prompt": null,
+      "image": null,
+      "answer": "Puž",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-014",
+      "prompt": null,
+      "image": null,
+      "answer": "Dvorac",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-015",
+      "prompt": null,
+      "image": null,
+      "answer": "Raketa",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-016",
+      "prompt": null,
+      "image": null,
+      "answer": "Gitara",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-017",
+      "prompt": null,
+      "image": null,
+      "answer": "Naočale",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-018",
+      "prompt": null,
+      "image": null,
+      "answer": "Tramvaj",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-019",
+      "prompt": null,
+      "image": null,
+      "answer": "Roštilj",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-020",
+      "prompt": null,
+      "image": null,
+      "answer": "Lubenica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-021",
+      "prompt": null,
+      "image": null,
+      "answer": "Kaktus",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-022",
+      "prompt": null,
+      "image": null,
+      "answer": "Vulkan",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-023",
+      "prompt": null,
+      "image": null,
+      "answer": "Duga",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-024",
+      "prompt": null,
+      "image": null,
+      "answer": "Ribolov",
+      "accepted": [
+        "ribič",
+        "pecanje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-025",
+      "prompt": null,
+      "image": null,
+      "answer": "Suncobran",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-026",
+      "prompt": null,
+      "image": null,
+      "answer": "Zmaj",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-027",
+      "prompt": null,
+      "image": null,
+      "answer": "Robot",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-028",
+      "prompt": null,
+      "image": null,
+      "answer": "Kravata",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-029",
+      "prompt": null,
+      "image": null,
+      "answer": "Semafor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-030",
+      "prompt": null,
+      "image": null,
+      "answer": "Leptir",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-031",
+      "prompt": null,
+      "image": null,
+      "answer": "Slon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-032",
+      "prompt": null,
+      "image": null,
+      "answer": "Pingvin",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-033",
+      "prompt": null,
+      "image": null,
+      "answer": "Božićno drvce",
+      "accepted": [
+        "bor",
+        "jelka",
+        "božićno drvo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-034",
+      "prompt": null,
+      "image": null,
+      "answer": "Vjetrenjača",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-035",
+      "prompt": null,
+      "image": null,
+      "answer": "Helikopter",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-036",
+      "prompt": null,
+      "image": null,
+      "answer": "Traktor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-037",
+      "prompt": null,
+      "image": null,
+      "answer": "Sidro",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-038",
+      "prompt": null,
+      "image": null,
+      "answer": "Kornjača",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-039",
+      "prompt": null,
+      "image": null,
+      "answer": "Budilica",
+      "accepted": [
+        "sat"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-040",
+      "prompt": null,
+      "image": null,
+      "answer": "Šator",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-041",
+      "prompt": null,
+      "image": null,
+      "answer": "Pas",
+      "accepted": [
+        "psić"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-042",
+      "prompt": null,
+      "image": null,
+      "answer": "Riba",
+      "accepted": [
+        "ribica"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-043",
+      "prompt": null,
+      "image": null,
+      "answer": "Svinja",
+      "accepted": [
+        "prase",
+        "svinjica"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-044",
+      "prompt": null,
+      "image": null,
+      "answer": "Zec",
+      "accepted": [
+        "zeko"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-045",
+      "prompt": null,
+      "image": null,
+      "answer": "Žaba",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-046",
+      "prompt": null,
+      "image": null,
+      "answer": "Pčela",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-047",
+      "prompt": null,
+      "image": null,
+      "answer": "Bubamara",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-048",
+      "prompt": null,
+      "image": null,
+      "answer": "Sova",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-049",
+      "prompt": null,
+      "image": null,
+      "answer": "Patka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-050",
+      "prompt": null,
+      "image": null,
+      "answer": "Pijetao",
+      "accepted": [
+        "pijevac",
+        "kokot"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-051",
+      "prompt": null,
+      "image": null,
+      "answer": "Jež",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-052",
+      "prompt": null,
+      "image": null,
+      "answer": "Morski pas",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-053",
+      "prompt": null,
+      "image": null,
+      "answer": "Kit",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-054",
+      "prompt": null,
+      "image": null,
+      "answer": "Krokodil",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-055",
+      "prompt": null,
+      "image": null,
+      "answer": "Deva",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-056",
+      "prompt": null,
+      "image": null,
+      "answer": "Dinosaur",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-057",
+      "prompt": null,
+      "image": null,
+      "answer": "Jednorog",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-058",
+      "prompt": null,
+      "image": null,
+      "answer": "Sirena",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-059",
+      "prompt": null,
+      "image": null,
+      "answer": "Duh",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-060",
+      "prompt": null,
+      "image": null,
+      "answer": "Vještica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-061",
+      "prompt": null,
+      "image": null,
+      "answer": "Gusar",
+      "accepted": [
+        "pirat"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-062",
+      "prompt": null,
+      "image": null,
+      "answer": "Astronaut",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-063",
+      "prompt": null,
+      "image": null,
+      "answer": "Vanzemaljac",
+      "accepted": [
+        "izvanzemaljac"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-064",
+      "prompt": null,
+      "image": null,
+      "answer": "Klaun",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-065",
+      "prompt": null,
+      "image": null,
+      "answer": "Avion",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-066",
+      "prompt": null,
+      "image": null,
+      "answer": "Podmornica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-067",
+      "prompt": null,
+      "image": null,
+      "answer": "Balon na vrući zrak",
+      "accepted": [
+        "balon"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-068",
+      "prompt": null,
+      "image": null,
+      "answer": "Sanjke",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-069",
+      "prompt": null,
+      "image": null,
+      "answer": "Padobran",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-070",
+      "prompt": null,
+      "image": null,
+      "answer": "Piramida",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-071",
+      "prompt": null,
+      "image": null,
+      "answer": "Iglu",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-072",
+      "prompt": null,
+      "image": null,
+      "answer": "Ljestve",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-073",
+      "prompt": null,
+      "image": null,
+      "answer": "Tobogan",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-074",
+      "prompt": null,
+      "image": null,
+      "answer": "Ljuljačka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-075",
+      "prompt": null,
+      "image": null,
+      "answer": "Fontana",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-076",
+      "prompt": null,
+      "image": null,
+      "answer": "Palma",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-077",
+      "prompt": null,
+      "image": null,
+      "answer": "Gljiva",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-078",
+      "prompt": null,
+      "image": null,
+      "answer": "Suncokret",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-079",
+      "prompt": null,
+      "image": null,
+      "answer": "Grožđe",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-080",
+      "prompt": null,
+      "image": null,
+      "answer": "Ananas",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-081",
+      "prompt": null,
+      "image": null,
+      "answer": "Kukuruz",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-082",
+      "prompt": null,
+      "image": null,
+      "answer": "Jaje na oko",
+      "accepted": [
+        "jaje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-083",
+      "prompt": null,
+      "image": null,
+      "answer": "Hamburger",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-084",
+      "prompt": null,
+      "image": null,
+      "answer": "Krafna",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-085",
+      "prompt": null,
+      "image": null,
+      "answer": "Lizalica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-086",
+      "prompt": null,
+      "image": null,
+      "answer": "Čajnik",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-087",
+      "prompt": null,
+      "image": null,
+      "answer": "Škare",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-088",
+      "prompt": null,
+      "image": null,
+      "answer": "Ključ",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-089",
+      "prompt": null,
+      "image": null,
+      "answer": "Žarulja",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-090",
+      "prompt": null,
+      "image": null,
+      "answer": "Svijeća",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-091",
+      "prompt": null,
+      "image": null,
+      "answer": "Televizor",
+      "accepted": [
+        "tv"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-092",
+      "prompt": null,
+      "image": null,
+      "answer": "Fotoaparat",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-093",
+      "prompt": null,
+      "image": null,
+      "answer": "Slušalice",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-094",
+      "prompt": null,
+      "image": null,
+      "answer": "Mikrofon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-095",
+      "prompt": null,
+      "image": null,
+      "answer": "Bubanj",
+      "accepted": [
+        "bubnjevi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-096",
+      "prompt": null,
+      "image": null,
+      "answer": "Klavir",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-097",
+      "prompt": null,
+      "image": null,
+      "answer": "Harmonika",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-098",
+      "prompt": null,
+      "image": null,
+      "answer": "Kofer",
+      "accepted": [
+        "kovčeg"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-099",
+      "prompt": null,
+      "image": null,
+      "answer": "Šešir",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-100",
+      "prompt": null,
+      "image": null,
+      "answer": "Kruna",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-101",
+      "prompt": null,
+      "image": null,
+      "answer": "Čizma",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-102",
+      "prompt": null,
+      "image": null,
+      "answer": "Rukavica",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-103",
+      "prompt": null,
+      "image": null,
+      "answer": "Škrinja s blagom",
+      "accepted": [
+        "blago",
+        "škrinja"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-104",
+      "prompt": null,
+      "image": null,
+      "answer": "Pehar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-105",
+      "prompt": null,
+      "image": null,
+      "answer": "Školjka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-106",
+      "prompt": null,
+      "image": null,
+      "answer": "Morska zvijezda",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-107",
+      "prompt": null,
+      "image": null,
+      "answer": "Otok",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-108",
+      "prompt": null,
+      "image": null,
+      "answer": "Munja",
+      "accepted": [
+        "grom"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-109",
+      "prompt": null,
+      "image": null,
+      "answer": "Snježna pahulja",
+      "accepted": [
+        "pahulja"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-110",
+      "prompt": null,
+      "image": null,
+      "answer": "Saturn",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-111",
+      "prompt": null,
+      "image": null,
+      "answer": "Logorska vatra",
+      "accepted": [
+        "vatra"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-112",
+      "prompt": null,
+      "image": null,
+      "answer": "Vatromet",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-113",
+      "prompt": null,
+      "image": null,
+      "answer": "Poklon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-114",
+      "prompt": null,
+      "image": null,
+      "answer": "Strašilo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-115",
+      "prompt": null,
+      "image": null,
+      "answer": "Paukova mreža",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-116",
+      "prompt": null,
+      "image": null,
+      "answer": "Kostur",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-117",
+      "prompt": null,
+      "image": null,
+      "answer": "Bundeva",
+      "accepted": [
+        "tikva"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-118",
+      "prompt": null,
+      "image": null,
+      "answer": "Kada",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-119",
+      "prompt": null,
+      "image": null,
+      "answer": "Četkica za zube",
+      "accepted": [
+        "četkica"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-120",
+      "prompt": null,
+      "image": null,
+      "answer": "Dimnjak",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-121",
+      "prompt": null,
+      "image": null,
+      "answer": "Plišani medvjedić",
+      "accepted": [
+        "medo",
+        "medvjedić"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-122",
+      "prompt": null,
+      "image": null,
+      "answer": "Kokoš",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-123",
+      "prompt": null,
+      "image": null,
+      "answer": "Jagoda",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-124",
+      "prompt": null,
+      "image": null,
+      "answer": "Mrav",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

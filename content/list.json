@@ -1,0 +1,1318 @@
+{
+  "roundType": "list",
+  "id": "list",
+  "category": "Opće znanje",
+  "title": "Nabroji što više",
+  "intro": "Tipkaj odgovore jedan po jedan. Svaki točan nosi bodove.",
+  "timeLimitSeconds": 40,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "li-001",
+      "prompt": "Nabroji države koje graniče s Njemačkom.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Danska",
+        "Poljska",
+        [
+          "Češka",
+          "Češka Republika"
+        ],
+        "Austrija",
+        "Švicarska",
+        "Francuska",
+        "Luksemburg",
+        "Belgija",
+        "Nizozemska"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-002",
+      "prompt": "Nabroji države skupine G7.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "SAD",
+          "Sjedinjene Američke Države",
+          "Amerika",
+          "USA"
+        ],
+        "Kanada",
+        [
+          "Ujedinjeno Kraljevstvo",
+          "Velika Britanija",
+          "Britanija",
+          "UK",
+          "Engleska"
+        ],
+        "Francuska",
+        "Njemačka",
+        "Italija",
+        "Japan"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-003",
+      "prompt": "Nabroji plemenite plinove.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Helij",
+        "Neon",
+        "Argon",
+        "Kripton",
+        "Ksenon",
+        "Radon",
+        "Oganeson"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-004",
+      "prompt": "Nabroji hrvatske županije (bez Grada Zagreba).",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Zagrebačka",
+        "Krapinsko-zagorska",
+        "Sisačko-moslavačka",
+        "Karlovačka",
+        "Varaždinska",
+        "Koprivničko-križevačka",
+        "Bjelovarsko-bilogorska",
+        "Primorsko-goranska",
+        "Ličko-senjska",
+        "Virovitičko-podravska",
+        "Požeško-slavonska",
+        "Brodsko-posavska",
+        "Zadarska",
+        "Osječko-baranjska",
+        "Šibensko-kninska",
+        "Vukovarsko-srijemska",
+        "Splitsko-dalmatinska",
+        "Istarska",
+        "Dubrovačko-neretvanska",
+        "Međimurska"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-005",
+      "prompt": "Nabroji planete Sunčeva sustava.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Merkur",
+        "Venera",
+        "Zemlja",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Uran",
+        "Neptun"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-006",
+      "prompt": "Nabroji republike bivše Jugoslavije.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Slovenija",
+        "Hrvatska",
+        [
+          "Bosna i Hercegovina",
+          "BiH",
+          "Bosna"
+        ],
+        "Srbija",
+        "Crna Gora",
+        [
+          "Makedonija",
+          "Sjeverna Makedonija"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-007",
+      "prompt": "Nabroji znakove zodijaka.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Ovan",
+        "Bik",
+        "Blizanci",
+        "Rak",
+        "Lav",
+        "Djevica",
+        "Vaga",
+        [
+          "Škorpion",
+          "Škorpija"
+        ],
+        "Strijelac",
+        "Jarac",
+        "Vodenjak",
+        "Ribe"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-008",
+      "prompt": "Nabroji države kroz koje teče Dunav.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Njemačka",
+        "Austrija",
+        "Slovačka",
+        "Mađarska",
+        "Hrvatska",
+        "Srbija",
+        "Rumunjska",
+        "Bugarska",
+        "Moldavija",
+        "Ukrajina"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-009",
+      "prompt": "Nabroji hrvatske nacionalne parkove.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Plitvička jezera",
+          "Plitvice"
+        ],
+        "Paklenica",
+        "Risnjak",
+        "Mljet",
+        "Kornati",
+        "Brijuni",
+        "Krka",
+        [
+          "Sjeverni Velebit",
+          "Velebit"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-010",
+      "prompt": "Nabroji države koje imaju obalu na Jadranskom moru.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Italija",
+        "Slovenija",
+        "Hrvatska",
+        [
+          "Bosna i Hercegovina",
+          "BiH",
+          "Bosna"
+        ],
+        "Crna Gora",
+        "Albanija"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-011",
+      "prompt": "Nabroji stalne članice Vijeća sigurnosti UN-a.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "SAD",
+          "Sjedinjene Američke Države",
+          "Amerika",
+          "USA"
+        ],
+        [
+          "Rusija",
+          "Ruska Federacija"
+        ],
+        "Kina",
+        "Francuska",
+        [
+          "Ujedinjeno Kraljevstvo",
+          "Velika Britanija",
+          "Britanija",
+          "UK",
+          "Engleska"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-012",
+      "prompt": "Nabroji mjesece koji imaju 31 dan.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Siječanj",
+        "Ožujak",
+        "Svibanj",
+        "Srpanj",
+        "Kolovoz",
+        "Listopad",
+        "Prosinac"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-013",
+      "prompt": "Nabroji kontinente.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Europa",
+        "Azija",
+        "Afrika",
+        "Sjeverna Amerika",
+        "Južna Amerika",
+        [
+          "Australija",
+          "Oceanija",
+          "Australija i Oceanija"
+        ],
+        [
+          "Antarktika",
+          "Antarktik"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-014",
+      "prompt": "Nabroji države s kojima Hrvatska graniči na kopnu.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Slovenija",
+        "Mađarska",
+        "Srbija",
+        [
+          "Bosna i Hercegovina",
+          "BiH",
+          "Bosna"
+        ],
+        "Crna Gora"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-015",
+      "prompt": "Nabroji boje duge.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Crvena",
+        "Narančasta",
+        "Žuta",
+        "Zelena",
+        "Plava",
+        [
+          "Indigo",
+          "Modra",
+          "Tamnoplava"
+        ],
+        "Ljubičasta"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-016",
+      "prompt": "Nabroji nordijske države.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Danska",
+        "Švedska",
+        "Norveška",
+        "Finska",
+        "Island"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-017",
+      "prompt": "Nabroji članove Beatlesa.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "John Lennon",
+          "Lennon",
+          "John"
+        ],
+        [
+          "Paul McCartney",
+          "McCartney",
+          "Paul"
+        ],
+        [
+          "George Harrison",
+          "Harrison",
+          "George"
+        ],
+        [
+          "Ringo Starr",
+          "Ringo",
+          "Starr"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-018",
+      "prompt": "Nabroji države koje graniče s Italijom.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Francuska",
+        "Švicarska",
+        "Austrija",
+        "Slovenija",
+        "San Marino",
+        "Vatikan"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-019",
+      "prompt": "Nabroji oceane.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Tihi",
+          "Tihi ocean",
+          "Pacifik"
+        ],
+        [
+          "Atlantski",
+          "Atlantski ocean",
+          "Atlantik"
+        ],
+        [
+          "Indijski",
+          "Indijski ocean"
+        ],
+        [
+          "Arktički",
+          "Arktički ocean",
+          "Sjeverni ledeni"
+        ],
+        [
+          "Južni",
+          "Južni ocean",
+          "Antarktički"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-020",
+      "prompt": "Nabroji države koje graniče s Austrijom.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Njemačka",
+        [
+          "Češka",
+          "Češka Republika"
+        ],
+        "Slovačka",
+        "Mađarska",
+        "Slovenija",
+        "Italija",
+        "Švicarska",
+        "Lihtenštajn"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-021",
+      "prompt": "Nabroji pet osnovnih ljudskih osjetila.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Vid",
+        "Sluh",
+        "Njuh",
+        "Okus",
+        [
+          "Dodir",
+          "Opip"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-022",
+      "prompt": "Nabroji teniske Grand Slam turnire.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Australian Open",
+          "Otvoreno prvenstvo Australije"
+        ],
+        [
+          "Roland Garros",
+          "French Open",
+          "Otvoreno prvenstvo Francuske"
+        ],
+        "Wimbledon",
+        [
+          "US Open",
+          "Otvoreno prvenstvo SAD-a"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-023",
+      "prompt": "Nabroji sedam površinom najvećih hrvatskih otoka.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Cres",
+        "Krk",
+        "Brač",
+        "Hvar",
+        "Pag",
+        "Korčula",
+        "Dugi otok"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-024",
+      "prompt": "Nabroji države Južne Amerike.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Argentina",
+        "Bolivija",
+        "Brazil",
+        "Čile",
+        "Kolumbija",
+        "Ekvador",
+        "Gvajana",
+        "Paragvaj",
+        "Peru",
+        "Surinam",
+        "Urugvaj",
+        "Venezuela"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "li-025",
+      "prompt": "Nabroji šahovske figure.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Kralj",
+        [
+          "Kraljica",
+          "Dama"
+        ],
+        [
+          "Top",
+          "Kula"
+        ],
+        [
+          "Lovac",
+          "Laufer"
+        ],
+        [
+          "Skakač",
+          "Konj"
+        ],
+        [
+          "Pješak",
+          "Pijun"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-001",
+      "prompt": "Nabroji države koje su do 2022. osvojile Svjetsko nogometno prvenstvo.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Brazil",
+        "Njemačka",
+        "Italija",
+        "Argentina",
+        "Francuska",
+        "Urugvaj",
+        "Engleska",
+        "Španjolska"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-002",
+      "prompt": "Nabroji gradove domaćine Ljetnih olimpijskih igara od 1992. do 2024.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Barcelona",
+        "Atlanta",
+        "Sydney",
+        "Atena",
+        [
+          "Peking",
+          "Beijing"
+        ],
+        "London",
+        [
+          "Rio de Janeiro",
+          "Rio"
+        ],
+        [
+          "Tokio",
+          "Tokyo"
+        ],
+        "Pariz"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-003",
+      "prompt": "Nabroji discipline atletskog desetoboja.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "100 m",
+          "sto metara",
+          "100 metara"
+        ],
+        [
+          "Skok u dalj",
+          "dalj"
+        ],
+        [
+          "Bacanje kugle",
+          "kugla"
+        ],
+        [
+          "Skok u vis",
+          "vis"
+        ],
+        [
+          "400 m",
+          "400 metara"
+        ],
+        [
+          "110 m prepone",
+          "110 metara prepone",
+          "prepone",
+          "110 m s preponama"
+        ],
+        [
+          "Bacanje diska",
+          "disk"
+        ],
+        [
+          "Skok s motkom",
+          "motka"
+        ],
+        [
+          "Bacanje koplja",
+          "koplje"
+        ],
+        [
+          "1500 m",
+          "1500 metara"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-004",
+      "prompt": "Nabroji boje olimpijskih krugova.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Plava",
+        "Žuta",
+        "Crna",
+        "Zelena",
+        "Crvena"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-005",
+      "prompt": "Nabroji četiri teniska Grand Slam turnira.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Australian Open",
+          "Melbourne"
+        ],
+        [
+          "Roland Garros",
+          "French Open",
+          "Pariz"
+        ],
+        "Wimbledon",
+        [
+          "US Open",
+          "New York"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-006",
+      "prompt": "Nabroji klubove koji su do 2024. bili nogometni prvaci Hrvatske (HNL).",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Dinamo",
+          "Dinamo Zagreb",
+          "Croatia Zagreb",
+          "GNK Dinamo"
+        ],
+        [
+          "Hajduk",
+          "Hajduk Split"
+        ],
+        [
+          "Rijeka",
+          "HNK Rijeka"
+        ],
+        [
+          "NK Zagreb",
+          "Zagreb"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-007",
+      "prompt": "Nabroji države domaćine Svjetskog nogometnog prvenstva od 1990. do 2022.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Italija",
+        [
+          "SAD",
+          "Amerika",
+          "Sjedinjene Američke Države",
+          "USA"
+        ],
+        "Francuska",
+        "Japan",
+        [
+          "Južna Koreja",
+          "Koreja"
+        ],
+        "Njemačka",
+        [
+          "Južna Afrika",
+          "JAR",
+          "Južnoafrička Republika"
+        ],
+        "Brazil",
+        "Rusija",
+        "Katar"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-008",
+      "prompt": "Nabroji četiri plivačka stila.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Slobodno",
+          "slobodni stil",
+          "kraul"
+        ],
+        [
+          "Leđno",
+          "leđni stil"
+        ],
+        [
+          "Prsno",
+          "prsni stil"
+        ],
+        [
+          "Leptir",
+          "delfin",
+          "leptir stil"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-009",
+      "prompt": "Nabroji šahovske figure.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Kralj",
+        [
+          "Kraljica",
+          "dama"
+        ],
+        [
+          "Top",
+          "kula"
+        ],
+        [
+          "Lovac",
+          "laufer"
+        ],
+        [
+          "Skakač",
+          "konj"
+        ],
+        [
+          "Pješak",
+          "pijun"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-010",
+      "prompt": "Nabroji hrvatske tenisače i tenisačice koji su osvojili Grand Slam turnir u pojedinačnoj konkurenciji.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Goran Ivanišević",
+          "Ivanišević",
+          "Goran"
+        ],
+        [
+          "Iva Majoli",
+          "Majoli",
+          "Iva"
+        ],
+        [
+          "Marin Čilić",
+          "Čilić",
+          "Marin"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-011",
+      "prompt": "Nabroji engleske klubove koji su do 2023. osvojili Kup prvaka ili Ligu prvaka.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Liverpool",
+        [
+          "Manchester United",
+          "Man United",
+          "United"
+        ],
+        "Chelsea",
+        [
+          "Nottingham Forest",
+          "Nottingham",
+          "Forest"
+        ],
+        [
+          "Aston Villa",
+          "Villa"
+        ],
+        [
+          "Manchester City",
+          "Man City",
+          "City"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-012",
+      "prompt": "Nabroji gradove domaćine Zimskih olimpijskih igara od 1984. do 2022.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Sarajevo",
+        "Calgary",
+        "Albertville",
+        "Lillehammer",
+        "Nagano",
+        "Salt Lake City",
+        [
+          "Torino",
+          "Turin"
+        ],
+        "Vancouver",
+        [
+          "Soči",
+          "Sochi"
+        ],
+        [
+          "Pyeongchang",
+          "Pjongčang"
+        ],
+        [
+          "Peking",
+          "Beijing"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-013",
+      "prompt": "Nabroji sve protivnike Hrvatske na Svjetskom prvenstvu 2018., od skupine do finala.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Nigerija",
+        "Argentina",
+        "Island",
+        "Danska",
+        "Rusija",
+        "Engleska",
+        "Francuska"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-014",
+      "prompt": "Nabroji države koje su do 2024. osvojile Europsko nogometno prvenstvo.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Sovjetski Savez",
+          "SSSR",
+          "Rusija"
+        ],
+        "Španjolska",
+        "Italija",
+        [
+          "Njemačka",
+          "Zapadna Njemačka",
+          "SR Njemačka"
+        ],
+        [
+          "Čehoslovačka",
+          "ČSSR"
+        ],
+        "Francuska",
+        [
+          "Nizozemska",
+          "Holandija"
+        ],
+        "Danska",
+        "Grčka",
+        "Portugal"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-015",
+      "prompt": "Nabroji klubove koji su do 2024. barem pet puta osvojili Kup prvaka ili Ligu prvaka.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Real Madrid",
+          "Real"
+        ],
+        [
+          "Milan",
+          "AC Milan"
+        ],
+        [
+          "Bayern",
+          "Bayern München",
+          "Bayern Munchen"
+        ],
+        "Liverpool",
+        [
+          "Barcelona",
+          "Barca",
+          "Barça"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-016",
+      "prompt": "Nabroji četiri osnovne discipline alpskog skijanja.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Spust",
+        [
+          "Superveleslalom",
+          "super-G",
+          "super G",
+          "superG"
+        ],
+        "Veleslalom",
+        "Slalom"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-017",
+      "prompt": "Nabroji pet igračkih pozicija u košarci.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Razigravač",
+          "playmaker",
+          "organizator igre",
+          "jedinica"
+        ],
+        [
+          "Bek šuter",
+          "bek",
+          "šuter",
+          "dvojka"
+        ],
+        [
+          "Nisko krilo",
+          "krilo",
+          "trica"
+        ],
+        [
+          "Krilni centar",
+          "visoko krilo",
+          "četvorka"
+        ],
+        [
+          "Centar",
+          "petica"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-018",
+      "prompt": "Nabroji sve protivnike Hrvatske na Svjetskom prvenstvu 2022., od skupine do utakmice za treće mjesto.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Maroko",
+        "Kanada",
+        "Belgija",
+        "Japan",
+        "Brazil",
+        "Argentina"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-019",
+      "prompt": "Nabroji sve protivnike Hrvatske na Svjetskom prvenstvu 1998., od skupine do utakmice za treće mjesto.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Jamajka",
+        "Japan",
+        "Argentina",
+        "Rumunjska",
+        "Njemačka",
+        "Francuska",
+        [
+          "Nizozemska",
+          "Holandija"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-020",
+      "prompt": "Nabroji države koje su do 2023. osvojile Svjetsko prvenstvo u košarci za muškarce.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Argentina",
+        [
+          "SAD",
+          "Amerika",
+          "Sjedinjene Američke Države",
+          "USA"
+        ],
+        "Brazil",
+        [
+          "Sovjetski Savez",
+          "SSSR"
+        ],
+        "Jugoslavija",
+        "Španjolska",
+        "Njemačka"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-021",
+      "prompt": "Nabroji države čije nogometne lige čine europsku „ligu petice”.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Engleska",
+        "Španjolska",
+        "Italija",
+        "Njemačka",
+        "Francuska"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-022",
+      "prompt": "Nabroji vozače koji su do 2024. osvojili barem četiri naslova svjetskog prvaka u Formuli 1.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Michael Schumacher",
+          "Schumacher"
+        ],
+        [
+          "Lewis Hamilton",
+          "Hamilton"
+        ],
+        [
+          "Juan Manuel Fangio",
+          "Fangio"
+        ],
+        [
+          "Alain Prost",
+          "Prost"
+        ],
+        [
+          "Sebastian Vettel",
+          "Vettel"
+        ],
+        [
+          "Max Verstappen",
+          "Verstappen"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-023",
+      "prompt": "Nabroji šest sprava u muškoj sportskoj gimnastici.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Parter",
+          "tlo"
+        ],
+        [
+          "Konj s hvataljkama",
+          "konj"
+        ],
+        [
+          "Karike",
+          "krugovi"
+        ],
+        "Preskok",
+        [
+          "Ruče",
+          "razboj"
+        ],
+        [
+          "Preča",
+          "vratilo"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-024",
+      "prompt": "Nabroji države domaćine Europskog nogometnog prvenstva od 1996. do 2016.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Engleska",
+        "Belgija",
+        [
+          "Nizozemska",
+          "Holandija"
+        ],
+        "Portugal",
+        "Austrija",
+        "Švicarska",
+        "Poljska",
+        "Ukrajina",
+        "Francuska"
+      ],
+      "placeholder": false
+    }
+  ]
+}

@@ -1,0 +1,651 @@
+{
+  "roundType": "herd",
+  "id": "herd",
+  "mode": "solo",
+  "category": "Ekipa",
+  "title": "Misli kao ekipa",
+  "intro": "Bodove dobivaju oni koji napišu isto što i većina.",
+  "timeLimitSeconds": 25,
+  "questions": [
+    {
+      "id": "hd-001",
+      "prompt": "Navedi jedno voće.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-002",
+      "prompt": "Što se obavezno nosi na more?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-003",
+      "prompt": "Navedi jedan hrvatski grad.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-004",
+      "prompt": "Što ljudi najčešće zaborave kod kuće?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-005",
+      "prompt": "Što se nalazi u svakom hladnjaku?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-006",
+      "prompt": "Navedi jedan hrvatski otok.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-007",
+      "prompt": "Navedi jedno jelo s roštilja.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-008",
+      "prompt": "Što ekipa prvo naruči kad sjedne u kafić?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-009",
+      "prompt": "Navedi jednu stvar koju svaka baka ima u kući.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-010",
+      "prompt": "Koji je najgori dan u tjednu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-011",
+      "prompt": "Navedi jedan dodatak na pizzi.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-012",
+      "prompt": "Što se jede za nedjeljni ručak?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-013",
+      "prompt": "Navedi jednu životinju iz zoološkog vrta.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-014",
+      "prompt": "Koji ti sport prvi padne na pamet kad čuješ „Hrvatska”?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-015",
+      "prompt": "Navedi jedan okus sladoleda.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-016",
+      "prompt": "Što svi rade na mobitelu dok čekaju u redu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-017",
+      "prompt": "Navedi jednog superjunaka.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-018",
+      "prompt": "Što se uvijek izgubi u perilici rublja?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-019",
+      "prompt": "Navedi jedan izgovor za kašnjenje na posao.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-020",
+      "prompt": "Koji europski grad prvi pada na pamet za vikend-putovanje?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-021",
+      "prompt": "Navedi jedan božićni kolač.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-022",
+      "prompt": "Što se kupi na benzinskoj, osim goriva?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-023",
+      "prompt": "Navedi jedan instrument.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-024",
+      "prompt": "Što prvo napraviš kad se probudiš?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-025",
+      "prompt": "Navedi jedan crtić iz djetinjstva.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-026",
+      "prompt": "Što se nosi domaćinu kad ideš u goste?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-027",
+      "prompt": "Navedi jedno jelo koje baš svatko zna skuhati.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-028",
+      "prompt": "Navedi jednu hrvatsku rijeku.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-029",
+      "prompt": "Koji je školski predmet svima bio najgori?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-030",
+      "prompt": "Što je na moru uvijek preskupo?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-031",
+      "prompt": "Navedi jedno ime za psa.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-032",
+      "prompt": "Što vozač napravi kad se upali zeleno, a auto ispred ne krene?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-033",
+      "prompt": "Navedi jedno povrće.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-034",
+      "prompt": "Navedi jednu boju.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-035",
+      "prompt": "Navedi jedan grad u Italiji.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-036",
+      "prompt": "Što se uvijek nađe u ženskoj torbici?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-037",
+      "prompt": "Navedi jedno piće koje se pije na svadbi.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-038",
+      "prompt": "Što se radi kad nestane struje?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-039",
+      "prompt": "Navedi jednu stvar koja se posudi i nikad ne vrati.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-040",
+      "prompt": "Što turist prvo kupi u Hrvatskoj?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-041",
+      "prompt": "Navedi jedan slatkiš iz djetinjstva.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-042",
+      "prompt": "Navedi jednu društvenu igru.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-043",
+      "prompt": "Što se nosi na planinarenje?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-044",
+      "prompt": "Kojeg je majstora najteže dobiti?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-045",
+      "prompt": "Koji je mjesec u godini najgori?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-046",
+      "prompt": "Navedi jednu stvar koja se uvijek pokvari u najgorem trenutku.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-047",
+      "prompt": "Navedi jedan hrvatski nacionalni park.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-048",
+      "prompt": "Što ljudi rade u dizalu da izbjegnu razgovor?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-049",
+      "prompt": "Navedi jedan začin.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-050",
+      "prompt": "Navedi jednu marku automobila.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-051",
+      "prompt": "Što se gricka uz utakmicu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-052",
+      "prompt": "Navedi jednu stvar koju svatko čuva u ladici „za svaki slučaj”.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-053",
+      "prompt": "Navedi jednu životinju sa sela.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-054",
+      "prompt": "Što se prvo napravi kad se dođe na plažu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-055",
+      "prompt": "Navedi jednog hrvatskog pjevača ili pjevačicu.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-056",
+      "prompt": "Navedi jedno zanimanje u uniformi.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-057",
+      "prompt": "Što svi kažu kad sjednu u auto koji je stajao na suncu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-058",
+      "prompt": "Koji dio tijela najčešće zaboli?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-059",
+      "prompt": "Što se radi nedjeljom popodne?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-060",
+      "prompt": "Navedi jedan film koji se svake godine vrti za Božić.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-061",
+      "prompt": "Što gost prvo pohvali kad uđe u tuđi stan?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-062",
+      "prompt": "Navedi jednu stvar na koju se svi žale.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-063",
+      "prompt": "Navedi jednu riječ koju Dalmatinci stalno govore.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hd-064",
+      "prompt": "Što se uvijek zaboravi kupiti u dućanu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

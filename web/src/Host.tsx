@@ -1,0 +1,800 @@
+import QRCode from 'qrcode'
+import { useEffect, useState, type CSSProperties, type ReactNode } from 'react'
+import type { HubConnection } from '@microsoft/signalr'
+import { Buddy, Crown, Face, Mark, tint } from './art'
+import { language } from './i18n'
+import { useHub, useMiniOpen, useRemaining } from './hub'
+import { Still } from './draw'
+import { QuestionView } from './QuestionView'
+import { music, setVolume, sounds } from './sound'
+import type { GameConfig, LobbyInfo, PlayerInfo, Snapshot } from './types'
+
+/** How many games a random party gets. */
+const PARTY_SIZE = 6
+const MAX_PARTY = 12 // as many tiles as the menu shows at once
+const MAX_ROUNDS = 10
+
+const TEAMS = 'ABCD'
+
+type HostInfo = { code: string; hostToken: string; lanAddress: string | null; devMode: boolean }
+type Send = (method: string, ...args: unknown[]) => void
+
+const STORAGE_KEY = 'trivia:host'
+const MAX_PLAYERS = 8
+const CORE_PHASES = ['Lobby', 'RoundPick', 'RoundIntro', 'Wager', 'Reveal', 'Scoreboard', 'FinalResults']
+const BETWEEN_GAMES = ['RoundPick', 'Scoreboard', 'FinalResults']
+const JOKER_BADGES: Record<string, string> = { fifty: '50:50', double: '×2', steal: 'krađa', bet: 'oklada' }
+
+export default function Host() {
+  const [info, setInfo] = useState<HostInfo | null>(null)
+  const [panel, setPanel] = useState<'adjust' | null>(null)
+  // Resetting throws the whole game away, so it takes two clicks: the first one only arms the button for a few seconds.
+  const [armed, setArmed] = useState(false)
+  // The final screen has a second page: what the players wrote and drew that the others liked best.
+  const [recap, setRecap] = useState(false)
+  useEffect(() => {
+    if (!armed) return
+    const id = setTimeout(() => setArmed(false), 4000)
+    return () => clearTimeout(id)
+  }, [armed])
+  const { conn, snap, online } = useHub(async c => {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null') as { code: string; hostToken: string } | null
+    const room =
+      (saved && (await c.invoke<HostInfo | null>('RejoinHost', saved.code, saved.hostToken))) ||
+      (await c.invoke<HostInfo>('CreateRoom'))
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ code: room.code, hostToken: room.hostToken }))
+    setInfo(room)
+    return true
+  })
+
+  // Load the round's images while its intro is on screen, so no timer ever waits for a download.
+  const images = snap?.round?.images?.join('|') ?? ''
+  useEffect(() => {
+    for (const image of images ? images.split('|') : []) new Image().src = `/media/${image}`
+  }, [images])
+
+  const volume = snap?.volume
+  useEffect(() => setVolume((volume ?? 100) / 100), [volume])
+
+  // Music: a tune in the menu, a pulse while a question's clock runs.
+  const tune = !snap?.music ? null : snap.phase === 'Lobby' ? 'menu' : snap.deadline != null && !snap.paused && !CORE_PHASES.includes(snap.phase) ? 'tension' : null
+  useEffect(() => music(tune), [tune])
+  useEffect(() => () => music(null), [])
+
+  const phaseNow = snap?.phase
+  useEffect(() => setRecap(false), [phaseNow])
+  useEffect(() => {
+    if (!phaseNow || phaseNow === 'Lobby' || phaseNow === 'RoundIntro') return
+    if (phaseNow === 'Reveal') sounds.reveal()
+    else if (phaseNow === 'RoundPick') sounds.pick()
+    else if (phaseNow === 'Scoreboard') sounds.board()
+    else if (phaseNow === 'FinalResults') sounds.fanfare()
+    else sounds.start()
+  }, [phaseNow])
+
+  if (!snap || !info) return <div className="splash">Spajanje…</div>
+
+  const send: Send = (method, ...args) => void conn?.invoke(method, ...args).catch(console.error)
+  const { phase, players, round, question } = snap
+  const timed = snap.deadline != null
+  const inStep = !CORE_PHASES.includes(phase)
+  const top = Math.max(...players.map(p => p.score))
+
+  return (
+    <div className="host">
+      {phase === 'Lobby' ? (
+        <Lobby snap={snap} info={info} send={send} />
+      ) : (
+        <>
+          {/* Score bug: where the evening is, what is being asked for, and the clock. */}
+          <header className="bug">
+            {round && !BETWEEN_GAMES.includes(phase) ? (
+              <>
+                <span>{round.category}</span>
+                <span>
+                  {round.title}
+                  {phase !== 'RoundIntro' && ` ${round.questionIndex + 1}/${round.questionCount}`}
+                </span>
+                {round.multiplier > 1 && <span className="hot">bodovi ×{round.multiplier}</span>}
+              </>
+            ) : (
+              <span>Tulumator</span>
+            )}
+            {question?.title && <span>{question.title}</span>}
+            {timed && <Clock snap={snap} />}
+          </header>
+
+          <main>
+            {phase === 'RoundIntro' && round && (
+              <div className="intro">
+                <Buddy of={round.id} group={round.category} />
+                <div>
+                  <h1>{round.title}</h1>
+                  <p className="meta">
+                    Igra {round.gameIndex + 1}/{round.gameCount}
+                    {round.multiplier > 1 && ` · bodovi ×${round.multiplier}`}
+                    {round.booster && ` · ${round.booster} je birao i igra za bodove ×${round.boost.toLocaleString('hr')}`}
+                  </p>
+                  {round.intro && <p className="about">{round.intro}</p>}
+                </div>
+              </div>
+            )}
+            {question?.prompt && round && phase !== 'RoundPick' && <OnAir snap={snap} of={round.id} group={round.category} />}
+            {question && <QuestionView key={`${round?.index}-${round?.questionIndex}`} q={question} snap={snap} conn={conn} act={action => send('HostAction', action)} />}
+            {snap.challenge && (
+              <p className="dare">
+                <b>Izazov za: {snap.challenge.player}</b> {snap.challenge.text}
+              </p>
+            )}
+            {phase === 'Scoreboard' && snap.mini && <MiniStrip snap={snap} />}
+            {(phase === 'Scoreboard' || phase === 'FinalResults') && snap.teams && (
+              <p className="teamrow">
+                {snap.teams.map((t, i) => (
+                  <span key={t.team} className={phase === 'FinalResults' && i === 0 ? 'win' : ''}>
+                    {phase === 'FinalResults' && i === 0 && <Crown />}
+                    <b>{t.name}</b>
+                    <u>{t.score}</u>
+                    <small>{t.members.join(', ')}</small>
+                  </span>
+                ))}
+              </p>
+            )}
+            {phase === 'Scoreboard' && <Board players={players} title={`Tablica nakon igre ${round?.title ?? ''}`} />}
+            {phase === 'FinalResults' && recap && (
+              <div className="board hits">
+                <h1>Hitovi večeri</h1>
+                <div className="gallery" style={{ '--n': snap.highlights!.length } as CSSProperties}>
+                  {snap.highlights!.map((hit, i) => (
+                    <figure key={i}>
+                      {hit.strokes ? <Still strokes={hit.strokes} /> : <blockquote>„{hit.text}”</blockquote>}
+                      <figcaption>
+                        <span>{hit.player}</span>
+                        <small>{hit.title}</small>
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            )}
+            {phase === 'FinalResults' && !recap && <Board players={players} title="Konačna tablica" final />}
+            {phase === 'FinalResults' && !recap && !!snap.awards?.length && (
+              <div className="awards">
+                {snap.awards.map(a => (
+                  <div key={a.title} style={{ '--c': a.color } as CSSProperties}>
+                    <b>{a.title}</b>
+                    <span>{a.player}</span>
+                    <small>{a.text}</small>
+                  </div>
+                ))}
+              </div>
+            )}
+
+          </main>
+
+          {/* The players stay on air with their points; the dot fills when the answer is in, and the leader is lit. */}
+          {phase !== 'Scoreboard' && phase !== 'FinalResults' && (
+            <aside className="lineup" style={{ '--n': players.length } as CSSProperties}>
+              <p>
+                Igrači{snap.audience > 0 && ` · publika ${snap.audience}`} <span>{snap.showPoints ? 'bodovi' : `soba ${snap.code}`}</span>
+              </p>
+              {players.map(p => {
+                const reveal = phase === 'Reveal'
+                const lit = reveal ? (p.gain ?? 0) > 0 : p.answered
+                const marked = reveal || p.answered || p.waiting
+                return (
+                  <div key={p.id} className={`${p.connected ? '' : 'offline'} ${marked ? (lit ? 'in' : 'out') : ''} ${snap.showPoints && p.score > 0 && p.score === top ? 'lead' : ''}`}>
+                    <Face avatar={p.avatar} color={p.color} photo={p.photo} />
+                    <span>
+                      {p.name}
+                      {p.jokers.map(j => (
+                        <em key={j}>{JOKER_BADGES[j]}</em>
+                      ))}
+                      {p.streak >= 3 && <em className="hot">niz {p.streak}</em>}
+                      {p.fans > 0 && <em className="fans">navija {p.fans}</em>}
+                    </span>
+                    {snap.showPoints && (
+                      <u>
+                        {reveal && !!p.gain && <small className={p.gain < 0 ? 'loss' : ''}>{p.gain > 0 ? `+${p.gain}` : p.gain}</small>}
+                        {p.score}
+                      </u>
+                    )}
+                    {marked && <b aria-label={reveal ? (lit ? 'osvojio bodove' : 'bez bodova') : lit ? 'odgovor je stigao' : 'čekamo odgovor'} />}
+                  </div>
+                )
+              })}
+            </aside>
+          )}
+        </>
+      )}
+
+      {/* The way back in for a phone that dropped out: the same address, the same name. */}
+      {phase !== 'Lobby' && (
+        <div className="rejoin">
+          <Qr url={joinUrl(info, snap.code)} />
+          <span>
+            Soba <b>{snap.code}</b>
+          </span>
+        </div>
+      )}
+
+      <nav className="controls" aria-label="Kontrole voditelja">
+        {phase === 'Lobby' ? (
+          <>
+            {players.some(p => p.score !== 0) && <button onClick={() => send('ClearScores')}>Bodovi na nulu</button>}
+          </>
+        ) : (
+          <button className="primary" disabled={snap.paused} onClick={() => send('NextStep')}>
+            {timed ? 'Završi korak' : phase === 'FinalResults' || (phase === 'Scoreboard' && snap.single) ? 'Natrag u izbornik' : 'Dalje'}
+          </button>
+        )}
+        {phase === 'FinalResults' && <button onClick={() => send('Again')}>Još jednom, iste igre</button>}
+        {phase === 'FinalResults' && !!snap.highlights?.length && <button onClick={() => setRecap(!recap)}>{recap ? 'Konačna tablica' : 'Hitovi večeri'}</button>}
+        {timed && <button onClick={() => send('Pause')}>{snap.paused ? 'Nastavi' : 'Pauza'}</button>}
+        {(inStep || phase === 'Wager') && <button onClick={() => send('Skip')}>Preskoči pitanje</button>}
+        {phase !== 'Lobby' && <button onClick={() => setPanel(panel === 'adjust' ? null : 'adjust')}>Bodovi ±</button>}
+        {phase !== 'Lobby' && phase !== 'FinalResults' && (
+          <button
+            className={armed ? 'danger' : ''}
+            onClick={() => {
+              if (armed) send('Reset')
+              setArmed(!armed)
+            }}
+          >
+            {armed ? 'Sigurno? Klikni opet' : 'Resetiraj igru'}
+          </button>
+        )}
+        {/* Hides the browser around the game; Esc brings it back. */}
+        <button onClick={() => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen())}>Cijeli zaslon</button>
+        {info.devMode && (
+          <button disabled={players.length >= MAX_PLAYERS} onClick={() => send('AddBot')}>
+            + Bot
+          </button>
+        )}
+      </nav>
+
+      {panel === 'adjust' && phase !== 'Lobby' && (
+        <div className="panel adjust" role="dialog" aria-label="Ručna korekcija bodova">
+          {players.map(p => (
+            <div key={p.id}>
+              <span className="dot" style={{ background: p.color }} />
+              <span className="name">{p.name}</span>
+              <b>{p.score}</b>
+              <button onClick={() => send('AdjustScore', p.id, -100)}>−100</button>
+              <button onClick={() => send('AdjustScore', p.id, 100)}>+100</button>
+            </div>
+          ))}
+          <button onClick={() => setPanel(null)}>Zatvori</button>
+        </div>
+      )}
+
+      <Reactions conn={conn} />
+      {snap.paused && <div className="overlay">Pauza</div>}
+      {!online && <div className="toast">Veza je prekinuta, spajam se ponovno…</div>}
+    </div>
+  )
+}
+
+/** The reflex mini-game while the table is up: the phones get a button that opens after a few seconds. */
+function MiniStrip({ snap }: { snap: Snapshot }) {
+  const open = useMiniOpen(snap)
+  const mini = snap.mini!
+  useEffect(() => {
+    if (open && !mini.winner) sounds.go()
+  }, [open])
+  return (
+    <p className={`dare mini ${open && !mini.winner ? 'go' : ''}`}>
+      <b>Brzi prsti</b>
+      {mini.winner ? `${mini.winner} je bio najbrži: +${mini.bonus}` : open ? 'SAD! Dodirni gumb na mobitelu!' : `Čekaj znak… tko prvi dodirne gumb na mobitelu, dobiva ${mini.bonus}. Tko dirne prerano, ispada.`}
+    </p>
+  )
+}
+
+/** The character over the question card: nervous in the last five seconds, hops at the reveal. */
+function OnAir({ snap, of, group }: { snap: Snapshot; of: string; group: string }) {
+  const remaining = useRemaining(snap)
+  const low = remaining != null && remaining <= 5000 && !snap.paused
+  return <Buddy of={of} group={group} mood={snap.phase === 'Reveal' ? 'reveal' : low ? 'low' : undefined} />
+}
+
+/** Where phones join. The TV usually runs on localhost, which phones cannot reach, so point them at the laptop's LAN address. */
+function joinOrigin(info: HostInfo) {
+  const local = ['localhost', '127.0.0.1'].includes(location.hostname)
+  return local && info.lanAddress ? `${location.protocol}//${info.lanAddress}${location.port ? `:${location.port}` : ''}` : location.origin
+}
+// The link says which language the room speaks, so a phone shows the right one before it has joined.
+const joinUrl = (info: HostInfo, code: string) => `${joinOrigin(info)}/play?room=${code}${language() === 'en' ? '&lang=en' : ''}`
+
+const MODES = [
+  ['mix', 'Remix party', 'Nasumične igre. Ti biraš koliko igara i koliko rundi.'],
+  ['custom', 'Custom party', 'Sam složi koje će se igre igrati.'],
+  ['single', 'Single party', 'Odaberi jednu igru i odmah je igraj.'],
+  ['options', 'Postavke', 'Sat, duljina igara, bodovi, supermoći i zvuk.'],
+] as const
+type View = 'home' | 'mix' | 'custom' | 'single' | 'options'
+
+/** The main menu: four choices under the title, and behind three of them the games to pick from. */
+function Lobby({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Send }) {
+  const [view, setView] = useState<View>('home')
+  // The games of the party being put together, in order (mix and custom).
+  const [picked, setPicked] = useState<string[]>([])
+  // The game under the pointer is explained in the strip below the tiles.
+  const [hover, setHover] = useState<string | null>(null)
+  const [tab, setTab] = useState('')
+  // Remix party: questions in every game; 0 leaves each game its own length.
+  const [rounds, setRounds] = useState(0)
+  const origin = joinOrigin(info)
+  const url = joinUrl(info, snap.code)
+  const leader = snap.players.find(p => p.leader)
+  const menu = snap.menu ?? []
+  const partyProblem = snap.lobby?.partyProblem
+  const shown = menu.find(g => g.id === hover)
+  // One tab per shelf: the two party shelves, then the quiz categories.
+  const groups = [...new Set(menu.map(g => g.group))]
+  const group = groups.includes(tab) ? tab : (groups[0] ?? '')
+  const title = (id: string) => menu.find(g => g.id === id)?.title
+
+  const ready = menu.filter(g => !g.problem).map(g => g.id)
+  const mostGames = Math.min(MAX_PARTY, ready.length)
+  /** Deals a party of that many games: the ones kept stay, the rest are drawn at random. */
+  const deal = (count: number, keep: string[] = []) => {
+    const rest = ready.filter(id => !keep.includes(id))
+    for (let i = rest.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[rest[i], rest[j]] = [rest[j], rest[i]]
+    }
+    setPicked([...keep, ...rest].slice(0, Math.max(1, Math.min(count, mostGames))))
+  }
+  const shuffle = () => deal(picked.length || PARTY_SIZE)
+  const open = (mode: (typeof MODES)[number][0]) => {
+    if (mode === 'mix') deal(PARTY_SIZE)
+    else setPicked([])
+    setTab('') // every choice opens on the first shelf
+    setView(mode)
+  }
+  const start = (ids: string[]) => {
+    send('Play', ids, view === 'mix' ? rounds : 0)
+    setView('home')
+    setPicked([])
+  }
+  // Nobody in the room yet: the games are there to look at, not to start.
+  const empty = snap.players.length === 0
+  const click = (id: string) => {
+    if (view === 'single') empty || start([id])
+    else setPicked(picked.includes(id) ? picked.filter(x => x !== id) : [...picked, id])
+  }
+  // Roughly how long the party being put together takes: every question with its reveal, plus the intro and the table
+  // of each game, plus the finale.
+  const minutes = Math.max(
+    1,
+    Math.round(
+      picked.reduce((sum, id) => {
+        const game = menu.find(g => g.id === id)
+        return game ? sum + (view === 'mix' && rounds > 0 ? rounds : game.questions) * game.questionSeconds + 45 : sum
+      }, picked.length > 1 && snap.lobby?.config.finale ? 150 : 0) / 60,
+    ),
+  )
+  const tiles = view === 'mix' ? picked.map(id => menu.find(g => g.id === id)).filter(g => g != null) : menu.filter(g => g.group === group)
+
+  return (
+    <main className="lobby">
+      <section className="menu">
+        {view === 'home' ? (
+          <>
+            <div className="hero">
+              <h1>Tulumator</h1>
+              <Crew snap={snap} send={send} />
+            </div>
+            <div className="modes">
+              {MODES.map(([mode, name, about]) => (
+                <button key={mode} className="mode" style={tint(`mode-${mode}`)} onClick={() => open(mode)}>
+                  <Mark of={`mode-${mode}`} />
+                  <b>{name}</b>
+                  <span>{about}</span>
+                </button>
+              ))}
+            </div>
+          </>
+        ) : view === 'options' ? (
+          <>
+            <div className="subhead">
+              <button onClick={() => setView('home')}>Natrag</button>
+              <h1>Postavke</h1>
+            </div>
+            {snap.lobby && <Setup lobby={snap.lobby} send={send} />}
+          </>
+        ) : (
+          <>
+            <div className="subhead">
+              <button onClick={() => setView('home')}>Natrag</button>
+              <h1>{MODES.find(m => m[0] === view)![1]}</h1>
+              {view === 'mix' && <button onClick={shuffle}>Promiješaj</button>}
+              {view !== 'single' && picked.length > 0 && <span className="eta">oko {minutes} min</span>}
+              {view !== 'single' && (
+                <button className="go" disabled={picked.length === 0 || !!partyProblem || empty} onClick={() => start(picked)}>
+                  Pokreni ({picked.length})
+                </button>
+              )}
+            </div>
+            {view === 'mix' && (
+              <div className="dials">
+                <Dial label="Broj igara" value={picked.length} min={1} max={mostGames} set={n => deal(n, picked)} />
+                <Dial label="Rundi po igri" value={rounds} min={0} max={MAX_ROUNDS} zero="kako igra kaže" set={setRounds} />
+              </div>
+            )}
+            {/* Picking games: the shelves down the left, each with the mark of its category, and its games beside. */}
+            <div className={view === 'mix' ? 'deck' : 'deck picker'}>
+            {view !== 'mix' && (
+              <div className="shelves" role="tablist">
+                {groups.map(name => {
+                  const count = picked.filter(id => menu.find(g => g.id === id)?.group === name).length
+                  return (
+                    <button key={name} role="tab" aria-selected={name === group} className={name === group ? 'on' : ''} style={tint(name, name)} onClick={() => setTab(name)}>
+                      <span className="chip">
+                        <Mark of={name} group={name} />
+                      </span>
+                      <span>{name}</span>
+                      {count > 0 && <i>{count}</i>}
+                    </button>
+                  )
+                })}
+              </div>
+            )}
+            <div className="tiles">
+              {tiles.map(g => {
+                const place = view === 'single' ? -1 : picked.indexOf(g.id)
+                return (
+                  <button
+                    key={g.id}
+                    className={`tile ${place >= 0 ? 'on' : ''}`}
+                    style={tint(g.id, g.group)}
+                    disabled={!!g.problem}
+                    onClick={() => click(g.id)}
+                    onMouseEnter={() => setHover(g.id)}
+                    onMouseLeave={() => setHover(null)}
+                    onFocus={() => setHover(g.id)}
+                    onBlur={() => setHover(null)}
+                  >
+                    <Buddy of={g.id} group={g.group} />
+                    {place >= 0 && <i>{place + 1}</i>}
+                    {g.problem ? <small>{g.problem}</small> : g.mode === 'pairs' && <em>u parovima</em>}
+                    <b>{g.title}</b>
+                  </button>
+                )
+              })}
+            </div>
+            </div>
+            <div className="sheet info">
+              {shown ? (
+                <>
+                  <h2>{shown.title}</h2>
+                  <p>{shown.intro}</p>
+                </>
+              ) : empty ? (
+                <>
+                  <h2>Još nema igrača</h2>
+                  <p>Igre možeš razgledati. Pokrenuti se mogu čim se netko spoji mobitelom.</p>
+                </>
+              ) : view === 'single' ? (
+                <>
+                  <h2>Jedna igra</h2>
+                  <p>Klikni igru i ona odmah kreće{leader ? `. ${leader.name} kao kapetan to može i na mobitelu` : ''}. Bodovi ostaju za sljedeću igru.</p>
+                </>
+              ) : view === 'custom' && picked.length > 0 && !partyProblem ? (
+                <>
+                  {/* The party so far, in playing order; a click throws a game out. */}
+                  <h2>Redom</h2>
+                  <ol className="order">
+                    {picked.map((id, i) => (
+                      <li key={id}>
+                        <button style={tint(id, menu.find(g => g.id === id)?.group)} title="Izbaci iz partyja" onClick={() => click(id)}>
+                          <i>{i + 1}</i>
+                          <span>{title(id)}</span>
+                        </button>
+                      </li>
+                    ))}
+                  </ol>
+                </>
+              ) : (
+                <>
+                  <h2>Party</h2>
+                  <p>
+                    {partyProblem
+                      ? `Timski party još ne može krenuti: ${partyProblem}. Timovi se biraju na mobitelu.`
+                      : picked.length
+                      ? `Prva je ${title(picked[0])}, a svaku sljedeću bira tko je zadnji. Bodovi kreću od nule i zbrajaju se.`
+                      : 'Klikni igre koje želiš, s bilo koje police, pa „Pokreni”.'}
+                    {view === 'mix' && picked.length > 0 && ' Klik na igru je izbacuje.'}
+                    {view === 'mix' && rounds > 0 && ' Igra koja nema toliko pitanja traje kraće.'}
+                  </p>
+                </>
+              )}
+            </div>
+          </>
+        )}
+      </section>
+      <aside className="sheet door">
+        <Qr url={url} />
+        <p>Skeniraj ili otvori</p>
+        <p className="url">{origin.replace(/^https?:\/\//, '')}/play</p>
+        <p>Kod sobe</p>
+        <p className="code">{snap.code}</p>
+        {/* An empty room shows how to get in instead of who won last time: there is room for one of the two. */}
+        {!empty && snap.lobby?.hall?.last && (
+          <p className="hall">
+            Zadnji party: <b>{snap.lobby.hall.last.winner}</b>
+            {snap.lobby.hall.wins[0] && ` · najviše pobjeda: ${snap.lobby.hall.wins.map(w => `${w.name} ${w.wins}`).join(', ')}`}
+          </p>
+        )}
+        {empty && <p className="help">Stranica se ne otvara? Mobitel mora biti na istom Wi-Fi-ju, a Windows vatrozid mora dopustiti igru na privatnim mrežama.</p>}
+        <p className="plan">
+          Igrača: {snap.players.length}/{MAX_PLAYERS}
+          {snap.audience > 0 && ` · publika: ${snap.audience}`}
+        </p>
+      </aside>
+    </main>
+  )
+}
+
+/** A number set with minus and plus. The lowest value can carry a word instead of the number. */
+function Dial({ label, value, min, max, zero, set }: { label: string; value: number; min: number; max: number; zero?: string; set: (n: number) => void }) {
+  return (
+    <span className="dial">
+      {label}
+      <button aria-label={`${label}: manje`} disabled={value <= min} onClick={() => set(value - 1)}>
+        −
+      </button>
+      <b aria-live="polite">{zero && value === min ? zero : value}</b>
+      <button aria-label={`${label}: više`} disabled={value >= max} onClick={() => set(value + 1)}>
+        +
+      </button>
+    </span>
+  )
+}
+
+/** Who is in the room, with their faces, teams and points. Everybody carries a small button that takes them out again. */
+function Crew({ snap, send }: { snap: Snapshot; send: Send }) {
+  return (
+    <div className="crew">
+      {snap.players.map(p => (
+        <span key={p.id} className={p.connected ? '' : 'offline'}>
+          <Face avatar={p.avatar} color={p.color} photo={p.photo} />
+          {p.name}
+          {p.score !== 0 && <b>{p.score}</b>}
+          {p.leader && <em>kapetan</em>}
+          {p.team != null && <em>Tim {TEAMS[p.team]}</em>}
+          <button aria-label={`Makni ${p.name}`} title="Makni iz sobe" onClick={() => send('RemovePlayer', p.id)}>
+            ×
+          </button>
+        </span>
+      ))}
+      {snap.players.length === 0 && <span className="wait">Čekamo prve igrače…</span>}
+    </div>
+  )
+}
+
+/**
+ * Settings, as a page of the menu: the topics down the left as big bars, each saying how things stand, and the topic
+ * that is open on the right.
+ */
+function Setup({ lobby, send }: { lobby: LobbyInfo; send: Send }) {
+  const { config } = lobby
+  const [tab, setTab] = useState('pace')
+  const update = (patch: Partial<GameConfig>) => send('Configure', { ...config, ...patch })
+  const SPEED = ['Opušteno', 'Normalno', 'Brzo']
+  const LENGTH = ['Kratko', 'Normalno', 'Dugo']
+  type Toggle = [keyof GameConfig, string, string, boolean?]
+  const points: Toggle[] = [
+    ['scores', 'Igra se na bodove', 'Bez toga nema tablica, samo zabava.'],
+    ['phonePoints', 'Bodovi na mobitelu', 'Svatko vidi svoje bodove na mobitelu.', !config.scores],
+  ]
+  const flow: Toggle[] = [
+    ['finale', 'Brzo finale', 'Deset kratkih pitanja za dvostruke bodove.'],
+    ['teams', 'Timski party', 'Bodovi tima su prosjek njegovih igrača.'],
+  ]
+  // Off in a new room, so a first evening has little to learn. Each adds something to keep track of.
+  const extras: Toggle[] = [
+    ['jokers', 'Supermoći i oklade', '50:50, dvostruki bodovi, krađa i oklade.'],
+    ['finalWager', 'Ulog na kraju', 'Prije zadnjeg pitanja ulažeš do pola bodova.'],
+    ['voteNext', 'Glasanje za igru', 'Svaki drugi put sljedeću igru biraju svi.'],
+    ['mini', 'Brzi prsti', 'Uz tablicu: tko prvi dodirne gumb, dobiva 100.'],
+  ]
+  const on = (toggles: Toggle[]) => toggles.filter(([key]) => config[key]).length
+  const dares = config.challenges?.length ?? 0
+  const english = config.language === 'en'
+  // Every topic: its colour, its name, and how things stand there right now.
+  const topics: [string, string, string, ReactNode][] = [
+    ['pace', '#e0218a', 'Tempo', <>Sat: {SPEED[config.speed]}, igre: {LENGTH[config.length]}</>],
+    ['points', '#0a8fd6', 'Bodovi', config.scores ? 'Igra se na bodove' : 'Samo zabava'],
+    ['flow', '#087f55', 'Tijek partyja', <>{config.finale ? 'S finalom' : 'Bez finala'}{config.teams && ', u timovima'}</>],
+    ['extras', '#c2255c', 'Dodaci', on(extras) ? <>{on(extras)} od 4 uključeno</> : 'Sve isključeno'],
+    ['sound', '#3b3350', 'Zvuk', <>{config.volume ? `${config.volume} %` : 'isključen'}{config.music ? ', s glazbom' : ', bez glazbe'}</>],
+    ['dares', '#e8590c', 'Izazovi', dares ? <>{dares} vlastitih</> : 'Ugrađeni izazovi'],
+    ['lang', '#7a3ff2', 'Jezik', english ? 'English' : 'Hrvatski'],
+  ]
+  const pick = (key: 'speed' | 'length', label: string, hint: string, names: string[]) => (
+    <div className="row" role="group" aria-label={label}>
+      <span>
+        <b>{label}</b>
+        <small>{hint}</small>
+      </span>
+      <span className="seg">
+        {names.map((name, i) => (
+          <button key={name} className={config[key] === i ? 'on' : ''} aria-pressed={config[key] === i} onClick={() => update({ [key]: i })}>
+            {name}
+          </button>
+        ))}
+      </span>
+    </div>
+  )
+  const toggle = ([key, label, hint, disabled]: Toggle) => (
+    <button key={key} className="row" role="switch" aria-checked={!!config[key]} disabled={disabled} onClick={() => update({ [key]: !config[key] })}>
+      <span>
+        <b>{label}</b>
+        <small>{hint}</small>
+      </span>
+      <i className="knob" />
+    </button>
+  )
+  return (
+    <div className="settings">
+      <nav role="tablist">
+        {topics.map(([id, color, name, state]) => (
+          <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? 'on' : ''} style={{ '--c': color } as CSSProperties} onClick={() => setTab(id)}>
+            <b>{name}</b>
+            <small>{state}</small>
+          </button>
+        ))}
+      </nav>
+      <section key={tab} className="sheet" role="tabpanel">
+        <h2>{topics.find(topic => topic[0] === tab)![2]}</h2>
+        {tab === 'pace' && (
+          <>
+            {pick('speed', 'Sat', 'Koliko vremena ima svako pitanje.', SPEED)}
+            {pick('length', 'Duljina igara', 'Koliko pitanja ima jedna igra.', LENGTH)}
+          </>
+        )}
+        {tab === 'points' && points.map(toggle)}
+        {tab === 'flow' && flow.map(toggle)}
+        {tab === 'extras' && (
+          <>
+            <p className="lead">Za ekipu koja igru već zna. Svaki dodatak donosi još nešto na što treba paziti.</p>
+            {extras.map(toggle)}
+          </>
+        )}
+        {tab === 'sound' && (
+          <>
+            <label className="row">
+              <span>
+                <b>Glasnoća</b>
+                <small>Zvukovi igre na TV-u.</small>
+              </span>
+              <input type="range" min={0} max={100} step={10} value={config.volume} onChange={e => update({ volume: Number(e.target.value) })} />
+              <em>{config.volume ? `${config.volume} %` : 'isključen'}</em>
+            </label>
+            {toggle(['music', 'Glazba', 'Melodija u izborniku i tiha podloga dok sat teče.'])}
+          </>
+        )}
+        {tab === 'dares' && (
+          <label className="dares">
+            <small>Svaki u svom retku. Prazno: ugrađeni izazovi.</small>
+            <textarea
+              maxLength={3000}
+              defaultValue={(config.challenges ?? []).join('\n')}
+              placeholder="npr. Sljedeću igru igraj stojeći."
+              onBlur={e => update({ challenges: e.target.value.split('\n').map(line => line.trim()).filter(Boolean) })}
+            />
+          </label>
+        )}
+        {tab === 'lang' && (
+          <>
+            <div className="row" role="group" aria-label="Jezik igre">
+              <span>
+                <b>Jezik igre</b>
+                <small>Mijenja jezik ekrana i pitanja. Nekoliko igara postoji samo na hrvatskom.</small>
+              </span>
+              <span className="seg">
+                {(
+                  [
+                    ['hr', 'Hrvatski'],
+                    ['en', 'English'],
+                  ] as const
+                ).map(([code, name]) => (
+                  <button key={code} lang={code} className={(english ? 'en' : 'hr') === code ? 'on' : ''} aria-pressed={(english ? 'en' : 'hr') === code} onClick={() => update({ language: code })}>
+                    {name}
+                  </button>
+                ))}
+              </span>
+            </div>
+          </>
+        )}
+      </section>
+    </div>
+  )
+}
+
+/** Emoji sent from the phones, flying up across the TV with the sender's name. */
+function Reactions({ conn }: { conn: HubConnection | null }) {
+  const [items, setItems] = useState<{ id: number; emoji: string; name: string; left: number }[]>([])
+  useEffect(() => {
+    if (!conn) return
+    let next = 0
+    const add = (reaction: { emoji: string; name: string }) => {
+      const id = next++
+      setItems(list => [...list.slice(-24), { id, emoji: reaction.emoji, name: reaction.name, left: 6 + Math.random() * 62 }])
+      setTimeout(() => setItems(list => list.filter(item => item.id !== id)), 3200)
+      sounds.pop()
+    }
+    conn.on('reaction', add)
+    return () => conn.off('reaction', add)
+  }, [conn])
+  return (
+    <div className="reactions" aria-hidden>
+      {items.map(item => (
+        <span key={item.id} style={{ left: `${item.left}%` }}>
+          {item.emoji}
+          <small>{item.name}</small>
+        </span>
+      ))}
+    </div>
+  )
+}
+
+function Qr({ url }: { url: string }) {
+  const [src, setSrc] = useState('')
+  useEffect(() => {
+    QRCode.toDataURL(url, { margin: 1, width: 720 }).then(setSrc)
+  }, [url])
+  return src ? <img className="qr" src={src} alt={`QR kod za ${url}`} /> : <div className="qr" />
+}
+
+/** The match clock in the score bug. It changes in place; the last five seconds turn it red and tick. */
+function Clock({ snap }: { snap: Snapshot }) {
+  const seconds = Math.ceil((useRemaining(snap) ?? 0) / 1000)
+  const paused = snap.paused
+  useEffect(() => {
+    if (seconds > 0 && seconds <= 5 && !paused) sounds.tick()
+  }, [seconds, paused])
+  return (
+    <span className={`clock ${seconds <= 5 ? 'low' : ''}`}>
+      {Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}
+    </span>
+  )
+}
+
+function Board({ players, title, final }: { players: PlayerInfo[]; title: string; final?: boolean }) {
+  // Start from the standings before this question, then let the rows slide to where they are now.
+  const [settled, setSettled] = useState(false)
+  useEffect(() => {
+    const id = setTimeout(() => setSettled(true), 900)
+    return () => clearTimeout(id)
+  }, [])
+  const shown = (p: PlayerInfo) => (settled ? p.score : p.score - (p.gain ?? 0))
+  const order = [...players].sort((a, b) => shown(b) - shown(a))
+  // Equal points share a place: two players on 1200 are both second.
+  const rank = (p: PlayerInfo) => 1 + players.filter(other => shown(other) > shown(p)).length
+  const top = Math.max(1, ...players.map(shown))
+  return (
+    <div className="board">
+      <h1>{title}</h1>
+      <ol style={{ '--n': players.length, height: `calc(var(--row) * ${players.length})` } as CSSProperties}>
+        {players.map(p => {
+          const place = order.indexOf(p)
+          return (
+            <li key={p.id} className={final && rank(p) === 1 ? 'winner' : ''} style={{ transform: `translateY(calc(var(--row) * ${place}))` }}>
+              <span className="rank">{rank(p)}.</span>
+              <span className="lane">
+                <span className="bar" style={{ background: p.color, width: `${25 + (75 * Math.max(0, shown(p))) / top}%` }}>
+                  {final && rank(p) === 1 && settled && <Crown />}
+                  <Face avatar={p.avatar} color={p.color} photo={p.photo} />
+                  {p.name}
+                </span>
+              </span>
+              <span className={`gain ${(p.gain ?? 0) < 0 ? 'loss' : ''}`}>{p.gain ? (p.gain > 0 ? `+${p.gain}` : p.gain) : ''}</span>
+              <span className="score">{shown(p)}</span>
+            </li>
+          )
+        })}
+      </ol>
+    </div>
+  )
+}

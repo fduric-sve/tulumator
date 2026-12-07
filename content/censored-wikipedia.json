@@ -1,0 +1,665 @@
+{
+  "roundType": "text-guess",
+  "id": "censored-wikipedia",
+  "category": "Internet i riječi",
+  "title": "Cenzurirana Wikipedia",
+  "intro": "Uvod članka sa zacrnjenim riječima. O čemu je članak?",
+  "timeLimitSeconds": 35,
+  "questions": [
+    {
+      "id": "cw-001",
+      "prompt": "████ je glavni i najveći grad Francuske, smješten na rijeci Seini.",
+      "image": null,
+      "answer": "Pariz",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-002",
+      "prompt": "████ je fizičar rođen 1879. u Njemačkoj, najpoznatiji po teoriji relativnosti.",
+      "image": null,
+      "answer": "Albert Einstein",
+      "accepted": [
+        "einstein"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-003",
+      "prompt": "████ je najviši planinski vrh na Zemlji, na granici Nepala i Kine.",
+      "image": null,
+      "answer": "Mount Everest",
+      "accepted": [
+        "everest",
+        "čomolungma"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-004",
+      "prompt": "████ je talijansko jelo od tankog tijesta s umakom od rajčice i sirom, pečeno u krušnoj peći.",
+      "image": null,
+      "answer": "Pizza",
+      "accepted": [
+        "pica"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-005",
+      "prompt": "████ je velika mačka prepoznatljiva po grivi mužjaka, često zvana kraljem životinja.",
+      "image": null,
+      "answer": "Lav",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "cw-006",
+      "prompt": "████ je glavni i najveći grad Hrvatske, smješten podno ████ na rijeci Savi.",
+      "image": null,
+      "answer": "Zagreb",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-007",
+      "prompt": "████ je izumitelj rođen 1856. u Smiljanu, zaslužan za razvoj izmjenične struje.",
+      "image": null,
+      "answer": "Nikola Tesla",
+      "accepted": [
+        "tesla"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-008",
+      "prompt": "████ je grad na jugu Hrvatske, poznat po zidinama i kao nekadašnje središte ████ Republike.",
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-009",
+      "prompt": "████ je hrvatski nogometaš rođen 1985. u ████, dobitnik Zlatne lopte 2018.",
+      "image": null,
+      "answer": "Luka Modrić",
+      "accepted": [
+        "modrić",
+        "modric",
+        "luka modric"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-010",
+      "prompt": "████ su najstariji hrvatski nacionalni park, poznat po šesnaest jezera povezanih slapovima.",
+      "image": null,
+      "answer": "Plitvička jezera",
+      "accepted": [
+        "plitvice",
+        "nacionalni park plitvička jezera"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-011",
+      "prompt": "████ je modni dodatak koji se veže oko vrata, a ime duguje Hrvatima.",
+      "image": null,
+      "answer": "Kravata",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-012",
+      "prompt": "████ je britanski putnički brod koji je 1912. na prvom putovanju udario u ████ i potonuo.",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "titanik",
+        "rms titanic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-013",
+      "prompt": "████ je jedini prirodni satelit Zemlje, na koji je čovjek prvi put kročio 1969.",
+      "image": null,
+      "answer": "Mjesec",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-014",
+      "prompt": "████ je napitak od prženih i mljevenih sjemenki istoimene biljke, bogat kofeinom.",
+      "image": null,
+      "answer": "Kava",
+      "accepted": [
+        "kafa"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-015",
+      "prompt": "████ je momčadski sport u kojem dvije ekipe od jedanaest igrača pokušavaju ubaciti loptu u suparnička vrata.",
+      "image": null,
+      "answer": "Nogomet",
+      "accepted": [
+        "fudbal"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-016",
+      "prompt": "████ je pasmina pasa bijele dlake s crnim ili smeđim točkama, nazvana po hrvatskoj regiji.",
+      "image": null,
+      "answer": "Dalmatinac",
+      "accepted": [
+        "dalmatiner",
+        "dalmatinski pas"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-017",
+      "prompt": "████ je željezna konstrukcija visoka oko 330 metara, podignuta u ████ za Svjetsku izložbu 1889.",
+      "image": null,
+      "answer": "Eiffelov toranj",
+      "accepted": [
+        "eiffel",
+        "ajfelov toranj"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-018",
+      "prompt": "████ je talijanski renesansni slikar i izumitelj, autor „Mona Lise” i „Posljednje večere”.",
+      "image": null,
+      "answer": "Leonardo da Vinci",
+      "accepted": [
+        "da vinci",
+        "leonardo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-019",
+      "prompt": "████ je engleski dramatičar rođen 1564., autor „Hamleta” i „Romea i Julije”.",
+      "image": null,
+      "answer": "William Shakespeare",
+      "accepted": [
+        "shakespeare",
+        "šekspir"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-020",
+      "prompt": "████ su skupina gmazova koja je milijunima godina vladala kopnom, a izumrla je prije oko 66 milijuna godina.",
+      "image": null,
+      "answer": "Dinosauri",
+      "accepted": [
+        "dinosaur",
+        "dinosaurusi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-021",
+      "prompt": "████ je amfiteatar u središtu Rima, dovršen 80. godine, u kojem su se održavale gladijatorske borbe.",
+      "image": null,
+      "answer": "Koloseum",
+      "accepted": [
+        "kolosej",
+        "colosseum",
+        "colosseo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-022",
+      "prompt": "████ je rimski amfiteatar u Istri iz 1. stoljeća, danas pozornica koncerata i filmskog festivala.",
+      "image": null,
+      "answer": "Pulska Arena",
+      "accepted": [
+        "arena u puli",
+        "arena",
+        "amfiteatar u puli",
+        "pulski amfiteatar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-023",
+      "prompt": "████ su međunarodno sportsko natjecanje koje se održava svake četiri godine; prvo moderno izdanje bilo je 1896. u Ateni.",
+      "image": null,
+      "answer": "Olimpijske igre",
+      "accepted": [
+        "olimpijada",
+        "ljetne olimpijske igre",
+        "oi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-024",
+      "prompt": "████ je američki pjevač i plesač poznat kao „kralj popa”, proslavljen „mjesečevim hodom”.",
+      "image": null,
+      "answer": "Michael Jackson",
+      "accepted": [
+        "jackson",
+        "majkl džekson"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-025",
+      "prompt": "████ je dio Sredozemnog mora između Apeninskog i Balkanskog poluotoka.",
+      "image": null,
+      "answer": "Jadransko more",
+      "accepted": [
+        "jadran"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-026",
+      "prompt": "████ je dodatak jelima iz Koprivnice, na tržištu od 1959., koji je razvio tim Zlate Bartl.",
+      "image": null,
+      "answer": "Vegeta",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-027",
+      "prompt": "████ je najveći planet Sunčeva sustava, plinoviti div prepoznatljiv po Velikoj crvenoj pjegi.",
+      "image": null,
+      "answer": "Jupiter",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-028",
+      "prompt": "████ je rijeka koja izvire u Sloveniji, protječe kroz Zagreb i u Beogradu se ulijeva u Dunav.",
+      "image": null,
+      "answer": "Sava",
+      "accepted": [
+        "rijeka sava"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-029",
+      "prompt": "████ je planina na granici Hrvatske i Bosne i Hercegovine s najvišim hrvatskim vrhom, visokim 1831 metar.",
+      "image": null,
+      "answer": "Dinara",
+      "accepted": [
+        "sinjal"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-030",
+      "prompt": "████ je najveći grad Dalmacije, nastao u palači i oko palače rimskog cara ████.",
+      "image": null,
+      "answer": "Split",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-031",
+      "prompt": "████ je grad na Kvarneru, na ušću Rječine, i najveća hrvatska luka.",
+      "image": null,
+      "answer": "Rijeka",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-032",
+      "prompt": "████ je grad na ušću Vuke u Dunav, čiji je simbol ratom oštećeni vodotoranj.",
+      "image": null,
+      "answer": "Vukovar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-033",
+      "prompt": "████ je slatki namaz od lješnjaka i kakaa talijanske tvrtke Ferrero.",
+      "image": null,
+      "answer": "Nutella",
+      "accepted": [
+        "nutela"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-034",
+      "prompt": "████ je društvena mreža koju je 2004. na Harvardu pokrenuo Mark ████.",
+      "image": null,
+      "answer": "Facebook",
+      "accepted": [
+        "fejs",
+        "fejsbuk"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-035",
+      "prompt": "████ je internetska enciklopedija slobodnog sadržaja, pokrenuta 2001., koju pišu i uređuju volonteri.",
+      "image": null,
+      "answer": "Wikipedija",
+      "accepted": [
+        "wikipedia"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-036",
+      "prompt": "████ je serija od sedam romana J. K. Rowling o dječaku čarobnjaku i školi ████.",
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [
+        "hari poter"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-037",
+      "prompt": "████ je društvena igra u kojoj igrači kupuju ulice, grade kuće i hotele te jedni drugima naplaćuju najam.",
+      "image": null,
+      "answer": "Monopoly",
+      "accepted": [
+        "monopol"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-038",
+      "prompt": "████ je igra za dvoje na ploči sa 64 polja, u kojoj je cilj matirati protivničkog kralja.",
+      "image": null,
+      "answer": "Šah",
+      "accepted": [
+        "sah"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-039",
+      "prompt": "████ je skladatelj rođen 1756. u Salzburgu, autor „Čarobne frule” i „Male noćne muzike”.",
+      "image": null,
+      "answer": "Wolfgang Amadeus Mozart",
+      "accepted": [
+        "mozart"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-040",
+      "prompt": "████ je nizozemski slikar, autor „Suncokreta” i „Zvjezdane noći”, poznat i po tome što si je odrezao dio uha.",
+      "image": null,
+      "answer": "Vincent van Gogh",
+      "accepted": [
+        "van gogh"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-041",
+      "prompt": "████ je francuski vojskovođa i car rođen 1769. na Korzici, konačno poražen kod Waterlooa.",
+      "image": null,
+      "answer": "Napoleon Bonaparte",
+      "accepted": [
+        "napoleon"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-042",
+      "prompt": "████ je moreplovac rodom iz Genove koji je 1492. pod španjolskom zastavom doplovio do Amerike.",
+      "image": null,
+      "answer": "Kristofor Kolumbo",
+      "accepted": [
+        "kolumbo",
+        "columbus"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-043",
+      "prompt": "████ je najveća vruća pustinja na svijetu, a prostire se sjevernom Afrikom.",
+      "image": null,
+      "answer": "Sahara",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-044",
+      "prompt": "████ je južnoamerička rijeka, vodom najbogatija na svijetu, koja teče kroz najveću tropsku prašumu.",
+      "image": null,
+      "answer": "Amazona",
+      "accepted": [
+        "amazon",
+        "rijeka amazona"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-045",
+      "prompt": "████ je crno-bijeli medvjed iz Kine koji se hrani gotovo isključivo bambusom.",
+      "image": null,
+      "answer": "Veliki panda",
+      "accepted": [
+        "panda"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-046",
+      "prompt": "████ je najveća životinja koja je ikad živjela, morski sisavac dug do 30 metara.",
+      "image": null,
+      "answer": "Plavi kit",
+      "accepted": [
+        "plavetni kit",
+        "kit"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-047",
+      "prompt": "████ je hrvatski tenisač iz Splita koji je 2001. osvojio Wimbledon s pozivnicom organizatora.",
+      "image": null,
+      "answer": "Goran Ivanišević",
+      "accepted": [
+        "ivanišević",
+        "ivanisevic",
+        "goran ivanisevic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-048",
+      "prompt": "████ je hrvatski košarkaš rođen 1964. u Šibeniku, zvan „košarkaški Mozart”, koji je poginuo 1993.",
+      "image": null,
+      "answer": "Dražen Petrović",
+      "accepted": [
+        "petrović",
+        "drazen petrovic",
+        "dražen"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-049",
+      "prompt": "████ je hrvatska skijašica, osvajačica četiriju zlatnih olimpijskih medalja.",
+      "image": null,
+      "answer": "Janica Kostelić",
+      "accepted": [
+        "janica",
+        "kostelić",
+        "janica kostelic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-050",
+      "prompt": "████ je šareno ukrašen medenjak crvene boje u obliku srca, tradicionalni suvenir Zagreba.",
+      "image": null,
+      "answer": "Licitarsko srce",
+      "accepted": [
+        "licitar",
+        "licitari"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-051",
+      "prompt": "████ je viteška igra koja se od 1715. svake godine održava u Sinju.",
+      "image": null,
+      "answer": "Sinjska alka",
+      "accepted": [
+        "alka"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-052",
+      "prompt": "████ je slavonska kobasica od svinjskog mesa začinjena crvenom paprikom, koja zrije mjesecima.",
+      "image": null,
+      "answer": "Kulen",
+      "accepted": [
+        "kulin"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-053",
+      "prompt": "████ je bila službena valuta Hrvatske od 1994. do uvođenja eura 2023. godine.",
+      "image": null,
+      "answer": "Kuna",
+      "accepted": [
+        "hrvatska kuna"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cw-054",
+      "prompt": "████ je hrvatska književnica, autorica „Priča iz davnine” i „Čudnovatih zgoda šegrta Hlapića”.",
+      "image": null,
+      "answer": "Ivana Brlić-Mažuranić",
+      "accepted": [
+        "ivana brlić mažuranić",
+        "brlić-mažuranić",
+        "ivana brlic mazuranic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

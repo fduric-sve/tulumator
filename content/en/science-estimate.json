@@ -1,0 +1,583 @@
+{
+  "roundType": "estimate",
+  "id": "science-estimate",
+  "category": "Science & nature",
+  "title": "Estimate: science",
+  "intro": "Type in a number. The closest answers score the points.",
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "se-001",
+      "prompt": "What is the surface temperature of the Sun, in degrees Celsius?",
+      "image": null,
+      "answer": "5500",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "°C",
+      "placeholder": false
+    },
+    {
+      "id": "se-002",
+      "prompt": "How many teeth does an adult human have, including wisdom teeth?",
+      "image": null,
+      "answer": "32",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-003",
+      "prompt": "What is the diameter of the Earth at the equator, in kilometres?",
+      "image": null,
+      "answer": "12756",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "km",
+      "placeholder": false
+    },
+    {
+      "id": "se-004",
+      "prompt": "At how many degrees Celsius does water boil at the top of Mount Everest?",
+      "image": null,
+      "answer": "71",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "°C",
+      "placeholder": false
+    },
+    {
+      "id": "se-005",
+      "prompt": "How many times a day does an adult's heart beat?",
+      "image": null,
+      "answer": "100000",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-006",
+      "prompt": "How many years does it take for Halley's Comet to pass Earth?",
+      "image": null,
+      "answer": "76",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "years",
+      "placeholder": false
+    },
+    {
+      "id": "se-007",
+      "prompt": "What is the speed of sound in air at 20 °C, in metres per second?",
+      "image": null,
+      "answer": "343",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "m/s",
+      "placeholder": false
+    },
+    {
+      "id": "se-008",
+      "prompt": "What is the atomic number of gold?",
+      "image": null,
+      "answer": "79",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-009",
+      "prompt": "How many bones does an adult human have?",
+      "image": null,
+      "answer": "206",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-010",
+      "prompt": "How many chemical elements are there in the periodic table?",
+      "image": null,
+      "answer": "118",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-011",
+      "prompt": "What is the speed of light in a vacuum, in kilometres per second?",
+      "image": null,
+      "answer": "299792",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "km/s",
+      "placeholder": false
+    },
+    {
+      "id": "se-012",
+      "prompt": "How many minutes does sunlight take to reach Earth?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "min",
+      "placeholder": false
+    },
+    {
+      "id": "se-013",
+      "prompt": "How many Earth days does a year on Mars last?",
+      "image": null,
+      "answer": "687",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "days",
+      "placeholder": false
+    },
+    {
+      "id": "se-014",
+      "prompt": "What is the average distance from the Moon to the Earth, in kilometres?",
+      "image": null,
+      "answer": "384400",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "km",
+      "placeholder": false
+    },
+    {
+      "id": "se-015",
+      "prompt": "What percentage of the Earth's surface is covered by water?",
+      "image": null,
+      "answer": "71",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "%",
+      "placeholder": false
+    },
+    {
+      "id": "se-016",
+      "prompt": "What percentage of the air is nitrogen?",
+      "image": null,
+      "answer": "78",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "%",
+      "placeholder": false
+    },
+    {
+      "id": "se-017",
+      "prompt": "How many hearts does an octopus have?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-018",
+      "prompt": "How many neck vertebrae does a giraffe have?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": null,
+      "funFact": "Same as humans and almost all other mammals.",
+      "placeholder": false
+    },
+    {
+      "id": "se-019",
+      "prompt": "In which year did a human first set foot on the Moon?",
+      "image": null,
+      "answer": "1969",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-020",
+      "prompt": "In which year did Darwin publish \"On the Origin of Species\"?",
+      "image": null,
+      "answer": "1859",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-021",
+      "prompt": "In which year was Nikola Tesla born?",
+      "image": null,
+      "answer": "1856",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-022",
+      "prompt": "How many astronauts walked on the Moon in the Apollo programme?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-023",
+      "prompt": "At what temperature is water densest, in degrees Celsius?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "°C",
+      "placeholder": false
+    },
+    {
+      "id": "se-024",
+      "prompt": "How many million years ago did the dinosaurs go extinct?",
+      "image": null,
+      "answer": "66",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "million years",
+      "placeholder": false
+    },
+    {
+      "id": "se-025",
+      "prompt": "How many teeth does an adult dog have?",
+      "image": null,
+      "answer": "42",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-026",
+      "prompt": "What is the atomic number of uranium?",
+      "image": null,
+      "answer": "92",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-027",
+      "prompt": "In which year did Alexander Fleming discover penicillin?",
+      "image": null,
+      "answer": "1928",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-028",
+      "prompt": "How many litres of blood does an average adult have?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "litres",
+      "placeholder": false
+    },
+    {
+      "id": "se-029",
+      "prompt": "How many ribs does a human have in total?",
+      "image": null,
+      "answer": "24",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-030",
+      "prompt": "What is the atomic number of lead?",
+      "image": null,
+      "answer": "82",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-031",
+      "prompt": "How many Earth years does Saturn take to orbit the Sun once?",
+      "image": null,
+      "answer": "29",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "years",
+      "placeholder": false
+    },
+    {
+      "id": "se-032",
+      "prompt": "How many times wider is the Sun than the Earth?",
+      "image": null,
+      "answer": "109",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-033",
+      "prompt": "What is the diameter of the Moon, in kilometres?",
+      "image": null,
+      "answer": "3474",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "km",
+      "placeholder": false
+    },
+    {
+      "id": "se-034",
+      "prompt": "How many milk teeth does a child have?",
+      "image": null,
+      "answer": "20",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-035",
+      "prompt": "Roughly what percentage of an adult's body mass is water?",
+      "image": null,
+      "answer": "60",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "%",
+      "placeholder": false
+    },
+    {
+      "id": "se-036",
+      "prompt": "What percentage of the air is oxygen?",
+      "image": null,
+      "answer": "21",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "%",
+      "placeholder": false
+    },
+    {
+      "id": "se-037",
+      "prompt": "How many compartments does a cow's stomach have?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-038",
+      "prompt": "In which year did Mendeleev publish the periodic table of elements?",
+      "image": null,
+      "answer": "1869",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-039",
+      "prompt": "In which year did Einstein publish the general theory of relativity?",
+      "image": null,
+      "answer": "1915",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-040",
+      "prompt": "In which year did Watson and Crick describe the structure of DNA?",
+      "image": null,
+      "answer": "1953",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-041",
+      "prompt": "In which year did Yuri Gagarin fly into space?",
+      "image": null,
+      "answer": "1961",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-042",
+      "prompt": "In which year was the first human heart transplant performed?",
+      "image": null,
+      "answer": "1967",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-043",
+      "prompt": "In which year was Dolly the cloned sheep born?",
+      "image": null,
+      "answer": "1996",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-044",
+      "prompt": "In which year was Pluto discovered?",
+      "image": null,
+      "answer": "1930",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-045",
+      "prompt": "In which year did Wilhelm Röntgen discover X-rays?",
+      "image": null,
+      "answer": "1895",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-046",
+      "prompt": "In which year was the discovery of the Higgs boson announced at CERN?",
+      "image": null,
+      "answer": "2012",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-047",
+      "prompt": "How many degrees Fahrenheit is the boiling point of water (100 °C)?",
+      "image": null,
+      "answer": "212",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "°F",
+      "placeholder": false
+    },
+    {
+      "id": "se-048",
+      "prompt": "How many carats is pure gold?",
+      "image": null,
+      "answer": "24",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-049",
+      "prompt": "What is the pH of pure water?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-050",
+      "prompt": "Roughly how many grams does an adult human brain weigh?",
+      "image": null,
+      "answer": "1400",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "g",
+      "placeholder": false
+    },
+    {
+      "id": "se-051",
+      "prompt": "How many bones are there in one human hand, including the wrist?",
+      "image": null,
+      "answer": "27",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-052",
+      "prompt": "What is the circumference of the Earth at the equator, in kilometres?",
+      "image": null,
+      "answer": "40075",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "km",
+      "placeholder": false
+    },
+    {
+      "id": "se-053",
+      "prompt": "Roughly how many minutes does the International Space Station take to orbit the Earth once?",
+      "image": null,
+      "answer": "93",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "unit": "min",
+      "placeholder": false
+    },
+    {
+      "id": "se-054",
+      "prompt": "How many eyes do most spiders have?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "se-055",
+      "prompt": "How many bits are there in a byte?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

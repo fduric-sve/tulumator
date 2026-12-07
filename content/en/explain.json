@@ -1,0 +1,2065 @@
+{
+  "roundType": "explain",
+  "id": "explain",
+  "mode": "pairs",
+  "title": "Explain the word",
+  "intro": "One teammate explains the word from their phone, their partner types it in. You may not say the word or its root. As many words as you can before the clock runs out!",
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 2,
+  "verb": "explains",
+  "questions": [
+    {
+      "id": "ex-001",
+      "prompt": null,
+      "image": null,
+      "answer": "Traffic light",
+      "accepted": [
+        "traffic lights"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-002",
+      "prompt": null,
+      "image": null,
+      "answer": "Burek",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-003",
+      "prompt": null,
+      "image": null,
+      "answer": "Tram",
+      "accepted": [
+        "streetcar"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-004",
+      "prompt": null,
+      "image": null,
+      "answer": "Fridge",
+      "accepted": [
+        "refrigerator"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-005",
+      "prompt": null,
+      "image": null,
+      "answer": "Umbrella",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-006",
+      "prompt": null,
+      "image": null,
+      "answer": "Lighthouse",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-007",
+      "prompt": null,
+      "image": null,
+      "answer": "Ice cream",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-008",
+      "prompt": null,
+      "image": null,
+      "answer": "Olive",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-009",
+      "prompt": null,
+      "image": null,
+      "answer": "Ferry",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-010",
+      "prompt": null,
+      "image": null,
+      "answer": "Hiker",
+      "accepted": [
+        "walker",
+        "mountaineer"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-011",
+      "prompt": null,
+      "image": null,
+      "answer": "Dentist",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-012",
+      "prompt": null,
+      "image": null,
+      "answer": "Alarm clock",
+      "accepted": [
+        "alarm"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-013",
+      "prompt": null,
+      "image": null,
+      "answer": "Barbecue",
+      "accepted": [
+        "BBQ",
+        "grill"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-014",
+      "prompt": null,
+      "image": null,
+      "answer": "Tie",
+      "accepted": [
+        "necktie"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-015",
+      "prompt": null,
+      "image": null,
+      "answer": "Neighbour",
+      "accepted": [
+        "neighbor"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-016",
+      "prompt": null,
+      "image": null,
+      "answer": "Motorway",
+      "accepted": [
+        "highway",
+        "freeway"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-017",
+      "prompt": null,
+      "image": null,
+      "answer": "Pepper",
+      "accepted": [
+        "bell pepper",
+        "capsicum"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-018",
+      "prompt": null,
+      "image": null,
+      "answer": "Dragon",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-019",
+      "prompt": null,
+      "image": null,
+      "answer": "Library",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-020",
+      "prompt": null,
+      "image": null,
+      "answer": "Firefighter",
+      "accepted": [
+        "fireman"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-021",
+      "prompt": null,
+      "image": null,
+      "answer": "Tent",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-022",
+      "prompt": null,
+      "image": null,
+      "answer": "Dalmatian",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-023",
+      "prompt": null,
+      "image": null,
+      "answer": "Watermelon",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-024",
+      "prompt": null,
+      "image": null,
+      "answer": "Footballer",
+      "accepted": [
+        "football player",
+        "soccer player"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-025",
+      "prompt": null,
+      "image": null,
+      "answer": "Lift",
+      "accepted": [
+        "elevator"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-026",
+      "prompt": null,
+      "image": null,
+      "answer": "Cactus",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-027",
+      "prompt": null,
+      "image": null,
+      "answer": "Chocolate",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-028",
+      "prompt": null,
+      "image": null,
+      "answer": "Postman",
+      "accepted": [
+        "mailman",
+        "postie",
+        "postal worker"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-029",
+      "prompt": null,
+      "image": null,
+      "answer": "Towel",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-030",
+      "prompt": null,
+      "image": null,
+      "answer": "Volcano",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-031",
+      "prompt": null,
+      "image": null,
+      "answer": "Carnival",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-032",
+      "prompt": null,
+      "image": null,
+      "answer": "Guitar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-033",
+      "prompt": null,
+      "image": null,
+      "answer": "Vacuum cleaner",
+      "accepted": [
+        "hoover"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-034",
+      "prompt": null,
+      "image": null,
+      "answer": "Penguin",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-035",
+      "prompt": null,
+      "image": null,
+      "answer": "Pillow",
+      "accepted": [
+        "cushion"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-036",
+      "prompt": null,
+      "image": null,
+      "answer": "Petrol station",
+      "accepted": [
+        "gas station",
+        "filling station"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-037",
+      "prompt": null,
+      "image": null,
+      "answer": "Glasses",
+      "accepted": [
+        "spectacles"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-038",
+      "prompt": null,
+      "image": null,
+      "answer": "Birthday",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-039",
+      "prompt": null,
+      "image": null,
+      "answer": "Moon",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-040",
+      "prompt": null,
+      "image": null,
+      "answer": "Snowman",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-041",
+      "prompt": null,
+      "image": null,
+      "answer": "Bakery",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-042",
+      "prompt": null,
+      "image": null,
+      "answer": "Mosquito",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-043",
+      "prompt": null,
+      "image": null,
+      "answer": "Suitcase",
+      "accepted": [
+        "luggage"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-044",
+      "prompt": null,
+      "image": null,
+      "answer": "Remote control",
+      "accepted": [
+        "remote",
+        "TV remote"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-045",
+      "prompt": null,
+      "image": null,
+      "answer": "Crown",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-046",
+      "prompt": null,
+      "image": null,
+      "answer": "Zagreb",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-047",
+      "prompt": null,
+      "image": null,
+      "answer": "Wife's mother",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-048",
+      "prompt": null,
+      "image": null,
+      "answer": "Monday",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-049",
+      "prompt": null,
+      "image": null,
+      "answer": "Loan",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-050",
+      "prompt": null,
+      "image": null,
+      "answer": "Selfie",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-051",
+      "prompt": null,
+      "image": null,
+      "answer": "Hangover",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-052",
+      "prompt": null,
+      "image": null,
+      "answer": "Boss",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-053",
+      "prompt": null,
+      "image": null,
+      "answer": "Betting shop",
+      "accepted": [
+        "bookies",
+        "bookmaker"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-054",
+      "prompt": null,
+      "image": null,
+      "answer": "Annual leave",
+      "accepted": [
+        "holiday",
+        "vacation"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-055",
+      "prompt": null,
+      "image": null,
+      "answer": "Prosciutto",
+      "accepted": [
+        "pršut",
+        "prsut",
+        "dry-cured ham"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-056",
+      "prompt": null,
+      "image": null,
+      "answer": "Bora",
+      "accepted": [
+        "bora wind"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-057",
+      "prompt": null,
+      "image": null,
+      "answer": "Password",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-058",
+      "prompt": null,
+      "image": null,
+      "answer": "Gym",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-059",
+      "prompt": null,
+      "image": null,
+      "answer": "Corn",
+      "accepted": [
+        "sweetcorn",
+        "maize"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-060",
+      "prompt": null,
+      "image": null,
+      "answer": "Beach",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-061",
+      "prompt": null,
+      "image": null,
+      "answer": "Hairdresser",
+      "accepted": [
+        "barber"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-062",
+      "prompt": null,
+      "image": null,
+      "answer": "Cheat sheet",
+      "accepted": [
+        "crib sheet"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-063",
+      "prompt": null,
+      "image": null,
+      "answer": "Waiter",
+      "accepted": [
+        "waitress"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-064",
+      "prompt": null,
+      "image": null,
+      "answer": "Cabbage rolls",
+      "accepted": [
+        "sarma",
+        "stuffed cabbage"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-065",
+      "prompt": null,
+      "image": null,
+      "answer": "Tow truck",
+      "accepted": [
+        "towing"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-066",
+      "prompt": null,
+      "image": null,
+      "answer": "Traffic jam",
+      "accepted": [
+        "jam"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-067",
+      "prompt": null,
+      "image": null,
+      "answer": "Rakija",
+      "accepted": [
+        "brandy"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-068",
+      "prompt": null,
+      "image": null,
+      "answer": "Grandma",
+      "accepted": [
+        "grandmother",
+        "granny"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-069",
+      "prompt": null,
+      "image": null,
+      "answer": "Wedding",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-070",
+      "prompt": null,
+      "image": null,
+      "answer": "Gossip",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-071",
+      "prompt": null,
+      "image": null,
+      "answer": "Radiator",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-072",
+      "prompt": null,
+      "image": null,
+      "answer": "Snail",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-073",
+      "prompt": null,
+      "image": null,
+      "answer": "Sun lounger",
+      "accepted": [
+        "lounger",
+        "deckchair"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-074",
+      "prompt": null,
+      "image": null,
+      "answer": "Parasol",
+      "accepted": [
+        "beach umbrella"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-075",
+      "prompt": null,
+      "image": null,
+      "answer": "Best man",
+      "accepted": [
+        "godfather"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-076",
+      "prompt": null,
+      "image": null,
+      "answer": "Salary",
+      "accepted": [
+        "wages",
+        "pay"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-077",
+      "prompt": null,
+      "image": null,
+      "answer": "Rent",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-078",
+      "prompt": null,
+      "image": null,
+      "answer": "Car park",
+      "accepted": [
+        "parking",
+        "parking lot"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-079",
+      "prompt": null,
+      "image": null,
+      "answer": "Snoring",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-080",
+      "prompt": null,
+      "image": null,
+      "answer": "Hiccups",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-081",
+      "prompt": null,
+      "image": null,
+      "answer": "Diet",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-082",
+      "prompt": null,
+      "image": null,
+      "answer": "Horoscope",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-083",
+      "prompt": null,
+      "image": null,
+      "answer": "Lottery",
+      "accepted": [
+        "lotto"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-084",
+      "prompt": null,
+      "image": null,
+      "answer": "ATM",
+      "accepted": [
+        "cash machine",
+        "cashpoint"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-085",
+      "prompt": null,
+      "image": null,
+      "answer": "Fresher",
+      "accepted": [
+        "first-year student"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-086",
+      "prompt": null,
+      "image": null,
+      "answer": "Influencer",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-087",
+      "prompt": null,
+      "image": null,
+      "answer": "Holiday home",
+      "accepted": [
+        "cottage",
+        "cabin",
+        "weekend house"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-088",
+      "prompt": null,
+      "image": null,
+      "answer": "Passport",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-089",
+      "prompt": null,
+      "image": null,
+      "answer": "Hedgehog",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-090",
+      "prompt": null,
+      "image": null,
+      "answer": "Seagull",
+      "accepted": [
+        "gull"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-091",
+      "prompt": null,
+      "image": null,
+      "answer": "Kangaroo",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-092",
+      "prompt": null,
+      "image": null,
+      "answer": "Rainbow",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-093",
+      "prompt": null,
+      "image": null,
+      "answer": "Earthquake",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-094",
+      "prompt": null,
+      "image": null,
+      "answer": "Echo",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-095",
+      "prompt": null,
+      "image": null,
+      "answer": "Microwave",
+      "accepted": [
+        "microwave oven"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-096",
+      "prompt": null,
+      "image": null,
+      "answer": "Ladder",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-097",
+      "prompt": null,
+      "image": null,
+      "answer": "Hammer",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-098",
+      "prompt": null,
+      "image": null,
+      "answer": "Broom",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-099",
+      "prompt": null,
+      "image": null,
+      "answer": "Tap",
+      "accepted": [
+        "faucet"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-100",
+      "prompt": null,
+      "image": null,
+      "answer": "Carpet",
+      "accepted": [
+        "rug"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-101",
+      "prompt": null,
+      "image": null,
+      "answer": "Toothpick",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-102",
+      "prompt": null,
+      "image": null,
+      "answer": "Popcorn",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-103",
+      "prompt": null,
+      "image": null,
+      "answer": "Doughnut",
+      "accepted": [
+        "donut",
+        "doughnuts"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-104",
+      "prompt": null,
+      "image": null,
+      "answer": "Ajvar",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-105",
+      "prompt": null,
+      "image": null,
+      "answer": "Vegeta",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-106",
+      "prompt": null,
+      "image": null,
+      "answer": "Quiz",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-107",
+      "prompt": null,
+      "image": null,
+      "answer": "Fan",
+      "accepted": [
+        "supporter"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-108",
+      "prompt": null,
+      "image": null,
+      "answer": "Referee",
+      "accepted": [
+        "umpire"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-109",
+      "prompt": null,
+      "image": null,
+      "answer": "Penalty",
+      "accepted": [
+        "penalty kick",
+        "spot kick"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-110",
+      "prompt": null,
+      "image": null,
+      "answer": "Marathon",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-111",
+      "prompt": null,
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-112",
+      "prompt": null,
+      "image": null,
+      "answer": "Velebit",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-113",
+      "prompt": null,
+      "image": null,
+      "answer": "Nikola Tesla",
+      "accepted": [
+        "Tesla"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-114",
+      "prompt": null,
+      "image": null,
+      "answer": "Santa Claus",
+      "accepted": [
+        "Santa",
+        "Father Christmas"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-115",
+      "prompt": null,
+      "image": null,
+      "answer": "Vampire",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-116",
+      "prompt": null,
+      "image": null,
+      "answer": "Pirate",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-117",
+      "prompt": null,
+      "image": null,
+      "answer": "Astronaut",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-118",
+      "prompt": null,
+      "image": null,
+      "answer": "Detective",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-119",
+      "prompt": null,
+      "image": null,
+      "answer": "Customs",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-120",
+      "prompt": null,
+      "image": null,
+      "answer": "Shadow",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-121",
+      "prompt": null,
+      "image": null,
+      "answer": "Ticket inspector",
+      "accepted": [
+        "inspector"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-122",
+      "prompt": null,
+      "image": null,
+      "answer": "Charger",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-123",
+      "prompt": null,
+      "image": null,
+      "answer": "Frying pan",
+      "accepted": [
+        "pan"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-124",
+      "prompt": null,
+      "image": null,
+      "answer": "Well",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-125",
+      "prompt": null,
+      "image": null,
+      "answer": "Chimney",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-126",
+      "prompt": null,
+      "image": null,
+      "answer": "Stairs",
+      "accepted": [
+        "staircase"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-127",
+      "prompt": null,
+      "image": null,
+      "answer": "Crossword",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-128",
+      "prompt": null,
+      "image": null,
+      "answer": "Postcard",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-129",
+      "prompt": null,
+      "image": null,
+      "answer": "Souvenir",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-130",
+      "prompt": null,
+      "image": null,
+      "answer": "Tip",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-131",
+      "prompt": null,
+      "image": null,
+      "answer": "Discount",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-132",
+      "prompt": null,
+      "image": null,
+      "answer": "Sale",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-133",
+      "prompt": null,
+      "image": null,
+      "answer": "Pension",
+      "accepted": [
+        "retirement"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-134",
+      "prompt": null,
+      "image": null,
+      "answer": "Strike",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-135",
+      "prompt": null,
+      "image": null,
+      "answer": "Dismissal",
+      "accepted": [
+        "sacking",
+        "getting fired"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-136",
+      "prompt": null,
+      "image": null,
+      "answer": "Sick leave",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-137",
+      "prompt": null,
+      "image": null,
+      "answer": "CV",
+      "accepted": [
+        "resume"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-138",
+      "prompt": null,
+      "image": null,
+      "answer": "Mayor",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-139",
+      "prompt": null,
+      "image": null,
+      "answer": "Elections",
+      "accepted": [
+        "election",
+        "vote"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-140",
+      "prompt": null,
+      "image": null,
+      "answer": "Roundabout",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-141",
+      "prompt": null,
+      "image": null,
+      "answer": "Road toll",
+      "accepted": [
+        "toll"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-142",
+      "prompt": null,
+      "image": null,
+      "answer": "Hitchhiker",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-143",
+      "prompt": null,
+      "image": null,
+      "answer": "Tractor",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-144",
+      "prompt": null,
+      "image": null,
+      "answer": "Scarecrow",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-145",
+      "prompt": null,
+      "image": null,
+      "answer": "Vineyard",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-146",
+      "prompt": null,
+      "image": null,
+      "answer": "Attic",
+      "accepted": [
+        "loft"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-147",
+      "prompt": null,
+      "image": null,
+      "answer": "Socket",
+      "accepted": [
+        "plug socket",
+        "power outlet",
+        "outlet"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-148",
+      "prompt": null,
+      "image": null,
+      "answer": "Light bulb",
+      "accepted": [
+        "lightbulb"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-149",
+      "prompt": null,
+      "image": null,
+      "answer": "Iron",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-150",
+      "prompt": null,
+      "image": null,
+      "answer": "Coat hanger",
+      "accepted": [
+        "hanger"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-151",
+      "prompt": null,
+      "image": null,
+      "answer": "Slippers",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-152",
+      "prompt": null,
+      "image": null,
+      "answer": "Flip-flops",
+      "accepted": [
+        "flip flops",
+        "thongs"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-153",
+      "prompt": null,
+      "image": null,
+      "answer": "Pyjamas",
+      "accepted": [
+        "pajamas"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-154",
+      "prompt": null,
+      "image": null,
+      "answer": "Zip",
+      "accepted": [
+        "zipper",
+        "zip fastener"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-155",
+      "prompt": null,
+      "image": null,
+      "answer": "Wig",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-156",
+      "prompt": null,
+      "image": null,
+      "answer": "Blister",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-157",
+      "prompt": null,
+      "image": null,
+      "answer": "Plaster",
+      "accepted": [
+        "band-aid",
+        "sticking plaster"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-158",
+      "prompt": null,
+      "image": null,
+      "answer": "Allergy",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-159",
+      "prompt": null,
+      "image": null,
+      "answer": "Insomnia",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-160",
+      "prompt": null,
+      "image": null,
+      "answer": "Tickling",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-161",
+      "prompt": null,
+      "image": null,
+      "answer": "Compliment",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-162",
+      "prompt": null,
+      "image": null,
+      "answer": "Bet",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-163",
+      "prompt": null,
+      "image": null,
+      "answer": "Nickname",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-164",
+      "prompt": null,
+      "image": null,
+      "answer": "Twins",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-165",
+      "prompt": null,
+      "image": null,
+      "answer": "Mother-in-law",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-166",
+      "prompt": null,
+      "image": null,
+      "answer": "Honeymoon",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-167",
+      "prompt": null,
+      "image": null,
+      "answer": "Mole",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-168",
+      "prompt": null,
+      "image": null,
+      "answer": "Bat",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-169",
+      "prompt": null,
+      "image": null,
+      "answer": "Stork",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-170",
+      "prompt": null,
+      "image": null,
+      "answer": "Jellyfish",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-171",
+      "prompt": null,
+      "image": null,
+      "answer": "Lazybones",
+      "accepted": [
+        "lazy person",
+        "slacker"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-172",
+      "prompt": null,
+      "image": null,
+      "answer": "Ladybird",
+      "accepted": [
+        "ladybug"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-173",
+      "prompt": null,
+      "image": null,
+      "answer": "Tick",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-174",
+      "prompt": null,
+      "image": null,
+      "answer": "Fog",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-175",
+      "prompt": null,
+      "image": null,
+      "answer": "Avalanche",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-176",
+      "prompt": null,
+      "image": null,
+      "answer": "Eclipse",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-177",
+      "prompt": null,
+      "image": null,
+      "answer": "Cave",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-178",
+      "prompt": null,
+      "image": null,
+      "answer": "Waterfall",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-179",
+      "prompt": null,
+      "image": null,
+      "answer": "Equator",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-180",
+      "prompt": null,
+      "image": null,
+      "answer": "Venice",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-181",
+      "prompt": null,
+      "image": null,
+      "answer": "Plitvice Lakes",
+      "accepted": [
+        "Plitvice"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-182",
+      "prompt": null,
+      "image": null,
+      "answer": "Luka Modrić",
+      "accepted": [
+        "Modrić",
+        "Luka Modric",
+        "Modric"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-183",
+      "prompt": null,
+      "image": null,
+      "answer": "Own goal",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-184",
+      "prompt": null,
+      "image": null,
+      "answer": "Half-time",
+      "accepted": [
+        "halftime"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-185",
+      "prompt": null,
+      "image": null,
+      "answer": "Cable car",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-186",
+      "prompt": null,
+      "image": null,
+      "answer": "Trampoline",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-187",
+      "prompt": null,
+      "image": null,
+      "answer": "Fireworks",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-188",
+      "prompt": null,
+      "image": null,
+      "answer": "Accordion",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-189",
+      "prompt": null,
+      "image": null,
+      "answer": "Klapa",
+      "accepted": [
+        "klapa singing"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-190",
+      "prompt": null,
+      "image": null,
+      "answer": "Subtitles",
+      "accepted": [
+        "subs"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-191",
+      "prompt": null,
+      "image": null,
+      "answer": "Soap opera",
+      "accepted": [
+        "soap"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-192",
+      "prompt": null,
+      "image": null,
+      "answer": "Weather forecast",
+      "accepted": [
+        "forecast"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-193",
+      "prompt": null,
+      "image": null,
+      "answer": "Stuntman",
+      "accepted": [
+        "stunt double"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-194",
+      "prompt": null,
+      "image": null,
+      "answer": "Mermaid",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-195",
+      "prompt": null,
+      "image": null,
+      "answer": "Unicorn",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-196",
+      "prompt": null,
+      "image": null,
+      "answer": "Mummy",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-197",
+      "prompt": null,
+      "image": null,
+      "answer": "Time machine",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-198",
+      "prompt": null,
+      "image": null,
+      "answer": "Globe",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-199",
+      "prompt": null,
+      "image": null,
+      "answer": "School trip",
+      "accepted": [
+        "field trip"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-200",
+      "prompt": null,
+      "image": null,
+      "answer": "Flatmate",
+      "accepted": [
+        "roommate"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-201",
+      "prompt": null,
+      "image": null,
+      "answer": "Pork scratchings",
+      "accepted": [
+        "pork crackling",
+        "cracklings",
+        "čvarci"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-202",
+      "prompt": null,
+      "image": null,
+      "answer": "Custard slice",
+      "accepted": [
+        "cream slice",
+        "cream cake",
+        "kremšnita",
+        "kremsnita"
+      ],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-203",
+      "prompt": null,
+      "image": null,
+      "answer": "Goulash",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-204",
+      "prompt": null,
+      "image": null,
+      "answer": "Garlic",
+      "accepted": [],
+      "options": null,
+      "funFact": null
+    },
+    {
+      "id": "ex-205",
+      "prompt": null,
+      "image": null,
+      "answer": "Wine spritzer",
+      "accepted": [
+        "spritzer",
+        "gemišt",
+        "gemist"
+      ],
+      "options": null,
+      "funFact": null
+    }
+  ]
+}

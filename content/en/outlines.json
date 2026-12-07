@@ -1,0 +1,386 @@
+{
+  "roundType": "text-guess",
+  "id": "outlines",
+  "category": "Geography",
+  "title": "Country outline",
+  "intro": "Recognise the country by its outline.",
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "ou-001",
+      "prompt": "Which country is this?",
+      "image": "outline-704.svg",
+      "answer": "Vietnam",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-002",
+      "prompt": "Which country is this?",
+      "image": "outline-792.svg",
+      "answer": "Turkey",
+      "accepted": [
+        "Türkiye",
+        "Turkiye"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-003",
+      "prompt": "Which country is this?",
+      "image": "outline-642.svg",
+      "answer": "Romania",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-004",
+      "prompt": "Which country is this?",
+      "image": "outline-764.svg",
+      "answer": "Thailand",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-005",
+      "prompt": "Which country is this?",
+      "image": "outline-620.svg",
+      "answer": "Portugal",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-006",
+      "prompt": "Which country is this?",
+      "image": "outline-246.svg",
+      "answer": "Finland",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-007",
+      "prompt": "Which country is this?",
+      "image": "outline-348.svg",
+      "answer": "Hungary",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-008",
+      "prompt": "Which country is this?",
+      "image": "outline-040.svg",
+      "answer": "Austria",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-009",
+      "prompt": "Which country is this?",
+      "image": "outline-192.svg",
+      "answer": "Cuba",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-010",
+      "prompt": "Which country is this?",
+      "image": "outline-554.svg",
+      "answer": "New Zealand",
+      "accepted": [
+        "NZ"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-011",
+      "prompt": "Which country is this?",
+      "image": "outline-032.svg",
+      "answer": "Argentina",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-012",
+      "prompt": "Which country is this?",
+      "image": "outline-372.svg",
+      "answer": "Ireland",
+      "accepted": [
+        "Republic of Ireland",
+        "Eire"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-013",
+      "prompt": "Which country is this?",
+      "image": "outline-380.svg",
+      "answer": "Italy",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-014",
+      "prompt": "Which country is this?",
+      "image": "outline-392.svg",
+      "answer": "Japan",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-015",
+      "prompt": "Which country is this?",
+      "image": "outline-356.svg",
+      "answer": "India",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-016",
+      "prompt": "Which country is this?",
+      "image": "outline-152.svg",
+      "answer": "Chile",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-017",
+      "prompt": "Which country is this?",
+      "image": "outline-578.svg",
+      "answer": "Norway",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-018",
+      "prompt": "Which country is this?",
+      "image": "outline-752.svg",
+      "answer": "Sweden",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-019",
+      "prompt": "Which country is this?",
+      "image": "outline-826.svg",
+      "answer": "United Kingdom",
+      "accepted": [
+        "UK",
+        "Great Britain",
+        "Britain"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-020",
+      "prompt": "Which country is this?",
+      "image": "outline-300.svg",
+      "answer": "Greece",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-021",
+      "prompt": "Which country is this?",
+      "image": "outline-724.svg",
+      "answer": "Spain",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-022",
+      "prompt": "Which country is this?",
+      "image": "outline-250.svg",
+      "answer": "France",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-023",
+      "prompt": "Which country is this?",
+      "image": "outline-191.svg",
+      "answer": "Croatia",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-024",
+      "prompt": "Which country is this?",
+      "image": "outline-036.svg",
+      "answer": "Australia",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-025",
+      "prompt": "Which country is this?",
+      "image": "outline-076.svg",
+      "answer": "Brazil",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-026",
+      "prompt": "Which country is this?",
+      "image": "outline-484.svg",
+      "answer": "Mexico",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-027",
+      "prompt": "Which country is this?",
+      "image": "outline-818.svg",
+      "answer": "Egypt",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-028",
+      "prompt": "Which country is this?",
+      "image": "outline-352.svg",
+      "answer": "Iceland",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-029",
+      "prompt": "Which country is this?",
+      "image": "outline-450.svg",
+      "answer": "Madagascar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-030",
+      "prompt": "Which country is this?",
+      "image": "outline-276.svg",
+      "answer": "Germany",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-031",
+      "prompt": "Which country is this?",
+      "image": "outline-616.svg",
+      "answer": "Poland",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-032",
+      "prompt": "Which country is this?",
+      "image": "outline-124.svg",
+      "answer": "Canada",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-033",
+      "prompt": "Which country is this?",
+      "image": "outline-410.svg",
+      "answer": "South Korea",
+      "accepted": [
+        "Korea",
+        "Republic of Korea"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-034",
+      "prompt": "Which country is this?",
+      "image": "outline-144.svg",
+      "answer": "Sri Lanka",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-035",
+      "prompt": "Which country is this?",
+      "image": "outline-604.svg",
+      "answer": "Peru",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ou-036",
+      "prompt": "Which country is this?",
+      "image": "outline-496.svg",
+      "answer": "Mongolia",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    }
+  ]
+}

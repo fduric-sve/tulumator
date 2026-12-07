@@ -1,0 +1,619 @@
+{
+  "roundType": "text-guess",
+  "id": "croatian-titles",
+  "category": "Film i serije",
+  "title": "Hrvatski prijevod naslova",
+  "intro": "Na ekranu je hrvatski naslov. Upiši originalni.",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "ct-001",
+      "prompt": "Osmi putnik",
+      "image": null,
+      "answer": "Alien",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-002",
+      "prompt": "Pakleni šund",
+      "image": null,
+      "answer": "Pulp Fiction",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-003",
+      "prompt": "Isijavanje",
+      "image": null,
+      "answer": "The Shining",
+      "accepted": [
+        "Shining"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-004",
+      "prompt": "Ralje",
+      "image": null,
+      "answer": "Jaws",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-005",
+      "prompt": "Zameo ih vjetar",
+      "image": null,
+      "answer": "Gone with the Wind",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-006",
+      "prompt": "Paklena naranča",
+      "image": null,
+      "answer": "A Clockwork Orange",
+      "accepted": [
+        "Clockwork Orange"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-007",
+      "prompt": "Umri muški",
+      "image": null,
+      "answer": "Die Hard",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-008",
+      "prompt": "Mamurluk",
+      "image": null,
+      "answer": "The Hangover",
+      "accepted": [
+        "Hangover"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-009",
+      "prompt": "Kad jaganjci utihnu",
+      "image": null,
+      "answer": "The Silence of the Lambs",
+      "accepted": [
+        "Silence of the Lambs"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ct-010",
+      "prompt": "Sam u kući",
+      "image": null,
+      "answer": "Home Alone",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-011",
+      "prompt": "Let iznad kukavičjeg gnijezda",
+      "image": null,
+      "answer": "One Flew Over the Cuckoo's Nest",
+      "accepted": [
+        "One Flew Over the Cuckoos Nest"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-012",
+      "prompt": "Dobar, loš, zao",
+      "image": null,
+      "answer": "The Good, the Bad and the Ugly",
+      "accepted": [
+        "The Good the Bad and the Ugly",
+        "Il buono, il brutto, il cattivo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-013",
+      "prompt": "Mućke",
+      "image": null,
+      "answer": "Only Fools and Horses",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-014",
+      "prompt": "Zakon braće",
+      "image": null,
+      "answer": "Prison Break",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-015",
+      "prompt": "Uvod u anatomiju",
+      "image": null,
+      "answer": "Grey's Anatomy",
+      "accepted": [
+        "Greys Anatomy"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-016",
+      "prompt": "Kućanice",
+      "image": null,
+      "answer": "Desperate Housewives",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-017",
+      "prompt": "Briljantin",
+      "image": null,
+      "answer": "Grease",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-018",
+      "prompt": "Moje pjesme, moji snovi",
+      "image": null,
+      "answer": "The Sound of Music",
+      "accepted": [
+        "Sound of Music"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-019",
+      "prompt": "Ima li pilota u avionu?",
+      "image": null,
+      "answer": "Airplane!",
+      "accepted": [
+        "Airplane"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-020",
+      "prompt": "Goli pištolj",
+      "image": null,
+      "answer": "The Naked Gun",
+      "accepted": [
+        "Naked Gun"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-021",
+      "prompt": "Egzorcist",
+      "image": null,
+      "answer": "The Exorcist",
+      "accepted": [
+        "Exorcist"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-022",
+      "prompt": "Izgubljeni",
+      "image": null,
+      "answer": "Lost",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-023",
+      "prompt": "Teorija velikog praska",
+      "image": null,
+      "answer": "The Big Bang Theory",
+      "accepted": [
+        "Big Bang Theory"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-024",
+      "prompt": "Brzi i žestoki",
+      "image": null,
+      "answer": "The Fast and the Furious",
+      "accepted": [
+        "Fast and Furious",
+        "Fast & Furious",
+        "Fast and the Furious"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-025",
+      "prompt": "Prljavi ples",
+      "image": null,
+      "answer": "Dirty Dancing",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-026",
+      "prompt": "Bračne vode",
+      "image": null,
+      "answer": "Married... with Children",
+      "accepted": [
+        "Married with Children"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-027",
+      "prompt": "Obitelj Kremenko",
+      "image": null,
+      "answer": "The Flintstones",
+      "accepted": [
+        "Flintstones"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-028",
+      "prompt": "Spasilačka služba",
+      "image": null,
+      "answer": "Baywatch",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-029",
+      "prompt": "Crna Guja",
+      "image": null,
+      "answer": "Blackadder",
+      "accepted": [
+        "The Black Adder",
+        "Black Adder"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-030",
+      "prompt": "Na putu prema dolje",
+      "image": null,
+      "answer": "Breaking Bad",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-031",
+      "prompt": "Kako sam upoznao vašu majku",
+      "image": null,
+      "answer": "How I Met Your Mother",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-032",
+      "prompt": "Živi mrtvaci",
+      "image": null,
+      "answer": "The Walking Dead",
+      "accepted": [
+        "Walking Dead"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-033",
+      "prompt": "Dosjei X",
+      "image": null,
+      "answer": "The X-Files",
+      "accepted": [
+        "X-Files",
+        "The X Files",
+        "X Files"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-034",
+      "prompt": "Obitelj Soprano",
+      "image": null,
+      "answer": "The Sopranos",
+      "accepted": [
+        "Sopranos"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-035",
+      "prompt": "Iskupljenje u Shawshanku",
+      "image": null,
+      "answer": "The Shawshank Redemption",
+      "accepted": [
+        "Shawshank Redemption"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-036",
+      "prompt": "Beskrajni dan",
+      "image": null,
+      "answer": "Groundhog Day",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-037",
+      "prompt": "Početak",
+      "image": null,
+      "answer": "Inception",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-038",
+      "prompt": "Ritam ludila",
+      "image": null,
+      "answer": "Whiplash",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-039",
+      "prompt": "Brodolom života",
+      "image": null,
+      "answer": "Cast Away",
+      "accepted": [
+        "Castaway"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-040",
+      "prompt": "Nebesa",
+      "image": null,
+      "answer": "Up",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-041",
+      "prompt": "Snježno kraljevstvo",
+      "image": null,
+      "answer": "Frozen",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-042",
+      "prompt": "Privedite osumnjičene",
+      "image": null,
+      "answer": "The Usual Suspects",
+      "accepted": [
+        "Usual Suspects"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-043",
+      "prompt": "Lice s ožiljkom",
+      "image": null,
+      "answer": "Scarface",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-044",
+      "prompt": "Dobri momci",
+      "image": null,
+      "answer": "Goodfellas",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-045",
+      "prompt": "Vitez tame",
+      "image": null,
+      "answer": "The Dark Knight",
+      "accepted": [
+        "Dark Knight"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-046",
+      "prompt": "Mrak film",
+      "image": null,
+      "answer": "Scary Movie",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-047",
+      "prompt": "Slagalica strave",
+      "image": null,
+      "answer": "Saw",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-048",
+      "prompt": "Strava u Ulici brijestova",
+      "image": null,
+      "answer": "A Nightmare on Elm Street",
+      "accepted": [
+        "Nightmare on Elm Street"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-049",
+      "prompt": "Zapravo ljubav",
+      "image": null,
+      "answer": "Love Actually",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-050",
+      "prompt": "Zgodna žena",
+      "image": null,
+      "answer": "Pretty Woman",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-051",
+      "prompt": "Smrtonosno oružje",
+      "image": null,
+      "answer": "Lethal Weapon",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-052",
+      "prompt": "Hrabro srce",
+      "image": null,
+      "answer": "Braveheart",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-053",
+      "prompt": "Šesto čulo",
+      "image": null,
+      "answer": "The Sixth Sense",
+      "accepted": [
+        "Sixth Sense"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-054",
+      "prompt": "Priča o igračkama",
+      "image": null,
+      "answer": "Toy Story",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ct-055",
+      "prompt": "Zelena milja",
+      "image": null,
+      "answer": "The Green Mile",
+      "accepted": [
+        "Green Mile"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

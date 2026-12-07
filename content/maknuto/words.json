@@ -1,0 +1,211 @@
+{
+  "roundType": "words",
+  "id": "words",
+  "category": "Logika",
+  "title": "Riječi iz slova",
+  "intro": "Od zadanih slova složi što više riječi. Dulje nose više, a riječ koju nitko drugi nema vrijedi dvostruko.",
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "rs-001",
+      "letters": "planina"
+    },
+    {
+      "id": "rs-002",
+      "letters": "stolica"
+    },
+    {
+      "id": "rs-003",
+      "letters": "krumpir"
+    },
+    {
+      "id": "rs-004",
+      "letters": "sladoled"
+    },
+    {
+      "id": "rs-005",
+      "letters": "tramvaj"
+    },
+    {
+      "id": "rs-006",
+      "letters": "autobus"
+    },
+    {
+      "id": "rs-007",
+      "letters": "paprika"
+    },
+    {
+      "id": "rs-008",
+      "letters": "kornjača"
+    },
+    {
+      "id": "rs-009",
+      "letters": "majmuni"
+    },
+    {
+      "id": "rs-010",
+      "letters": "prozori"
+    },
+    {
+      "id": "rs-011",
+      "letters": "školari"
+    },
+    {
+      "id": "rs-012",
+      "letters": "kuhinja"
+    },
+    {
+      "id": "rs-013",
+      "letters": "računalo"
+    },
+    {
+      "id": "rs-014",
+      "letters": "telefon"
+    },
+    {
+      "id": "rs-015",
+      "letters": "hladnjak"
+    },
+    {
+      "id": "rs-016",
+      "letters": "košarka"
+    },
+    {
+      "id": "rs-017",
+      "letters": "rukomet"
+    },
+    {
+      "id": "rs-018",
+      "letters": "nogomet"
+    },
+    {
+      "id": "rs-019",
+      "letters": "pekarna"
+    },
+    {
+      "id": "rs-020",
+      "letters": "ljekarna"
+    },
+    {
+      "id": "rs-021",
+      "letters": "mornari"
+    },
+    {
+      "id": "rs-022",
+      "letters": "vinograd"
+    },
+    {
+      "id": "rs-023",
+      "letters": "maslina"
+    },
+    {
+      "id": "rs-024",
+      "letters": "tržnica"
+    },
+    {
+      "id": "rs-025",
+      "letters": "kolodvor"
+    },
+    {
+      "id": "rs-026",
+      "letters": "ogledalo"
+    },
+    {
+      "id": "rs-027",
+      "letters": "plivanje"
+    },
+    {
+      "id": "rs-028",
+      "letters": "skijanje"
+    },
+    {
+      "id": "rs-029",
+      "letters": "karneval"
+    },
+    {
+      "id": "rs-030",
+      "letters": "gitarist"
+    },
+    {
+      "id": "rs-031",
+      "letters": "pjevači"
+    },
+    {
+      "id": "rs-032",
+      "letters": "slikari"
+    },
+    {
+      "id": "rs-033",
+      "letters": "trgovina"
+    },
+    {
+      "id": "rs-034",
+      "letters": "kavanica"
+    },
+    {
+      "id": "rs-035",
+      "letters": "palačinke"
+    },
+    {
+      "id": "rs-036",
+      "letters": "čokolada"
+    },
+    {
+      "id": "rs-037",
+      "letters": "naranče"
+    },
+    {
+      "id": "rs-038",
+      "letters": "lubenica"
+    },
+    {
+      "id": "rs-039",
+      "letters": "jagodice"
+    },
+    {
+      "id": "rs-040",
+      "letters": "tanjuri"
+    },
+    {
+      "id": "rs-041",
+      "letters": "kišobran"
+    },
+    {
+      "id": "rs-042",
+      "letters": "zvjezdan"
+    },
+    {
+      "id": "rs-043",
+      "letters": "leptiri"
+    },
+    {
+      "id": "rs-044",
+      "letters": "medvjedi"
+    },
+    {
+      "id": "rs-045",
+      "letters": "dupinari"
+    },
+    {
+      "id": "rs-046",
+      "letters": "otočani"
+    },
+    {
+      "id": "rs-047",
+      "letters": "planinar"
+    },
+    {
+      "id": "rs-048",
+      "letters": "ribarski"
+    },
+    {
+      "id": "rs-049",
+      "letters": "svjetlost"
+    },
+    {
+      "id": "rs-050",
+      "letters": "putovanje"
+    }
+  ]
+}

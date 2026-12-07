@@ -1,0 +1,636 @@
+{
+  "roundType": "text-guess",
+  "id": "bad-movie-descriptions",
+  "category": "Film i serije",
+  "title": "Loše opisan film",
+  "intro": "Pogodi film iz najgoreg mogućeg opisa.",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "bmd-001",
+      "prompt": "Tip proživljava isti dan dok ne postane bolji čovjek.",
+      "image": null,
+      "answer": "Beskrajni dan",
+      "accepted": [
+        "Groundhog Day"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-002",
+      "prompt": "Vlasnik zabavnog parka štedi na sigurnosti, pa gosti postaju večera.",
+      "image": null,
+      "answer": "Jurski park",
+      "accepted": [
+        "Jurassic Park"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-003",
+      "prompt": "Siromašna obitelj zaposli se kod bogataša. Podrum krije iznenađenje.",
+      "image": null,
+      "answer": "Parazit",
+      "accepted": [
+        "Parasite"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-004",
+      "prompt": "Bankar u zatvoru dvadeset godina kopa tunel iza postera.",
+      "image": null,
+      "answer": "Iskupljenje u Shawshanku",
+      "accepted": [
+        "Shawshank",
+        "The Shawshank Redemption",
+        "Shawshank Redemption"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-005",
+      "prompt": "Nesanica natjera uredskog službenika da osnuje klub o kojem se ne smije pričati.",
+      "image": null,
+      "answer": "Klub boraca",
+      "accepted": [
+        "Fight Club"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-006",
+      "prompt": "Dječak vidi mrtve ljude, a njegov psiholog ne primjećuje očito.",
+      "image": null,
+      "answer": "Šesto čulo",
+      "accepted": [
+        "The Sixth Sense",
+        "Sixth Sense"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-007",
+      "prompt": "Lopovi ljudima spavaju u glavi, pa u glavi unutar glave.",
+      "image": null,
+      "answer": "Početak",
+      "accepted": [
+        "Inception"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-008",
+      "prompt": "Čistačica se zaljubi u čovjeka-ribu iz tajnog laboratorija.",
+      "image": null,
+      "answer": "Oblik vode",
+      "accepted": [
+        "The Shape of Water",
+        "Shape of Water"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-009",
+      "prompt": "Bubnjar svira dok mu ruke ne prokrvare jer profesor viče.",
+      "image": null,
+      "answer": "Ritam ludila",
+      "accepted": [
+        "Whiplash"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-010",
+      "prompt": "Bogatašica upozna siromaha na krstarenju. Na vratima je bilo mjesta za oboje.",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "Titanik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-011",
+      "prompt": "Obiteljska tvrtka za uvoz maslinovog ulja ima neobično mnogo sprovoda.",
+      "image": null,
+      "answer": "Kum",
+      "accepted": [
+        "The Godfather",
+        "Godfather"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-012",
+      "prompt": "Devetero ljudi mjesecima pješači da bi bacilo komad nakita u vulkan.",
+      "image": null,
+      "answer": "Gospodar prstenova",
+      "accepted": [
+        "The Lord of the Rings",
+        "Lord of the Rings",
+        "LOTR",
+        "Prstenova družina"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-013",
+      "prompt": "Roditelji zaborave dijete kod kuće, a ono teško ozlijedi dvojicu provalnika.",
+      "image": null,
+      "answer": "Sam u kući",
+      "accepted": [
+        "Home Alone"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-014",
+      "prompt": "Čovjek na klupi prepričava strancima cijeli život dok čeka autobus.",
+      "image": null,
+      "answer": "Forrest Gump",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-015",
+      "prompt": "Stric ubije brata, a nećak pobjegne i godinama jede kukce s dvojicom besposličara.",
+      "image": null,
+      "answer": "Kralj lavova",
+      "accepted": [
+        "The Lion King",
+        "Lion King"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-016",
+      "prompt": "Zeleni samotnjak želi samo mir u svojoj močvari, a dobije magarca i ženu.",
+      "image": null,
+      "answer": "Shrek",
+      "accepted": [
+        "Šrek"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-017",
+      "prompt": "Zagrebačka obitelj ide na izlet, mama se sviđa susjedu, a sve to promatra mali Perica.",
+      "image": null,
+      "answer": "Tko pjeva zlo ne misli",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-018",
+      "prompt": "Nekoliko generacija pogrebnika svađa se oko nasljedstva i rabljenih lijesova.",
+      "image": null,
+      "answer": "Maratonci trče počasni krug",
+      "accepted": [
+        "Maratonci"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-019",
+      "prompt": "Otac dolazi na otok po sina vojnika, a mještani danima drže priredbu pred vojarnom.",
+      "image": null,
+      "answer": "Kako je počeo rat na mom otoku",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-020",
+      "prompt": "Programer popije krivu tabletu i sazna da mu je cijeli život računalna simulacija.",
+      "image": null,
+      "answer": "Matrix",
+      "accepted": [
+        "The Matrix"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-021",
+      "prompt": "Tinejdžer otputuje u prošlost i mora spriječiti da se vlastita mama zaljubi u njega.",
+      "image": null,
+      "answer": "Povratak u budućnost",
+      "accepted": [
+        "Back to the Future"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-022",
+      "prompt": "Prezaštitnički otac prepliva ocean u potrazi za sinom, uz pomoć zaboravne prijateljice.",
+      "image": null,
+      "answer": "Potraga za Nemom",
+      "accepted": [
+        "Finding Nemo",
+        "Nemo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-023",
+      "prompt": "Gradonačelnik ne želi zatvoriti plažu usred sezone. Riba se ne slaže.",
+      "image": null,
+      "answer": "Ralje",
+      "accepted": [
+        "Jaws"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-024",
+      "prompt": "Trojica prijatelja ne sjećaju se momačke večeri i traže mladoženju. U kupaonici je tigar.",
+      "image": null,
+      "answer": "Mamurluk",
+      "accepted": [
+        "The Hangover",
+        "Hangover"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-025",
+      "prompt": "Obitelji se osam sezona tuku za jednu vrlo neudobnu stolicu.",
+      "image": null,
+      "answer": "Igra prijestolja",
+      "accepted": [
+        "Game of Thrones"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-026",
+      "prompt": "Bogataš u kostimu šišmiša liječi traume iz djetinjstva tako da noću tuče kriminalce.",
+      "image": null,
+      "answer": "Batman",
+      "accepted": [
+        "Vitez tame",
+        "The Dark Knight",
+        "Batman: Početak",
+        "Batman Begins"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-027",
+      "prompt": "Robot iz budućnosti traži konobaricu prije nego što ona stigne roditi sina.",
+      "image": null,
+      "answer": "Terminator",
+      "accepted": [
+        "The Terminator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-028",
+      "prompt": "Dječak sazna da je čarobnjak, a nova škola mu svake godine zamalo dođe glave.",
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [
+        "Hari Poter",
+        "Harry Potter i Kamen mudraca"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-029",
+      "prompt": "Farmer s pustinjskog planeta doživi neugodno iznenađenje kad sazna tko mu je tata.",
+      "image": null,
+      "answer": "Ratovi zvijezda",
+      "accepted": [
+        "Star Wars",
+        "Zvjezdani ratovi",
+        "Imperij uzvraća udarac"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-030",
+      "prompt": "Plavi ljudi brane svoje drvo od rudarske tvrtke.",
+      "image": null,
+      "answer": "Avatar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-031",
+      "prompt": "Igračke paničare jer je dječak za rođendan dobio noviju i moderniju igračku.",
+      "image": null,
+      "answer": "Priča o igračkama",
+      "accepted": [
+        "Toy Story"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-032",
+      "prompt": "General postane rob, pa zabavljač, i sve to samo da bi se osvetio caru.",
+      "image": null,
+      "answer": "Gladijator",
+      "accepted": [
+        "Gladiator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-033",
+      "prompt": "Pijani gusar dva i pol sata pokušava vratiti svoj brod.",
+      "image": null,
+      "answer": "Pirati s Kariba",
+      "accepted": [
+        "Pirates of the Caribbean",
+        "Prokletstvo Crnog bisera"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-034",
+      "prompt": "Boksač amater tuče smrznuto meso i trči uz stepenice. Na kraju izgubi, ali je sretan.",
+      "image": null,
+      "answer": "Rocky",
+      "accepted": [
+        "Roki"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-035",
+      "prompt": "Burzovni mešetar se obogati na tuđi račun i tri sata to ponosno prepričava u kameru.",
+      "image": null,
+      "answer": "Vuk s Wall Streeta",
+      "accepted": [
+        "The Wolf of Wall Street",
+        "Wolf of Wall Street"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-036",
+      "prompt": "Profesor arheologije ne boji se nacista, ali se boji zmija.",
+      "image": null,
+      "answer": "Indiana Jones",
+      "accepted": [
+        "Otimači izgubljenog kovčega",
+        "Raiders of the Lost Ark"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-037",
+      "prompt": "Princeza se želi udati za tipa kojeg je upoznala taj dan, a sestra joj zbog toga zaledi kraljevstvo.",
+      "image": null,
+      "answer": "Snježno kraljevstvo",
+      "accepted": [
+        "Frozen"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-038",
+      "prompt": "Udovac odleti vlastitom kućom u Južnu Ameriku, a na trijemu mu se švercao izviđač.",
+      "image": null,
+      "answer": "Nebesa",
+      "accepted": [
+        "Up"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-039",
+      "prompt": "Dječak skriva stranca u ormaru, hrani ga bombonima i vozi biciklom pred Mjesecom.",
+      "image": null,
+      "answer": "E.T.",
+      "accepted": [
+        "ET",
+        "E.T. the Extra-Terrestrial"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-040",
+      "prompt": "Posada teretnog broda odazove se na poziv u pomoć i pokupi vrlo neugodnog putnika.",
+      "image": null,
+      "answer": "Osmi putnik",
+      "accepted": [
+        "Alien"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-041",
+      "prompt": "Policajac na Badnjak bos trči po neboderu punom terorista.",
+      "image": null,
+      "answer": "Umri muški",
+      "accepted": [
+        "Die Hard"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-042",
+      "prompt": "Dvojica plaćenika raspravljaju o hamburgerima, a šefova žena ne zna stati na vrijeme.",
+      "image": null,
+      "answer": "Pakleni šund",
+      "accepted": [
+        "Pulp Fiction"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-043",
+      "prompt": "Neuspjeli komičar se našminka i cijeli grad završi u plamenu.",
+      "image": null,
+      "answer": "Joker",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-044",
+      "prompt": "Astronaut ostane sam na drugom planetu i preživljava uzgajajući krumpir.",
+      "image": null,
+      "answer": "Marsovac",
+      "accepted": [
+        "The Martian"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-045",
+      "prompt": "Mlada agentica traži savjete od ljudoždera, a zauzvrat mu priča o svom djetinjstvu.",
+      "image": null,
+      "answer": "Kad jaganjci utihnu",
+      "accepted": [
+        "The Silence of the Lambs",
+        "Silence of the Lambs"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-046",
+      "prompt": "Profesor kemije nakon loše dijagnoze otvori vrlo unosan obrt u kamperu.",
+      "image": null,
+      "answer": "Breaking Bad",
+      "accepted": [
+        "Na putu prema dolje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-047",
+      "prompt": "Šestero ljudi deset godina pije kavu na istom kauču i gotovo nitko ne radi.",
+      "image": null,
+      "answer": "Prijatelji",
+      "accepted": [
+        "Friends"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-048",
+      "prompt": "Ekipa u crvenim kombinezonima zaključa se u tiskaru novca i pjeva talijansku partizansku pjesmu.",
+      "image": null,
+      "answer": "La casa de papel",
+      "accepted": [
+        "Money Heist",
+        "Kuća od papira"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-049",
+      "prompt": "Dva brata iz Londona uvjerena su da će se obogatiti prodajom robe iz žute trokolice.",
+      "image": null,
+      "answer": "Mućke",
+      "accepted": [
+        "Only Fools and Horses"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-050",
+      "prompt": "Autobus pun čudaka cijeli dan putuje do Beograda, a vozi ga i sin vlasnika, povremeno zavezanih očiju.",
+      "image": null,
+      "answer": "Tko to tamo peva",
+      "accepted": [
+        "Ko to tamo peva"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-051",
+      "prompt": "Prezaduženi ljudi igraju dječje igre za veliku nagradu. Tko ispadne, ne ide kući.",
+      "image": null,
+      "answer": "Squid Game",
+      "accepted": [
+        "Igra lignje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

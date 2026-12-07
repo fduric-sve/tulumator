@@ -1,0 +1,295 @@
+import { lazy, Suspense, useState, type FC, type FormEvent } from 'react'
+import { DrawInput } from './draw'
+import { PathInput } from './path'
+import { LETTERS, type InputSpec, type SubmitResult } from './types'
+
+// Reusable phone inputs, looked up by InputSpec.type. Games pick one; they never bring their own.
+
+export type InputProps = {
+  spec: InputSpec
+  submit: (value: unknown) => Promise<SubmitResult>
+  /** Live side channel for the drawing input. */
+  stroke?: (batch: unknown) => void
+}
+
+/** Sends a value once; exposes the server's refusal so the player can try again. */
+function useSend(submit: InputProps['submit']) {
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+  const send = async (value: unknown) => {
+    setBusy(true)
+    setError('')
+    const result = await submit(value).catch((): SubmitResult => ({ ok: false, error: 'Nema veze sa serverom.' }))
+    setBusy(false)
+    if (!result.ok) setError(result.error ?? 'Odgovor nije prihvaćen.')
+    return result.ok
+  }
+  return { busy, error, send }
+}
+
+/** Big buttons: `choice` for answers (A, B, C…), `vote` for players or other people's answers. */
+function ChoiceInput({ spec, submit }: InputProps) {
+  const [picked, setPicked] = useState<number | null>(null)
+  const { error, send } = useSend(submit)
+  const pick = async (index: number) => {
+    setPicked(index)
+    if (!(await send(index))) setPicked(null)
+  }
+  const vote = spec.type === 'vote'
+  return (
+    <div className="choices">
+      {spec.options!.map((option, i) => {
+        const removed = spec.disabled?.includes(i)
+        return (
+          <button
+            key={i}
+            className={`choice c${i % 6} ${spec.colors ? 'colored' : ''} ${picked === null ? '' : picked === i ? 'picked' : 'dim'} ${removed ? 'removed' : ''}`}
+            style={spec.colors ? ({ '--c': spec.colors[i] } as React.CSSProperties) : undefined}
+            disabled={picked !== null || removed}
+            onClick={() => pick(i)}
+          >
+            {!vote && <span className="letter">{LETTERS[i]}</span>}
+            <span>{option}</span>
+          </button>
+        )
+      })}
+      {error && <p className="error">{error}</p>}
+    </div>
+  )
+}
+
+/** Free text. When `entries` is present the step takes many answers and lists the accepted ones. */
+function TextInput({ spec, submit }: InputProps) {
+  const [text, setText] = useState('')
+  const { busy, error, send } = useSend(submit)
+  const go = async (e: FormEvent) => {
+    e.preventDefault()
+    if (await send(text)) setText('')
+  }
+  return (
+    <form className="entry" onSubmit={go}>
+      <input value={text} onChange={e => setText(e.target.value)} maxLength={100} autoComplete="off" autoFocus enterKeyHint="send" aria-label="Odgovor" />
+      {error && <p className="error">{error}</p>}
+      <button className="big" disabled={busy || !text.trim()}>
+        Pošalji
+      </button>
+      {spec.entries && (
+        <ul className="entries">
+          {spec.entries.map(entry => (
+            <li key={entry}>{entry}</li>
+          ))}
+        </ul>
+      )}
+    </form>
+  )
+}
+
+function NumberInput({ spec, submit }: InputProps) {
+  const [text, setText] = useState('')
+  const { busy, error, send } = useSend(submit)
+  const value = Number(text.replace(',', '.'))
+  return (
+    <form
+      className="entry"
+      onSubmit={e => {
+        e.preventDefault()
+        send(value)
+      }}
+    >
+      <div className="with-unit">
+        <input value={text} onChange={e => setText(e.target.value)} inputMode="decimal" autoComplete="off" autoFocus aria-label="Broj" />
+        {spec.unit && <span>{spec.unit}</span>}
+      </div>
+      {error && <p className="error">{error}</p>}
+      <button className="big" disabled={busy || !text.trim() || !Number.isFinite(value)}>
+        Pošalji
+      </button>
+    </form>
+  )
+}
+
+function SliderInput({ spec, submit }: InputProps) {
+  const min = spec.min ?? 0
+  const max = spec.max ?? 100
+  const step = spec.step ?? 1
+  // Start in the middle, except for "how much" sliders that start from nothing.
+  const [value, setValue] = useState(min === 0 ? 0 : min + Math.round((max - min) / 2 / step) * step)
+  const { busy, error, send } = useSend(submit)
+  const nudge = (by: number) => setValue(v => Math.min(max, Math.max(min, v + by)))
+  return (
+    <div className="entry">
+      <div className="slider-value">
+        {value} {spec.unit}
+      </div>
+      <div className="slider-row">
+        <button className="nudge" onClick={() => nudge(-step)} aria-label="Manje">
+          −
+        </button>
+        <input type="range" min={min} max={max} step={step} value={value} onChange={e => setValue(Number(e.target.value))} aria-label="Vrijednost" />
+        <button className="nudge" onClick={() => nudge(step)} aria-label="Više">
+          +
+        </button>
+      </div>
+      <div className="slider-ends">
+        <span>{min}</span>
+        <span>{max}</span>
+      </div>
+      {error && <p className="error">{error}</p>}
+      <button className="big" disabled={busy} onClick={() => send(value)}>
+        Potvrdi
+      </button>
+    </div>
+  )
+}
+
+/** Three statements about yourself, one marked as the lie. */
+function TruthsInput({ submit }: InputProps) {
+  const [statements, setStatements] = useState(['', '', ''])
+  const [lie, setLie] = useState<number | null>(null)
+  const { busy, error, send } = useSend(submit)
+  return (
+    <form
+      className="entry truths"
+      onSubmit={e => {
+        e.preventDefault()
+        send({ statements, lie })
+      }}
+    >
+      {statements.map((statement, i) => (
+        <div key={i} className={lie === i ? 'lie' : ''}>
+          <input
+            value={statement}
+            onChange={e => setStatements(statements.map((s, j) => (j === i ? e.target.value : s)))}
+            maxLength={80}
+            autoComplete="off"
+            placeholder={`Tvrdnja ${i + 1}`}
+            aria-label={`Tvrdnja ${i + 1}`}
+          />
+          <button type="button" onClick={() => setLie(i)} aria-pressed={lie === i}>
+            {lie === i ? 'LAŽ' : 'laž?'}
+          </button>
+        </div>
+      ))}
+      {error && <p className="error">{error}</p>}
+      <button className="big" disabled={busy || lie === null || statements.some(s => !s.trim())}>
+        Pošalji
+      </button>
+    </form>
+  )
+}
+
+/** Tap the items first to last; tap a numbered one to take it back. */
+function OrderInput({ spec, submit }: InputProps) {
+  const [order, setOrder] = useState<number[]>([])
+  const { busy, error, send } = useSend(submit)
+  const toggle = (i: number) => setOrder(o => (o.includes(i) ? o.filter(x => x !== i) : [...o, i]))
+  return (
+    <div className="choices">
+      {spec.options!.map((option, i) => {
+        const place = order.indexOf(i)
+        return (
+          <button key={i} className={`choice c${i % 6} ${place < 0 ? '' : 'placed'}`} onClick={() => toggle(i)}>
+            <span className="letter">{place < 0 ? '' : place + 1}</span>
+            <span>{option}</span>
+          </button>
+        )
+      })}
+      {error && <p className="error">{error}</p>}
+      <button className="big" disabled={busy || order.length !== spec.options!.length} onClick={() => send(order)}>
+        Potvrdi redoslijed
+      </button>
+    </div>
+  )
+}
+
+/** A secret word for this player only, with optional buttons under it (e.g. skip). */
+function WordInput({ spec, submit }: InputProps) {
+  const { busy, error, send } = useSend(submit)
+  return (
+    <div className="entry word">
+      <p>{spec.text}</p>
+      {error && <p className="error">{error}</p>}
+      {spec.options?.map((option, i) => (
+        <button key={i} className="big quiet" disabled={busy} onClick={() => send(i)}>
+          {option}
+        </button>
+      ))}
+    </div>
+  )
+}
+
+const WorldMap = lazy(() => import('./map'))
+
+/** Tap a place on the map, then confirm. */
+function MapInput({ spec, submit }: InputProps) {
+  const [pick, setPick] = useState<{ lat: number; lng: number } | null>(null)
+  // The whole frame is tiny on a phone: tap roughly, zoom in around the tap, tap again exactly.
+  const [zoom, setZoom] = useState(1)
+  const { busy, error, send } = useSend(submit)
+  return (
+    <div className="entry map-entry">
+      <Suspense fallback={<p className="hint">Učitavam kartu…</p>}>
+        <WorldMap bounds={spec.bounds} pick={pick} onPick={setPick} zoom={zoom} />
+      </Suspense>
+      <div className="zoom">
+        <button aria-label="Smanji kartu" disabled={zoom <= 1} onClick={() => setZoom(zoom / 2)}>
+          −
+        </button>
+        <span>{pick ? (zoom < 16 ? 'Povećaj oko svoje oznake za točniji dodir' : 'Najveće povećanje') : 'Dodirni otprilike, pa povećaj'}</span>
+        <button aria-label="Povećaj kartu" disabled={zoom >= 16} onClick={() => setZoom(zoom * 2)}>
+          +
+        </button>
+      </div>
+      {error && <p className="error">{error}</p>}
+      <button className="big" disabled={busy || !pick} onClick={() => send(pick)}>
+        {pick ? 'Potvrdi' : 'Dodirni kartu'}
+      </button>
+    </div>
+  )
+}
+
+/** Coloured pads: tap the sequence back; it goes off by itself when it is as long as the one shown. */
+function PadsInput({ spec, submit }: InputProps) {
+  const [taps, setTaps] = useState<number[]>([])
+  const { busy, error, send } = useSend(submit)
+  const length = spec.max ?? 4
+  const tap = (pad: number) => {
+    if (busy || taps.length >= length) return
+    const next = [...taps, pad]
+    setTaps(next)
+    if (next.length === length) void send(next)
+  }
+  return (
+    <div className="entry pads-entry">
+      <div className="pads">
+        {spec.colors!.map((color, pad) => (
+          <button key={pad} style={{ background: color }} aria-label={`polje ${pad + 1}`} onPointerDown={() => tap(pad)} />
+        ))}
+      </div>
+      <div className="taps" aria-label={`uneseno ${taps.length} od ${length}`}>
+        {Array.from({ length }, (_, i) => (
+          <i key={i} style={i < taps.length ? { background: spec.colors![taps[i]] } : undefined} />
+        ))}
+      </div>
+      {error && <p className="error">{error}</p>}
+      <button className="big quiet" disabled={busy || taps.length === 0} onClick={() => setTaps(taps.slice(0, -1))}>
+        Vrati jedan
+      </button>
+    </div>
+  )
+}
+
+export const inputs: Record<string, FC<InputProps>> = {
+  choice: ChoiceInput,
+  vote: ChoiceInput,
+  text: TextInput,
+  number: NumberInput,
+  slider: SliderInput,
+  truths: TruthsInput,
+  map: MapInput,
+  draw: DrawInput,
+  order: OrderInput,
+  word: WordInput,
+  path: PathInput,
+  pads: PadsInput,
+}

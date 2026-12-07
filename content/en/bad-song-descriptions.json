@@ -1,0 +1,604 @@
+{
+  "roundType": "text-guess",
+  "id": "bad-song-descriptions",
+  "category": "Music",
+  "title": "Badly Described Song",
+  "intro": "Guess the song from the worst possible description.",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "bs-001",
+      "prompt": "A young man confesses a murder to his mother, and then the opera starts.",
+      "image": null,
+      "answer": "Bohemian Rhapsody",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-002",
+      "prompt": "A guy lists everything he will never do: give you up, let you down, run around.",
+      "image": null,
+      "answer": "Never Gonna Give You Up",
+      "accepted": [
+        "Never Gonna Give U Up"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-003",
+      "prompt": "A woman begs a more beautiful woman not to take her man just because she can.",
+      "image": null,
+      "answer": "Jolene",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-004",
+      "prompt": "A hotel you can check out of but never leave.",
+      "image": null,
+      "answer": "Hotel California",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-005",
+      "prompt": "An ode to a youth hostel, with a four-letter dance routine.",
+      "image": null,
+      "answer": "Y.M.C.A.",
+      "accepted": [
+        "YMCA"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-006",
+      "prompt": "A man would walk 500 miles, and then 500 more, just to fall down at her door.",
+      "image": null,
+      "answer": "I'm Gonna Be (500 Miles)",
+      "accepted": [
+        "500 Miles",
+        "I'm Gonna Be",
+        "Im Gonna Be"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-007",
+      "prompt": "An astronaut loses contact with ground control and is left floating in a tin can.",
+      "image": null,
+      "answer": "Space Oddity",
+      "accepted": [
+        "Major Tom"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-008",
+      "prompt": "A man claims the child isn't his, even though her mother says otherwise.",
+      "image": null,
+      "answer": "Billie Jean",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bs-009",
+      "prompt": "A woman spends three minutes explaining to her ex that she survived the break-up and he is free to go.",
+      "image": null,
+      "answer": "I Will Survive",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-010",
+      "prompt": "A man blesses the rains on one continent and says a hundred men couldn't drag him away from them.",
+      "image": null,
+      "answer": "Africa",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-011",
+      "prompt": "A queen runs off to the mountains, builds a castle out of ice and claims the cold never bothered her anyway.",
+      "image": null,
+      "answer": "Let It Go",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-012",
+      "prompt": "A man asks listeners to imagine a world without countries, religion or possessions.",
+      "image": null,
+      "answer": "Imagine",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-013",
+      "prompt": "A girl has fun while her boyfriend is in the army, and the whole world dances the same routine to it.",
+      "image": null,
+      "answer": "Macarena",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-014",
+      "prompt": "A plastic doll praises life in a plastic world and invites Ken to a party.",
+      "image": null,
+      "answer": "Barbie Girl",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-015",
+      "prompt": "A whole family of sharks introduces itself member by member. Forever.",
+      "image": null,
+      "answer": "Baby Shark",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-016",
+      "prompt": "A man wants to do everything slowly. The song nevertheless went round the world at record speed.",
+      "image": null,
+      "answer": "Despacito",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-017",
+      "prompt": "She is seventeen, it's Friday night and she's the best dancer in the hall.",
+      "image": null,
+      "answer": "Dancing Queen",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-018",
+      "prompt": "A lady is convinced that all that glitters is gold, so she buys a stairway to the next world.",
+      "image": null,
+      "answer": "Stairway to Heaven",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-019",
+      "prompt": "The whole gang lives in a submarine of an unusual colour.",
+      "image": null,
+      "answer": "Yellow Submarine",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-020",
+      "prompt": "A singer lists everything she's got on her feet, and the crowd shouts \"Afrika, paprika\".",
+      "image": null,
+      "answer": "Moja štikla",
+      "accepted": [
+        "Štikla",
+        "Moja stikla",
+        "My Stiletto"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-021",
+      "prompt": "Spring arrives, everyone is celebrating, except he is not with the one he loves.",
+      "image": null,
+      "answer": "Đurđevdan",
+      "accepted": [
+        "Đurđevdan je",
+        "Djurdjevdan",
+        "St. George's Day"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-022",
+      "prompt": "A singer admits he has only one love, and he sees her in the mirror every morning.",
+      "image": null,
+      "answer": "Ja volim samo sebe",
+      "accepted": [
+        "I Love Only Myself"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-023",
+      "prompt": "Nature is just the same as last year, the trees are blossoming, only she can't be bothered.",
+      "image": null,
+      "answer": "Lipe cvatu",
+      "accepted": [
+        "Linden Trees Bloom"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-024",
+      "prompt": "A young man sells his cow and leaves the village for the big city. What he'll miss most is the cat.",
+      "image": null,
+      "answer": "Rim Tim Tagi Dim",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-025",
+      "prompt": "Moustachioed rockers in coats sing to Mum about a tractor and a little psychopath.",
+      "image": null,
+      "answer": "Mama ŠČ!",
+      "accepted": [
+        "Mama ŠČ",
+        "Mama šč",
+        "Mama SC"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-026",
+      "prompt": "A singer insists there's room for two under her umbrella.",
+      "image": null,
+      "answer": "Umbrella",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-027",
+      "prompt": "If you liked it, you should have put a ring on it. Now it's too late, and she's dancing with her girlfriends.",
+      "image": null,
+      "answer": "Single Ladies",
+      "accepted": [
+        "Single Ladies (Put a Ring on It)"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-028",
+      "prompt": "A guy watches your every breath and every step. Everyone thinks it's a love song.",
+      "image": null,
+      "answer": "Every Breath You Take",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-029",
+      "prompt": "A woman calls her ex at least a thousand times, but he doesn't pick up. She greets him \"from the other side\".",
+      "image": null,
+      "answer": "Hello",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-030",
+      "prompt": "A guy met a girl in a bar and is now in love with her shape.",
+      "image": null,
+      "answer": "Shape of You",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-031",
+      "prompt": "A fighter is back on the street and has the gaze of a big striped cat.",
+      "image": null,
+      "answer": "Eye of the Tiger",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-032",
+      "prompt": "A band leaves Earth, maybe for Venus, and counts down as they go.",
+      "image": null,
+      "answer": "The Final Countdown",
+      "accepted": [
+        "Final Countdown"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-033",
+      "prompt": "A man tries and tries but just can't get any satisfaction.",
+      "image": null,
+      "answer": "(I Can't Get No) Satisfaction",
+      "accepted": [
+        "Satisfaction",
+        "I Can't Get No Satisfaction",
+        "I Cant Get No Satisfaction"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-034",
+      "prompt": "A small-town girl and a city boy from Detroit board a midnight train. All that matters is not to stop believing.",
+      "image": null,
+      "answer": "Don't Stop Believin'",
+      "accepted": [
+        "Dont Stop Believin",
+        "Don't Stop Believing",
+        "Dont Stop Believing"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-035",
+      "prompt": "When the working day is over, girls want just one thing, and it isn't a serious relationship.",
+      "image": null,
+      "answer": "Girls Just Want to Have Fun",
+      "accepted": [
+        "Girls Just Wanna Have Fun"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-036",
+      "prompt": "She admits she did it again and that she's not all that innocent.",
+      "image": null,
+      "answer": "Oops!... I Did It Again",
+      "accepted": [
+        "Oops I Did It Again",
+        "Oops"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-037",
+      "prompt": "A singer assures the crowd that her hips never lie.",
+      "image": null,
+      "answer": "Hips Don't Lie",
+      "accepted": [
+        "Hips Dont Lie"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-038",
+      "prompt": "A man in a hat invites you to clap along if you feel like a room without a roof.",
+      "image": null,
+      "answer": "Happy",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-039",
+      "prompt": "Five girls explain that first you have to get along with their friends.",
+      "image": null,
+      "answer": "Wannabe",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-040",
+      "prompt": "At midnight something evil appears, and the dead in red leather jackets perform a dance routine.",
+      "image": null,
+      "answer": "Thriller",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-041",
+      "prompt": "A singer asks to be woken up only when one month of the year is over.",
+      "image": null,
+      "answer": "Wake Me Up When September Ends",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-042",
+      "prompt": "A band with no brakes drives down a motorway with no stop signs or speed limits. The destination is hot.",
+      "image": null,
+      "answer": "Highway to Hell",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-043",
+      "prompt": "Someone sets a casino on a lake on fire with a flare gun, and a band makes the most famous guitar riff about it.",
+      "image": null,
+      "answer": "Smoke on the Water",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-044",
+      "prompt": "A band tells its friends that they've won and there's no time for losers.",
+      "image": null,
+      "answer": "We Are the Champions",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-045",
+      "prompt": "A fisherman would give all the gold and glory for one woman he calls his ruler.",
+      "image": null,
+      "answer": "Cesarica",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-046",
+      "prompt": "Life advice: of two bad states, choose the one that passes by morning.",
+      "image": null,
+      "answer": "Bolje biti pijan nego star",
+      "accepted": [
+        "Better to Be Drunk Than Old"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-047",
+      "prompt": "All sisters have the same taste in men: he has to sail.",
+      "image": null,
+      "answer": "Sve bi seke ljubile mornare",
+      "accepted": [
+        "All Sisters Would Kiss Sailors"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-048",
+      "prompt": "A moustachioed man from Šibenik meets his ex after many years and concludes she hasn't changed a bit.",
+      "image": null,
+      "answer": "Ostala si uvijek ista",
+      "accepted": [
+        "You Have Always Stayed the Same"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-049",
+      "prompt": "A girl suggests that, for tonight at least, nobody behaves normally. Europe is watching from Zagreb.",
+      "image": null,
+      "answer": "Hajde da ludujemo",
+      "accepted": [
+        "Hajde da ludujemo ove noći",
+        "Let's Go Crazy"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-050",
+      "prompt": "Everyone is asleep, only one man and one seagull are awake.",
+      "image": null,
+      "answer": "Galeb i ja",
+      "accepted": [
+        "The Seagull and I"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-051",
+      "prompt": "A Dalmatian patiently explains that money isn't the most important thing in life.",
+      "image": null,
+      "answer": "Nije u šoldima sve",
+      "accepted": [
+        "Nije u soldima sve",
+        "Money Isn't Everything"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-052",
+      "prompt": "A man has had enough of everything and asks for the planet to brake so he can get off.",
+      "image": null,
+      "answer": "Zaustavite Zemlju",
+      "accepted": [
+        "Stop the Earth"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bs-053",
+      "prompt": "A singer claims a woman has been running through his bloodstream for years.",
+      "image": null,
+      "answer": "Ti si mi u krvi",
+      "accepted": [
+        "You Are in My Blood"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

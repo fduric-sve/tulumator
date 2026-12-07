@@ -1,0 +1,641 @@
+{
+  "roundType": "never",
+  "id": "never-have-i",
+  "mode": "solo",
+  "title": "Nikad nisam",
+  "intro": "Svatko potajno prizna je li to napravio, a onda svi pogađaju koliko vas je. Bodovi za točan broj.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-001",
+      "prompt": "Nikad nisam zaspao u kinu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-002",
+      "prompt": "Nikad nisam poslao poruku krivoj osobi."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-003",
+      "prompt": "Nikad nisam propustio let, vlak ili autobus."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-004",
+      "prompt": "Nikad nisam pao ispit iz vožnje."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-005",
+      "prompt": "Nikad nisam glumio da sam bolestan da ne idem na posao ili u školu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-006",
+      "prompt": "Nikad nisam pojeo nešto što je palo na pod."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-007",
+      "prompt": "Nikad nisam zaboravio rođendan bliske osobe."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-008",
+      "prompt": "Nikad nisam plakao na crtić."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-009",
+      "prompt": "Nikad nisam ostao zaključan izvan stana."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-010",
+      "prompt": "Nikad nisam vratio poklon u trgovinu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-011",
+      "prompt": "Nikad nisam pjevao karaoke."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-012",
+      "prompt": "Nikad nisam pretražio vlastito ime na internetu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-013",
+      "prompt": "Nikad nisam zaspao na predavanju ili sastanku."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-014",
+      "prompt": "Nikad nisam rekao da sam pročitao knjigu koju nisam."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-015",
+      "prompt": "Nikad nisam zaključao ključ u autu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-016",
+      "prompt": "Nikad nisam otišao iz kafića, a da nisam platio."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-017",
+      "prompt": "Nikad nisam slučajno lajkao staru fotografiju dok sam nekome njuškao po profilu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-018",
+      "prompt": "Nikad nisam zaspao u javnom prijevozu i promašio stanicu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-019",
+      "prompt": "Nikad nisam glumio da telefoniram da nekoga izbjegnem."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-020",
+      "prompt": "Nikad nisam sjeo u tramvaj, bus ili vlak u krivom smjeru."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-021",
+      "prompt": "Nikad nisam pao nasred ulice pred svima."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-022",
+      "prompt": "Nikad nisam odmahnuo nekome tko je mahao osobi iza mene."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-023",
+      "prompt": "Nikad nisam pojeo cijelu čokoladu odjednom."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-024",
+      "prompt": "Nikad nisam slagao koliko imam godina."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-025",
+      "prompt": "Nikad nisam zagorio ručak toliko da se morao zračiti cijeli stan."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-026",
+      "prompt": "Nikad nisam plivao u moru usred noći."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-027",
+      "prompt": "Nikad nisam profesora ili šefa slučajno nazvao „mama”."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-028",
+      "prompt": "Nikad nisam izašao iz kuće u dvije različite čarape."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-029",
+      "prompt": "Nikad nisam kupio nešto preko interneta u tri ujutro."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-030",
+      "prompt": "Nikad nisam zaboravio ime osobe baš dok sam je predstavljao drugima."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-031",
+      "prompt": "Nikad nisam ostao bez goriva nasred ceste."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-032",
+      "prompt": "Nikad nisam ušao u tuđi auto misleći da je moj."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-033",
+      "prompt": "Nikad nisam rekao „i vama” konobaru koji mi je poželio dobar tek."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-034",
+      "prompt": "Nikad nisam prolio piće po nekome."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-035",
+      "prompt": "Nikad nisam dobio kaznu jer sam zaboravio platiti parking."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-036",
+      "prompt": "Nikad nisam naglas pričao sam sa sobom na ulici."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-037",
+      "prompt": "Nikad nisam poslao e-mail bez privitka koji sam najavio."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-038",
+      "prompt": "Nikad nisam zaspao na plaži i izgorio."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-039",
+      "prompt": "Nikad nisam plesao sam pred ogledalom."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-040",
+      "prompt": "Nikad nisam vukao vrata na kojima piše „gurni”."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-041",
+      "prompt": "Nikad nisam zaboravio PIN na blagajni dok su svi čekali."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-042",
+      "prompt": "Nikad nisam kupio odjeću koju nikad nisam obukao."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-043",
+      "prompt": "Nikad nisam tražio mobitel dok mi je bio u ruci."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-044",
+      "prompt": "Nikad nisam pobjegao kontroloru u tramvaju ili autobusu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-045",
+      "prompt": "Nikad nisam prepisivao na ispitu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-046",
+      "prompt": "Nikad nisam zaspao u kadi."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-047",
+      "prompt": "Nikad nisam udario u staklena vrata."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-048",
+      "prompt": "Nikad nisam dao lažno ime u kafiću ili na dostavi."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-049",
+      "prompt": "Nikad nisam cijelu večer nekoga zvao krivim imenom."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-050",
+      "prompt": "Nikad nisam došao na posao ili u školu s majicom naopako."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-051",
+      "prompt": "Nikad nisam nasmijao se vicu koji nisam shvatio."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-052",
+      "prompt": "Nikad nisam večerao stojeći iznad sudopera."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-053",
+      "prompt": "Nikad nisam ostavio kišobran u kafiću, autobusu ili trgovini."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-054",
+      "prompt": "Nikad nisam napisao „stižem za pet minuta” dok sam još bio kod kuće."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-055",
+      "prompt": "Nikad nisam razbio nešto u tuđem stanu i prešutio."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-056",
+      "prompt": "Nikad nisam nasjeo na prvotravanjsku šalu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-057",
+      "prompt": "Nikad nisam vozio bicikl bez ruku."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-058",
+      "prompt": "Nikad nisam otvarao hladnjak drugi put nadajući se da se pojavilo nešto novo."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-059",
+      "prompt": "Nikad nisam punim glasom zapjevao krive riječi pjesme."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-060",
+      "prompt": "Nikad nisam zaboravio zašto sam ušao u sobu."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-061",
+      "prompt": "Nikad nisam otišao u dućan po jednu stvar i vratio se bez nje."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-062",
+      "prompt": "Nikad nisam pozdravio nekoga misleći da ga poznajem."
+    },
+    {
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false,
+      "id": "nh-063",
+      "prompt": "Nikad nisam pao sa stolice dok sam se ljuljao na njoj."
+    }
+  ]
+}

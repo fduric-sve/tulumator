@@ -1,0 +1,1319 @@
+{
+  "roundType": "draw",
+  "id": "draw",
+  "mode": "solo",
+  "category": "Pictures",
+  "title": "Drawing",
+  "intro": "One player draws on their phone, everyone else guesses. Drawers take turns.",
+  "timeLimitSeconds": 40,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "dr-001",
+      "prompt": null,
+      "image": null,
+      "answer": "House",
+      "accepted": [
+        "home"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-002",
+      "prompt": null,
+      "image": null,
+      "answer": "Cat",
+      "accepted": [
+        "kitten"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-003",
+      "prompt": null,
+      "image": null,
+      "answer": "Bicycle",
+      "accepted": [
+        "bike",
+        "cycle"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-004",
+      "prompt": null,
+      "image": null,
+      "answer": "Sun",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-005",
+      "prompt": null,
+      "image": null,
+      "answer": "Pizza",
+      "accepted": [
+        "pica"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-006",
+      "prompt": null,
+      "image": null,
+      "answer": "Lighthouse",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-007",
+      "prompt": null,
+      "image": null,
+      "answer": "Sailboat",
+      "accepted": [
+        "sailing boat",
+        "yacht",
+        "boat"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-008",
+      "prompt": null,
+      "image": null,
+      "answer": "Ice cream",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-009",
+      "prompt": null,
+      "image": null,
+      "answer": "Snowman",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-010",
+      "prompt": null,
+      "image": null,
+      "answer": "Umbrella",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-011",
+      "prompt": null,
+      "image": null,
+      "answer": "Octopus",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-012",
+      "prompt": null,
+      "image": null,
+      "answer": "Giraffe",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-013",
+      "prompt": null,
+      "image": null,
+      "answer": "Snail",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-014",
+      "prompt": null,
+      "image": null,
+      "answer": "Castle",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-015",
+      "prompt": null,
+      "image": null,
+      "answer": "Rocket",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-016",
+      "prompt": null,
+      "image": null,
+      "answer": "Guitar",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-017",
+      "prompt": null,
+      "image": null,
+      "answer": "Glasses",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-018",
+      "prompt": null,
+      "image": null,
+      "answer": "Tram",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-019",
+      "prompt": null,
+      "image": null,
+      "answer": "Barbecue",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-020",
+      "prompt": null,
+      "image": null,
+      "answer": "Watermelon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-021",
+      "prompt": null,
+      "image": null,
+      "answer": "Cactus",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-022",
+      "prompt": null,
+      "image": null,
+      "answer": "Volcano",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-023",
+      "prompt": null,
+      "image": null,
+      "answer": "Rainbow",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-024",
+      "prompt": null,
+      "image": null,
+      "answer": "Fishing",
+      "accepted": [
+        "angler",
+        "fisherman"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-025",
+      "prompt": null,
+      "image": null,
+      "answer": "Parasol",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-026",
+      "prompt": null,
+      "image": null,
+      "answer": "Dragon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-027",
+      "prompt": null,
+      "image": null,
+      "answer": "Robot",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-028",
+      "prompt": null,
+      "image": null,
+      "answer": "Tie",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-029",
+      "prompt": null,
+      "image": null,
+      "answer": "Traffic light",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-030",
+      "prompt": null,
+      "image": null,
+      "answer": "Butterfly",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-031",
+      "prompt": null,
+      "image": null,
+      "answer": "Elephant",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-032",
+      "prompt": null,
+      "image": null,
+      "answer": "Penguin",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-033",
+      "prompt": null,
+      "image": null,
+      "answer": "Christmas tree",
+      "accepted": [
+        "xmas tree",
+        "fir tree",
+        "pine tree"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-034",
+      "prompt": null,
+      "image": null,
+      "answer": "Windmill",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-035",
+      "prompt": null,
+      "image": null,
+      "answer": "Helicopter",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-036",
+      "prompt": null,
+      "image": null,
+      "answer": "Tractor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-037",
+      "prompt": null,
+      "image": null,
+      "answer": "Anchor",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-038",
+      "prompt": null,
+      "image": null,
+      "answer": "Turtle",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-039",
+      "prompt": null,
+      "image": null,
+      "answer": "Alarm clock",
+      "accepted": [
+        "clock"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-040",
+      "prompt": null,
+      "image": null,
+      "answer": "Tent",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-041",
+      "prompt": null,
+      "image": null,
+      "answer": "Dog",
+      "accepted": [
+        "puppy"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-042",
+      "prompt": null,
+      "image": null,
+      "answer": "Fish",
+      "accepted": [
+        "goldfish"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-043",
+      "prompt": null,
+      "image": null,
+      "answer": "Pig",
+      "accepted": [
+        "piggy",
+        "piglet"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-044",
+      "prompt": null,
+      "image": null,
+      "answer": "Rabbit",
+      "accepted": [
+        "bunny",
+        "hare"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-045",
+      "prompt": null,
+      "image": null,
+      "answer": "Frog",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-046",
+      "prompt": null,
+      "image": null,
+      "answer": "Bee",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-047",
+      "prompt": null,
+      "image": null,
+      "answer": "Ladybird",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-048",
+      "prompt": null,
+      "image": null,
+      "answer": "Owl",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-049",
+      "prompt": null,
+      "image": null,
+      "answer": "Duck",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-050",
+      "prompt": null,
+      "image": null,
+      "answer": "Rooster",
+      "accepted": [
+        "cockerel",
+        "cock"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-051",
+      "prompt": null,
+      "image": null,
+      "answer": "Hedgehog",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-052",
+      "prompt": null,
+      "image": null,
+      "answer": "Shark",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-053",
+      "prompt": null,
+      "image": null,
+      "answer": "Whale",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-054",
+      "prompt": null,
+      "image": null,
+      "answer": "Crocodile",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-055",
+      "prompt": null,
+      "image": null,
+      "answer": "Camel",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-056",
+      "prompt": null,
+      "image": null,
+      "answer": "Dinosaur",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-057",
+      "prompt": null,
+      "image": null,
+      "answer": "Unicorn",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-058",
+      "prompt": null,
+      "image": null,
+      "answer": "Mermaid",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-059",
+      "prompt": null,
+      "image": null,
+      "answer": "Ghost",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-060",
+      "prompt": null,
+      "image": null,
+      "answer": "Witch",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-061",
+      "prompt": null,
+      "image": null,
+      "answer": "Pirate",
+      "accepted": [
+        "pirat"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-062",
+      "prompt": null,
+      "image": null,
+      "answer": "Astronaut",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-063",
+      "prompt": null,
+      "image": null,
+      "answer": "Alien",
+      "accepted": [
+        "extraterrestrial"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-064",
+      "prompt": null,
+      "image": null,
+      "answer": "Clown",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-065",
+      "prompt": null,
+      "image": null,
+      "answer": "Aeroplane",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-066",
+      "prompt": null,
+      "image": null,
+      "answer": "Submarine",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-067",
+      "prompt": null,
+      "image": null,
+      "answer": "Hot air balloon",
+      "accepted": [
+        "balloon"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-068",
+      "prompt": null,
+      "image": null,
+      "answer": "Sled",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-069",
+      "prompt": null,
+      "image": null,
+      "answer": "Parachute",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-070",
+      "prompt": null,
+      "image": null,
+      "answer": "Pyramid",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-071",
+      "prompt": null,
+      "image": null,
+      "answer": "Igloo",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-072",
+      "prompt": null,
+      "image": null,
+      "answer": "Ladder",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-073",
+      "prompt": null,
+      "image": null,
+      "answer": "Slide",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-074",
+      "prompt": null,
+      "image": null,
+      "answer": "Swing",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-075",
+      "prompt": null,
+      "image": null,
+      "answer": "Fountain",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-076",
+      "prompt": null,
+      "image": null,
+      "answer": "Palm tree",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-077",
+      "prompt": null,
+      "image": null,
+      "answer": "Mushroom",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-078",
+      "prompt": null,
+      "image": null,
+      "answer": "Sunflower",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-079",
+      "prompt": null,
+      "image": null,
+      "answer": "Grapes",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-080",
+      "prompt": null,
+      "image": null,
+      "answer": "Pineapple",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-081",
+      "prompt": null,
+      "image": null,
+      "answer": "Corn",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-082",
+      "prompt": null,
+      "image": null,
+      "answer": "Fried egg",
+      "accepted": [
+        "egg"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-083",
+      "prompt": null,
+      "image": null,
+      "answer": "Hamburger",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-084",
+      "prompt": null,
+      "image": null,
+      "answer": "Doughnut",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-085",
+      "prompt": null,
+      "image": null,
+      "answer": "Lollipop",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-086",
+      "prompt": null,
+      "image": null,
+      "answer": "Teapot",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-087",
+      "prompt": null,
+      "image": null,
+      "answer": "Scissors",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-088",
+      "prompt": null,
+      "image": null,
+      "answer": "Key",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-089",
+      "prompt": null,
+      "image": null,
+      "answer": "Light bulb",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-090",
+      "prompt": null,
+      "image": null,
+      "answer": "Candle",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-091",
+      "prompt": null,
+      "image": null,
+      "answer": "Television",
+      "accepted": [
+        "tv",
+        "telly"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-092",
+      "prompt": null,
+      "image": null,
+      "answer": "Camera",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-093",
+      "prompt": null,
+      "image": null,
+      "answer": "Headphones",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-094",
+      "prompt": null,
+      "image": null,
+      "answer": "Microphone",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-095",
+      "prompt": null,
+      "image": null,
+      "answer": "Drum",
+      "accepted": [
+        "drums"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-096",
+      "prompt": null,
+      "image": null,
+      "answer": "Piano",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-097",
+      "prompt": null,
+      "image": null,
+      "answer": "Accordion",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-098",
+      "prompt": null,
+      "image": null,
+      "answer": "Suitcase",
+      "accepted": [
+        "luggage"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-099",
+      "prompt": null,
+      "image": null,
+      "answer": "Hat",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-100",
+      "prompt": null,
+      "image": null,
+      "answer": "Crown",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-101",
+      "prompt": null,
+      "image": null,
+      "answer": "Boot",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-102",
+      "prompt": null,
+      "image": null,
+      "answer": "Glove",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-103",
+      "prompt": null,
+      "image": null,
+      "answer": "Treasure chest",
+      "accepted": [
+        "treasure",
+        "chest"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-104",
+      "prompt": null,
+      "image": null,
+      "answer": "Trophy",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-105",
+      "prompt": null,
+      "image": null,
+      "answer": "Seashell",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-106",
+      "prompt": null,
+      "image": null,
+      "answer": "Starfish",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-107",
+      "prompt": null,
+      "image": null,
+      "answer": "Island",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-108",
+      "prompt": null,
+      "image": null,
+      "answer": "Lightning",
+      "accepted": [
+        "lightning bolt",
+        "thunderbolt"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-109",
+      "prompt": null,
+      "image": null,
+      "answer": "Snowflake",
+      "accepted": [
+        "pahulja"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-110",
+      "prompt": null,
+      "image": null,
+      "answer": "Saturn",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-111",
+      "prompt": null,
+      "image": null,
+      "answer": "Campfire",
+      "accepted": [
+        "bonfire",
+        "fire"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-112",
+      "prompt": null,
+      "image": null,
+      "answer": "Fireworks",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-113",
+      "prompt": null,
+      "image": null,
+      "answer": "Present",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-114",
+      "prompt": null,
+      "image": null,
+      "answer": "Scarecrow",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-115",
+      "prompt": null,
+      "image": null,
+      "answer": "Spider web",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-116",
+      "prompt": null,
+      "image": null,
+      "answer": "Skeleton",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-117",
+      "prompt": null,
+      "image": null,
+      "answer": "Pumpkin",
+      "accepted": [
+        "tikva"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-118",
+      "prompt": null,
+      "image": null,
+      "answer": "Bathtub",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-119",
+      "prompt": null,
+      "image": null,
+      "answer": "Toothbrush",
+      "accepted": [
+        "brush"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-120",
+      "prompt": null,
+      "image": null,
+      "answer": "Chimney",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-121",
+      "prompt": null,
+      "image": null,
+      "answer": "Teddy bear",
+      "accepted": [
+        "teddy"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-122",
+      "prompt": null,
+      "image": null,
+      "answer": "Hen",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-123",
+      "prompt": null,
+      "image": null,
+      "answer": "Strawberry",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "dr-124",
+      "prompt": null,
+      "image": null,
+      "answer": "Ant",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

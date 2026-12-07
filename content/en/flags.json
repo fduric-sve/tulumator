@@ -1,0 +1,731 @@
+{
+  "roundType": "choice",
+  "id": "flags",
+  "category": "Geography",
+  "title": "Flags",
+  "intro": "Whose flag is on the screen?",
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "id": "fl-001",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ee.svg",
+      "answer": "Estonia",
+      "accepted": null,
+      "options": [
+        "Latvia",
+        "Estonia",
+        "Lithuania",
+        "Finland"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-002",
+      "prompt": "Whose flag is this?",
+      "image": "flag-lt.svg",
+      "answer": "Lithuania",
+      "accepted": null,
+      "options": [
+        "Bolivia",
+        "Ethiopia",
+        "Lithuania",
+        "Myanmar"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-003",
+      "prompt": "Whose flag is this?",
+      "image": "flag-am.svg",
+      "answer": "Armenia",
+      "accepted": null,
+      "options": [
+        "Colombia",
+        "Venezuela",
+        "Azerbaijan",
+        "Armenia"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-004",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ie.svg",
+      "answer": "Ireland",
+      "accepted": null,
+      "options": [
+        "Ireland",
+        "Ivory Coast",
+        "Italy",
+        "India"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-005",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ga.svg",
+      "answer": "Gabon",
+      "accepted": null,
+      "options": [
+        "Sierra Leone",
+        "Gabon",
+        "Rwanda",
+        "Tanzania"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-006",
+      "prompt": "Whose flag is this?",
+      "image": "flag-lu.svg",
+      "answer": "Luxembourg",
+      "accepted": null,
+      "options": [
+        "Netherlands",
+        "Paraguay",
+        "Luxembourg",
+        "Russia"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-007",
+      "prompt": "Whose flag is this?",
+      "image": "flag-mu.svg",
+      "answer": "Mauritius",
+      "accepted": null,
+      "options": [
+        "Seychelles",
+        "Comoros",
+        "Madagascar",
+        "Mauritius"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-008",
+      "prompt": "Whose flag is this?",
+      "image": "flag-bw.svg",
+      "answer": "Botswana",
+      "accepted": null,
+      "options": [
+        "Botswana",
+        "Estonia",
+        "Lesotho",
+        "Argentina"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-009",
+      "prompt": "Whose flag is this?",
+      "image": "flag-is.svg",
+      "answer": "Iceland",
+      "accepted": null,
+      "options": [
+        "Norway",
+        "Iceland",
+        "Denmark",
+        "Finland"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-010",
+      "prompt": "Whose flag is this?",
+      "image": "flag-bj.svg",
+      "answer": "Benin",
+      "accepted": null,
+      "options": [
+        "Madagascar",
+        "Guinea",
+        "Mali",
+        "Benin"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-011",
+      "prompt": "Whose flag is this?",
+      "image": "flag-th.svg",
+      "answer": "Thailand",
+      "accepted": null,
+      "options": [
+        "Thailand",
+        "Costa Rica",
+        "North Korea",
+        "Netherlands"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-012",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ml.svg",
+      "answer": "Mali",
+      "accepted": null,
+      "options": [
+        "Guinea",
+        "Mali",
+        "Senegal",
+        "Cameroon"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-013",
+      "prompt": "Whose flag is this?",
+      "image": "flag-bd.svg",
+      "answer": "Bangladesh",
+      "accepted": null,
+      "options": [
+        "Japan",
+        "Palau",
+        "Bangladesh",
+        "Laos"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-014",
+      "prompt": "Whose flag is this?",
+      "image": "flag-cz.svg",
+      "answer": "Czechia",
+      "accepted": null,
+      "options": [
+        "Philippines",
+        "Slovakia",
+        "Poland",
+        "Czechia"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-015",
+      "prompt": "Whose flag is this?",
+      "image": "flag-hu.svg",
+      "answer": "Hungary",
+      "accepted": null,
+      "options": [
+        "Hungary",
+        "Italy",
+        "Bulgaria",
+        "Iran"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-016",
+      "prompt": "Whose flag is this?",
+      "image": "flag-fr.svg",
+      "answer": "France",
+      "accepted": null,
+      "options": [
+        "France",
+        "Italy",
+        "Netherlands",
+        "Russia"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-017",
+      "prompt": "Whose flag is this?",
+      "image": "flag-it.svg",
+      "answer": "Italy",
+      "accepted": null,
+      "options": [
+        "Mexico",
+        "Italy",
+        "Ireland",
+        "Hungary"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-018",
+      "prompt": "Whose flag is this?",
+      "image": "flag-de.svg",
+      "answer": "Germany",
+      "accepted": null,
+      "options": [
+        "Austria",
+        "Lithuania",
+        "Germany",
+        "Belgium"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-019",
+      "prompt": "Whose flag is this?",
+      "image": "flag-be.svg",
+      "answer": "Belgium",
+      "accepted": null,
+      "options": [
+        "Germany",
+        "Romania",
+        "Uganda",
+        "Belgium"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-020",
+      "prompt": "Whose flag is this?",
+      "image": "flag-nl.svg",
+      "answer": "Netherlands",
+      "accepted": null,
+      "options": [
+        "Netherlands",
+        "Russia",
+        "France",
+        "Slovakia"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-021",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ru.svg",
+      "answer": "Russia",
+      "accepted": null,
+      "options": [
+        "Serbia",
+        "Russia",
+        "Netherlands",
+        "Slovenia"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-022",
+      "prompt": "Whose flag is this?",
+      "image": "flag-bg.svg",
+      "answer": "Bulgaria",
+      "accepted": null,
+      "options": [
+        "Italy",
+        "Iran",
+        "Bulgaria",
+        "Hungary"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-023",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ro.svg",
+      "answer": "Romania",
+      "accepted": null,
+      "options": [
+        "Belgium",
+        "Colombia",
+        "Moldova",
+        "Romania"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-024",
+      "prompt": "Whose flag is this?",
+      "image": "flag-at.svg",
+      "answer": "Austria",
+      "accepted": null,
+      "options": [
+        "Austria",
+        "Latvia",
+        "Poland",
+        "Denmark"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-025",
+      "prompt": "Whose flag is this?",
+      "image": "flag-pl.svg",
+      "answer": "Poland",
+      "accepted": null,
+      "options": [
+        "Austria",
+        "Poland",
+        "Indonesia",
+        "Monaco"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-026",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ua.svg",
+      "answer": "Ukraine",
+      "accepted": null,
+      "options": [
+        "Kazakhstan",
+        "Palau",
+        "Ukraine",
+        "Sweden"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-027",
+      "prompt": "Whose flag is this?",
+      "image": "flag-se.svg",
+      "answer": "Sweden",
+      "accepted": null,
+      "options": [
+        "Finland",
+        "Norway",
+        "Denmark",
+        "Sweden"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-028",
+      "prompt": "Whose flag is this?",
+      "image": "flag-fi.svg",
+      "answer": "Finland",
+      "accepted": null,
+      "options": [
+        "Finland",
+        "Sweden",
+        "Iceland",
+        "Greece"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-029",
+      "prompt": "Whose flag is this?",
+      "image": "flag-dk.svg",
+      "answer": "Denmark",
+      "accepted": null,
+      "options": [
+        "Austria",
+        "Denmark",
+        "Norway",
+        "Switzerland"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-030",
+      "prompt": "Whose flag is this?",
+      "image": "flag-no.svg",
+      "answer": "Norway",
+      "accepted": null,
+      "options": [
+        "Denmark",
+        "Finland",
+        "Norway",
+        "Iceland"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-031",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ch.svg",
+      "answer": "Switzerland",
+      "accepted": null,
+      "options": [
+        "Denmark",
+        "Tonga",
+        "Georgia",
+        "Switzerland"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-032",
+      "prompt": "Whose flag is this?",
+      "image": "flag-jp.svg",
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "Japan",
+        "Bangladesh",
+        "South Korea",
+        "Palau"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-033",
+      "prompt": "Whose flag is this?",
+      "image": "flag-id.svg",
+      "answer": "Indonesia",
+      "accepted": null,
+      "options": [
+        "Singapore",
+        "Indonesia",
+        "Poland",
+        "Austria"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-034",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ng.svg",
+      "answer": "Nigeria",
+      "accepted": null,
+      "options": [
+        "Ivory Coast",
+        "Pakistan",
+        "Nigeria",
+        "Ireland"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-035",
+      "prompt": "Whose flag is this?",
+      "image": "flag-co.svg",
+      "answer": "Colombia",
+      "accepted": null,
+      "options": [
+        "Venezuela",
+        "Romania",
+        "Lithuania",
+        "Colombia"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-036",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ye.svg",
+      "answer": "Yemen",
+      "accepted": null,
+      "options": [
+        "Yemen",
+        "Egypt",
+        "Syria",
+        "Iraq"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-037",
+      "prompt": "Whose flag is this?",
+      "image": "flag-sl.svg",
+      "answer": "Sierra Leone",
+      "accepted": null,
+      "options": [
+        "Uzbekistan",
+        "Sierra Leone",
+        "Gabon",
+        "Lesotho"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-038",
+      "prompt": "Whose flag is this?",
+      "image": "flag-lv.svg",
+      "answer": "Latvia",
+      "accepted": null,
+      "options": [
+        "Poland",
+        "Qatar",
+        "Latvia",
+        "Austria"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-039",
+      "prompt": "Whose flag is this?",
+      "image": "flag-pe.svg",
+      "answer": "Peru",
+      "accepted": null,
+      "options": [
+        "Canada",
+        "Austria",
+        "Malta",
+        "Peru"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-040",
+      "prompt": "Whose flag is this?",
+      "image": "flag-mg.svg",
+      "answer": "Madagascar",
+      "accepted": null,
+      "options": [
+        "Madagascar",
+        "Benin",
+        "Belarus",
+        "Oman"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-041",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ae.svg",
+      "answer": "United Arab Emirates",
+      "accepted": null,
+      "options": [
+        "Sudan",
+        "United Arab Emirates",
+        "Kuwait",
+        "Jordan"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-042",
+      "prompt": "Whose flag is this?",
+      "image": "flag-gr.svg",
+      "answer": "Greece",
+      "accepted": null,
+      "options": [
+        "Finland",
+        "Israel",
+        "Greece",
+        "Uruguay"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-043",
+      "prompt": "Whose flag is this?",
+      "image": "flag-gn.svg",
+      "answer": "Guinea",
+      "accepted": null,
+      "options": [
+        "Mali",
+        "Senegal",
+        "Cameroon",
+        "Guinea"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-044",
+      "prompt": "Whose flag is this?",
+      "image": "flag-ci.svg",
+      "answer": "Ivory Coast",
+      "accepted": null,
+      "options": [
+        "Ivory Coast",
+        "Ireland",
+        "India",
+        "Niger"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-045",
+      "prompt": "Whose flag is this?",
+      "image": "flag-cr.svg",
+      "answer": "Costa Rica",
+      "accepted": null,
+      "options": [
+        "Cuba",
+        "Costa Rica",
+        "Thailand",
+        "North Korea"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-046",
+      "prompt": "Whose flag is this?",
+      "image": "flag-gm.svg",
+      "answer": "Gambia",
+      "accepted": null,
+      "options": [
+        "Malawi",
+        "Sierra Leone",
+        "Gambia",
+        "Kenya"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-047",
+      "prompt": "Whose flag is this?",
+      "image": "flag-la.svg",
+      "answer": "Laos",
+      "accepted": null,
+      "options": [
+        "Thailand",
+        "Cambodia",
+        "Myanmar",
+        "Laos"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-048",
+      "prompt": "Whose flag is this?",
+      "image": "flag-pw.svg",
+      "answer": "Palau",
+      "accepted": null,
+      "options": [
+        "Palau",
+        "Japan",
+        "Bangladesh",
+        "Kazakhstan"
+      ],
+      "funFact": null,
+      "placeholder": true
+    }
+  ]
+}

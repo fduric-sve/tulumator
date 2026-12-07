@@ -1,0 +1,703 @@
+{
+  "roundType": "list",
+  "id": "sport-list",
+  "category": "Sport",
+  "title": "Nabroji: sport",
+  "intro": "Tipkaj odgovore jedan po jedan. Svaki točan nosi bodove.",
+  "timeLimitSeconds": 40,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "sl-001",
+      "prompt": "Nabroji države koje su do 2022. osvojile Svjetsko nogometno prvenstvo.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Brazil",
+        "Njemačka",
+        "Italija",
+        "Argentina",
+        "Francuska",
+        "Urugvaj",
+        "Engleska",
+        "Španjolska"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-002",
+      "prompt": "Nabroji gradove domaćine Ljetnih olimpijskih igara od 1992. do 2024.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Barcelona",
+        "Atlanta",
+        "Sydney",
+        "Atena",
+        [
+          "Peking",
+          "Beijing"
+        ],
+        "London",
+        [
+          "Rio de Janeiro",
+          "Rio"
+        ],
+        [
+          "Tokio",
+          "Tokyo"
+        ],
+        "Pariz"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-003",
+      "prompt": "Nabroji discipline atletskog desetoboja.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "100 m",
+          "sto metara",
+          "100 metara"
+        ],
+        [
+          "Skok u dalj",
+          "dalj"
+        ],
+        [
+          "Bacanje kugle",
+          "kugla"
+        ],
+        [
+          "Skok u vis",
+          "vis"
+        ],
+        [
+          "400 m",
+          "400 metara"
+        ],
+        [
+          "110 m prepone",
+          "110 metara prepone",
+          "prepone",
+          "110 m s preponama"
+        ],
+        [
+          "Bacanje diska",
+          "disk"
+        ],
+        [
+          "Skok s motkom",
+          "motka"
+        ],
+        [
+          "Bacanje koplja",
+          "koplje"
+        ],
+        [
+          "1500 m",
+          "1500 metara"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-004",
+      "prompt": "Nabroji boje olimpijskih krugova.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Plava",
+        "Žuta",
+        "Crna",
+        "Zelena",
+        "Crvena"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-005",
+      "prompt": "Nabroji četiri teniska Grand Slam turnira.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Australian Open",
+          "Melbourne"
+        ],
+        [
+          "Roland Garros",
+          "French Open",
+          "Pariz"
+        ],
+        "Wimbledon",
+        [
+          "US Open",
+          "New York"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-006",
+      "prompt": "Nabroji klubove koji su do 2024. bili nogometni prvaci Hrvatske (HNL).",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Dinamo",
+          "Dinamo Zagreb",
+          "Croatia Zagreb",
+          "GNK Dinamo"
+        ],
+        [
+          "Hajduk",
+          "Hajduk Split"
+        ],
+        [
+          "Rijeka",
+          "HNK Rijeka"
+        ],
+        [
+          "NK Zagreb",
+          "Zagreb"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-007",
+      "prompt": "Nabroji države domaćine Svjetskog nogometnog prvenstva od 1990. do 2022.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Italija",
+        [
+          "SAD",
+          "Amerika",
+          "Sjedinjene Američke Države",
+          "USA"
+        ],
+        "Francuska",
+        "Japan",
+        [
+          "Južna Koreja",
+          "Koreja"
+        ],
+        "Njemačka",
+        [
+          "Južna Afrika",
+          "JAR",
+          "Južnoafrička Republika"
+        ],
+        "Brazil",
+        "Rusija",
+        "Katar"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-008",
+      "prompt": "Nabroji četiri plivačka stila.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Slobodno",
+          "slobodni stil",
+          "kraul"
+        ],
+        [
+          "Leđno",
+          "leđni stil"
+        ],
+        [
+          "Prsno",
+          "prsni stil"
+        ],
+        [
+          "Leptir",
+          "delfin",
+          "leptir stil"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-009",
+      "prompt": "Nabroji šahovske figure.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Kralj",
+        [
+          "Kraljica",
+          "dama"
+        ],
+        [
+          "Top",
+          "kula"
+        ],
+        [
+          "Lovac",
+          "laufer"
+        ],
+        [
+          "Skakač",
+          "konj"
+        ],
+        [
+          "Pješak",
+          "pijun"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-010",
+      "prompt": "Nabroji hrvatske tenisače i tenisačice koji su osvojili Grand Slam turnir u pojedinačnoj konkurenciji.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Goran Ivanišević",
+          "Ivanišević",
+          "Goran"
+        ],
+        [
+          "Iva Majoli",
+          "Majoli",
+          "Iva"
+        ],
+        [
+          "Marin Čilić",
+          "Čilić",
+          "Marin"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-011",
+      "prompt": "Nabroji engleske klubove koji su do 2023. osvojili Kup prvaka ili Ligu prvaka.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Liverpool",
+        [
+          "Manchester United",
+          "Man United",
+          "United"
+        ],
+        "Chelsea",
+        [
+          "Nottingham Forest",
+          "Nottingham",
+          "Forest"
+        ],
+        [
+          "Aston Villa",
+          "Villa"
+        ],
+        [
+          "Manchester City",
+          "Man City",
+          "City"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-012",
+      "prompt": "Nabroji gradove domaćine Zimskih olimpijskih igara od 1984. do 2022.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Sarajevo",
+        "Calgary",
+        "Albertville",
+        "Lillehammer",
+        "Nagano",
+        "Salt Lake City",
+        [
+          "Torino",
+          "Turin"
+        ],
+        "Vancouver",
+        [
+          "Soči",
+          "Sochi"
+        ],
+        [
+          "Pyeongchang",
+          "Pjongčang"
+        ],
+        [
+          "Peking",
+          "Beijing"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-013",
+      "prompt": "Nabroji sve protivnike Hrvatske na Svjetskom prvenstvu 2018., od skupine do finala.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Nigerija",
+        "Argentina",
+        "Island",
+        "Danska",
+        "Rusija",
+        "Engleska",
+        "Francuska"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-014",
+      "prompt": "Nabroji države koje su do 2024. osvojile Europsko nogometno prvenstvo.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Sovjetski Savez",
+          "SSSR",
+          "Rusija"
+        ],
+        "Španjolska",
+        "Italija",
+        [
+          "Njemačka",
+          "Zapadna Njemačka",
+          "SR Njemačka"
+        ],
+        [
+          "Čehoslovačka",
+          "ČSSR"
+        ],
+        "Francuska",
+        [
+          "Nizozemska",
+          "Holandija"
+        ],
+        "Danska",
+        "Grčka",
+        "Portugal"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-015",
+      "prompt": "Nabroji klubove koji su do 2024. barem pet puta osvojili Kup prvaka ili Ligu prvaka.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Real Madrid",
+          "Real"
+        ],
+        [
+          "Milan",
+          "AC Milan"
+        ],
+        [
+          "Bayern",
+          "Bayern München",
+          "Bayern Munchen"
+        ],
+        "Liverpool",
+        [
+          "Barcelona",
+          "Barca",
+          "Barça"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-016",
+      "prompt": "Nabroji četiri osnovne discipline alpskog skijanja.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Spust",
+        [
+          "Superveleslalom",
+          "super-G",
+          "super G",
+          "superG"
+        ],
+        "Veleslalom",
+        "Slalom"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-017",
+      "prompt": "Nabroji pet igračkih pozicija u košarci.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Razigravač",
+          "playmaker",
+          "organizator igre",
+          "jedinica"
+        ],
+        [
+          "Bek šuter",
+          "bek",
+          "šuter",
+          "dvojka"
+        ],
+        [
+          "Nisko krilo",
+          "krilo",
+          "trica"
+        ],
+        [
+          "Krilni centar",
+          "visoko krilo",
+          "četvorka"
+        ],
+        [
+          "Centar",
+          "petica"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-018",
+      "prompt": "Nabroji sve protivnike Hrvatske na Svjetskom prvenstvu 2022., od skupine do utakmice za treće mjesto.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Maroko",
+        "Kanada",
+        "Belgija",
+        "Japan",
+        "Brazil",
+        "Argentina"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-019",
+      "prompt": "Nabroji sve protivnike Hrvatske na Svjetskom prvenstvu 1998., od skupine do utakmice za treće mjesto.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Jamajka",
+        "Japan",
+        "Argentina",
+        "Rumunjska",
+        "Njemačka",
+        "Francuska",
+        [
+          "Nizozemska",
+          "Holandija"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-020",
+      "prompt": "Nabroji države koje su do 2023. osvojile Svjetsko prvenstvo u košarci za muškarce.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Argentina",
+        [
+          "SAD",
+          "Amerika",
+          "Sjedinjene Američke Države",
+          "USA"
+        ],
+        "Brazil",
+        [
+          "Sovjetski Savez",
+          "SSSR"
+        ],
+        "Jugoslavija",
+        "Španjolska",
+        "Njemačka"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-021",
+      "prompt": "Nabroji države čije nogometne lige čine europsku „ligu petice”.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Engleska",
+        "Španjolska",
+        "Italija",
+        "Njemačka",
+        "Francuska"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-022",
+      "prompt": "Nabroji vozače koji su do 2024. osvojili barem četiri naslova svjetskog prvaka u Formuli 1.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Michael Schumacher",
+          "Schumacher"
+        ],
+        [
+          "Lewis Hamilton",
+          "Hamilton"
+        ],
+        [
+          "Juan Manuel Fangio",
+          "Fangio"
+        ],
+        [
+          "Alain Prost",
+          "Prost"
+        ],
+        [
+          "Sebastian Vettel",
+          "Vettel"
+        ],
+        [
+          "Max Verstappen",
+          "Verstappen"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-023",
+      "prompt": "Nabroji šest sprava u muškoj sportskoj gimnastici.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        [
+          "Parter",
+          "tlo"
+        ],
+        [
+          "Konj s hvataljkama",
+          "konj"
+        ],
+        [
+          "Karike",
+          "krugovi"
+        ],
+        "Preskok",
+        [
+          "Ruče",
+          "razboj"
+        ],
+        [
+          "Preča",
+          "vratilo"
+        ]
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "sl-024",
+      "prompt": "Nabroji države domaćine Europskog nogometnog prvenstva od 1996. do 2016.",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "items": [
+        "Engleska",
+        "Belgija",
+        [
+          "Nizozemska",
+          "Holandija"
+        ],
+        "Portugal",
+        "Austrija",
+        "Švicarska",
+        "Poljska",
+        "Ukrajina",
+        "Francuska"
+      ],
+      "placeholder": false
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+import type { HubConnection } from '@microsoft/signalr'
+import { lazy, Suspense, useEffect, useState, type CSSProperties } from 'react'
+import { Sketch, Still } from './draw'
+import { useRemaining } from './hub'
+import { PathGrid } from './path'
+import { LETTERS, type HostQuestion, type Snapshot } from './types'
+
+const WorldMap = lazy(() => import('./map'))
+
+/**
+ * Everything the TV can show for a question. Games fill in the parts they need on the server
+ * (HostQuestion), so a new game usually needs no code here.
+ */
+export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Snapshot; act: (action: unknown) => void; conn: HubConnection | null }) {
+  const chips = (ids: string[] | null) =>
+    ids?.map(id => {
+      const player = snap.players.find(p => p.id === id)
+      return (
+        player && (
+          <span key={id} className="pick" style={{ background: player.color }}>
+            {player.name}
+          </span>
+        )
+      )
+    })
+  const length = q.prompt?.length ?? 0
+  const visual = !!(q.image || q.map || q.strokes || q.grid)
+  const color = (id: string) => snap.players.find(p => p.id === id)?.color ?? '#fff'
+  const many = (q.options?.length ?? 0) > 4
+  const result = (
+    <>
+      {q.answer && <p className="answer">{q.answer}</p>}
+      {q.answers && (
+        <div className={`answers ${q.answers.length > 8 ? 'many' : ''}`}>
+          {q.answers.map((answer, i) => (
+            <button key={i} className={`ans ${answer.state ?? ''}`} disabled={answer.action == null} onClick={() => act(answer.action)}>
+              <span>{answer.text}</span>
+              {chips(answer.players)}
+              {answer.note && <small>{answer.note}</small>}
+            </button>
+          ))}
+        </div>
+      )}
+    </>
+  )
+
+  return (
+    <>
+      {q.prompt && <h1 className={`prompt ${length > 220 ? 'tiny' : length > 100 || visual ? 'small' : ''}`}>{q.prompt}</h1>}
+      {visual && (
+        <div className="stage">
+          {q.image && <Picture q={q} snap={snap} />}
+          {q.map && (
+            <div className="picture">
+              <Suspense fallback={null}>
+                <WorldMap bounds={q.map.bounds} target={q.map.target} pins={q.map.pins?.map(pin => ({ ...pin, color: color(pin.player), name: snap.players.find(p => p.id === pin.player)?.name }))} />
+              </Suspense>
+            </div>
+          )}
+          {q.strokes && <Sketch strokes={q.strokes} conn={conn} />}
+          {q.grid && (
+            <div className="picture">
+              <PathGrid size={q.grid.size} marks={q.grid.marks} path={q.grid.path} />
+            </div>
+          )}
+          <div className="beside">{result}</div>
+        </div>
+      )}
+      {q.flash && <Flash key={String(q.flash.playing)} flash={q.flash} ms={q.flash.playing ? ((snap.durationMs ?? 8000) * 0.8) / q.flash.items.length : 0} />}
+      {q.gallery && (
+        <div className="gallery" style={{ '--n': Math.min(4, q.gallery.length) } as CSSProperties}>
+          {q.gallery.map(item => (
+            <figure key={item.label} className={item.state ?? ''}>
+              <Still strokes={item.strokes} />
+              <figcaption>
+                <b>{item.label}</b>
+                {item.name && <span>{item.name}</span>}
+                {chips(item.players)}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      )}
+      {q.options && (
+        <div className={`options ${visual || many ? 'compact' : ''}`}>
+          {q.options.map((option, i) => (
+            <div
+              key={i}
+              className={`option c${i % 6} ${option.state ?? ''}`}
+              style={option.color ? ({ '--c': option.color } as CSSProperties) : undefined}
+            >
+              {/* An option that carries a player's colour shows that colour as a plain block, without a letter. */}
+              <span className="letter">{option.color ? null : (option.label ?? LETTERS[i])}</span>
+              <span className="text">
+                {option.text}
+                {option.note && <small>{option.note}</small>}
+              </span>
+              <span className="picks">{chips(option.players)}</span>
+            </div>
+          ))}
+        </div>
+      )}
+      {!visual && result}
+      {q.note && <p className="note">{q.note}</p>}
+      {/* Always there under a set of options, so the bars do not move when the fun fact arrives. */}
+      {(q.funFact || q.options) && <p className="funfact">{q.funFact}</p>}
+    </>
+  )
+}
+
+/** The memory game's pads. While playing, one lights up at a time (ms each); afterwards the whole sequence stands in a row. */
+function Flash({ flash, ms }: { flash: NonNullable<HostQuestion['flash']>; ms: number }) {
+  const [at, setAt] = useState(-1)
+  useEffect(() => {
+    if (!flash.playing) return
+    const started = Date.now() + 700 // a breath before the first one
+    const id = setInterval(() => setAt(Math.floor((Date.now() - started) / ms)), 50)
+    return () => clearInterval(id)
+  }, [flash.playing, ms])
+  if (!flash.playing)
+    return (
+      <div className="flash row">
+        {flash.items.map((pad, i) => (
+          <i key={i} style={{ background: flash.colors[pad] }}>
+            {i + 1}
+          </i>
+        ))}
+      </div>
+    )
+  // A lit pad fades out before its turn is over, and is a new element every turn, so the same pad twice in a row reads as two flashes.
+  const lit = at >= 0 && at < flash.items.length ? flash.items[at] : -1
+  return (
+    <div className="flash">
+      {flash.colors.map((color, pad) => (
+        <i key={`${pad}-${pad === lit ? at : 'off'}`} className={pad === lit ? 'lit' : ''} style={{ '--c': color, animationDuration: `${ms * 0.85}ms` } as CSSProperties} />
+      ))}
+    </div>
+  )
+}
+
+/** The question image, with the optional hidden rectangle and the blur that clears as time runs out. */
+function Picture({ q, snap }: { q: HostQuestion; snap: Snapshot }) {
+  const remaining = useRemaining(snap)
+  const blur = q.effect === 'blur' && remaining != null && snap.durationMs ? 7 * (remaining / snap.durationMs) ** 1.5 : 0
+  return (
+    <div className="picture">
+      <div className="frame">
+        <img src={`/media/${q.image}`} alt="" style={blur ? { filter: `blur(${blur}vh)` } : undefined} />
+        {q.cover && (
+          <i className="cover" style={{ left: `${q.cover.x}%`, top: `${q.cover.y}%`, width: `${q.cover.w}%`, height: `${q.cover.h}%` }} />
+        )}
+      </div>
+    </div>
+  )
+}

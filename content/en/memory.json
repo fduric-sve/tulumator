@@ -1,0 +1,43 @@
+{
+  "roundType": "memory",
+  "id": "memory",
+  "category": "Logic",
+  "title": "Remember the Sequence",
+  "intro": "The tiles light up one after another. Memorise the order and repeat it on your phone. Each sequence gets longer.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "id": "zn-001",
+      "length": 3
+    },
+    {
+      "id": "zn-002",
+      "length": 4
+    },
+    {
+      "id": "zn-003",
+      "length": 5
+    },
+    {
+      "id": "zn-004",
+      "length": 6
+    },
+    {
+      "id": "zn-005",
+      "length": 7
+    },
+    {
+      "id": "zn-006",
+      "length": 8
+    },
+    {
+      "id": "zn-007",
+      "length": 9
+    },
+    {
+      "id": "zn-008",
+      "length": 10
+    }
+  ]
+}

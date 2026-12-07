@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tulumator: automat, televizor ili polica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Rubik:wght@500;700;900&display=swap&subset=latin-ext" rel="stylesheet">
+<style>
+  :root { --ink: #17130f; --card: #fff3d6; --soft: #f8e2ae; --muted: #6a5c45; --accent: #f7b500; }
+  body { margin: 0; padding: 32px 24px 80px; background: #1b1b1f; color: #eee; font: 16px/1.5 system-ui, sans-serif; }
+  section { max-width: 1280px; margin: 0 auto 72px; }
+  section > h2 { margin: 0; font-size: 28px; }
+  section > p { margin: 4px 0 18px; max-width: 78ch; color: #b9b9c2; }
+
+  /* One TV screen. Sizes inside are in cqw, so the mock scales with its frame. */
+  .tv { container-type: inline-size; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 10px; }
+  .screen { height: 100%; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) 25cqw; gap: 2.2cqw; padding: 2.6cqw 3.2cqw 4.4cqw;
+    background: repeating-conic-gradient(from 8deg, #ffffff12 0 5deg, #0000 5deg 10deg) #e8412c; color: var(--ink); font-family: Rubik, sans-serif; font-weight: 700; }
+  .screen * { box-sizing: border-box; }
+  .pop { box-shadow: 0 0 0 0.25cqw var(--ink), 0.5cqw 0.5cqw 0 0.25cqw var(--ink); }
+  .ring { box-shadow: 0 0 0 0.22cqw var(--ink); }
+  .display { font-family: 'Bagel Fat One', sans-serif; font-weight: 400; }
+  .menu { position: relative; min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 1.4cqw; }
+  .head { display: flex; align-items: center; gap: 1cqw; }
+  .head span { padding: 0.6cqw 1.5cqw; border-radius: 99cqw; background: var(--card); font-size: 1.5cqw; font-weight: 900; }
+  .head h3 { margin: 0; color: var(--card); font-size: 3.4cqw; line-height: 1; text-shadow: 0.3cqw 0.3cqw 0 var(--ink); }
+  .door { border-radius: 1.4cqw; background: var(--card); display: grid; place-items: center; color: var(--muted); font-size: 1.4cqw; text-align: center; }
+  .go { display: inline-grid; place-items: center; padding: 0.8cqw 2.4cqw; border-radius: 99cqw; background: var(--accent); font-size: 1.9cqw; font-weight: 900; }
+  svg.mark { display: block; width: 100%; height: 100%; }
+
+  /* 1. Automat: a vending machine full of wrappers. */
+  .machine { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 17cqw; grid-template-rows: auto minmax(0, 1fr); gap: 1.2cqw; padding: 1.3cqw; border-radius: 2cqw; background: var(--card); }
+  .sign { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; padding: 0.7cqw 1.2cqw; border-radius: 1cqw; background: var(--ink); color: var(--card); }
+  .sign b { font-size: 2.3cqw; line-height: 1; color: var(--accent); }
+  .sign i { display: grid; place-items: center; width: 2.8cqw; height: 2.8cqw; border-radius: 50%; background: var(--card); color: var(--ink); font-style: normal; font-size: 1.6cqw; font-weight: 900; }
+  .sign small { font-size: 1.05cqw; font-weight: 500; opacity: 0.8; }
+  .glass { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 1fr; gap: 0.5cqw 1cqw; padding: 1cqw 1.2cqw 0.4cqw; border-radius: 1.2cqw; background: #2b2520; box-shadow: inset 0 0 0 0.25cqw var(--ink); }
+  .slot { min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 0.3cqw; }
+  .wrap { display: grid; place-items: center; padding: 0 1.5cqw; background: var(--c); color: #fff; text-align: center; font-size: 1.22cqw; line-height: 1.02;
+    clip-path: polygon(0 12%, 7% 0, 7% 26%, 12% 14%, 88% 14%, 93% 26%, 93% 0, 100% 12%, 100% 88%, 93% 100%, 93% 74%, 88% 86%, 12% 86%, 7% 74%, 7% 100%, 0 88%); }
+  .slot:nth-child(odd) .wrap { rotate: -2deg; } .slot:nth-child(3n) .wrap { rotate: 2.5deg; }
+  .slot u { justify-self: stretch; text-decoration: none; padding: 0.05cqw 0; border-top: 0.25cqw solid #6a5c45; color: #cbbf9f; font-size: 0.85cqw; text-align: center; }
+  .slot.gone .wrap { background: none; outline: 0.2cqw dashed #6a5c45; outline-offset: -0.9cqw; clip-path: none; }
+  .side { min-height: 0; display: flex; flex-direction: column; gap: 1cqw; }
+  .lcd { padding: 0.9cqw 1cqw; border-radius: 0.9cqw; background: var(--ink); color: var(--accent); }
+  .lcd b { display: block; font-size: 1.9cqw; line-height: 1.05; }
+  .lcd span { display: block; margin-top: 0.4cqw; color: var(--card); font-size: 1.05cqw; font-weight: 500; line-height: 1.25; }
+  .tray { margin-top: auto; height: 7.5cqw; display: grid; place-items: center; border-radius: 0.9cqw; background: #2b2520; box-shadow: inset 0 0 0 0.25cqw var(--ink); }
+  .tray .wrap { width: 13cqw; height: 5cqw; rotate: -7deg; font-size: 1.3cqw; }
+
+  /* 2. Televizor: one game on air, two dials. */
+  .set { flex: 1; min-height: 0; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 13cqw; gap: 1.6cqw; margin-top: 2cqw; padding: 1.6cqw; border-radius: 2.6cqw; background: #f7b500; }
+  .set::before, .set::after { content: ''; position: absolute; bottom: 100%; left: 44%; width: 0.5cqw; height: 4.2cqw; background: var(--ink); transform-origin: bottom; rotate: -32deg; }
+  .set::after { rotate: 28deg; }
+  .air { position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 2cqw 2.4cqw; border-radius: 2.4cqw; background: var(--c); color: #fff;
+    background-image: repeating-linear-gradient(#0000 0 0.5cqw, #00000014 0.5cqw 0.7cqw); box-shadow: inset 0 0 0 0.3cqw var(--ink), inset 0 0 0 1cqw #00000026; }
+  .air .ch { align-self: flex-start; padding: 0.2cqw 1cqw; border-radius: 0.6cqw; background: var(--ink); color: var(--accent); font-size: 1.3cqw; }
+  .air h4 { margin: 1.2cqw 0 0; max-width: 70%; font-size: 5.6cqw; line-height: 0.95; text-shadow: 0.4cqw 0.4cqw 0 var(--ink); }
+  .air p { margin: 1.2cqw 0 0; max-width: 60%; font-size: 1.6cqw; font-weight: 500; line-height: 1.25; }
+  .air .mark { position: absolute; right: 2.4cqw; bottom: 2cqw; width: 13cqw; height: 13cqw; color: #ffffffd9; }
+  .air .near { margin-top: auto; display: flex; gap: 2cqw; font-size: 1.15cqw; opacity: 0.85; }
+  .dials { display: flex; flex-direction: column; align-items: center; gap: 0.9cqw; text-align: center; font-size: 1.1cqw; }
+  .knob { position: relative; width: 7cqw; height: 7cqw; border-radius: 50%; background: var(--card); }
+  .knob::after { content: ''; position: absolute; left: 50%; top: 0.6cqw; width: 0.7cqw; height: 2.4cqw; margin-left: -0.35cqw; border-radius: 0.4cqw; background: var(--ink); transform-origin: 50% 2.9cqw; rotate: var(--turn, 40deg); }
+  .dials b { font-size: 1.25cqw; line-height: 1.1; }
+  .dials .go { margin-top: auto; padding: 0.7cqw 1.6cqw; background: #e8412c; color: var(--card); font-size: 1.7cqw; }
+
+  /* 3. Polica: every game is a box on the shelf, spine out. */
+  .case { flex: 1; min-height: 0; display: grid; grid-auto-rows: 1fr; gap: 0.6cqw; }
+  .board { min-height: 0; display: flex; align-items: flex-end; gap: 0.28cqw; padding: 0 0.8cqw; border-bottom: 1.5cqw solid #8b5a2b; box-shadow: 0 0.3cqw 0 var(--ink), inset 0 -0.3cqw 0 var(--ink); position: relative; }
+  .spine { flex: 1 1 0; min-width: 0; height: var(--h); display: grid; place-items: center; border-radius: 0.4cqw 0.4cqw 0 0; background: var(--c); color: #fff; border-top: 0.9cqw solid #00000033; }
+  .spine span { writing-mode: vertical-rl; rotate: 180deg; font-size: 1.02cqw; font-weight: 900; line-height: 1; white-space: nowrap; overflow: hidden; max-height: 100%; }
+  .spine.lean { rotate: 5deg; transform-origin: bottom left; margin-right: 0.7cqw; }
+  .spine.out { visibility: hidden; }
+  .gap { flex: none; width: 1cqw; }
+  .plate { position: absolute; bottom: -1.38cqw; padding: 0 0.6cqw; border-radius: 0.3cqw; background: var(--card); color: var(--ink); font-size: 0.86cqw; line-height: 1.2cqw; white-space: nowrap; }
+  .box { position: absolute; left: 22cqw; top: 9.4cqw; width: 22cqw; height: 25cqw; display: flex; flex-direction: column; padding: 1.5cqw 1.6cqw; border-radius: 1cqw; background: var(--c); color: #fff; rotate: -4deg;
+    background-image: radial-gradient(circle at 100% 100%, #ffffff30 0 11cqw, #0000 11.1cqw); box-shadow: 0 0 0 0.25cqw var(--ink), 1.1cqw 1.1cqw 0 0.25cqw var(--ink); }
+  .box h4 { margin: 0; font-size: 3.4cqw; line-height: 0.98; text-shadow: 0.3cqw 0.3cqw 0 var(--ink); }
+  .box p { margin: 0.9cqw 0 0; font-size: 1.25cqw; font-weight: 500; line-height: 1.25; }
+  .box small { margin-top: 0.7cqw; font-size: 1.05cqw; opacity: 0.9; }
+  .box .go { margin-top: auto; align-self: flex-start; color: var(--ink); }
+  .box .mark { position: absolute; right: 1.2cqw; bottom: 1.2cqw; width: 6.5cqw; height: 6.5cqw; color: #ffffffd9; }
+</style>
+</head>
+<body>
+<script>
+  const P = ['#7a3ff2', '#e8590c', '#8b5a2b', '#00a36c', '#0a8fd6', '#3b3350', '#e0218a', '#d99a00', '#ff3d5a', '#0e9488', '#2643e9', '#e5322d']
+  const shelves = [
+    ['Party igre', ['Blef', 'Loše opiši sam', 'Najbolji crtež', 'Crtanje', 'Misli kao ekipa', 'Varalica', 'Kategorija i slovo', 'Nikad nisam', 'Poredaj ekipu', 'Dvije istine i laž', 'Na istoj valnoj duljini', 'Tko od nas', 'Čiji je odgovor', 'Radije bih', 'Pantomima', 'Objasni riječ']],
+    ['U parovima', ['Asocijacije u timovima']],
+    ['Film i serije', ['Loše opisan film', 'Hrvatski prijevod naslova', 'Emoji rebus', 'Tko je to rekao']],
+    ['Geografija', ['Glavni gradovi', 'Zastave', 'Više ili niže: geografija', 'Karta svijeta', 'Karta Europe', 'Obris države']],
+    ['Glazba', ['Loše opisana pjesma', 'Glazbeni kviz', 'Tko to pjeva']],
+    ['Internet i riječi', ['Cenzurirana Wikipedia', 'Google nastavak', 'Recenzija s jednom zvjezdicom']],
+    ['Logika', ['Anagram', 'Što ih povezuje?', 'Zapamti niz', 'Spoji put', 'Brza matematika', 'Niz brojeva']],
+    ['Opće znanje', ['Klasični kviz', 'Jesam li najbliže?', 'Dvoboj', 'Ispadanje', 'Procjena', 'Više ili niže', 'Nabroji što više', 'Poredaj', 'Točno ili netočno']],
+    ['Povijest', ['Pogodi godinu', 'Povijesni kviz']],
+    ['Sport', ['Sportski kviz']],
+    ['Znanost i priroda', ['Procjena: znanost', 'Znanstveni kviz']],
+  ]
+  const mask = '<svg class="mark" viewBox="0 0 48 48"><circle cx="9" cy="24" r="7" fill="currentColor"/><circle cx="24" cy="24" r="7" fill="currentColor"/><rect x="33" y="17" width="14" height="14" fill="currentColor"/></svg>'
+  const frame = (title, inner) => `<div class="tv"><div class="screen"><div class="menu"><div class="head"><span class="pop">Natrag</span><h3 class="display">${title}</h3></div>${inner}</div><div class="door pop">QR kod<br>i kod sobe</div></div></div>`
+  const about = 'Svi znaju riječ osim jednog. Postavljajte pitanja i otkrijte tko se pretvara.'
+  const party = shelves[0][1]
+
+  const automat = frame('Single party', `<div class="machine pop">
+    <div class="sign"><i>‹</i><span><b class="display">Party igre</b> <small>polica 1 od 11 · 16 igara</small></span><i>›</i></div>
+    <div class="glass">${party.slice(0, 12).map((n, i) => `<div class="slot ${i === 5 ? 'gone' : ''}"><div class="wrap display" style="--c:${P[i % P.length]}">${i === 5 ? '' : n}</div><u>${'ABC'[Math.floor(i / 4)]}${i % 4 + 1}</u></div>`).join('')}</div>
+    <div class="side"><div class="lcd"><b class="display">Varalica</b><span>${about}</span><span>3 do 8 igrača</span></div>
+      <span class="go pop">Igraj</span>
+      <div class="tray"><div class="wrap display" style="--c:${P[5]}">Varalica</div></div></div>
+  </div>`)
+
+  const televizor = frame('Single party', `<div class="set pop">
+    <div class="air" style="--c:${P[5]}"><span class="ch">Party igre · kanal 6 od 16</span><h4 class="display">Varalica</h4><p>${about}</p>${mask}
+      <div class="near"><span>‹ Misli kao ekipa</span><span>Kategorija i slovo ›</span></div></div>
+    <div class="dials"><div class="knob pop" style="--turn:-50deg"></div><span>Polica<br><b>Party igre</b></span><div class="knob pop" style="--turn:65deg"></div><span>Igra<br><b>6 od 16</b></span><span class="go pop">Igraj</span></div>
+  </div>`)
+
+  const boards = [[0, 1], [2, 3, 4, 5], [6, 7, 8, 9, 10]]
+  let n = 0
+  const polica = frame('Single party', `<div class="case">${boards.map(row => { let x = 0.8; return `<div class="board">${row.map(s => { const [name, games] = shelves[s]
+      const html = `<i class="plate ring" style="left:${x}cqw">${name}</i>` + games.map(g => { const i = n++
+        return `<div class="spine ring ${i === 5 ? 'out' : i % 11 === 9 ? 'lean' : ''}" style="--c:${P[(i * 5) % P.length]};--h:${[92, 78, 86, 70, 96, 82][i % 6]}%"><span>${g}</span></div>` }).join('') + '<i class="gap"></i>'
+      x += games.length * (62 / (row.reduce((a, r) => a + shelves[r][1].length, 0) + row.length * 0.3)); x += 1
+      return html }).join('')}</div>` }).join('')}</div>
+    <div class="box" style="--c:${P[5]}"><h4 class="display">Varalica</h4><p>${about}</p><small>3 do 8 igrača</small><span class="go pop">Igraj</span>${mask}</div>`)
+
+  document.body.innerHTML = [
+    ['1. Automat', 'Automat sa slatkišima pun omota. U izlogu je jedna polica igara (do 12 velikih omota), strelice na natpisu listaju police. Klik na omot: omot ispadne u ladicu, na zaslonu automata piše što je igra, a „Igraj” je pokreće. Bez likova i bez stupca sa strane.', automat],
+    ['2. Televizor', 'Stari televizor s dva gumba: jedan bira policu, drugi igru. Na ekranu je uvijek samo jedna igra preko cijelog ekrana, s imenom, opisom i znakom. Najmanje stvari na ekranu; do željene igre se „vrti”, a strelice lijevo i desno rade isto.', televizor],
+    ['3. Polica', 'Sve igre su kutije na polici, okrenute hrptom, po policama složene po kategorijama (pločica s imenom je na dasci). Klik izvuče kutiju i okrene je prednjom stranom s opisom i gumbom „Igraj”. Cijela ponuda se vidi odjednom, kao ormar s društvenim igrama.', polica],
+  ].map(([t, p, f]) => `<section><h2>${t}</h2><p>${p}</p>${f}</section>`).join('')
+</script>
+</body>
+</html>

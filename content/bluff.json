@@ -1,0 +1,848 @@
+{
+  "roundType": "bluff",
+  "id": "bluff",
+  "mode": "solo",
+  "category": "Opće znanje",
+  "title": "Blef",
+  "intro": "Napiši lažan odgovor koji zvuči istinito, pa među svima pronađi pravi.",
+  "timeLimitSeconds": 45,
+  "defaultQuestions": 3,
+  "questions": [
+    {
+      "id": "bl-001",
+      "prompt": "Koja je životinja nacionalni simbol Škotske?",
+      "image": null,
+      "answer": "Jednorog",
+      "accepted": [
+        "jednorozi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-002",
+      "prompt": "Koje su boje bile najstarije uzgojene mrkve, stoljećima prije narančaste sorte?",
+      "image": null,
+      "answer": "Ljubičaste",
+      "accepted": [
+        "ljubičasta",
+        "ljubicasta",
+        "ljubicaste"
+      ],
+      "options": null,
+      "funFact": "Poslije su se uzgajale i žute i crvene, a narančastu su sortu razvili nizozemski uzgajivači.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-003",
+      "prompt": "Koji je sport astronaut Alan Shepard 1971. zaigrao na Mjesecu?",
+      "image": null,
+      "answer": "Golf",
+      "accepted": [],
+      "options": null,
+      "funFact": "Udario je dvije loptice.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-004",
+      "prompt": "Protiv koje je životinje Australija 1932. poslala vojsku i izgubila?",
+      "image": null,
+      "answer": "Emu",
+      "accepted": [
+        "emua",
+        "emui",
+        "emuovi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-005",
+      "prompt": "Što je bio prvi doslovni računalni „bug”, pronađen 1947. u računalu Harvard Mark II?",
+      "image": null,
+      "answer": "Moljac",
+      "accepted": [
+        "noćni leptir",
+        "leptir"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-006",
+      "prompt": "Čemu je izvorno trebala služiti mjehurićasta folija?",
+      "image": null,
+      "answer": "Kao zidna tapeta",
+      "accepted": [
+        "tapeta",
+        "tapete",
+        "zidna tapeta",
+        "tapeta za zid"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-007",
+      "prompt": "Što je po zanimanju bio jedan od izumitelja aparata za šećernu vunu?",
+      "image": null,
+      "answer": "Zubar",
+      "accepted": [
+        "stomatolog"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-008",
+      "prompt": "Koje voće nosi sjemenke s vanjske strane?",
+      "image": null,
+      "answer": "Jagoda",
+      "accepted": [
+        "jagode"
+      ],
+      "options": null,
+      "funFact": "Botanički su te „sjemenke” zapravo sitni plodovi (oraščići), a u svakom je po jedna sjemenka.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-009",
+      "prompt": "Koliko srca ima hobotnica?",
+      "image": null,
+      "answer": "Tri",
+      "accepted": [
+        "3"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-010",
+      "prompt": "Koje je boje „crna kutija” u avionu?",
+      "image": null,
+      "answer": "Narančasta",
+      "accepted": [
+        "narančaste",
+        "narancasta",
+        "narancaste"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-011",
+      "prompt": "Koja država ima više piramida od Egipta?",
+      "image": null,
+      "answer": "Sudan",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-012",
+      "prompt": "U kojoj je državi izmišljena havajska pizza?",
+      "image": null,
+      "answer": "Kanada",
+      "accepted": [
+        "u Kanadi",
+        "Kanadi"
+      ],
+      "options": null,
+      "funFact": "Smislio ju je 1962. grčki doseljenik Sam Panopoulos u Ontariju.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-013",
+      "prompt": "Po kojoj su životinji Kanarski otoci dobili ime?",
+      "image": null,
+      "answer": "Pas",
+      "accepted": [
+        "psi",
+        "psu",
+        "psima"
+      ],
+      "options": null,
+      "funFact": "Najvjerojatnije od latinskog „Canariae Insulae”, otoci pasa. Kanarinci su ime dobili po otocima, ne obrnuto.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-014",
+      "prompt": "S kojom je državom Velika Britanija 1896. vodila najkraći rat u povijesti, kraći od sat vremena?",
+      "image": null,
+      "answer": "Zanzibar",
+      "accepted": [
+        "Zanzibarom"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-015",
+      "prompt": "Koja je država 1893. prva u svijetu dala ženama pravo glasa?",
+      "image": null,
+      "answer": "Novi Zeland",
+      "accepted": [
+        "Novom Zelandu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-016",
+      "prompt": "Što na japanskom doslovno znači „karaoke”?",
+      "image": null,
+      "answer": "Prazan orkestar",
+      "accepted": [
+        "prazni orkestar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-017",
+      "prompt": "Što na danskom znači „leg godt”, od čega je nastalo ime LEGO?",
+      "image": null,
+      "answer": "Igraj se dobro",
+      "accepted": [
+        "dobro se igraj",
+        "lijepo se igraj"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-018",
+      "prompt": "Što je Nintendo proizvodio kad je osnovan 1889. godine?",
+      "image": null,
+      "answer": "Igraće karte",
+      "accepted": [
+        "karte",
+        "karte za igranje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-019",
+      "prompt": "Što je proizvodila tvornica iz koje je 1865. nastala Nokia?",
+      "image": null,
+      "answer": "Papir",
+      "accepted": [
+        "celulozu",
+        "celuloza",
+        "papirnu masu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-020",
+      "prompt": "Koja se namirnica, ako je dobro zatvorena, praktički nikad ne kvari?",
+      "image": null,
+      "answer": "Med",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-021",
+      "prompt": "Koja se životinja u snu ponekad drži za šape s drugima da ih struja ne razdvoji?",
+      "image": null,
+      "answer": "Morska vidra",
+      "accepted": [
+        "vidra",
+        "vidre",
+        "morske vidre"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-022",
+      "prompt": "Kakvog je oblika izmet vombata?",
+      "image": null,
+      "answer": "Kocke",
+      "accepted": [
+        "kocka",
+        "kockastog",
+        "kockast"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-023",
+      "prompt": "Na kojem planetu dan traje dulje od godine?",
+      "image": null,
+      "answer": "Venera",
+      "accepted": [
+        "Veneri",
+        "na Veneri"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-024",
+      "prompt": "Koji je proizvod 1974. prvi u povijesti skeniran barkodom na blagajni?",
+      "image": null,
+      "answer": "Žvakaće gume",
+      "accepted": [
+        "žvakaća guma",
+        "žvake",
+        "žvaka",
+        "kaugume"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-025",
+      "prompt": "Kako se Google zvao prije nego što je postao Google?",
+      "image": null,
+      "answer": "BackRub",
+      "accepted": [
+        "Back Rub"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-026",
+      "prompt": "Koja jedina država na svijetu ima zastavu koja nije četverokut?",
+      "image": null,
+      "answer": "Nepal",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-027",
+      "prompt": "Koliko je sekundi trajao prvi let braće Wright 1903. godine?",
+      "image": null,
+      "answer": "12",
+      "accepted": [
+        "dvanaest",
+        "12 sekundi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-028",
+      "prompt": "Koja je dječja igra do 1920. bila olimpijski sport?",
+      "image": null,
+      "answer": "Potezanje konopa",
+      "accepted": [
+        "povlačenje konopa",
+        "potezanje užeta",
+        "povlačenje užeta"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-029",
+      "prompt": "Koja životinja ima otiske prstiju gotovo jednake ljudskima?",
+      "image": null,
+      "answer": "Koala",
+      "accepted": [
+        "koale"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-030",
+      "prompt": "Koje je boje koža polarnog medvjeda ispod krzna?",
+      "image": null,
+      "answer": "Crna",
+      "accepted": [
+        "crne"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-031",
+      "prompt": "Koja jedina ptica može trajno i upravljano letjeti unatrag?",
+      "image": null,
+      "answer": "Kolibrić",
+      "accepted": [
+        "kolibri",
+        "kolibrići"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-032",
+      "prompt": "Koji je kralj u standardnom špilu karata jedini bez brkova?",
+      "image": null,
+      "answer": "Kralj herc",
+      "accepted": [
+        "herc",
+        "kralj srce",
+        "srce"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-033",
+      "prompt": "Čemu je izvorno služila masa od koje je nastao plastelin Play-Doh?",
+      "image": null,
+      "answer": "Čišćenju tapeta",
+      "accepted": [
+        "čišćenje tapeta",
+        "za čišćenje tapeta",
+        "čišćenje zidova"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-034",
+      "prompt": "Koji se planet Sunčeva sustava okreće „na boku”, s osi nagnutom gotovo 98 stupnjeva?",
+      "image": null,
+      "answer": "Uran",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-035",
+      "prompt": "Koji je jedini sisavac koji može aktivno letjeti?",
+      "image": null,
+      "answer": "Šišmiš",
+      "accepted": [
+        "šišmiši",
+        "sismis"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-036",
+      "prompt": "Koja je ptica u obrušavanju najbrža životinja na svijetu?",
+      "image": null,
+      "answer": "Sivi sokol",
+      "accepted": [
+        "sokol",
+        "sivi sokol"
+      ],
+      "options": null,
+      "funFact": "Navodi se da u obrušavanju prelazi 300 km/h.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-037",
+      "prompt": "Od kojeg su metala većinom izrađene olimpijske zlatne medalje?",
+      "image": null,
+      "answer": "Srebro",
+      "accepted": [
+        "srebra",
+        "od srebra"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-038",
+      "prompt": "Koji je kuhinjski uređaj nastao nakon što se inženjeru Percyju Spenceru kraj radara rastopila čokoladica u džepu?",
+      "image": null,
+      "answer": "Mikrovalna pećnica",
+      "accepted": [
+        "mikrovalna",
+        "mikrovalka"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-039",
+      "prompt": "Što je Ferruccio Lamborghini proizvodio prije sportskih automobila?",
+      "image": null,
+      "answer": "Traktore",
+      "accepted": [
+        "traktor",
+        "traktori"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-040",
+      "prompt": "Koji kuhinjski predmet Peugeot proizvodi još od 19. stoljeća, prije nego što je napravio prvi automobil?",
+      "image": null,
+      "answer": "Mlinac za papar",
+      "accepted": [
+        "mlinac",
+        "mlin za papar",
+        "mlinac za kavu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-041",
+      "prompt": "Koliko je godina zapravo trajao Stogodišnji rat?",
+      "image": null,
+      "answer": "116",
+      "accepted": [
+        "116 godina"
+      ],
+      "options": null,
+      "funFact": "Trajao je od 1337. do 1453.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-042",
+      "prompt": "Iz koje države zapravo potječe panama šešir?",
+      "image": null,
+      "answer": "Ekvador",
+      "accepted": [
+        "ekvadora",
+        "iz ekvadora"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-043",
+      "prompt": "U kojem se dijelu tijela nalazi najmanja ljudska kost?",
+      "image": null,
+      "answer": "U uhu",
+      "accepted": [
+        "uho",
+        "uhu",
+        "srednje uho"
+      ],
+      "options": null,
+      "funFact": "Zove se stremen.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-044",
+      "prompt": "Koja država, računajući prekomorske teritorije, ima najviše vremenskih zona na svijetu?",
+      "image": null,
+      "answer": "Francuska",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-045",
+      "prompt": "Koja država ima najviše otoka na svijetu?",
+      "image": null,
+      "answer": "Švedska",
+      "accepted": [
+        "svedska"
+      ],
+      "options": null,
+      "funFact": "Švedska statistika broji 267 570 otoka, no države otoke broje po različitim mjerilima.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-046",
+      "prompt": "Na kojem jedinom kontinentu ne žive mravi?",
+      "image": null,
+      "answer": "Antarktika",
+      "accepted": [
+        "antarktik",
+        "antarktici"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-047",
+      "prompt": "Koji se sport izvorno zvao „mintonette”?",
+      "image": null,
+      "answer": "Odbojka",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-048",
+      "prompt": "U što su igrači ubacivali loptu na prvoj košarkaškoj utakmici 1891. godine?",
+      "image": null,
+      "answer": "Košare za breskve",
+      "accepted": [
+        "košara za breskve",
+        "košare",
+        "košara",
+        "košaru za breskve"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-049",
+      "prompt": "Koje jedino more na svijetu nema obalu?",
+      "image": null,
+      "answer": "Sargaško more",
+      "accepted": [
+        "sargaško",
+        "sargasko more",
+        "sargasko"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-050",
+      "prompt": "Koja velika rijeka dvaput prelazi ekvator?",
+      "image": null,
+      "answer": "Kongo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-051",
+      "prompt": "Koji je začin najskuplji na svijetu?",
+      "image": null,
+      "answer": "Šafran",
+      "accepted": [
+        "safran"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-052",
+      "prompt": "Od koje se biljke radi tekila?",
+      "image": null,
+      "answer": "Agava",
+      "accepted": [
+        "agave",
+        "plava agava"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-053",
+      "prompt": "Koji popularni „orašasti plod” zapravo spada u mahunarke?",
+      "image": null,
+      "answer": "Kikiriki",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-054",
+      "prompt": "Iz kojeg su se povrća izvorno rezbarili fenjeri za Noć vještica, prije bundeve?",
+      "image": null,
+      "answer": "Repa",
+      "accepted": [
+        "repe",
+        "iz repe"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-055",
+      "prompt": "Kojem je znanstveniku 1952. ponuđeno da bude predsjednik Izraela, a on je odbio?",
+      "image": null,
+      "answer": "Albert Einstein",
+      "accepted": [
+        "einstein",
+        "ajnštajn"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-056",
+      "prompt": "Koja je slavna slika 1911. ukradena iz Louvrea i pronađena tek dvije godine poslije?",
+      "image": null,
+      "answer": "Mona Lisa",
+      "accepted": [
+        "mona liza",
+        "gioconda",
+        "đokonda"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-057",
+      "prompt": "Koji je film iz 1995. prvi dugometražni film u potpunosti animiran na računalu?",
+      "image": null,
+      "answer": "Priča o igračkama",
+      "accepted": [
+        "toy story"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-058",
+      "prompt": "Gdje je snimljen prvi video ikad postavljen na YouTube?",
+      "image": null,
+      "answer": "U zoološkom vrtu",
+      "accepted": [
+        "zoološki vrt",
+        "zoo",
+        "u zoološkom"
+      ],
+      "options": null,
+      "funFact": "Zove se „Me at the zoo”.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-059",
+      "prompt": "Što je pisalo u prvoj SMS poruci u povijesti, poslanoj 1992. godine?",
+      "image": null,
+      "answer": "Sretan Božić",
+      "accepted": [
+        "merry christmas",
+        "sretan bozic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-060",
+      "prompt": "Što je snimala prva web-kamera na svijetu, postavljena na Sveučilištu Cambridge?",
+      "image": null,
+      "answer": "Aparat za kavu",
+      "accepted": [
+        "kavu",
+        "kava",
+        "vrč kave",
+        "kuhalo za kavu",
+        "lonac kave"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-061",
+      "prompt": "Koja novozelandska ptica neletačica polaže jedno od najvećih jaja u odnosu na veličinu svog tijela?",
+      "image": null,
+      "answer": "Kivi",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-062",
+      "prompt": "Na kojem se planetu nalazi najviša planina među planetima Sunčeva sustava?",
+      "image": null,
+      "answer": "Mars",
+      "accepted": [],
+      "options": null,
+      "funFact": "Olympus Mons visok je više od 21 km.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-063",
+      "prompt": "Koja se dva slova engleske abecede ne pojavljuju ni u jednom simbolu kemijskog elementa?",
+      "image": null,
+      "answer": "J i Q",
+      "accepted": [
+        "q i j",
+        "j q",
+        "q j",
+        "j, q",
+        "q, j"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-064",
+      "prompt": "U kojoj je državi izmišljena Cezar salata?",
+      "image": null,
+      "answer": "Meksiko",
+      "accepted": [
+        "u meksiku",
+        "meksiku"
+      ],
+      "options": null,
+      "funFact": "Nastala je u Tijuani 1920-ih.",
+      "placeholder": false
+    },
+    {
+      "id": "bl-065",
+      "prompt": "Koja je slavna građevina trebala biti srušena dvadeset godina nakon izgradnje?",
+      "image": null,
+      "answer": "Eiffelov toranj",
+      "accepted": [
+        "eiffelov",
+        "ajfelov toranj",
+        "eiffel"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bl-066",
+      "prompt": "Koliko iznosi zbroj svih brojeva na ruletu?",
+      "image": null,
+      "answer": "666",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

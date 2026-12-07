@@ -1,0 +1,761 @@
+{
+  "roundType": "duel",
+  "id": "duel",
+  "category": "General knowledge",
+  "title": "Duel",
+  "intro": "The two leaders answer three questions. Everyone else bets on the winner.",
+  "timeLimitSeconds": 12,
+  "defaultQuestions": 1,
+  "questions": [
+    {
+      "id": "du-001",
+      "prompt": "What is the chemical symbol for gold?",
+      "image": null,
+      "answer": "Au",
+      "accepted": null,
+      "options": [
+        "Au",
+        "Ag",
+        "Go",
+        "Gl"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-002",
+      "prompt": "How many minutes does one half of a handball match last?",
+      "image": null,
+      "answer": "30",
+      "accepted": null,
+      "options": [
+        "30",
+        "20",
+        "25",
+        "40"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-003",
+      "prompt": "What is the capital of Canada?",
+      "image": null,
+      "answer": "Ottawa",
+      "accepted": null,
+      "options": [
+        "Ottawa",
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-004",
+      "prompt": "How many legs does a spider have?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "8",
+        "6",
+        "10",
+        "12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-005",
+      "prompt": "Who composed \"The Four Seasons\"?",
+      "image": null,
+      "answer": "Vivaldi",
+      "accepted": null,
+      "options": [
+        "Bach",
+        "Mozart",
+        "Vivaldi",
+        "Verdi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-006",
+      "prompt": "Which river has the longest course through Croatia?",
+      "image": null,
+      "answer": "Sava",
+      "accepted": null,
+      "options": [
+        "Drava",
+        "Sava",
+        "Kupa",
+        "Danube"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-007",
+      "prompt": "Which vitamin does the body make in the sun?",
+      "image": null,
+      "answer": "D",
+      "accepted": null,
+      "options": [
+        "A",
+        "D",
+        "C",
+        "B12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-008",
+      "prompt": "How many players from one team are in the water during a water polo match?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-009",
+      "prompt": "Which planet is closest to the Sun?",
+      "image": null,
+      "answer": "Mercury",
+      "accepted": null,
+      "options": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Earth"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-010",
+      "prompt": "In which country is Machu Picchu?",
+      "image": null,
+      "answer": "Peru",
+      "accepted": null,
+      "options": [
+        "Bolivia",
+        "Chile",
+        "Peru",
+        "Ecuador"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-011",
+      "prompt": "What is the largest island in the world?",
+      "image": null,
+      "answer": "Greenland",
+      "accepted": null,
+      "options": [
+        "Madagascar",
+        "Borneo",
+        "Greenland",
+        "New Guinea"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-012",
+      "prompt": "Which ocean is the largest?",
+      "image": null,
+      "answer": "Pacific",
+      "accepted": null,
+      "options": [
+        "Atlantic",
+        "Pacific",
+        "Indian",
+        "Arctic"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-013",
+      "prompt": "How many strings does a classical guitar have?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-014",
+      "prompt": "What is the capital of Portugal?",
+      "image": null,
+      "answer": "Lisbon",
+      "accepted": null,
+      "options": [
+        "Porto",
+        "Lisbon",
+        "Madrid",
+        "Coimbra"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-015",
+      "prompt": "What is the fastest land animal?",
+      "image": null,
+      "answer": "Cheetah",
+      "accepted": null,
+      "options": [
+        "Lion",
+        "Cheetah",
+        "Leopard",
+        "Antelope"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-016",
+      "prompt": "What is the largest planet in the Solar System?",
+      "image": null,
+      "answer": "Jupiter",
+      "accepted": null,
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Uranus"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-017",
+      "prompt": "Who painted the \"Mona Lisa\"?",
+      "image": null,
+      "answer": "Leonardo da Vinci",
+      "accepted": null,
+      "options": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Raphael",
+        "Botticelli"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-018",
+      "prompt": "On which island is Zlatni Rat beach?",
+      "image": null,
+      "answer": "Brač",
+      "accepted": null,
+      "options": [
+        "Hvar",
+        "Vis",
+        "Brač",
+        "Korčula"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-019",
+      "prompt": "What is the chemical symbol for iron?",
+      "image": null,
+      "answer": "Fe",
+      "accepted": null,
+      "options": [
+        "Ie",
+        "Fe",
+        "Ir",
+        "Fr"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-020",
+      "prompt": "What is the capital of Turkey?",
+      "image": null,
+      "answer": "Ankara",
+      "accepted": null,
+      "options": [
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Antalya"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-021",
+      "prompt": "How many colours does a rainbow have?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-022",
+      "prompt": "What is the largest Croatian peninsula?",
+      "image": null,
+      "answer": "Istria",
+      "accepted": null,
+      "options": [
+        "Istria",
+        "Pelješac",
+        "Prevlaka",
+        "Čiovo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-023",
+      "prompt": "Who wrote \"Romeo and Juliet\"?",
+      "image": null,
+      "answer": "William Shakespeare",
+      "accepted": null,
+      "options": [
+        "Molière",
+        "Dante Alighieri",
+        "William Shakespeare",
+        "Victor Hugo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-024",
+      "prompt": "How many days does a leap year have?",
+      "image": null,
+      "answer": "366",
+      "accepted": null,
+      "options": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-025",
+      "prompt": "In which city is the Colosseum?",
+      "image": null,
+      "answer": "Rome",
+      "accepted": null,
+      "options": [
+        "Athens",
+        "Naples",
+        "Verona",
+        "Rome"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-026",
+      "prompt": "How many faces does a cube have?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-027",
+      "prompt": "What is the capital of Greece?",
+      "image": null,
+      "answer": "Athens",
+      "accepted": null,
+      "options": [
+        "Athens",
+        "Thessaloniki",
+        "Sparta",
+        "Patras"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-028",
+      "prompt": "Which country is the largest in the world by area?",
+      "image": null,
+      "answer": "Russia",
+      "accepted": null,
+      "options": [
+        "Canada",
+        "China",
+        "USA",
+        "Russia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-029",
+      "prompt": "What is the chemical symbol for potassium?",
+      "image": null,
+      "answer": "K",
+      "accepted": null,
+      "options": [
+        "Ka",
+        "Kl",
+        "K",
+        "P"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-030",
+      "prompt": "How many minutes does a football match last, not counting stoppage time and extra time?",
+      "image": null,
+      "answer": "90",
+      "accepted": null,
+      "options": [
+        "80",
+        "90",
+        "100",
+        "120"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-031",
+      "prompt": "What is the capital of Norway?",
+      "image": null,
+      "answer": "Oslo",
+      "accepted": null,
+      "options": [
+        "Oslo",
+        "Bergen",
+        "Stockholm",
+        "Helsinki"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-032",
+      "prompt": "What is the largest animal in the world?",
+      "image": null,
+      "answer": "Blue whale",
+      "accepted": null,
+      "options": [
+        "African elephant",
+        "Sperm whale",
+        "Fin whale",
+        "Blue whale"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-033",
+      "prompt": "How many hours are there in a week?",
+      "image": null,
+      "answer": "168",
+      "accepted": null,
+      "options": [
+        "144",
+        "156",
+        "168",
+        "172"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-034",
+      "prompt": "Who wrote \"Don Quixote\"?",
+      "image": null,
+      "answer": "Miguel de Cervantes",
+      "accepted": null,
+      "options": [
+        "Lope de Vega",
+        "Miguel de Cervantes",
+        "Dante Alighieri",
+        "Molière"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-035",
+      "prompt": "In which country is the Taj Mahal?",
+      "image": null,
+      "answer": "India",
+      "accepted": null,
+      "options": [
+        "India",
+        "Pakistan",
+        "Iran",
+        "Nepal"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-036",
+      "prompt": "What is the second-largest city in Croatia?",
+      "image": null,
+      "answer": "Split",
+      "accepted": null,
+      "options": [
+        "Rijeka",
+        "Osijek",
+        "Zadar",
+        "Split"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-037",
+      "prompt": "Which colour do you get by mixing blue and yellow?",
+      "image": null,
+      "answer": "Green",
+      "accepted": null,
+      "options": [
+        "Orange",
+        "Purple",
+        "Green",
+        "Brown"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-038",
+      "prompt": "How many players from one team are on the court in basketball?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "4"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-039",
+      "prompt": "What is the capital of Ireland?",
+      "image": null,
+      "answer": "Dublin",
+      "accepted": null,
+      "options": [
+        "Dublin",
+        "Belfast",
+        "Cork",
+        "Edinburgh"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-040",
+      "prompt": "Which river flows into the sea at Omiš?",
+      "image": null,
+      "answer": "Cetina",
+      "accepted": null,
+      "options": [
+        "Krka",
+        "Neretva",
+        "Zrmanja",
+        "Cetina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-041",
+      "prompt": "What is the highest mountain in Africa?",
+      "image": null,
+      "answer": "Kilimanjaro",
+      "accepted": null,
+      "options": [
+        "Mount Kenya",
+        "Atlas",
+        "Kilimanjaro",
+        "Ruwenzori"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-042",
+      "prompt": "How many chambers (ventricles and atria) does the human heart have?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-043",
+      "prompt": "Who composed \"Eine kleine Nachtmusik\"?",
+      "image": null,
+      "answer": "Mozart",
+      "accepted": null,
+      "options": [
+        "Mozart",
+        "Beethoven",
+        "Haydn",
+        "Schubert"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-044",
+      "prompt": "What is the longest Croatian island?",
+      "image": null,
+      "answer": "Hvar",
+      "accepted": null,
+      "options": [
+        "Brač",
+        "Pag",
+        "Dugi Otok",
+        "Hvar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-045",
+      "prompt": "What is the capital of Poland?",
+      "image": null,
+      "answer": "Warsaw",
+      "accepted": null,
+      "options": [
+        "Kraków",
+        "Gdańsk",
+        "Warsaw",
+        "Prague"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-046",
+      "prompt": "What is the currency of the United Kingdom?",
+      "image": null,
+      "answer": "Pound",
+      "accepted": null,
+      "options": [
+        "Euro",
+        "Pound",
+        "Dollar",
+        "Krona"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-047",
+      "prompt": "How many zeros are there in a million?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-048",
+      "prompt": "On which continent is the Sahara?",
+      "image": null,
+      "answer": "Africa",
+      "accepted": null,
+      "options": [
+        "Asia",
+        "Australia",
+        "South America",
+        "Africa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-049",
+      "prompt": "Which sport did Dražen Petrović play?",
+      "image": null,
+      "answer": "Basketball",
+      "accepted": null,
+      "options": [
+        "Handball",
+        "Football",
+        "Basketball",
+        "Water polo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "du-050",
+      "prompt": "What is the chemical formula of water?",
+      "image": null,
+      "answer": "H2O",
+      "accepted": null,
+      "options": [
+        "CO2",
+        "H2O",
+        "O2",
+        "H2O2"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

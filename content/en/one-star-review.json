@@ -1,0 +1,824 @@
+{
+  "roundType": "text-guess",
+  "id": "one-star-review",
+  "category": "Internet & words",
+  "title": "One-star review",
+  "intro": "Someone is deeply disappointed. By what?",
+  "timeLimitSeconds": 30,
+  "questions": [
+    {
+      "id": "osr-001",
+      "prompt": "★☆☆☆☆ “Too much sand, everything is far away, and the only attraction is three pointy piles of rocks.”",
+      "image": null,
+      "answer": "The Pyramids of Giza",
+      "accepted": [
+        "pyramids",
+        "the pyramids",
+        "egyptian pyramids",
+        "the egyptian pyramids",
+        "great pyramid",
+        "the great pyramid",
+        "pyramid of khufu",
+        "giza",
+        "pyramids of giza"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-002",
+      "prompt": "★☆☆☆☆ “The tower is clearly badly built. It has been leaning for centuries and nobody fixes it.”",
+      "image": null,
+      "answer": "The Leaning Tower of Pisa",
+      "accepted": [
+        "leaning tower of pisa",
+        "leaning tower",
+        "the leaning tower",
+        "tower of pisa",
+        "pisa"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-003",
+      "prompt": "★☆☆☆☆ “An hour of waiting to see a picture the size of a poster, and behind glass at that.”",
+      "image": null,
+      "answer": "Mona Lisa",
+      "accepted": [
+        "the mona lisa",
+        "mona lisa",
+        "la gioconda",
+        "gioconda",
+        "la joconde"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-004",
+      "prompt": "★☆☆☆☆ “Water falls. That's it. We went home soaked.”",
+      "image": null,
+      "answer": "Niagara Falls",
+      "accepted": [
+        "niagara",
+        "the niagara falls",
+        "niagara falls"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-005",
+      "prompt": "★☆☆☆☆ “Just a wall. A long one, admittedly, but still just a wall.”",
+      "image": null,
+      "answer": "The Great Wall of China",
+      "accepted": [
+        "great wall of china",
+        "great wall",
+        "the great wall",
+        "chinese wall",
+        "wall of china",
+        "the wall of china"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-006",
+      "prompt": "★☆☆☆☆ “A heap of iron. You pay for the lift, and from the top you can see the whole city except the thing I came for.”",
+      "image": null,
+      "answer": "The Eiffel Tower",
+      "accepted": [
+        "eiffel tower",
+        "eiffel",
+        "the eiffel tower"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-007",
+      "prompt": "★☆☆☆☆ “Just water and trees. No swimming, and you walk for miles on wooden boards.”",
+      "image": null,
+      "answer": "Plitvice Lakes",
+      "accepted": [
+        "plitvice",
+        "plitvice lakes national park",
+        "plitvice lakes",
+        "the plitvice lakes",
+        "plitvicka jezera",
+        "plitvička jezera"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-008",
+      "prompt": "★☆☆☆☆ “Expensive, hot, nothing but steps. You walk in a circle and end up where you started, and tourists shout “Shame!””",
+      "image": null,
+      "answer": "The Walls of Dubrovnik",
+      "accepted": [
+        "dubrovnik city walls",
+        "walls of dubrovnik",
+        "dubrovnik walls",
+        "city walls of dubrovnik",
+        "dubrovnik",
+        "the walls of dubrovnik",
+        "the dubrovnik walls",
+        "the walls"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-009",
+      "prompt": "★☆☆☆☆ “The beach keeps changing shape, the pebbles prick, and the wind took my towel.”",
+      "image": null,
+      "answer": "Zlatni Rat",
+      "accepted": [
+        "zlatni rat beach",
+        "golden horn",
+        "golden cape",
+        "zlatni rat bol",
+        "zlatni rat beach bol",
+        "bol"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-010",
+      "prompt": "★☆☆☆☆ “Somebody arranged stones in a circle and forgot the roof. You can't even get close.”",
+      "image": null,
+      "answer": "Stonehenge",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-011",
+      "prompt": "★☆☆☆☆ “The ceiling is all scribbled on, no photos and no talking, and my neck still hurts.”",
+      "image": null,
+      "answer": "The Sistine Chapel",
+      "accepted": [
+        "sistine chapel",
+        "sistine",
+        "the sistine chapel",
+        "sistina"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-012",
+      "prompt": "★☆☆☆☆ “The streets are permanently flooded, and a taxi is a boat that costs as much as a plane ticket.”",
+      "image": null,
+      "answer": "Venice",
+      "accepted": [
+        "venezia",
+        "venice italy"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-013",
+      "prompt": "★☆☆☆☆ “A ruin. Half the walls are missing, there's no roof, and there wasn't a single fight.”",
+      "image": null,
+      "answer": "The Colosseum",
+      "accepted": [
+        "colosseum",
+        "the colosseum",
+        "coliseum",
+        "the coliseum",
+        "roman colosseum",
+        "colosseo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-014",
+      "prompt": "★☆☆☆☆ “A green lady on a little island. You get there by boat, and the torch isn't even lit.”",
+      "image": null,
+      "answer": "The Statue of Liberty",
+      "accepted": [
+        "statue of liberty",
+        "lady liberty",
+        "liberty statue"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-015",
+      "prompt": "★☆☆☆☆ “No air, no signal, nothing at all. The trip takes three days. Not recommended.”",
+      "image": null,
+      "answer": "The Moon",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-016",
+      "prompt": "★☆☆☆☆ “Too hot and too bright. I was sunburnt on the first day of my holiday.”",
+      "image": null,
+      "answer": "The Sun",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-017",
+      "prompt": "★☆☆☆☆ “Exhausting climb, crowded at the top and no air. Decent view, but it's cold.”",
+      "image": null,
+      "answer": "Mount Everest",
+      "accepted": [
+        "everest",
+        "mt everest",
+        "mt. everest"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-018",
+      "prompt": "★☆☆☆☆ “The concert was good, but there's no roof, and the seats have been stone for two thousand years.”",
+      "image": null,
+      "answer": "Pula Arena",
+      "accepted": [
+        "the pula arena",
+        "arena in pula",
+        "pula amphitheatre",
+        "pula amphitheater",
+        "arena",
+        "pula's arena",
+        "the arena in pula",
+        "pula"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-019",
+      "prompt": "★☆☆☆☆ “I went in for a light bulb and came out three hours later with a shelf I have to assemble myself. Nobody explains the leftover screws.”",
+      "image": null,
+      "answer": "IKEA",
+      "accepted": [
+        "ikea"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-020",
+      "prompt": "★☆☆☆☆ “Cruise abruptly cut short. Too few lifeboats, decent orchestra.”",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "the titanic",
+        "rms titanic",
+        "titanik",
+        "the rms titanic"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-021",
+      "prompt": "★☆☆☆☆ “Comes round far too often and always straight after Sunday. I want my weekend refunded.”",
+      "image": null,
+      "answer": "Monday",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-022",
+      "prompt": "★☆☆☆☆ “Three hours of staring at a lake. The monster never showed up. Fraud.”",
+      "image": null,
+      "answer": "Loch Ness",
+      "accepted": [
+        "lochness",
+        "loch ness lake",
+        "the loch ness",
+        "nessie",
+        "loch ness monster",
+        "the loch ness monster"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-023",
+      "prompt": "★☆☆☆☆ “It's been under construction for over a hundred years and still isn't finished. I'd sue the contractor immediately.”",
+      "image": null,
+      "answer": "Sagrada Família",
+      "accepted": [
+        "sagrada familia",
+        "la sagrada familia",
+        "sagrada",
+        "basilica de la sagrada familia",
+        "the sagrada familia"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-024",
+      "prompt": "★☆☆☆☆ “The ride lasts about a minute. By the time I sat down we had already arrived in the Upper Town.”",
+      "image": null,
+      "answer": "Zagreb Funicular",
+      "accepted": [
+        "the zagreb funicular",
+        "funicular",
+        "zagreb funicular railway",
+        "zagreb funicular railway",
+        "uspinjaca",
+        "uspinjača",
+        "zagrebacka uspinjaca"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-025",
+      "prompt": "★☆☆☆☆ “You can't even dive, and the water is so salty it stings. No fish.”",
+      "image": null,
+      "answer": "The Dead Sea",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-026",
+      "prompt": "★☆☆☆☆ “A big hole in the ground. We drove for five hours to look downwards.”",
+      "image": null,
+      "answer": "Grand Canyon",
+      "accepted": [
+        "the grand canyon",
+        "grand canyon national park"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-027",
+      "prompt": "★☆☆☆☆ “The clock is loud, everyone photographs it, and then the guide explains it's actually the name of the bell.”",
+      "image": null,
+      "answer": "Big Ben",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-028",
+      "prompt": "★☆☆☆☆ “The guard in the fur hat wouldn't smile, and the king never came out onto the balcony.”",
+      "image": null,
+      "answer": "Buckingham Palace",
+      "accepted": [
+        "buckingham",
+        "the buckingham palace",
+        "buckingham palace london"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-029",
+      "prompt": "★☆☆☆☆ “A little statue of a boy peeing, half a metre tall. A crowd as if they were handing out money.”",
+      "image": null,
+      "answer": "Manneken Pis",
+      "accepted": [
+        "manneken-pis",
+        "maneken pis",
+        "the manneken pis",
+        "peeing boy",
+        "the peeing boy",
+        "pissing boy"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-030",
+      "prompt": "★☆☆☆☆ “A statue of a girl with a fish tail on a rock in the harbour. Much smaller than in the pictures.”",
+      "image": null,
+      "answer": "The Little Mermaid",
+      "accepted": [
+        "little mermaid",
+        "the little mermaid statue",
+        "little mermaid statue",
+        "the little mermaid in copenhagen",
+        "little mermaid copenhagen",
+        "den lille havfrue"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-031",
+      "prompt": "★☆☆☆☆ “Just ice and penguins. No hotels, and the boat back only leaves in a month.”",
+      "image": null,
+      "answer": "Antarctica",
+      "accepted": [
+        "antarctic",
+        "the antarctic",
+        "south pole",
+        "the south pole"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-032",
+      "prompt": "★☆☆☆☆ “Sand, sand and more sand. No water anywhere, and the camel is uncomfortable.”",
+      "image": null,
+      "answer": "The Sahara",
+      "accepted": [
+        "sahara",
+        "sahara desert",
+        "the sahara desert"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-033",
+      "prompt": "★☆☆☆☆ “A volcano buried the entire town in ash and nobody has cleaned it up in almost two thousand years.”",
+      "image": null,
+      "answer": "Pompeii",
+      "accepted": [
+        "pompei",
+        "pompeji",
+        "ancient pompeii"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-034",
+      "prompt": "★☆☆☆☆ “Beautiful white marble building, but it's a tomb. Nowhere to stay the night.”",
+      "image": null,
+      "answer": "Taj Mahal",
+      "accepted": [
+        "the taj mahal",
+        "taj"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-035",
+      "prompt": "★☆☆☆☆ “Ruins on top of a mountain in Peru. You hike for days to get up there, and the llamas spit.”",
+      "image": null,
+      "answer": "Machu Picchu",
+      "accepted": [
+        "machu pichu",
+        "macchu picchu",
+        "machu picu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-036",
+      "prompt": "★☆☆☆☆ “A giant statue with outstretched arms above the city. I climbed all the way up to it and it didn't hug me.”",
+      "image": null,
+      "answer": "Christ the Redeemer",
+      "accepted": [
+        "christ redeemer",
+        "the christ the redeemer",
+        "christ the redeemer statue",
+        "cristo redentor",
+        "rio statue",
+        "statue of christ the redeemer"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-037",
+      "prompt": "★☆☆☆☆ “A temple on a hill in the middle of Athens. No roof, and half the statues are in a museum in London.”",
+      "image": null,
+      "answer": "The Parthenon",
+      "accepted": [
+        "parthenon",
+        "the parthenon",
+        "acropolis",
+        "the acropolis"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-038",
+      "prompt": "★☆☆☆☆ “Huge stone heads staring into space. The island is in the middle of the ocean, far from everything.”",
+      "image": null,
+      "answer": "Easter Island",
+      "accepted": [
+        "moai",
+        "rapa nui",
+        "the easter island",
+        "easter island statues",
+        "the moai"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-039",
+      "prompt": "★☆☆☆☆ “Four heads carved into a rock. I recognised one.”",
+      "image": null,
+      "answer": "Mount Rushmore",
+      "accepted": [
+        "rushmore",
+        "mt rushmore",
+        "mt. rushmore",
+        "the mount rushmore"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-040",
+      "prompt": "★☆☆☆☆ “Nine white letters on a hill. You can't go near them, and I didn't see a single film star.”",
+      "image": null,
+      "answer": "The Hollywood Sign",
+      "accepted": [
+        "hollywood sign",
+        "hollywood",
+        "the hollywood sign",
+        "hollywood letters",
+        "hollywood sign la"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-041",
+      "prompt": "★☆☆☆☆ “The bridge is called golden, but it's painted red. You couldn't see it for the fog anyway.”",
+      "image": null,
+      "answer": "Golden Gate Bridge",
+      "accepted": [
+        "golden gate",
+        "the golden gate bridge",
+        "the golden gate",
+        "golden gate bridge san francisco"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-042",
+      "prompt": "★☆☆☆☆ “Two hours of waiting for a two-minute ride. A mouse the size of a man wanted a photo with me.”",
+      "image": null,
+      "answer": "Disneyland",
+      "accepted": [
+        "disney world",
+        "disneyland paris",
+        "disneyworld",
+        "disney",
+        "walt disney world",
+        "disney land"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-043",
+      "prompt": "★☆☆☆☆ “A lion with a human head in the middle of the desert. Its nose has been missing for centuries and nobody fixes it.”",
+      "image": null,
+      "answer": "The Sphinx",
+      "accepted": [
+        "sphinx",
+        "the great sphinx",
+        "great sphinx",
+        "sphinx of giza",
+        "the great sphinx of giza",
+        "the sphinx of giza"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-044",
+      "prompt": "★☆☆☆☆ “There's hardly any of it left, and what is still standing has been covered in graffiti.”",
+      "image": null,
+      "answer": "The Berlin Wall",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-045",
+      "prompt": "★☆☆☆☆ “Hundreds of people wait a full hour so that little figures can spin on a tower for twenty seconds.”",
+      "image": null,
+      "answer": "The Prague Astronomical Clock",
+      "accepted": [
+        "prague astronomical clock",
+        "prague orloj",
+        "orloj",
+        "the orloj",
+        "astronomical clock",
+        "astronomical clock prague",
+        "prague clock",
+        "the prague clock",
+        "the astronomical clock",
+        "prague astronomical clock orloj",
+        "praski orloj",
+        "prague orloj clock"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-046",
+      "prompt": "★☆☆☆☆ “The steps by the sea play the same tune all the time, and there's no musician anywhere.”",
+      "image": null,
+      "answer": "The Sea Organ",
+      "accepted": [
+        "sea organ",
+        "the sea organ in zadar",
+        "sea organ zadar",
+        "zadar sea organ",
+        "morske orgulje",
+        "the zadar sea organ"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-047",
+      "prompt": "★☆☆☆☆ “A glass circle in the waterfront only lights up after dark, and children jump all over it.”",
+      "image": null,
+      "answer": "Greeting to the Sun",
+      "accepted": [
+        "the greeting to the sun",
+        "greeting to the sun zadar",
+        "sun salutation",
+        "the sun salutation",
+        "salutation to the sun",
+        "pozdrav suncu",
+        "greeting the sun",
+        "greeting to the sun in zadar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-048",
+      "prompt": "★☆☆☆☆ “The cannon fires every day at exactly noon. I spilled coffee all over myself.”",
+      "image": null,
+      "answer": "The Grič Cannon",
+      "accepted": [
+        "gric cannon",
+        "grič cannon",
+        "the gric cannon",
+        "lotrscak tower",
+        "lotrščak tower",
+        "lotrscak",
+        "lotrščak",
+        "the lotrščak tower",
+        "noon cannon",
+        "the noon cannon",
+        "zagreb cannon"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-049",
+      "prompt": "★☆☆☆☆ “A market under red umbrellas. A granny sold me a kilo of cheese I never asked for.”",
+      "image": null,
+      "answer": "Dolac",
+      "accepted": [
+        "dolac market",
+        "the dolac market",
+        "dolac farmers market",
+        "zagreb dolac",
+        "dolac zagreb"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-050",
+      "prompt": "★☆☆☆☆ “An imperial palace 1,700 years old, and people dry their laundry in it and sell souvenirs. The emperor wasn't home.”",
+      "image": null,
+      "answer": "Diocletian's Palace",
+      "accepted": [
+        "diocletians palace",
+        "diocletian palace",
+        "palace of diocletian",
+        "diocletian",
+        "the diocletian palace",
+        "split palace",
+        "diocletian's palace split",
+        "diocletians palace split"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-051",
+      "prompt": "★☆☆☆☆ “Two hours of waiting for a little boat just to watch a blue light in a cave for five minutes.”",
+      "image": null,
+      "answer": "The Blue Cave",
+      "accepted": [
+        "blue cave",
+        "the blue cave bisevo",
+        "blue cave bisevo",
+        "blue cave biševo",
+        "the blue cave biševo",
+        "modra spilja",
+        "the blue grotto",
+        "blue grotto"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-052",
+      "prompt": "★☆☆☆☆ “It blows so hard they closed the bridge and the motorway. My hairdo is ruined, and the parasol is in Italy.”",
+      "image": null,
+      "answer": "The Bora",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-053",
+      "prompt": "★☆☆☆☆ “It lasts two weeks, you spend all your savings and come back more tired than when you left.”",
+      "image": null,
+      "answer": "Holiday",
+      "accepted": [
+        "a holiday",
+        "vacation",
+        "the holiday",
+        "annual leave",
+        "summer holiday",
+        "a vacation",
+        "the holidays",
+        "holidays",
+        "summer vacation"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

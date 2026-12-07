@@ -1,0 +1,654 @@
+{
+  "roundType": "text-guess",
+  "id": "emoji-rebus",
+  "category": "Film i serije",
+  "title": "Emoji rebus",
+  "intro": "Koji se film ili serija krije iza emojija?",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "er-001",
+      "prompt": "🐀👨‍🍳🇫🇷",
+      "image": null,
+      "answer": "Ratatouille",
+      "accepted": [
+        "Juhu-hu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-002",
+      "prompt": "👨‍🚀🌽🕳️⏰",
+      "image": null,
+      "answer": "Interstellar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-003",
+      "prompt": "🤡🎈⛵🌧️",
+      "image": null,
+      "answer": "Ono",
+      "accepted": [
+        "It"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-004",
+      "prompt": "🏝️🏐🧔",
+      "image": null,
+      "answer": "Brodolom života",
+      "accepted": [
+        "Cast Away"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-005",
+      "prompt": "🧪👨‍🏫🚐💎",
+      "image": null,
+      "answer": "Breaking Bad",
+      "accepted": [
+        "Na putu prema dolje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-006",
+      "prompt": "💊🔴🔵🕶️",
+      "image": null,
+      "answer": "Matrix",
+      "accepted": [
+        "The Matrix"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-007",
+      "prompt": "🦑🎮💰🔺",
+      "image": null,
+      "answer": "Squid Game",
+      "accepted": [
+        "Igra lignje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-008",
+      "prompt": "🏠🎈👴",
+      "image": null,
+      "answer": "Nebesa",
+      "accepted": [
+        "Up"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-009",
+      "prompt": "👩‍🦰🏹🔥🍞",
+      "image": null,
+      "answer": "Igre gladi",
+      "accepted": [
+        "The Hunger Games",
+        "Hunger Games"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "er-010",
+      "prompt": "🚢🧊💔",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "Titanik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-011",
+      "prompt": "🦁👑",
+      "image": null,
+      "answer": "Kralj lavova",
+      "accepted": [
+        "The Lion King",
+        "Lion King"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-012",
+      "prompt": "💍🌋🧙‍♂️",
+      "image": null,
+      "answer": "Gospodar prstenova",
+      "accepted": [
+        "The Lord of the Rings",
+        "Lord of the Rings",
+        "LOTR"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-013",
+      "prompt": "🏠👦🎄😱",
+      "image": null,
+      "answer": "Sam u kući",
+      "accepted": [
+        "Home Alone"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-014",
+      "prompt": "🦈🏖️",
+      "image": null,
+      "answer": "Ralje",
+      "accepted": [
+        "Jaws"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-015",
+      "prompt": "👻🚫",
+      "image": null,
+      "answer": "Istjerivači duhova",
+      "accepted": [
+        "Ghostbusters"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-016",
+      "prompt": "🧙‍♂️⚡👓",
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [
+        "Hari Poter"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-017",
+      "prompt": "🐟🔍🤡",
+      "image": null,
+      "answer": "Potraga za Nemom",
+      "accepted": [
+        "Finding Nemo",
+        "Nemo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-018",
+      "prompt": "🦖🏞️",
+      "image": null,
+      "answer": "Jurski park",
+      "accepted": [
+        "Jurassic Park"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-019",
+      "prompt": "❄️👸⛄",
+      "image": null,
+      "answer": "Snježno kraljevstvo",
+      "accepted": [
+        "Frozen"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-020",
+      "prompt": "🍫🏃‍♂️🦐",
+      "image": null,
+      "answer": "Forrest Gump",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-021",
+      "prompt": "🐉👑⚔️",
+      "image": null,
+      "answer": "Igra prijestolja",
+      "accepted": [
+        "Game of Thrones"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-022",
+      "prompt": "💰🏦🎭🇪🇸",
+      "image": null,
+      "answer": "La casa de papel",
+      "accepted": [
+        "Money Heist",
+        "Kuća od papira"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-023",
+      "prompt": "🚗⚡⏰",
+      "image": null,
+      "answer": "Povratak u budućnost",
+      "accepted": [
+        "Back to the Future"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-024",
+      "prompt": "☕🛋️👫👫👫",
+      "image": null,
+      "answer": "Prijatelji",
+      "accepted": [
+        "Friends"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-025",
+      "prompt": "🍩👨‍👩‍👧‍👦🟡",
+      "image": null,
+      "answer": "Simpsoni",
+      "accepted": [
+        "The Simpsons",
+        "Simpsons"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-026",
+      "prompt": "🤖🕶️🏍️🔫",
+      "image": null,
+      "answer": "Terminator",
+      "accepted": [
+        "The Terminator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-027",
+      "prompt": "🕷️🕸️🧑🏙️",
+      "image": null,
+      "answer": "Spider-Man",
+      "accepted": [
+        "Spiderman",
+        "Čovjek pauk"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-028",
+      "prompt": "🦇🧑🌃",
+      "image": null,
+      "answer": "Batman",
+      "accepted": [
+        "Vitez tame",
+        "The Dark Knight"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-029",
+      "prompt": "🥊🇺🇸🥩",
+      "image": null,
+      "answer": "Rocky",
+      "accepted": [
+        "Roki"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-030",
+      "prompt": "🧸🤠🚀",
+      "image": null,
+      "answer": "Priča o igračkama",
+      "accepted": [
+        "Toy Story"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-031",
+      "prompt": "🏴‍☠️⚓🏝️",
+      "image": null,
+      "answer": "Pirati s Kariba",
+      "accepted": [
+        "Pirates of the Caribbean"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-032",
+      "prompt": "👽🚲🌕",
+      "image": null,
+      "answer": "E.T.",
+      "accepted": [
+        "ET",
+        "E.T. the Extra-Terrestrial"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-033",
+      "prompt": "🧟‍♂️🚶‍♂️",
+      "image": null,
+      "answer": "Živi mrtvaci",
+      "accepted": [
+        "The Walking Dead",
+        "Walking Dead"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-034",
+      "prompt": "🐼🥋",
+      "image": null,
+      "answer": "Kung Fu Panda",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-035",
+      "prompt": "🟢👹🐴🏰",
+      "image": null,
+      "answer": "Shrek",
+      "accepted": [
+        "Šrek"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-036",
+      "prompt": "👠🎃🕛👸",
+      "image": null,
+      "answer": "Pepeljuga",
+      "accepted": [
+        "Cinderella"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-037",
+      "prompt": "🍎👸7️⃣⛏️",
+      "image": null,
+      "answer": "Snjeguljica i sedam patuljaka",
+      "accepted": [
+        "Snjeguljica",
+        "Snow White"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-038",
+      "prompt": "🧞‍♂️🪔🐒",
+      "image": null,
+      "answer": "Aladin",
+      "accepted": [
+        "Aladdin"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-039",
+      "prompt": "🧜‍♀️🌊🦀",
+      "image": null,
+      "answer": "Mala sirena",
+      "accepted": [
+        "The Little Mermaid",
+        "Little Mermaid"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-040",
+      "prompt": "🌹👸🐻",
+      "image": null,
+      "answer": "Ljepotica i zvijer",
+      "accepted": [
+        "Beauty and the Beast"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-041",
+      "prompt": "🤥👃🪵",
+      "image": null,
+      "answer": "Pinokio",
+      "accepted": [
+        "Pinocchio"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-042",
+      "prompt": "🦍🏙️✈️👩",
+      "image": null,
+      "answer": "King Kong",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-043",
+      "prompt": "⚔️🏟️🐅🇮🇹",
+      "image": null,
+      "answer": "Gladijator",
+      "accepted": [
+        "Gladiator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-044",
+      "prompt": "🔵👽🌳🏹",
+      "image": null,
+      "answer": "Avatar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-045",
+      "prompt": "🕶️👔👽🔦",
+      "image": null,
+      "answer": "Ljudi u crnom",
+      "accepted": [
+        "Men in Black",
+        "MIB"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-046",
+      "prompt": "🐺💵📈🏢",
+      "image": null,
+      "answer": "Vuk s Wall Streeta",
+      "accepted": [
+        "The Wolf of Wall Street",
+        "Wolf of Wall Street"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-047",
+      "prompt": "🤠🐍🏺🗺️",
+      "image": null,
+      "answer": "Indiana Jones",
+      "accepted": [
+        "Otimači izgubljenog kovčega"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-048",
+      "prompt": "⭐⚔️🌌👨‍👦",
+      "image": null,
+      "answer": "Ratovi zvijezda",
+      "accepted": [
+        "Star Wars",
+        "Zvjezdani ratovi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-049",
+      "prompt": "🧛‍♂️🐺💔🌲",
+      "image": null,
+      "answer": "Sumrak",
+      "accepted": [
+        "Twilight"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-050",
+      "prompt": "🥶🐿️🌰🦣",
+      "image": null,
+      "answer": "Ledeno doba",
+      "accepted": [
+        "Ice Age"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-051",
+      "prompt": "🦁🦓🦒🦛🏝️",
+      "image": null,
+      "answer": "Madagaskar",
+      "accepted": [
+        "Madagascar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-052",
+      "prompt": "🐢🥷🍕",
+      "image": null,
+      "answer": "Ninja kornjače",
+      "accepted": [
+        "Teenage Mutant Ninja Turtles",
+        "TMNT"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "er-053",
+      "prompt": "💍💍💍💍⚰️",
+      "image": null,
+      "answer": "Četiri vjenčanja i sprovod",
+      "accepted": [
+        "Four Weddings and a Funeral"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

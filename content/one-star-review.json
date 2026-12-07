@@ -1,0 +1,686 @@
+{
+  "roundType": "text-guess",
+  "id": "one-star-review",
+  "category": "Internet i riječi",
+  "title": "Recenzija s jednom zvjezdicom",
+  "intro": "Netko je jako razočaran. Čime?",
+  "timeLimitSeconds": 30,
+  "questions": [
+    {
+      "id": "osr-001",
+      "prompt": "★☆☆☆☆ „Previše pijeska, sve je daleko, a jedina atrakcija su tri šiljate hrpe kamenja.”",
+      "image": null,
+      "answer": "Piramide u Gizi",
+      "accepted": [
+        "piramide",
+        "egipatske piramide",
+        "keopsova piramida"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-002",
+      "prompt": "★☆☆☆☆ „Toranj je očito loše sagrađen. Nagnut je stoljećima i nitko ga ne popravlja.”",
+      "image": null,
+      "answer": "Kosi toranj u Pisi",
+      "accepted": [
+        "kosi toranj",
+        "toranj u pisi",
+        "pisa"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-003",
+      "prompt": "★☆☆☆☆ „Sat vremena čekanja da bismo vidjeli sliku veličine postera, i to iza stakla.”",
+      "image": null,
+      "answer": "Mona Lisa",
+      "accepted": [
+        "mona liza",
+        "gioconda"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-004",
+      "prompt": "★☆☆☆☆ „Voda pada. To je sve. Kući smo otišli mokri.”",
+      "image": null,
+      "answer": "Slapovi Niagare",
+      "accepted": [
+        "niagara",
+        "nijagara",
+        "niagarini slapovi",
+        "nijagarini slapovi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-005",
+      "prompt": "★☆☆☆☆ „Samo zid. Dugačak, doduše, ali i dalje samo zid.”",
+      "image": null,
+      "answer": "Kineski zid",
+      "accepted": [
+        "veliki kineski zid"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "osr-006",
+      "prompt": "★☆☆☆☆ „Hrpa željeza. Lift se plaća, a s vrha se vidi cijeli grad osim onoga zbog čega sam došao.”",
+      "image": null,
+      "answer": "Eiffelov toranj",
+      "accepted": [
+        "eiffel",
+        "ajfelov toranj"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-007",
+      "prompt": "★☆☆☆☆ „Samo voda i drveće. Kupanje zabranjeno, a hoda se kilometrima po daskama.”",
+      "image": null,
+      "answer": "Plitvička jezera",
+      "accepted": [
+        "plitvice"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-008",
+      "prompt": "★☆☆☆☆ „Skupo, vruće, sve same stepenice. Hodaš u krug i vratiš se gdje si počeo, a turisti viču «Shame!».”",
+      "image": null,
+      "answer": "Dubrovačke zidine",
+      "accepted": [
+        "zidine",
+        "dubrovnik",
+        "zidine dubrovnika"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-009",
+      "prompt": "★☆☆☆☆ „Plaža stalno mijenja oblik, kamenčići bodu, a vjetar mi je odnio ručnik.”",
+      "image": null,
+      "answer": "Zlatni rat",
+      "accepted": [
+        "zlatni rat bol",
+        "plaža zlatni rat"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-010",
+      "prompt": "★☆☆☆☆ „Netko je posložio kamenje u krug i zaboravio krov. Ne smiješ ni prići.”",
+      "image": null,
+      "answer": "Stonehenge",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-011",
+      "prompt": "★☆☆☆☆ „Strop je sav išaran, ne smije se ni slikati ni pričati, a vrat me boli i danas.”",
+      "image": null,
+      "answer": "Sikstinska kapela",
+      "accepted": [
+        "sikstina",
+        "sistine chapel"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-012",
+      "prompt": "★☆☆☆☆ „Ulice su trajno poplavljene, a taksi je čamac i košta kao avionska karta.”",
+      "image": null,
+      "answer": "Venecija",
+      "accepted": [
+        "venezia",
+        "venice"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-013",
+      "prompt": "★☆☆☆☆ „Ruševina. Pola zidova fali, krova nema, a nije bilo nijedne borbe.”",
+      "image": null,
+      "answer": "Koloseum",
+      "accepted": [
+        "kolosej",
+        "colosseum"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-014",
+      "prompt": "★☆☆☆☆ „Zelena gospođa na otočiću. Do nje se ide brodom, a baklja uopće ne gori.”",
+      "image": null,
+      "answer": "Kip slobode",
+      "accepted": [
+        "statue of liberty"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-015",
+      "prompt": "★☆☆☆☆ „Nema zraka, nema signala, nema ničega. Put traje tri dana. Ne preporučujem.”",
+      "image": null,
+      "answer": "Mjesec",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-016",
+      "prompt": "★☆☆☆☆ „Prevruće i presvijetlo. Izgorio sam već prvi dan godišnjeg.”",
+      "image": null,
+      "answer": "Sunce",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-017",
+      "prompt": "★☆☆☆☆ „Naporan uspon, na vrhu gužva i nema zraka. Pogled solidan, ali je hladno.”",
+      "image": null,
+      "answer": "Mount Everest",
+      "accepted": [
+        "everest"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-018",
+      "prompt": "★☆☆☆☆ „Koncert je bio dobar, ali krova nema, a sjedala su kamena već dvije tisuće godina.”",
+      "image": null,
+      "answer": "Pulska Arena",
+      "accepted": [
+        "arena u puli",
+        "arena",
+        "amfiteatar u puli"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-019",
+      "prompt": "★☆☆☆☆ „Ušao sam po žarulju, izašao nakon tri sata s policom koju moram sam sastaviti. Višak vijaka nitko ne objašnjava.”",
+      "image": null,
+      "answer": "IKEA",
+      "accepted": [
+        "ikea"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-020",
+      "prompt": "★☆☆☆☆ „Krstarenje je naglo prekinuto. Čamaca premalo, orkestar solidan.”",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "titanik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-021",
+      "prompt": "★☆☆☆☆ „Dolazi prečesto i uvijek odmah nakon nedjelje. Tražim povrat vikenda.”",
+      "image": null,
+      "answer": "Ponedjeljak",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-022",
+      "prompt": "★☆☆☆☆ „Tri sata buljenja u jezero. Čudovište se nije pojavilo. Prijevara.”",
+      "image": null,
+      "answer": "Loch Ness",
+      "accepted": [
+        "lochness",
+        "jezero loch ness",
+        "nessie"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-023",
+      "prompt": "★☆☆☆☆ „Grade je više od sto godina i još nije gotova. Izvođača bih odmah tužio.”",
+      "image": null,
+      "answer": "Sagrada Família",
+      "accepted": [
+        "sagrada familia",
+        "sagrada"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-024",
+      "prompt": "★☆☆☆☆ „Vožnja traje oko minute. Dok sam sjeo, već smo stigli na Gornji grad.”",
+      "image": null,
+      "answer": "Zagrebačka uspinjača",
+      "accepted": [
+        "uspinjača",
+        "uspinjaca"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-025",
+      "prompt": "★☆☆☆☆ „Ne možeš ni zaroniti, a voda je toliko slana da peče. Riba nema.”",
+      "image": null,
+      "answer": "Mrtvo more",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-026",
+      "prompt": "★☆☆☆☆ „Velika rupa u zemlji. Vozili smo se pet sati da bismo gledali prema dolje.”",
+      "image": null,
+      "answer": "Grand Canyon",
+      "accepted": [
+        "veliki kanjon"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-027",
+      "prompt": "★☆☆☆☆ „Sat je glasan, svi ga slikaju, a onda mi vodič objasni da se tako zapravo zove zvono.”",
+      "image": null,
+      "answer": "Big Ben",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-028",
+      "prompt": "★☆☆☆☆ „Stražar s krznenom kapom nije se htio nasmijati, a kralj nije izašao na balkon.”",
+      "image": null,
+      "answer": "Buckinghamska palača",
+      "accepted": [
+        "buckingham",
+        "buckingham palace"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-029",
+      "prompt": "★☆☆☆☆ „Kipić dječaka koji piški, visok pola metra. Gužva kao da dijele novac.”",
+      "image": null,
+      "answer": "Manneken Pis",
+      "accepted": [
+        "dječak koji piški",
+        "maneken pis"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-030",
+      "prompt": "★☆☆☆☆ „Kip djevojke s ribljim repom na kamenu u luci. Puno manji nego na slikama.”",
+      "image": null,
+      "answer": "Mala sirena",
+      "accepted": [
+        "mala sirena u kopenhagenu",
+        "little mermaid"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-031",
+      "prompt": "★☆☆☆☆ „Samo led i pingvini. Hotela nema, a povratni brod ide tek za mjesec dana.”",
+      "image": null,
+      "answer": "Antarktika",
+      "accepted": [
+        "antarktik",
+        "južni pol",
+        "juzni pol"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-032",
+      "prompt": "★☆☆☆☆ „Pijesak, pijesak i još pijeska. Vode nigdje, a deva je neudobna.”",
+      "image": null,
+      "answer": "Sahara",
+      "accepted": [
+        "pustinja sahara"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-033",
+      "prompt": "★☆☆☆☆ „Vulkan je zatrpao cijeli grad pepelom i nitko to nije počistio gotovo dvije tisuće godina.”",
+      "image": null,
+      "answer": "Pompeji",
+      "accepted": [
+        "pompei",
+        "pompeii"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-034",
+      "prompt": "★☆☆☆☆ „Prekrasna bijela mramorna zgrada, ali to je grobnica. Nema se gdje prespavati.”",
+      "image": null,
+      "answer": "Taj Mahal",
+      "accepted": [
+        "tadž mahal",
+        "tadz mahal"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-035",
+      "prompt": "★☆☆☆☆ „Ruševine na vrhu planine u Peruu. Do gore se hoda danima, a ljame pljuju.”",
+      "image": null,
+      "answer": "Machu Picchu",
+      "accepted": [
+        "maču pikču",
+        "macu picu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-036",
+      "prompt": "★☆☆☆☆ „Golemi kip raširenih ruku iznad grada. Popeo sam se do njega i nije me zagrlio.”",
+      "image": null,
+      "answer": "Krist Iskupitelj",
+      "accepted": [
+        "kip krista iskupitelja",
+        "cristo redentor",
+        "krist spasitelj",
+        "kip u riju"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-037",
+      "prompt": "★☆☆☆☆ „Hram na brdu usred Atene. Krova nema, a pola kipova je u muzeju u Londonu.”",
+      "image": null,
+      "answer": "Partenon",
+      "accepted": [
+        "akropola",
+        "parthenon"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-038",
+      "prompt": "★☆☆☆☆ „Velike kamene glave bulje u prazno. Otok je usred oceana, daleko od svega.”",
+      "image": null,
+      "answer": "Uskršnji otok",
+      "accepted": [
+        "moai",
+        "rapa nui",
+        "uskrsnji otok"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-039",
+      "prompt": "★☆☆☆☆ „Četiri glave uklesane u stijenu. Prepoznao sam jednu.”",
+      "image": null,
+      "answer": "Mount Rushmore",
+      "accepted": [
+        "rushmore"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-040",
+      "prompt": "★☆☆☆☆ „Devet bijelih slova na brdu. Ne smiješ im prići, a filmsku zvijezdu nisam vidio nijednu.”",
+      "image": null,
+      "answer": "Natpis Hollywood",
+      "accepted": [
+        "hollywood",
+        "hollywood sign",
+        "hollywoodski natpis"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-041",
+      "prompt": "★☆☆☆☆ „Most se zove zlatni, a obojen je u crveno. Ionako se nije vidio od magle.”",
+      "image": null,
+      "answer": "Golden Gate",
+      "accepted": [
+        "golden gate bridge",
+        "most golden gate"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-042",
+      "prompt": "★☆☆☆☆ „Dva sata čekanja za vožnju od dvije minute. Miš veličine čovjeka htio se slikati sa mnom.”",
+      "image": null,
+      "answer": "Disneyland",
+      "accepted": [
+        "disney world",
+        "disneyland pariz",
+        "disneyworld"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-043",
+      "prompt": "★☆☆☆☆ „Lav s ljudskom glavom usred pustinje. Nos mu fali stoljećima i nitko ga ne popravlja.”",
+      "image": null,
+      "answer": "Sfinga",
+      "accepted": [
+        "velika sfinga",
+        "sfinga u gizi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-044",
+      "prompt": "★☆☆☆☆ „Ostalo ga je jako malo, a i to što stoji netko je išarao grafitima.”",
+      "image": null,
+      "answer": "Berlinski zid",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-045",
+      "prompt": "★☆☆☆☆ „Stotine ljudi čekaju puni sat da bi se na tornju dvadeset sekundi vrtjele lutkice.”",
+      "image": null,
+      "answer": "Praški orloj",
+      "accepted": [
+        "orloj",
+        "astronomski sat u pragu",
+        "praški astronomski sat",
+        "praski orloj"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-046",
+      "prompt": "★☆☆☆☆ „Stepenice uz more sviraju stalno istu melodiju, a svirača nigdje.”",
+      "image": null,
+      "answer": "Morske orgulje",
+      "accepted": [
+        "morske orgulje u zadru",
+        "morske orgulje zadar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-047",
+      "prompt": "★☆☆☆☆ „Stakleni krug u podu rive svijetli tek kad padne mrak, a djeca skaču po njemu.”",
+      "image": null,
+      "answer": "Pozdrav Suncu",
+      "accepted": [
+        "pozdrav suncu zadar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-048",
+      "prompt": "★☆☆☆☆ „Top opali svaki dan točno u podne. Prolio sam kavu po sebi.”",
+      "image": null,
+      "answer": "Grički top",
+      "accepted": [
+        "kula lotrščak",
+        "lotrščak",
+        "gricki top",
+        "lotrscak"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-049",
+      "prompt": "★☆☆☆☆ „Tržnica pod crvenim suncobranima. Kumica mi je prodala kilu sira koju nisam tražio.”",
+      "image": null,
+      "answer": "Dolac",
+      "accepted": [
+        "tržnica dolac",
+        "trznica dolac"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-050",
+      "prompt": "★☆☆☆☆ „Carska palača stara 1700 godina, a u njoj ljudi suše rublje i prodaju suvenire. Car nije bio kod kuće.”",
+      "image": null,
+      "answer": "Dioklecijanova palača",
+      "accepted": [
+        "dioklecijanova palaca",
+        "palača",
+        "dioklecijan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-051",
+      "prompt": "★☆☆☆☆ „Dva sata čekanja na brodicu da bih pet minuta gledao plavo svjetlo u špilji.”",
+      "image": null,
+      "answer": "Modra špilja",
+      "accepted": [
+        "modra spilja",
+        "plava špilja",
+        "modra špilja biševo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-052",
+      "prompt": "★☆☆☆☆ „Puše toliko da su zatvorili most i autocestu. Frizura mi je uništena, a suncobran je u Italiji.”",
+      "image": null,
+      "answer": "Bura",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "osr-053",
+      "prompt": "★☆☆☆☆ „Traje dva tjedna, potrošiš svu ušteđevinu i vratiš se umorniji nego što si otišao.”",
+      "image": null,
+      "answer": "Godišnji odmor",
+      "accepted": [
+        "godišnji",
+        "godisnji odmor",
+        "godisnji",
+        "ljetovanje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

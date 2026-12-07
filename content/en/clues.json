@@ -1,0 +1,1244 @@
+{
+  "roundType": "clues",
+  "id": "clues",
+  "category": "Logic",
+  "title": "What connects them?",
+  "intro": "Clues arrive one at a time. Whoever guesses what connects them earlier scores more points.",
+  "timeLimitSeconds": 12,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "clu-001",
+      "prompt": null,
+      "image": null,
+      "answer": "Hajduk",
+      "accepted": [
+        "Hajduk Split",
+        "HNK Hajduk"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "1911",
+        "The Whites",
+        "Stari plac",
+        "Torcida",
+        "Football club from Split"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-002",
+      "prompt": null,
+      "image": null,
+      "answer": "Rijeka",
+      "accepted": [
+        "HNK Rijeka",
+        "NK Rijeka"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "The Whites",
+        "Kantrida",
+        "Armada",
+        "Rujevica",
+        "Club from Kvarner"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-003",
+      "prompt": null,
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": [
+        "City of Dubrovnik",
+        "Ragusa"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "The Republic",
+        "St Blaise",
+        "Lovrijenac",
+        "Stradun",
+        "Walls in the south"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-004",
+      "prompt": null,
+      "image": null,
+      "answer": "Zagreb",
+      "accepted": [
+        "City of Zagreb",
+        "Agram"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Sljeme",
+        "Funicular",
+        "Dolac",
+        "Ban Jelačić Square",
+        "Croatia's metropolis"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-005",
+      "prompt": null,
+      "image": null,
+      "answer": "Split",
+      "accepted": [
+        "City of Split",
+        "Spalato"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Riva",
+        "Marjan",
+        "Peristyle",
+        "Diocletian's Palace",
+        "Largest Dalmatian city"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-006",
+      "prompt": null,
+      "image": null,
+      "answer": "Zadar",
+      "accepted": [
+        "City of Zadar",
+        "Zara"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Sunset",
+        "Kalelarga",
+        "St Donatus",
+        "Greeting to the Sun",
+        "Sea Organ"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-007",
+      "prompt": null,
+      "image": null,
+      "answer": "Pula",
+      "accepted": [
+        "City of Pula",
+        "Pola"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Film festival",
+        "Uljanik",
+        "Temple of Augustus",
+        "Arena",
+        "Largest city in Istria"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-008",
+      "prompt": null,
+      "image": null,
+      "answer": "Slavonia",
+      "accepted": [
+        "Slavonia and Baranja",
+        "Eastern Croatia",
+        "Slavonija"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Plains",
+        "Tamburica",
+        "Bećarac",
+        "Kulen",
+        "Osijek, Vinkovci, Požega"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-009",
+      "prompt": null,
+      "image": null,
+      "answer": "Istria",
+      "accepted": [
+        "Istrian Peninsula",
+        "Istria County",
+        "Istra"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Peninsula",
+        "Boškarin",
+        "Truffles",
+        "Motovun",
+        "Pula, Rovinj, Poreč"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-010",
+      "prompt": null,
+      "image": null,
+      "answer": "Luka Modrić",
+      "accepted": [
+        "Modrić",
+        "Modric",
+        "Luka"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Zadar",
+        "Number 10",
+        "Tottenham",
+        "Ballon d'Or 2018",
+        "Captain of the Vatreni"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-011",
+      "prompt": null,
+      "image": null,
+      "answer": "Nikola Tesla",
+      "accepted": [
+        "Tesla",
+        "N. Tesla"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Pigeons",
+        "Smiljan",
+        "Edison's rival",
+        "Alternating current",
+        "Elon Musk's cars"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-012",
+      "prompt": null,
+      "image": null,
+      "answer": "Goran Ivanišević",
+      "accepted": [
+        "Ivanišević",
+        "Ivanisevic",
+        "Goran"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Split",
+        "Left-hander",
+        "Wild card",
+        "Djokovic's former coach",
+        "Wimbledon 2001"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-013",
+      "prompt": null,
+      "image": null,
+      "answer": "Janica Kostelić",
+      "accepted": [
+        "Janica",
+        "Kostelić",
+        "Kostelic"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Salt Lake City",
+        "Dad Ante",
+        "Four Olympic golds",
+        "Snow Queen",
+        "Croatia's best skier"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-014",
+      "prompt": null,
+      "image": null,
+      "answer": "Vegeta",
+      "accepted": [
+        "Vegeta seasoning",
+        "Podravka Vegeta"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "1959",
+        "Zlata Bartl",
+        "Blue packet",
+        "Koprivnica",
+        "Podravka's food seasoning"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-015",
+      "prompt": null,
+      "image": null,
+      "answer": "Kraš",
+      "accepted": [
+        "Josip Kraš",
+        "Kraš d.d.",
+        "Kras"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Ki-Ki",
+        "Domaćica",
+        "Animal Kingdom",
+        "Bajadera",
+        "Zagreb confectionery factory"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-016",
+      "prompt": null,
+      "image": null,
+      "answer": "Cedevita",
+      "accepted": [
+        "Cedevita drink",
+        "Cedevita orange"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Nine vitamins",
+        "Pliva",
+        "Basketball club",
+        "Orange powder",
+        "Vitamin drink"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-017",
+      "prompt": null,
+      "image": null,
+      "answer": "Italy",
+      "accepted": [
+        "Italia",
+        "Republic of Italy"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Green, white and red",
+        "Vespa",
+        "Serie A",
+        "The Boot",
+        "Rome, Milan, Naples"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-018",
+      "prompt": null,
+      "image": null,
+      "answer": "Japan",
+      "accepted": [
+        "Nippon",
+        "Land of the Rising Sun"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Island nation",
+        "Cherry blossom",
+        "Sumo",
+        "Fuji",
+        "Tokyo"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-019",
+      "prompt": null,
+      "image": null,
+      "answer": "Brazil",
+      "accepted": [
+        "Brasil",
+        "Federative Republic of Brazil"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Green and yellow",
+        "Five-time champions",
+        "Samba",
+        "Amazon",
+        "Rio de Janeiro"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-020",
+      "prompt": null,
+      "image": null,
+      "answer": "Paris",
+      "accepted": [
+        "Pariz",
+        "City of Light"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Seine",
+        "Olympic Games 2024",
+        "Montmartre",
+        "Louvre",
+        "Eiffel Tower"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-021",
+      "prompt": null,
+      "image": null,
+      "answer": "London",
+      "accepted": [
+        "City of London",
+        "Londra"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Thames",
+        "Red buses",
+        "Arsenal and Chelsea",
+        "Big Ben",
+        "Capital of England"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-022",
+      "prompt": null,
+      "image": null,
+      "answer": "New York",
+      "accepted": [
+        "NYC",
+        "New York City",
+        "NY",
+        "Big Apple",
+        "The Big Apple"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Yellow taxis",
+        "Hudson",
+        "Broadway",
+        "Manhattan",
+        "Statue of Liberty"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-023",
+      "prompt": null,
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [
+        "HP",
+        "Potter"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Owl",
+        "Scar",
+        "Platform 9¾",
+        "Hogwarts",
+        "Boy wizard"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-024",
+      "prompt": null,
+      "image": null,
+      "answer": "The Lord of the Rings",
+      "accepted": [
+        "Lord of the Rings",
+        "LOTR",
+        "LotR"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "New Zealand",
+        "Trilogy",
+        "Tolkien",
+        "Gandalf",
+        "Frodo and Gollum"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-025",
+      "prompt": null,
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [
+        "RMS Titanic",
+        "The Titanic"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "1912",
+        "Southampton",
+        "Céline Dion",
+        "Jack and Rose",
+        "Iceberg"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-026",
+      "prompt": null,
+      "image": null,
+      "answer": "Game of Thrones",
+      "accepted": [
+        "GoT",
+        "Games of Thrones"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "The Wall",
+        "Dragons",
+        "Winter is coming",
+        "Jon Snow",
+        "Starks and Lannisters"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-027",
+      "prompt": null,
+      "image": null,
+      "answer": "Friends",
+      "accepted": [
+        "F.R.I.E.N.D.S"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Coffee house",
+        "Orange couch",
+        "Central Perk",
+        "Ross and Rachel",
+        "Chandler, Joey, Monica"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-028",
+      "prompt": null,
+      "image": null,
+      "answer": "The Simpsons",
+      "accepted": [
+        "Simpsons",
+        "Simpson"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Yellow",
+        "Springfield",
+        "Doughnuts",
+        "Bart",
+        "Homer and Marge"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-029",
+      "prompt": null,
+      "image": null,
+      "answer": "The Beatles",
+      "accepted": [
+        "Beatles",
+        "Beatles band"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Foursome",
+        "Liverpool",
+        "Abbey Road",
+        "Yesterday",
+        "John, Paul, George, Ringo"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-030",
+      "prompt": null,
+      "image": null,
+      "answer": "Queen",
+      "accepted": [
+        "Queen band",
+        "The band Queen"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "1970",
+        "Wembley 1985",
+        "We Will Rock You",
+        "Bohemian Rhapsody",
+        "Freddie Mercury"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-031",
+      "prompt": null,
+      "image": null,
+      "answer": "Oliver Dragojević",
+      "accepted": [
+        "Oliver",
+        "Dragojević",
+        "Dragojevic"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Vela Luka",
+        "Skalinada",
+        "Galeb i ja",
+        "Cesarica",
+        "Legendary Dalmatian singer"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-032",
+      "prompt": null,
+      "image": null,
+      "answer": "Eurovision",
+      "accepted": [
+        "Eurovision Song Contest",
+        "ESC",
+        "Eurovision 2024"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "May",
+        "Douze points",
+        "ABBA 1974",
+        "Baby Lasagna",
+        "European song contest"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-033",
+      "prompt": null,
+      "image": null,
+      "answer": "Football",
+      "accepted": [
+        "Soccer",
+        "Association football"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Card",
+        "Corner",
+        "Offside",
+        "Penalty kick",
+        "Messi and Ronaldo"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-034",
+      "prompt": null,
+      "image": null,
+      "answer": "Basketball",
+      "accepted": [
+        "Basket",
+        "Hoops"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Jump",
+        "Block",
+        "Three-pointer",
+        "Slam dunk",
+        "NBA"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-035",
+      "prompt": null,
+      "image": null,
+      "answer": "Tennis",
+      "accepted": [
+        "Lawn tennis",
+        "The white sport"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Net",
+        "Ace",
+        "Tie-break",
+        "Roland Garros",
+        "Wimbledon"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-036",
+      "prompt": null,
+      "image": null,
+      "answer": "Olympic Games",
+      "accepted": [
+        "The Olympics",
+        "Olympics",
+        "Olympic",
+        "Olympiad"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Every four years",
+        "Gold, silver, bronze",
+        "Torch",
+        "Athens 1896",
+        "Five rings"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-037",
+      "prompt": null,
+      "image": null,
+      "answer": "Formula 1",
+      "accepted": [
+        "F1",
+        "Formula One",
+        "Formula"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Monaco",
+        "Pit stops",
+        "Pole position",
+        "Ferrari",
+        "Verstappen and Hamilton"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-038",
+      "prompt": null,
+      "image": null,
+      "answer": "Water polo",
+      "accepted": [
+        "Waterpolo",
+        "Water-polo"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Pool",
+        "Caps",
+        "Penalty shot",
+        "Jug and Mladost",
+        "Goals and swimming"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-039",
+      "prompt": null,
+      "image": null,
+      "answer": "Coffee",
+      "accepted": [
+        "Cup of coffee",
+        "Java",
+        "Joe"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Bean",
+        "Ethiopia",
+        "Cezve",
+        "Caffeine",
+        "Espresso"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-040",
+      "prompt": null,
+      "image": null,
+      "answer": "Pizza",
+      "accepted": [
+        "Pizzas",
+        "Pizze"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Dough",
+        "Wood-fired oven",
+        "Naples",
+        "Margherita",
+        "Capricciosa and mixed"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-041",
+      "prompt": null,
+      "image": null,
+      "answer": "Chocolate",
+      "accepted": [
+        "Chocolate bar",
+        "Choc",
+        "Choccy"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Bar",
+        "Cacao tree",
+        "Milk or dark",
+        "Milka and Dorina",
+        "Sweet made from cocoa"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-042",
+      "prompt": null,
+      "image": null,
+      "answer": "Beer",
+      "accepted": [
+        "Beers",
+        "Pint",
+        "Lager"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Foam",
+        "Barley",
+        "Hops",
+        "Tankard",
+        "Ožujsko and Karlovačko"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-043",
+      "prompt": null,
+      "image": null,
+      "answer": "Ice cream",
+      "accepted": [
+        "Icecream",
+        "Ice-cream",
+        "Gelato"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Scoop",
+        "Cone",
+        "Ledo",
+        "Vanilla or strawberry",
+        "Cold summer treat"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-044",
+      "prompt": null,
+      "image": null,
+      "answer": "Ćevapi",
+      "accepted": [
+        "Cevapi",
+        "Ćevapčići",
+        "Cevapcici",
+        "Ćevap"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Onion",
+        "Grill",
+        "Kajmak",
+        "Lepinja bread",
+        "Banja Luka and Sarajevo style"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-045",
+      "prompt": null,
+      "image": null,
+      "answer": "The Moon",
+      "accepted": [
+        "Moon",
+        "Luna"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Craters",
+        "Phases",
+        "Tides",
+        "Apollo 11",
+        "Earth's natural satellite"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-046",
+      "prompt": null,
+      "image": null,
+      "answer": "Mars",
+      "accepted": [
+        "Planet Mars",
+        "The Red Planet",
+        "Red Planet"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Chocolate bar",
+        "God of war",
+        "Phobos and Deimos",
+        "Rovers",
+        "Fourth from the Sun"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-047",
+      "prompt": null,
+      "image": null,
+      "answer": "Gold",
+      "accepted": [
+        "Aurum",
+        "Gold bar"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "79",
+        "Au",
+        "Carats",
+        "Bars",
+        "Winner's medal"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-048",
+      "prompt": null,
+      "image": null,
+      "answer": "Water",
+      "accepted": [
+        "Aqua",
+        "H2O"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "71% of Earth's surface",
+        "Three states of matter",
+        "Freezing point 0 °C",
+        "Formula H2O",
+        "Flows from the tap"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-049",
+      "prompt": null,
+      "image": null,
+      "answer": "Dog",
+      "accepted": [
+        "Dogs",
+        "Doggo",
+        "Puppy",
+        "Hound"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Snout",
+        "Wolf's relative",
+        "Leash",
+        "Dalmatian and Labrador",
+        "Man's best friend"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-050",
+      "prompt": null,
+      "image": null,
+      "answer": "Bee",
+      "accepted": [
+        "Bees",
+        "Honeybee",
+        "Honey bee"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Queen",
+        "Swarm",
+        "Sting",
+        "Hive",
+        "Honey"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-051",
+      "prompt": null,
+      "image": null,
+      "answer": "Velebit",
+      "accepted": [
+        "Mount Velebit",
+        "Velebit mountain",
+        "Velebit mountains"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Bora",
+        "Nature park",
+        "Degenia",
+        "Zavižan",
+        "Longest mountain in Croatia"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-052",
+      "prompt": null,
+      "image": null,
+      "answer": "Plitvice Lakes",
+      "accepted": [
+        "Plitvice",
+        "Plitvička jezera",
+        "Plitvice Lakes National Park"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Sixteen",
+        "Tufa",
+        "UNESCO 1979",
+        "Great Waterfall",
+        "Oldest national park"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-053",
+      "prompt": null,
+      "image": null,
+      "answer": "Adriatic Sea",
+      "accepted": [
+        "Adriatic",
+        "The Adriatic",
+        "Jadran"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Maestral",
+        "Ferries",
+        "More than a thousand islands",
+        "Hvar, Brač, Krk",
+        "The sea along Croatia's coast"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-054",
+      "prompt": null,
+      "image": null,
+      "answer": "Christmas",
+      "accepted": [
+        "Xmas",
+        "Christmas Day"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Wheat",
+        "Fir tree",
+        "Midnight Mass",
+        "Nativity scene",
+        "25 December"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-055",
+      "prompt": null,
+      "image": null,
+      "answer": "Easter",
+      "accepted": [
+        "Easter Sunday"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Spring",
+        "Sunday",
+        "Ham and horseradish",
+        "Bunny",
+        "Painted eggs"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-056",
+      "prompt": null,
+      "image": null,
+      "answer": "New Year",
+      "accepted": [
+        "New Year's Eve",
+        "New Year's Day",
+        "NYE",
+        "Hogmanay"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Midnight",
+        "Countdown",
+        "Fireworks",
+        "Champagne",
+        "1 January"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-057",
+      "prompt": null,
+      "image": null,
+      "answer": "Carnival",
+      "accepted": [
+        "Mardi Gras",
+        "Fasching",
+        "Fat Tuesday"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "February",
+        "Doughnuts",
+        "Bell ringers",
+        "Masks",
+        "Rijeka, Venice, Rio"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-058",
+      "prompt": null,
+      "image": null,
+      "answer": "Mobile phone",
+      "accepted": [
+        "Mobile",
+        "Cell phone",
+        "Cellphone",
+        "Smartphone",
+        "Phone"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Charger",
+        "Screen",
+        "SIM card",
+        "Apps",
+        "iPhone and Samsung"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-059",
+      "prompt": null,
+      "image": null,
+      "answer": "Umbrella",
+      "accepted": [
+        "Brolly",
+        "Umbrellas"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Handle",
+        "Foldable",
+        "Never open it indoors",
+        "Mary Poppins",
+        "You open it when it pours"
+      ],
+      "placeholder": false
+    },
+    {
+      "id": "clu-060",
+      "prompt": null,
+      "image": null,
+      "answer": "Bicycle",
+      "accepted": [
+        "Bike",
+        "Cycle",
+        "Bicycles"
+      ],
+      "options": null,
+      "funFact": null,
+      "clues": [
+        "Chain",
+        "Bell",
+        "Pedals",
+        "Tour de France",
+        "Two wheels, no engine"
+      ],
+      "placeholder": false
+    }
+  ]
+}

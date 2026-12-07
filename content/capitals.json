@@ -1,0 +1,742 @@
+{
+  "roundType": "text-guess",
+  "id": "capitals",
+  "category": "Geografija",
+  "title": "Glavni gradovi",
+  "intro": "Upiši glavni grad. Najveći grad često nije točan odgovor.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "cp-001",
+      "prompt": "Koji je glavni grad države: Australija?",
+      "image": null,
+      "answer": "Canberra",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-002",
+      "prompt": "Koji je glavni grad države: Kanada?",
+      "image": null,
+      "answer": "Ottawa",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-003",
+      "prompt": "Koji je glavni grad države: Turska?",
+      "image": null,
+      "answer": "Ankara",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-004",
+      "prompt": "Koji je glavni grad države: Brazil?",
+      "image": null,
+      "answer": "Brasília",
+      "accepted": [
+        "Brazilija"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-005",
+      "prompt": "Koji je glavni grad države: Novi Zeland?",
+      "image": null,
+      "answer": "Wellington",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-006",
+      "prompt": "Koji je glavni grad države: Švicarska?",
+      "image": null,
+      "answer": "Bern",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-007",
+      "prompt": "Koji je glavni grad države: Maroko?",
+      "image": null,
+      "answer": "Rabat",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-008",
+      "prompt": "Koji je glavni grad države: Kazahstan?",
+      "image": null,
+      "answer": "Astana",
+      "accepted": [
+        "Nur-Sultan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-009",
+      "prompt": "Koji je glavni grad države: Nigerija?",
+      "image": null,
+      "answer": "Abuja",
+      "accepted": [
+        "Abudža"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-010",
+      "prompt": "Koji je glavni grad države: Mongolija?",
+      "image": null,
+      "answer": "Ulan Bator",
+      "accepted": [
+        "Ulaanbaatar"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-011",
+      "prompt": "Koji je glavni grad države: SAD?",
+      "image": null,
+      "answer": "Washington",
+      "accepted": [
+        "Washington D.C.",
+        "Washington DC"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-012",
+      "prompt": "Koji je glavni grad države: Vijetnam?",
+      "image": null,
+      "answer": "Hanoi",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-013",
+      "prompt": "Koji je glavni grad države: Pakistan?",
+      "image": null,
+      "answer": "Islamabad",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-014",
+      "prompt": "Koji je glavni grad države: Indija?",
+      "image": null,
+      "answer": "New Delhi",
+      "accepted": [
+        "Delhi",
+        "Novi Delhi",
+        "Nju Delhi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-015",
+      "prompt": "Koji je glavni grad države: Filipini?",
+      "image": null,
+      "answer": "Manila",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-016",
+      "prompt": "Koji je glavni grad države: Peru?",
+      "image": null,
+      "answer": "Lima",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-017",
+      "prompt": "Koji je glavni grad države: Ekvador?",
+      "image": null,
+      "answer": "Quito",
+      "accepted": [
+        "Kito"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-018",
+      "prompt": "Koji je glavni grad države: Kolumbija?",
+      "image": null,
+      "answer": "Bogota",
+      "accepted": [
+        "Bogotá"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-019",
+      "prompt": "Koji je glavni grad države: Urugvaj?",
+      "image": null,
+      "answer": "Montevideo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-020",
+      "prompt": "Koji je glavni grad države: Kuba?",
+      "image": null,
+      "answer": "Havana",
+      "accepted": [
+        "La Habana"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-021",
+      "prompt": "Koji je glavni grad države: Island?",
+      "image": null,
+      "answer": "Reykjavik",
+      "accepted": [
+        "Rejkjavik"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-022",
+      "prompt": "Koji je glavni grad države: Malta?",
+      "image": null,
+      "answer": "Valletta",
+      "accepted": [
+        "La Valletta",
+        "Valeta"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-023",
+      "prompt": "Koji je glavni grad države: Cipar?",
+      "image": null,
+      "answer": "Nikozija",
+      "accepted": [
+        "Nicosia",
+        "Lefkosia"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-024",
+      "prompt": "Koji je glavni grad države: Latvija?",
+      "image": null,
+      "answer": "Riga",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-025",
+      "prompt": "Koji je glavni grad države: Saudijska Arabija?",
+      "image": null,
+      "answer": "Rijad",
+      "accepted": [
+        "Riyadh"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-026",
+      "prompt": "Koji je glavni grad države: Ujedinjeni Arapski Emirati?",
+      "image": null,
+      "answer": "Abu Dhabi",
+      "accepted": [
+        "Abu Dabi"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-027",
+      "prompt": "Koji je glavni grad države: Etiopija?",
+      "image": null,
+      "answer": "Addis Abeba",
+      "accepted": [
+        "Adis Abeba",
+        "Addis Ababa"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-028",
+      "prompt": "Koji je glavni grad države: Kenija?",
+      "image": null,
+      "answer": "Nairobi",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-029",
+      "prompt": "Koji je glavni grad države: Senegal?",
+      "image": null,
+      "answer": "Dakar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-030",
+      "prompt": "Koji je glavni grad države: Jordan?",
+      "image": null,
+      "answer": "Amman",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-031",
+      "prompt": "Koji je glavni grad države: Uzbekistan?",
+      "image": null,
+      "answer": "Taškent",
+      "accepted": [
+        "Tashkent"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-032",
+      "prompt": "Koji je glavni grad države: Gruzija?",
+      "image": null,
+      "answer": "Tbilisi",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-033",
+      "prompt": "Koji je glavni grad države: Lihtenštajn?",
+      "image": null,
+      "answer": "Vaduz",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-034",
+      "prompt": "Koji je glavni grad države: Crna Gora?",
+      "image": null,
+      "answer": "Podgorica",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-035",
+      "prompt": "Koji je glavni grad države: Tanzanija?",
+      "image": null,
+      "answer": "Dodoma",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-036",
+      "prompt": "Koji je glavni grad države: Čile?",
+      "image": null,
+      "answer": "Santiago",
+      "accepted": [
+        "Santiago de Chile"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-037",
+      "prompt": "Koji je glavni grad države: Venezuela?",
+      "image": null,
+      "answer": "Caracas",
+      "accepted": [
+        "Karakas"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-038",
+      "prompt": "Koji je glavni grad države: Argentina?",
+      "image": null,
+      "answer": "Buenos Aires",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-039",
+      "prompt": "Koji je glavni grad države: Meksiko?",
+      "image": null,
+      "answer": "Ciudad de México",
+      "accepted": [
+        "Mexico City",
+        "Meksiko",
+        "Grad Meksiko",
+        "Ciudad de Mexico",
+        "Mexico"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-040",
+      "prompt": "Koji je glavni grad države: Japan?",
+      "image": null,
+      "answer": "Tokio",
+      "accepted": [
+        "Tokyo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-041",
+      "prompt": "Koji je glavni grad države: Kina?",
+      "image": null,
+      "answer": "Peking",
+      "accepted": [
+        "Beijing",
+        "Pekin"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-042",
+      "prompt": "Koji je glavni grad države: Južna Koreja?",
+      "image": null,
+      "answer": "Seul",
+      "accepted": [
+        "Seoul"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-043",
+      "prompt": "Koji je glavni grad države: Tajland?",
+      "image": null,
+      "answer": "Bangkok",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-044",
+      "prompt": "Koji je glavni grad države: Egipat?",
+      "image": null,
+      "answer": "Kairo",
+      "accepted": [
+        "Cairo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-045",
+      "prompt": "Koji je glavni grad države: Portugal?",
+      "image": null,
+      "answer": "Lisabon",
+      "accepted": [
+        "Lisboa"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-046",
+      "prompt": "Koji je glavni grad države: Irska?",
+      "image": null,
+      "answer": "Dublin",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-047",
+      "prompt": "Koji je glavni grad države: Norveška?",
+      "image": null,
+      "answer": "Oslo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-048",
+      "prompt": "Koji je glavni grad države: Finska?",
+      "image": null,
+      "answer": "Helsinki",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-049",
+      "prompt": "Koji je glavni grad države: Danska?",
+      "image": null,
+      "answer": "Kopenhagen",
+      "accepted": [
+        "Copenhagen",
+        "København",
+        "Kobenhavn"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-050",
+      "prompt": "Koji je glavni grad države: Estonija?",
+      "image": null,
+      "answer": "Tallinn",
+      "accepted": [
+        "Talin",
+        "Tallin"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-051",
+      "prompt": "Koji je glavni grad države: Litva?",
+      "image": null,
+      "answer": "Vilnius",
+      "accepted": [
+        "Vilna"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-052",
+      "prompt": "Koji je glavni grad države: Slovačka?",
+      "image": null,
+      "answer": "Bratislava",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-053",
+      "prompt": "Koji je glavni grad države: Bugarska?",
+      "image": null,
+      "answer": "Sofija",
+      "accepted": [
+        "Sofia"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-054",
+      "prompt": "Koji je glavni grad države: Albanija?",
+      "image": null,
+      "answer": "Tirana",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-055",
+      "prompt": "Koji je glavni grad države: Sjeverna Makedonija?",
+      "image": null,
+      "answer": "Skoplje",
+      "accepted": [
+        "Skopje"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-056",
+      "prompt": "Koji je glavni grad države: Moldavija?",
+      "image": null,
+      "answer": "Kišinjev",
+      "accepted": [
+        "Chisinau",
+        "Chișinău",
+        "Kišinjov"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-057",
+      "prompt": "Koji je glavni grad države: Bjelorusija?",
+      "image": null,
+      "answer": "Minsk",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-058",
+      "prompt": "Koji je glavni grad države: Iran?",
+      "image": null,
+      "answer": "Teheran",
+      "accepted": [
+        "Tehran"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-059",
+      "prompt": "Koji je glavni grad države: Libanon?",
+      "image": null,
+      "answer": "Bejrut",
+      "accepted": [
+        "Beirut"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-060",
+      "prompt": "Koji je glavni grad države: Gana?",
+      "image": null,
+      "answer": "Akra",
+      "accepted": [
+        "Accra"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-061",
+      "prompt": "Koji je glavni grad države: Nepal?",
+      "image": null,
+      "answer": "Katmandu",
+      "accepted": [
+        "Kathmandu"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-062",
+      "prompt": "Koji je glavni grad države: Azerbajdžan?",
+      "image": null,
+      "answer": "Baku",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-063",
+      "prompt": "Koji je glavni grad države: Armenija?",
+      "image": null,
+      "answer": "Erevan",
+      "accepted": [
+        "Jerevan",
+        "Yerevan"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "cp-064",
+      "prompt": "Koji je glavni grad države: Belgija?",
+      "image": null,
+      "answer": "Bruxelles",
+      "accepted": [
+        "Brisel",
+        "Brussels",
+        "Brussel"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

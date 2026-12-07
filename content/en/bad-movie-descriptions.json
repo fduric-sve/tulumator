@@ -1,0 +1,586 @@
+{
+  "roundType": "text-guess",
+  "id": "bad-movie-descriptions",
+  "category": "Film & TV",
+  "title": "Badly Described Film",
+  "intro": "Guess the film from the worst possible description.",
+  "timeLimitSeconds": 30,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "bmd-001",
+      "prompt": "A guy relives the same day until he becomes a better man.",
+      "image": null,
+      "answer": "Groundhog Day",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-002",
+      "prompt": "The owner of a theme park cuts corners on safety, so the guests become dinner.",
+      "image": null,
+      "answer": "Jurassic Park",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-003",
+      "prompt": "A poor family gets jobs with a rich one. The basement hides a surprise.",
+      "image": null,
+      "answer": "Parasite",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-004",
+      "prompt": "A banker in prison spends twenty years digging a tunnel behind a poster.",
+      "image": null,
+      "answer": "The Shawshank Redemption",
+      "accepted": [
+        "Shawshank Redemption",
+        "Shawshank"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-005",
+      "prompt": "Insomnia drives an office worker to start a club nobody is allowed to talk about.",
+      "image": null,
+      "answer": "Fight Club",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-006",
+      "prompt": "A boy sees dead people, and his psychologist misses the obvious.",
+      "image": null,
+      "answer": "The Sixth Sense",
+      "accepted": [
+        "Sixth Sense"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-007",
+      "prompt": "Thieves sleep inside people's heads, then inside a head within a head.",
+      "image": null,
+      "answer": "Inception",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-008",
+      "prompt": "A cleaning lady falls in love with a fish-man from a secret lab.",
+      "image": null,
+      "answer": "The Shape of Water",
+      "accepted": [
+        "Shape of Water"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-009",
+      "prompt": "A drummer plays until his hands bleed because his teacher shouts.",
+      "image": null,
+      "answer": "Whiplash",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "bmd-010",
+      "prompt": "A rich girl meets a poor boy on a cruise. There was room for both on the door.",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-011",
+      "prompt": "A family olive oil import business has an unusually large number of funerals.",
+      "image": null,
+      "answer": "The Godfather",
+      "accepted": [
+        "Godfather"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-012",
+      "prompt": "Nine people walk for months to drop a piece of jewellery into a volcano.",
+      "image": null,
+      "answer": "The Lord of the Rings",
+      "accepted": [
+        "Lord of the Rings",
+        "LOTR",
+        "The Fellowship of the Ring",
+        "Fellowship of the Ring"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-013",
+      "prompt": "Parents forget their child at home, and he seriously injures two burglars.",
+      "image": null,
+      "answer": "Home Alone",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-014",
+      "prompt": "A man on a bench tells strangers his whole life story while waiting for a bus.",
+      "image": null,
+      "answer": "Forrest Gump",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-015",
+      "prompt": "An uncle kills his brother, and the nephew runs away and spends years eating bugs with two layabouts.",
+      "image": null,
+      "answer": "The Lion King",
+      "accepted": [
+        "Lion King"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-016",
+      "prompt": "A green loner wants nothing but peace in his swamp, and ends up with a donkey and a wife.",
+      "image": null,
+      "answer": "Shrek",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-017",
+      "prompt": "A family from Zagreb goes on a day trip, the neighbour fancies the mum, and little Perica watches it all.",
+      "image": null,
+      "answer": "Tko pjeva zlo ne misli",
+      "accepted": [
+        "Who Sings Cannot Be Evil",
+        "Who Sings Can't Be Evil"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-018",
+      "prompt": "Several generations of undertakers squabble over an inheritance and second-hand coffins.",
+      "image": null,
+      "answer": "The Marathon Family",
+      "accepted": [
+        "Marathon Family",
+        "Maratonci trče počasni krug",
+        "Maratonci"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-019",
+      "prompt": "A father comes to an island to fetch his soldier son, and the locals hold a show outside the barracks for days.",
+      "image": null,
+      "answer": "How the War Started on My Island",
+      "accepted": [
+        "Kako je počeo rat na mom otoku"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-020",
+      "prompt": "A programmer swallows the wrong pill and learns his whole life is a computer simulation.",
+      "image": null,
+      "answer": "The Matrix",
+      "accepted": [
+        "Matrix"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-021",
+      "prompt": "A teenager travels to the past and has to stop his own mum from falling in love with him.",
+      "image": null,
+      "answer": "Back to the Future",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-022",
+      "prompt": "An overprotective father swims across the ocean to find his son, helped by a forgetful friend.",
+      "image": null,
+      "answer": "Finding Nemo",
+      "accepted": [
+        "Nemo"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-023",
+      "prompt": "A mayor won't close the beach in the middle of the season. The fish disagrees.",
+      "image": null,
+      "answer": "Jaws",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-024",
+      "prompt": "Three friends can't remember the stag night and go looking for the groom. There's a tiger in the bathroom.",
+      "image": null,
+      "answer": "The Hangover",
+      "accepted": [
+        "Hangover"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-025",
+      "prompt": "Families fight for eight seasons over one very uncomfortable chair.",
+      "image": null,
+      "answer": "Game of Thrones",
+      "accepted": [
+        "GoT"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-026",
+      "prompt": "A rich man in a bat costume treats his childhood trauma by beating up criminals at night.",
+      "image": null,
+      "answer": "Batman",
+      "accepted": [
+        "The Dark Knight",
+        "Dark Knight",
+        "Batman Begins"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-027",
+      "prompt": "A robot from the future hunts for a waitress before she can give birth to her son.",
+      "image": null,
+      "answer": "The Terminator",
+      "accepted": [
+        "Terminator"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-028",
+      "prompt": "A boy finds out he's a wizard, and every year his new school nearly gets him killed.",
+      "image": null,
+      "answer": "Harry Potter",
+      "accepted": [
+        "Harry Potter and the Philosopher's Stone",
+        "Harry Potter and the Sorcerer's Stone"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-029",
+      "prompt": "A farm boy from a desert planet gets a nasty surprise when he finds out who his dad is.",
+      "image": null,
+      "answer": "Star Wars",
+      "accepted": [
+        "The Empire Strikes Back",
+        "Empire Strikes Back"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-030",
+      "prompt": "Blue people defend their tree from a mining company.",
+      "image": null,
+      "answer": "Avatar",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-031",
+      "prompt": "Toys panic because a boy got a newer, shinier toy for his birthday.",
+      "image": null,
+      "answer": "Toy Story",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-032",
+      "prompt": "A general becomes a slave, then an entertainer, all just to get revenge on an emperor.",
+      "image": null,
+      "answer": "Gladiator",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-033",
+      "prompt": "A drunken pirate spends two and a half hours trying to get his ship back.",
+      "image": null,
+      "answer": "Pirates of the Caribbean",
+      "accepted": [
+        "The Curse of the Black Pearl"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-034",
+      "prompt": "An amateur boxer punches frozen meat and runs up steps. In the end he loses but is happy.",
+      "image": null,
+      "answer": "Rocky",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-035",
+      "prompt": "A stockbroker gets rich at other people's expense and proudly tells the camera about it for three hours.",
+      "image": null,
+      "answer": "The Wolf of Wall Street",
+      "accepted": [
+        "Wolf of Wall Street"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-036",
+      "prompt": "An archaeology professor isn't afraid of Nazis, but he is afraid of snakes.",
+      "image": null,
+      "answer": "Indiana Jones",
+      "accepted": [
+        "Raiders of the Lost Ark"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-037",
+      "prompt": "A princess wants to marry a guy she met that day, so her sister freezes the kingdom over it.",
+      "image": null,
+      "answer": "Frozen",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-038",
+      "prompt": "A widower flies off to South America in his own house, with a stowaway scout on the porch.",
+      "image": null,
+      "answer": "Up",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-039",
+      "prompt": "A boy hides a stranger in his wardrobe, feeds him sweets and cycles past the Moon.",
+      "image": null,
+      "answer": "E.T.",
+      "accepted": [
+        "ET",
+        "E.T. the Extra-Terrestrial"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-040",
+      "prompt": "The crew of a cargo ship answers a distress call and picks up a very unpleasant passenger.",
+      "image": null,
+      "answer": "Alien",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-041",
+      "prompt": "A cop runs barefoot around a skyscraper full of terrorists on Christmas Eve.",
+      "image": null,
+      "answer": "Die Hard",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-042",
+      "prompt": "Two hitmen argue about hamburgers, and the boss's wife can't stop in time.",
+      "image": null,
+      "answer": "Pulp Fiction",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-043",
+      "prompt": "A failed comedian puts on make-up and the whole city goes up in flames.",
+      "image": null,
+      "answer": "Joker",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-044",
+      "prompt": "An astronaut is left alone on another planet and survives by growing potatoes.",
+      "image": null,
+      "answer": "The Martian",
+      "accepted": [
+        "Martian"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-045",
+      "prompt": "A young agent asks a cannibal for advice and in return tells him about her childhood.",
+      "image": null,
+      "answer": "The Silence of the Lambs",
+      "accepted": [
+        "Silence of the Lambs"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-046",
+      "prompt": "After a bad diagnosis, a chemistry teacher starts a very lucrative business in a camper van.",
+      "image": null,
+      "answer": "Breaking Bad",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-047",
+      "prompt": "Six people drink coffee on the same couch for ten years and hardly anyone works.",
+      "image": null,
+      "answer": "Friends",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-048",
+      "prompt": "A crew in red jumpsuits locks itself in a money-printing factory and sings an Italian partisan song.",
+      "image": null,
+      "answer": "Money Heist",
+      "accepted": [
+        "La casa de papel",
+        "Casa de Papel"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-049",
+      "prompt": "Two brothers from London are convinced they'll get rich selling goods from a yellow three-wheeler.",
+      "image": null,
+      "answer": "Only Fools and Horses",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-050",
+      "prompt": "A bus full of oddballs travels all day to Belgrade, driven by the owner's son, sometimes blindfolded.",
+      "image": null,
+      "answer": "Who's Singin' Over There?",
+      "accepted": [
+        "Tko to tamo peva",
+        "Ko to tamo peva",
+        "Who's Singing Over There"
+      ],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "bmd-051",
+      "prompt": "People drowning in debt play children's games for a huge prize. Whoever is eliminated doesn't go home.",
+      "image": null,
+      "answer": "Squid Game",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

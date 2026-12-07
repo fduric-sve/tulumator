@@ -1,0 +1,1287 @@
+{
+  "roundType": "choice",
+  "id": "finale",
+  "mode": "finale",
+  "category": "Opće znanje",
+  "title": "Brzo finale",
+  "intro": "Deset kratkih pitanja, malo vremena, dvostruki bodovi. Još svatko može pobijediti.",
+  "timeLimitSeconds": 8,
+  "defaultQuestions": 10,
+  "questions": [
+    {
+      "id": "fi-001",
+      "prompt": "Glavni grad Mađarske?",
+      "image": null,
+      "answer": "Budimpešta",
+      "accepted": null,
+      "options": [
+        "Bukurešt",
+        "Bratislava",
+        "Beč",
+        "Budimpešta"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-002",
+      "prompt": "Glavni grad Egipta?",
+      "image": null,
+      "answer": "Kairo",
+      "accepted": null,
+      "options": [
+        "Kairo",
+        "Aleksandrija",
+        "Tunis",
+        "Luksor"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-003",
+      "prompt": "Glavni grad Argentine?",
+      "image": null,
+      "answer": "Buenos Aires",
+      "accepted": null,
+      "options": [
+        "Santiago",
+        "Lima",
+        "Montevideo",
+        "Buenos Aires"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-004",
+      "prompt": "Glavni grad Španjolske?",
+      "image": null,
+      "answer": "Madrid",
+      "accepted": null,
+      "options": [
+        "Barcelona",
+        "Madrid",
+        "Sevilla",
+        "Valencia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-005",
+      "prompt": "Kemijski simbol kisika?",
+      "image": null,
+      "answer": "O",
+      "accepted": null,
+      "options": [
+        "O",
+        "K",
+        "Ki",
+        "Ox"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-006",
+      "prompt": "Kemijski simbol srebra?",
+      "image": null,
+      "answer": "Ag",
+      "accepted": null,
+      "options": [
+        "Au",
+        "Sr",
+        "Si",
+        "Ag"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-007",
+      "prompt": "Najtvrđi prirodni mineral?",
+      "image": null,
+      "answer": "Dijamant",
+      "accepted": null,
+      "options": [
+        "Korund",
+        "Dijamant",
+        "Topaz",
+        "Kvarc"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-008",
+      "prompt": "Drugi korijen iz 144?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "12",
+        "11",
+        "13",
+        "14"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-009",
+      "prompt": "Koliko minuta ima dan?",
+      "image": null,
+      "answer": "1440",
+      "accepted": null,
+      "options": [
+        "1440",
+        "1240",
+        "1400",
+        "1640"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-010",
+      "prompt": "Tko je naslikao „Zvjezdanu noć”?",
+      "image": null,
+      "answer": "Van Gogh",
+      "accepted": null,
+      "options": [
+        "Monet",
+        "Picasso",
+        "Van Gogh",
+        "Dalí"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-011",
+      "prompt": "Tko je napisao „Malog princa”?",
+      "image": null,
+      "answer": "Saint-Exupéry",
+      "accepted": null,
+      "options": [
+        "Verne",
+        "Hugo",
+        "Camus",
+        "Saint-Exupéry"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-012",
+      "prompt": "Tko je napisao „Anu Karenjinu”?",
+      "image": null,
+      "answer": "Tolstoj",
+      "accepted": null,
+      "options": [
+        "Dostojevski",
+        "Tolstoj",
+        "Čehov",
+        "Puškin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-013",
+      "prompt": "Najviši vrh svijeta?",
+      "image": null,
+      "answer": "Mount Everest",
+      "accepted": null,
+      "options": [
+        "K2",
+        "Mont Blanc",
+        "Kilimandžaro",
+        "Mount Everest"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-014",
+      "prompt": "Na kojoj rijeci leži Osijek?",
+      "image": null,
+      "answer": "Drava",
+      "accepted": null,
+      "options": [
+        "Sava",
+        "Dunav",
+        "Drava",
+        "Kupa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-015",
+      "prompt": "Na kojoj rijeci leži Beč?",
+      "image": null,
+      "answer": "Dunav",
+      "accepted": null,
+      "options": [
+        "Rajna",
+        "Dunav",
+        "Sava",
+        "Laba"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-016",
+      "prompt": "U kojem je gradu Arena?",
+      "image": null,
+      "answer": "Pula",
+      "accepted": null,
+      "options": [
+        "Zadar",
+        "Split",
+        "Poreč",
+        "Pula"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-017",
+      "prompt": "Gdje su Morske orgulje?",
+      "image": null,
+      "answer": "Zadar",
+      "accepted": null,
+      "options": [
+        "Šibenik",
+        "Rijeka",
+        "Zadar",
+        "Dubrovnik"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-018",
+      "prompt": "Valuta Japana?",
+      "image": null,
+      "answer": "Jen",
+      "accepted": null,
+      "options": [
+        "Juan",
+        "Von",
+        "Rupija",
+        "Jen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-019",
+      "prompt": "Valuta Mađarske?",
+      "image": null,
+      "answer": "Forinta",
+      "accepted": null,
+      "options": [
+        "Kruna",
+        "Forinta",
+        "Zlot",
+        "Lev"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-020",
+      "prompt": "Igrača odbojke na terenu, po ekipi?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-021",
+      "prompt": "Koliko krugova ima olimpijski znak?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-022",
+      "prompt": "Koji se sport igra u Wimbledonu?",
+      "image": null,
+      "answer": "Tenis",
+      "accepted": null,
+      "options": [
+        "Golf",
+        "Kriket",
+        "Tenis",
+        "Ragbi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-023",
+      "prompt": "Najveći kontinent?",
+      "image": null,
+      "answer": "Azija",
+      "accepted": null,
+      "options": [
+        "Afrika",
+        "Azija",
+        "Europa",
+        "Sjeverna Amerika"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-024",
+      "prompt": "Najmanji ocean?",
+      "image": null,
+      "answer": "Arktički",
+      "accepted": null,
+      "options": [
+        "Indijski",
+        "Arktički",
+        "Atlantski",
+        "Južni"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-025",
+      "prompt": "Najviša životinja?",
+      "image": null,
+      "answer": "Žirafa",
+      "accepted": null,
+      "options": [
+        "Slon",
+        "Noj",
+        "Deva",
+        "Žirafa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-026",
+      "prompt": "Koliko nogu ima kukac?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "4",
+        "8",
+        "10",
+        "6"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-027",
+      "prompt": "Mladunče konja?",
+      "image": null,
+      "answer": "Ždrijebe",
+      "accepted": null,
+      "options": [
+        "Tele",
+        "Ždrijebe",
+        "Janje",
+        "Jare"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-028",
+      "prompt": "Pjevač grupe Queen?",
+      "image": null,
+      "answer": "Freddie Mercury",
+      "accepted": null,
+      "options": [
+        "Mick Jagger",
+        "Bono",
+        "Sting",
+        "Freddie Mercury"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-029",
+      "prompt": "Tko pjeva „Thriller”?",
+      "image": null,
+      "answer": "Michael Jackson",
+      "accepted": null,
+      "options": [
+        "Michael Jackson",
+        "Prince",
+        "Madonna",
+        "Stevie Wonder"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-030",
+      "prompt": "Iz koje je države ABBA?",
+      "image": null,
+      "answer": "Švedska",
+      "accepted": null,
+      "options": [
+        "Švedska",
+        "Norveška",
+        "Danska",
+        "Nizozemska"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-031",
+      "prompt": "Tko pjeva „Moju štiklu”?",
+      "image": null,
+      "answer": "Severina",
+      "accepted": null,
+      "options": [
+        "Jelena Rozga",
+        "Nina Badrić",
+        "Vanna",
+        "Severina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-032",
+      "prompt": "Iz kojeg je filma „I'll be back”?",
+      "image": null,
+      "answer": "Terminator",
+      "accepted": null,
+      "options": [
+        "Rambo",
+        "Terminator",
+        "Rocky",
+        "Predator"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-033",
+      "prompt": "Planet s najuočljivijim prstenovima?",
+      "image": null,
+      "answer": "Saturn",
+      "accepted": null,
+      "options": [
+        "Mars",
+        "Venera",
+        "Saturn",
+        "Merkur"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-034",
+      "prompt": "Rimski broj za 50?",
+      "image": null,
+      "answer": "L",
+      "accepted": null,
+      "options": [
+        "X",
+        "C",
+        "D",
+        "L"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-035",
+      "prompt": "Glavni sastojak guacamolea?",
+      "image": null,
+      "answer": "Avokado",
+      "accepted": null,
+      "options": [
+        "Grašak",
+        "Krastavac",
+        "Limeta",
+        "Avokado"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-036",
+      "prompt": "Tjestenina u obliku leptirića?",
+      "image": null,
+      "answer": "Farfalle",
+      "accepted": null,
+      "options": [
+        "Farfalle",
+        "Penne",
+        "Fusilli",
+        "Rigatoni"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-037",
+      "prompt": "Koje je godine počeo Drugi svjetski rat?",
+      "image": null,
+      "answer": "1939.",
+      "accepted": null,
+      "options": [
+        "1914.",
+        "1936.",
+        "1939.",
+        "1941."
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-038",
+      "prompt": "Prvi čovjek u svemiru?",
+      "image": null,
+      "answer": "Jurij Gagarin",
+      "accepted": null,
+      "options": [
+        "Jurij Gagarin",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "John Glenn"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-039",
+      "prompt": "Koji organ proizvodi inzulin?",
+      "image": null,
+      "answer": "Gušterača",
+      "accepted": null,
+      "options": [
+        "Jetra",
+        "Bubreg",
+        "Gušterača",
+        "Slezena"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-040",
+      "prompt": "Zvijezda najbliža Zemlji?",
+      "image": null,
+      "answer": "Sunce",
+      "accepted": null,
+      "options": [
+        "Sunce",
+        "Sirijus",
+        "Sjevernjača",
+        "Alfa Centauri"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-041",
+      "prompt": "Glavni grad Italije?",
+      "image": null,
+      "answer": "Rim",
+      "accepted": null,
+      "options": [
+        "Milano",
+        "Rim",
+        "Napulj",
+        "Torino"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-042",
+      "prompt": "Glavni grad Njemačke?",
+      "image": null,
+      "answer": "Berlin",
+      "accepted": null,
+      "options": [
+        "Berlin",
+        "München",
+        "Bonn",
+        "Hamburg"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-043",
+      "prompt": "Glavni grad Japana?",
+      "image": null,
+      "answer": "Tokio",
+      "accepted": null,
+      "options": [
+        "Kyoto",
+        "Osaka",
+        "Seul",
+        "Tokio"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-044",
+      "prompt": "Glavni grad Srbije?",
+      "image": null,
+      "answer": "Beograd",
+      "accepted": null,
+      "options": [
+        "Novi Sad",
+        "Niš",
+        "Beograd",
+        "Podgorica"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-045",
+      "prompt": "Glavni grad Češke?",
+      "image": null,
+      "answer": "Prag",
+      "accepted": null,
+      "options": [
+        "Brno",
+        "Prag",
+        "Bratislava",
+        "Varšava"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-046",
+      "prompt": "Glavni grad Švedske?",
+      "image": null,
+      "answer": "Stockholm",
+      "accepted": null,
+      "options": [
+        "Stockholm",
+        "Oslo",
+        "Göteborg",
+        "Kopenhagen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-047",
+      "prompt": "Glavni grad Slovenije?",
+      "image": null,
+      "answer": "Ljubljana",
+      "accepted": null,
+      "options": [
+        "Maribor",
+        "Koper",
+        "Celje",
+        "Ljubljana"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-048",
+      "prompt": "Kemijski simbol ugljika?",
+      "image": null,
+      "answer": "C",
+      "accepted": null,
+      "options": [
+        "U",
+        "Ca",
+        "C",
+        "Cu"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-049",
+      "prompt": "Kemijski simbol helija?",
+      "image": null,
+      "answer": "He",
+      "accepted": null,
+      "options": [
+        "H",
+        "He",
+        "Hl",
+        "Hi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-050",
+      "prompt": "Koliko je 7 × 8?",
+      "image": null,
+      "answer": "56",
+      "accepted": null,
+      "options": [
+        "56",
+        "54",
+        "58",
+        "64"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-051",
+      "prompt": "Koliko stupnjeva ima pravi kut?",
+      "image": null,
+      "answer": "90",
+      "accepted": null,
+      "options": [
+        "45",
+        "180",
+        "60",
+        "90"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-052",
+      "prompt": "Koliko sekundi ima sat?",
+      "image": null,
+      "answer": "3600",
+      "accepted": null,
+      "options": [
+        "360",
+        "6000",
+        "3600",
+        "1440"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-053",
+      "prompt": "Rimski broj za 100?",
+      "image": null,
+      "answer": "C",
+      "accepted": null,
+      "options": [
+        "L",
+        "C",
+        "D",
+        "M"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-054",
+      "prompt": "Tko je napisao „Ilijadu”?",
+      "image": null,
+      "answer": "Homer",
+      "accepted": null,
+      "options": [
+        "Homer",
+        "Vergilije",
+        "Sofoklo",
+        "Ovidije"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-055",
+      "prompt": "Tko je napisao „Juditu”?",
+      "image": null,
+      "answer": "Marko Marulić",
+      "accepted": null,
+      "options": [
+        "Marin Držić",
+        "Ivan Gundulić",
+        "Petar Hektorović",
+        "Marko Marulić"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-056",
+      "prompt": "Tko je naslikao „Guernicu”?",
+      "image": null,
+      "answer": "Picasso",
+      "accepted": null,
+      "options": [
+        "Dalí",
+        "Miró",
+        "Picasso",
+        "Goya"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-057",
+      "prompt": "Tko je naslikao „Posljednju večeru”?",
+      "image": null,
+      "answer": "Leonardo da Vinci",
+      "accepted": null,
+      "options": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Rafael",
+        "Tizian"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-058",
+      "prompt": "Najveće prirodno jezero Hrvatske?",
+      "image": null,
+      "answer": "Vransko jezero",
+      "accepted": null,
+      "options": [
+        "Vransko jezero",
+        "Peruća",
+        "Prokljansko jezero",
+        "Kozjak"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-059",
+      "prompt": "Na kojoj rijeci leži Pariz?",
+      "image": null,
+      "answer": "Seina",
+      "accepted": null,
+      "options": [
+        "Loira",
+        "Rona",
+        "Temza",
+        "Seina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-060",
+      "prompt": "U kojem je gradu Eufrazijeva bazilika?",
+      "image": null,
+      "answer": "Poreč",
+      "accepted": null,
+      "options": [
+        "Pula",
+        "Rovinj",
+        "Poreč",
+        "Zadar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-061",
+      "prompt": "U kojem je gradu Stradun?",
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": null,
+      "options": [
+        "Split",
+        "Dubrovnik",
+        "Zadar",
+        "Šibenik"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-062",
+      "prompt": "Valuta Češke?",
+      "image": null,
+      "answer": "Kruna",
+      "accepted": null,
+      "options": [
+        "Kruna",
+        "Zlot",
+        "Forinta",
+        "Euro"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-063",
+      "prompt": "Igrača rukometa na terenu, po ekipi?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-064",
+      "prompt": "Koliko osvojenih setova treba za pobjedu u odbojci?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-065",
+      "prompt": "Disciplina Sandre Perković?",
+      "image": null,
+      "answer": "Bacanje diska",
+      "accepted": null,
+      "options": [
+        "Bacanje koplja",
+        "Bacanje diska",
+        "Skok u vis",
+        "Bacanje kugle"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-066",
+      "prompt": "Disciplina Blanke Vlašić?",
+      "image": null,
+      "answer": "Skok u vis",
+      "accepted": null,
+      "options": [
+        "Skok u vis",
+        "Skok u dalj",
+        "Bacanje diska",
+        "Troskok"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-067",
+      "prompt": "Najveća država Južne Amerike?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Argentina",
+        "Peru",
+        "Kolumbija",
+        "Brazil"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-068",
+      "prompt": "Najhladniji kontinent?",
+      "image": null,
+      "answer": "Antarktika",
+      "accepted": null,
+      "options": [
+        "Azija",
+        "Europa",
+        "Antarktika",
+        "Sjeverna Amerika"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-069",
+      "prompt": "Najveća ptica na svijetu?",
+      "image": null,
+      "answer": "Noj",
+      "accepted": null,
+      "options": [
+        "Emu",
+        "Noj",
+        "Kondor",
+        "Albatros"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-070",
+      "prompt": "Mladunče ovce?",
+      "image": null,
+      "answer": "Janje",
+      "accepted": null,
+      "options": [
+        "Janje",
+        "Jare",
+        "Tele",
+        "Ždrijebe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-071",
+      "prompt": "Pjevač grupe U2?",
+      "image": null,
+      "answer": "Bono",
+      "accepted": null,
+      "options": [
+        "Sting",
+        "Chris Martin",
+        "Mick Jagger",
+        "Bono"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-072",
+      "prompt": "Tko pjeva „Skalinadu”?",
+      "image": null,
+      "answer": "Oliver Dragojević",
+      "accepted": null,
+      "options": [
+        "Mišo Kovač",
+        "Gibonni",
+        "Oliver Dragojević",
+        "Tedi Spalato"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-073",
+      "prompt": "Iz koje je države AC/DC?",
+      "image": null,
+      "answer": "Australija",
+      "accepted": null,
+      "options": [
+        "SAD",
+        "Australija",
+        "Engleska",
+        "Kanada"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-074",
+      "prompt": "Tko pjeva „Like a Virgin”?",
+      "image": null,
+      "answer": "Madonna",
+      "accepted": null,
+      "options": [
+        "Madonna",
+        "Cyndi Lauper",
+        "Whitney Houston",
+        "Kylie Minogue"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-075",
+      "prompt": "Iz kojeg je filma „May the Force be with you”?",
+      "image": null,
+      "answer": "Ratovi zvijezda",
+      "accepted": null,
+      "options": [
+        "Zvjezdane staze",
+        "Matrix",
+        "Dina",
+        "Ratovi zvijezda"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-076",
+      "prompt": "Tko glumi Jacka u „Titanicu”?",
+      "image": null,
+      "answer": "Leonardo DiCaprio",
+      "accepted": null,
+      "options": [
+        "Brad Pitt",
+        "Johnny Depp",
+        "Leonardo DiCaprio",
+        "Matt Damon"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-077",
+      "prompt": "Koliko planeta ima Sunčev sustav?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-078",
+      "prompt": "Glavni sastojak pesta genovese?",
+      "image": null,
+      "answer": "Bosiljak",
+      "accepted": null,
+      "options": [
+        "Bosiljak",
+        "Peršin",
+        "Špinat",
+        "Rikola"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-079",
+      "prompt": "Od čega se radi tofu?",
+      "image": null,
+      "answer": "Od soje",
+      "accepted": null,
+      "options": [
+        "Od riže",
+        "Od slanutka",
+        "Od mlijeka",
+        "Od soje"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-080",
+      "prompt": "Koje je godine završio Drugi svjetski rat?",
+      "image": null,
+      "answer": "1945.",
+      "accepted": null,
+      "options": [
+        "1943.",
+        "1944.",
+        "1945.",
+        "1946."
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-081",
+      "prompt": "Koje je godine Hrvatska proglasila neovisnost?",
+      "image": null,
+      "answer": "1991.",
+      "accepted": null,
+      "options": [
+        "1990.",
+        "1991.",
+        "1992.",
+        "1995."
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-082",
+      "prompt": "Koji organ stvara mokraću?",
+      "image": null,
+      "answer": "Bubreg",
+      "accepted": null,
+      "options": [
+        "Bubreg",
+        "Jetra",
+        "Slezena",
+        "Gušterača"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-083",
+      "prompt": "Koliko pari rebara ima čovjek?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "10",
+        "11",
+        "14",
+        "12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-084",
+      "prompt": "Koja je životinja na logotipu WWF-a?",
+      "image": null,
+      "answer": "Panda",
+      "accepted": null,
+      "options": [
+        "Tigar",
+        "Slon",
+        "Panda",
+        "Koala"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "fi-085",
+      "prompt": "Koliko polja ima križić-kružić?",
+      "image": null,
+      "answer": "9",
+      "accepted": null,
+      "options": [
+        "6",
+        "9",
+        "12",
+        "16"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

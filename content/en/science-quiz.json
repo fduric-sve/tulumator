@@ -1,0 +1,896 @@
+{
+  "roundType": "choice",
+  "id": "science-quiz",
+  "category": "Science & nature",
+  "title": "Science quiz",
+  "intro": "Four answers, one correct.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "sq-001",
+      "prompt": "Which organ produces insulin?",
+      "image": null,
+      "answer": "Pancreas",
+      "accepted": null,
+      "options": [
+        "Liver",
+        "Pancreas",
+        "Kidney",
+        "Spleen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-002",
+      "prompt": "What is the chemical symbol for potassium?",
+      "image": null,
+      "answer": "K",
+      "accepted": null,
+      "options": [
+        "Ka",
+        "Kl",
+        "K",
+        "P"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-003",
+      "prompt": "Who formulated the three laws of planetary motion?",
+      "image": null,
+      "answer": "Johannes Kepler",
+      "accepted": null,
+      "options": [
+        "Nicolaus Copernicus",
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Johannes Kepler"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-004",
+      "prompt": "Which animal has the longest pregnancy, about 22 months?",
+      "image": null,
+      "answer": "Elephant",
+      "accepted": null,
+      "options": [
+        "Blue whale",
+        "Elephant",
+        "Giraffe",
+        "Rhinoceros"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-005",
+      "prompt": "How many chromosomes does a human have?",
+      "image": null,
+      "answer": "46",
+      "accepted": null,
+      "options": [
+        "46",
+        "23",
+        "44",
+        "48"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-006",
+      "prompt": "Which star, after the Sun, is closest to Earth?",
+      "image": null,
+      "answer": "Proxima Centauri",
+      "accepted": null,
+      "options": [
+        "Sirius",
+        "Proxima Centauri",
+        "Betelgeuse",
+        "Vega"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-007",
+      "prompt": "What is the direct change from a solid to a gas called?",
+      "image": null,
+      "answer": "Sublimation",
+      "accepted": null,
+      "options": [
+        "Condensation",
+        "Sublimation",
+        "Evaporation",
+        "Melting"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-008",
+      "prompt": "Which planet rotates \"on its side\"?",
+      "image": null,
+      "answer": "Uranus",
+      "accepted": null,
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Saturn",
+        "Venus"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-009",
+      "prompt": "What is the unit of electrical resistance?",
+      "image": null,
+      "answer": "Ohm",
+      "accepted": null,
+      "options": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-010",
+      "prompt": "What is the largest organ of the human body?",
+      "image": null,
+      "answer": "Skin",
+      "accepted": null,
+      "options": [
+        "Liver",
+        "Skin",
+        "Lungs",
+        "Intestines"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-011",
+      "prompt": "Which gas do plants take from the air for photosynthesis?",
+      "image": null,
+      "answer": "Carbon dioxide",
+      "accepted": null,
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-012",
+      "prompt": "Which gas is the most abundant in Earth's atmosphere?",
+      "image": null,
+      "answer": "Nitrogen",
+      "accepted": null,
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "funFact": "Nitrogen makes up about 78% of the air, and oxygen about 21%.",
+      "placeholder": false
+    },
+    {
+      "id": "sq-013",
+      "prompt": "What is the chemical symbol for iron?",
+      "image": null,
+      "answer": "Fe",
+      "accepted": null,
+      "options": [
+        "Ir",
+        "Fr",
+        "Zn",
+        "Fe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-014",
+      "prompt": "Who discovered penicillin?",
+      "image": null,
+      "answer": "Alexander Fleming",
+      "accepted": null,
+      "options": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Alexander Fleming",
+        "Marie Curie"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-015",
+      "prompt": "Which blood group is known as the universal donor?",
+      "image": null,
+      "answer": "O negative",
+      "accepted": null,
+      "options": [
+        "AB positive",
+        "O negative",
+        "A positive",
+        "B negative"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-016",
+      "prompt": "In which village was Nikola Tesla born?",
+      "image": null,
+      "answer": "Smiljan",
+      "accepted": null,
+      "options": [
+        "Gospić",
+        "Smiljan",
+        "Karlovac",
+        "Otočac"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-017",
+      "prompt": "Which scientist, born in Sarajevo and schooled in Zagreb, won the Nobel Prize in Chemistry in 1975?",
+      "image": null,
+      "answer": "Vladimir Prelog",
+      "accepted": null,
+      "options": [
+        "Lavoslav Ružička",
+        "Vladimir Prelog",
+        "Andrija Mohorovičić",
+        "Ruđer Bošković"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-018",
+      "prompt": "What did Andrija Mohorovičić discover?",
+      "image": null,
+      "answer": "The boundary between the Earth's crust and mantle",
+      "accepted": null,
+      "options": [
+        "The boundary between the Earth's crust and mantle",
+        "The Earth's magnetic field",
+        "Continental drift",
+        "The ozone layer"
+      ],
+      "funFact": "The boundary is named after him: the Mohorovičić discontinuity, or Moho for short.",
+      "placeholder": false
+    },
+    {
+      "id": "sq-019",
+      "prompt": "What is the hardest natural substance?",
+      "image": null,
+      "answer": "Diamond",
+      "accepted": null,
+      "options": [
+        "Quartz",
+        "Granite",
+        "Diamond",
+        "Ruby"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-020",
+      "prompt": "Which planet in the Solar System is the hottest?",
+      "image": null,
+      "answer": "Venus",
+      "accepted": null,
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "funFact": "Venus's thick carbon dioxide atmosphere heats it to more than 460 °C.",
+      "placeholder": false
+    },
+    {
+      "id": "sq-021",
+      "prompt": "Which particle in an atom has a negative charge?",
+      "image": null,
+      "answer": "Electron",
+      "accepted": null,
+      "options": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Photon"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-022",
+      "prompt": "Which vitamin does the skin make in sunlight?",
+      "image": null,
+      "answer": "Vitamin D",
+      "accepted": null,
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-023",
+      "prompt": "What is the smallest bone in the human body?",
+      "image": null,
+      "answer": "Stirrup",
+      "accepted": null,
+      "options": [
+        "Hammer",
+        "Anvil",
+        "Tailbone",
+        "Stirrup"
+      ],
+      "funFact": "It sits in the middle ear and is about three millimetres long.",
+      "placeholder": false
+    },
+    {
+      "id": "sq-024",
+      "prompt": "What does the Richter scale measure?",
+      "image": null,
+      "answer": "Earthquake strength",
+      "accepted": null,
+      "options": [
+        "Wind speed",
+        "Earthquake strength",
+        "Mineral hardness",
+        "Acidity of a solution"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-025",
+      "prompt": "Which of these mammals lays eggs?",
+      "image": null,
+      "answer": "Platypus",
+      "accepted": null,
+      "options": [
+        "Kangaroo",
+        "Bat",
+        "Platypus",
+        "Dolphin"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-026",
+      "prompt": "What is the chemical formula of table salt?",
+      "image": null,
+      "answer": "NaCl",
+      "accepted": null,
+      "options": [
+        "NaCl",
+        "KCl",
+        "NaOH",
+        "CaCO₃"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-027",
+      "prompt": "Which element is the most abundant in the universe?",
+      "image": null,
+      "answer": "Hydrogen",
+      "accepted": null,
+      "options": [
+        "Helium",
+        "Oxygen",
+        "Carbon",
+        "Hydrogen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-028",
+      "prompt": "What does ornithology study?",
+      "image": null,
+      "answer": "Birds",
+      "accepted": null,
+      "options": [
+        "Insects",
+        "Birds",
+        "Fish",
+        "Reptiles"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-029",
+      "prompt": "Which part of a cell is called its \"powerhouse\"?",
+      "image": null,
+      "answer": "Mitochondrion",
+      "accepted": null,
+      "options": [
+        "Nucleus",
+        "Ribosome",
+        "Mitochondrion",
+        "Cell membrane"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-030",
+      "prompt": "What did Slavoljub Penkala invent?",
+      "image": null,
+      "answer": "Mechanical pencil",
+      "accepted": null,
+      "options": [
+        "Parachute",
+        "Torpedo",
+        "Mechanical pencil",
+        "Fingerprinting"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-031",
+      "prompt": "What is the chemical symbol for gold?",
+      "image": null,
+      "answer": "Au",
+      "accepted": null,
+      "options": [
+        "Ag",
+        "Au",
+        "Gl",
+        "Go"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-032",
+      "prompt": "Which planet in the Solar System has the shortest day?",
+      "image": null,
+      "answer": "Jupiter",
+      "accepted": null,
+      "options": [
+        "Mercury",
+        "Earth",
+        "Jupiter",
+        "Mars"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-033",
+      "prompt": "What is the galaxy that contains the Solar System called?",
+      "image": null,
+      "answer": "Milky Way",
+      "accepted": null,
+      "options": [
+        "Milky Way",
+        "Andromeda",
+        "Large Magellanic Cloud",
+        "Triangulum"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-034",
+      "prompt": "What is the chemical formula of methane?",
+      "image": null,
+      "answer": "CH₄",
+      "accepted": null,
+      "options": [
+        "CO₂",
+        "NH₃",
+        "C₂H₆",
+        "CH₄"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-035",
+      "prompt": "Which noble gas is the lightest?",
+      "image": null,
+      "answer": "Helium",
+      "accepted": null,
+      "options": [
+        "Neon",
+        "Helium",
+        "Argon",
+        "Hydrogen"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-036",
+      "prompt": "How many chambers (ventricles and atria) does the human heart have?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-037",
+      "prompt": "What is the longest bone in the human body?",
+      "image": null,
+      "answer": "Femur",
+      "accepted": null,
+      "options": [
+        "Femur",
+        "Tibia",
+        "Humerus",
+        "Fibula"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-038",
+      "prompt": "Which part of the eye determines eye colour?",
+      "image": null,
+      "answer": "Iris",
+      "accepted": null,
+      "options": [
+        "Cornea",
+        "Retina",
+        "Pupil",
+        "Iris"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-039",
+      "prompt": "Which blood cells carry oxygen?",
+      "image": null,
+      "answer": "Red blood cells",
+      "accepted": null,
+      "options": [
+        "White blood cells",
+        "Red blood cells",
+        "Platelets",
+        "Lymphocytes"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-040",
+      "prompt": "Who discovered radioactivity in 1896?",
+      "image": null,
+      "answer": "Henri Becquerel",
+      "accepted": null,
+      "options": [
+        "Marie Curie",
+        "Wilhelm Röntgen",
+        "Henri Becquerel",
+        "Ernest Rutherford"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-041",
+      "prompt": "Who drew up the first periodic table of the elements?",
+      "image": null,
+      "answer": "Dmitri Mendeleev",
+      "accepted": null,
+      "options": [
+        "Dmitri Mendeleev",
+        "Antoine Lavoisier",
+        "Niels Bohr",
+        "John Dalton"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-042",
+      "prompt": "Who discovered the four largest moons of Jupiter with a telescope in 1610?",
+      "image": null,
+      "answer": "Galileo Galilei",
+      "accepted": null,
+      "options": [
+        "Johannes Kepler",
+        "Nicolaus Copernicus",
+        "Isaac Newton",
+        "Galileo Galilei"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-043",
+      "prompt": "What is the unit of frequency?",
+      "image": null,
+      "answer": "Hertz",
+      "accepted": null,
+      "options": [
+        "Watt",
+        "Hertz",
+        "Pascal",
+        "Joule"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-044",
+      "prompt": "What is measured in teslas?",
+      "image": null,
+      "answer": "Magnetic flux density",
+      "accepted": null,
+      "options": [
+        "Voltage",
+        "Power",
+        "Magnetic flux density",
+        "Frequency"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-045",
+      "prompt": "Which scientist, born in Vukovar, won the Nobel Prize in Chemistry in 1939?",
+      "image": null,
+      "answer": "Lavoslav Ružička",
+      "accepted": null,
+      "options": [
+        "Lavoslav Ružička",
+        "Vladimir Prelog",
+        "Andrija Mohorovičić",
+        "Milutin Milanković"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-046",
+      "prompt": "Which Croatian inventor described the parachute (\"Homo volans\") in his work \"Machinae novae\"?",
+      "image": null,
+      "answer": "Faust Vrančić",
+      "accepted": null,
+      "options": [
+        "Ruđer Bošković",
+        "Marin Getaldić",
+        "Ivan Lupis",
+        "Faust Vrančić"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-047",
+      "prompt": "Which man from the island of Hvar developed fingerprint identification (dactyloscopy) in Argentina?",
+      "image": null,
+      "answer": "Ivan Vučetić",
+      "accepted": null,
+      "options": [
+        "Ivan Lupis",
+        "Ivan Vučetić",
+        "David Schwarz",
+        "Franjo Hanaman"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-048",
+      "prompt": "What is the biggest cat in the world?",
+      "image": null,
+      "answer": "Tiger",
+      "accepted": null,
+      "options": [
+        "Lion",
+        "Jaguar",
+        "Tiger",
+        "Leopard"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-049",
+      "prompt": "Which is the only mammal capable of true flight?",
+      "image": null,
+      "answer": "Bat",
+      "accepted": null,
+      "options": [
+        "Bat",
+        "Flying squirrel",
+        "Lemur",
+        "Marten"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-050",
+      "prompt": "Which pigment gives plants their green colour?",
+      "image": null,
+      "answer": "Chlorophyll",
+      "accepted": null,
+      "options": [
+        "Melanin",
+        "Carotene",
+        "Haemoglobin",
+        "Chlorophyll"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-051",
+      "prompt": "What is the temperature of absolute zero?",
+      "image": null,
+      "answer": "−273.15 °C",
+      "accepted": null,
+      "options": [
+        "−100 °C",
+        "−273.15 °C",
+        "−196 °C",
+        "−373.15 °C"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-052",
+      "prompt": "Which metal is liquid at room temperature?",
+      "image": null,
+      "answer": "Mercury",
+      "accepted": null,
+      "options": [
+        "Lead",
+        "Tin",
+        "Mercury",
+        "Zinc"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-053",
+      "prompt": "What does a barometer measure?",
+      "image": null,
+      "answer": "Air pressure",
+      "accepted": null,
+      "options": [
+        "Air pressure",
+        "Air humidity",
+        "Wind speed",
+        "Rainfall"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-054",
+      "prompt": "Which infectious disease was the first to be eradicated by vaccination?",
+      "image": null,
+      "answer": "Smallpox",
+      "accepted": null,
+      "options": [
+        "Polio",
+        "Measles",
+        "Plague",
+        "Smallpox"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-055",
+      "prompt": "Which part of the brain controls balance and coordination of movement?",
+      "image": null,
+      "answer": "Cerebellum",
+      "accepted": null,
+      "options": [
+        "Cerebrum",
+        "Cerebellum",
+        "Medulla oblongata",
+        "Pituitary gland"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-056",
+      "prompt": "Who described the double helix of DNA in 1953?",
+      "image": null,
+      "answer": "Watson and Crick",
+      "accepted": null,
+      "options": [
+        "Pasteur and Koch",
+        "Hahn and Meitner",
+        "Watson and Crick",
+        "Banting and Best"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-057",
+      "prompt": "Which animal was the first to orbit the Earth in a spacecraft, in 1957?",
+      "image": null,
+      "answer": "Laika the dog",
+      "accepted": null,
+      "options": [
+        "Ham the chimpanzee",
+        "Félicette the cat",
+        "Laika the dog",
+        "Albert the monkey"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-058",
+      "prompt": "Which chemical element is diamond made of?",
+      "image": null,
+      "answer": "Carbon",
+      "accepted": null,
+      "options": [
+        "Carbon",
+        "Silicon",
+        "Calcium",
+        "Boron"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sq-059",
+      "prompt": "A lack of which vitamin causes scurvy?",
+      "image": null,
+      "answer": "Vitamin C",
+      "accepted": null,
+      "options": [
+        "Vitamin A",
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin C"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

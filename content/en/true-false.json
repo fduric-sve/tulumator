@@ -1,0 +1,2039 @@
+{
+  "roundType": "choice",
+  "id": "true-false",
+  "category": "General knowledge",
+  "title": "True or False",
+  "intro": "Claims and bizarre headlines: what is true, and what only sounds good?",
+  "timeLimitSeconds": 10,
+  "defaultQuestions": 6,
+  "questions": [
+    {
+      "id": "tf-001",
+      "prompt": "The Great Wall of China is visible to the naked eye from space.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-002",
+      "prompt": "Botanically speaking, a banana is a berry and a strawberry is not.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-003",
+      "prompt": "A day on Venus is longer than its year.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Venus rotates once in 243 Earth days and orbits the Sun in 225.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-004",
+      "prompt": "Humans only use ten percent of their brain.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-005",
+      "prompt": "The summit of Mount Everest is the farthest point from the centre of the Earth.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It is the summit of Chimborazo in Ecuador, because the Earth bulges at the equator.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-006",
+      "prompt": "Sound travels faster through water than through air.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-007",
+      "prompt": "Australia is wider than the Moon.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Australia is about 4,000 km wide, while the Moon's diameter is 3,474 km.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-008",
+      "prompt": "A polar bear has white skin under its fur.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Its skin is black.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-009",
+      "prompt": "The Sahara is the biggest desert in the world.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The biggest desert is Antarctica.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-010",
+      "prompt": "Properly stored, honey practically never goes off.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-011",
+      "prompt": "Botanically speaking, a tomato is a fruit.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-012",
+      "prompt": "Lightning never strikes the same place twice.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The Empire State Building is hit about twenty times a year.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-013",
+      "prompt": "Sharks are mammals.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "They are cartilaginous fish.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-014",
+      "prompt": "A goldfish only has a three-second memory.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It remembers things for months.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-015",
+      "prompt": "The Vatican is the smallest country in the world.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-016",
+      "prompt": "An ostrich buries its head in the sand when scared.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-017",
+      "prompt": "Tyrannosaurus lived closer in time to us than to Stegosaurus.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Stegosaurus died out about 80 million years before Tyrannosaurus appeared.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-018",
+      "prompt": "At the top of a high mountain, water boils at a lower temperature than at sea level.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-019",
+      "prompt": "Bats are blind.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-020",
+      "prompt": "Switzerland is a member of the European Union.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-021",
+      "prompt": "An adult human has more bones than a newborn baby.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "A baby has about 270, and many fuse together later.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-022",
+      "prompt": "Penguins live at the North Pole in the wild.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-023",
+      "prompt": "The 1984 Winter Olympics were held in Sarajevo.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-024",
+      "prompt": "A peanut is a nut.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "A peanut is a legume, a relative of beans and peas.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-025",
+      "prompt": "Venus is the hottest planet in the Solar System.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It is hotter even than Mercury, which is closer to the Sun.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-026",
+      "prompt": "Camels store water in their humps.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The humps contain fat.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-027",
+      "prompt": "Brazil is the only country in South America where Portuguese is the official language.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-028",
+      "prompt": "An octopus has blue blood.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-029",
+      "prompt": "The Moon produces the light it shines with.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-030",
+      "prompt": "The koala is a type of bear.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-031",
+      "prompt": "Dolphins are mammals.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-032",
+      "prompt": "Water expands when it freezes.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-033",
+      "prompt": "The Atlantic Ocean is bigger than the Pacific.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-034",
+      "prompt": "A diamond is made of carbon.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-035",
+      "prompt": "Spiders are insects.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-036",
+      "prompt": "The Danube flows into the Black Sea.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-037",
+      "prompt": "Croatia has a land border with Italy.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-038",
+      "prompt": "Hair and nails keep growing after death.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-039",
+      "prompt": "Sound cannot travel through a vacuum.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-040",
+      "prompt": "Croatia has more than a thousand islands, islets and rocks.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-041",
+      "prompt": "A bull in the arena is enraged by the red colour of the cape.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-042",
+      "prompt": "The numerals we call Arabic come from India.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-043",
+      "prompt": "Chocolate is poisonous to dogs.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-044",
+      "prompt": "Pag cheese is made from cow's milk.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-045",
+      "prompt": "Snakes blink.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-046",
+      "prompt": "The 2004 Summer Olympics were held in Athens.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-047",
+      "prompt": "The Tower of Pisa was deliberately built leaning.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-048",
+      "prompt": "Whales breathe with lungs.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-049",
+      "prompt": "Luka Modrić won the Ballon d'Or in 2018.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-050",
+      "prompt": "The Neretva river rises in Croatia.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-051",
+      "prompt": "A litre of water has a mass of roughly one kilogram.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-052",
+      "prompt": "Pluto is still officially counted as a planet today.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-053",
+      "prompt": "Dubrovnik was historically also called Ragusa.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-001",
+      "prompt": "Napoleon was exceptionally short for his time.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "He was about 169 cm tall, which was average back then.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-002",
+      "prompt": "Vikings wore horned helmets in battle.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The horns were added by costume designers in the 19th century.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-003",
+      "prompt": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid of Giza.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-004",
+      "prompt": "The University of Oxford is older than the Aztec Empire.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Teaching at Oxford dates from the 11th century, while Tenochtitlán was founded in 1325.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-005",
+      "prompt": "In the Middle Ages, educated people believed the Earth was a flat disc.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-006",
+      "prompt": "The last guillotine execution in France took place after the premiere of the first \"Star Wars\" film.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It was in September 1977.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-007",
+      "prompt": "Albert Einstein failed maths at school.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-008",
+      "prompt": "Nintendo was founded before the Titanic sank.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It was founded in 1889 as a playing-card manufacturer.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-009",
+      "prompt": "Marie Antoinette said: \"Let them eat cake.\"",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "There is no evidence she ever said it.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-010",
+      "prompt": "In Salem, the convicted \"witches\" were burned at the stake.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "They were hanged.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-011",
+      "prompt": "The pyramids of Giza were built by slaves.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "They were built by paid workers, who were fed and given medical care.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-012",
+      "prompt": "The fax machine was invented before the telephone.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Alexander Bain patented it in 1843, and the telephone arrived in 1876.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-013",
+      "prompt": "The last woolly mammoths were still alive when the pyramids of Giza were being built.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "On Wrangel Island they survived until about 2000 BC.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-014",
+      "prompt": "Nero played the violin while Rome burned.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The violin was only invented about 1,500 years later.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-015",
+      "prompt": "The Republic of Ragusa (Dubrovnik) banned the slave trade as early as the 15th century.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The decision was made in 1416.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-016",
+      "prompt": "George Washington had wooden teeth.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "His dentures were made of ivory, metal and other people's teeth.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-017",
+      "prompt": "The Titanic had enough lifeboats for all its passengers.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "There was room for roughly half of the people on board.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-018",
+      "prompt": "Coca-Cola originally contained an extract of coca leaf.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-019",
+      "prompt": "Newton discovered gravity when an apple fell on his head.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "By his own account, he only saw an apple fall.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-020",
+      "prompt": "Thomas Edison was the first to invent the electric light bulb.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Light bulbs existed before; Edison made the first practical, commercially viable one.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-021",
+      "prompt": "Faust Vrančić published a design for a parachute before the year 1700.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "His \"Homo volans\" was published in the early 17th century.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-022",
+      "prompt": "The Zagreb funicular is older than the Zagreb tram.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The funicular has run since 1890, and the horse-drawn tram started in 1891.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-023",
+      "prompt": "Byzantium fell after Columbus reached America.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Constantinople fell in 1453, and Columbus set sail in 1492.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-024",
+      "prompt": "Swiss women only gained the right to vote in federal elections in 1971.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-025",
+      "prompt": "Knights in full armour had to be lifted onto their horses with a crane.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Battle armour weighed 20 to 25 kg, and a man could even run in it.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-026",
+      "prompt": "The Hundred Years' War lasted exactly a hundred years.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "With breaks, it lasted 116 years: from 1337 to 1453.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-027",
+      "prompt": "The Statue of Liberty was a gift from France to the United States of America.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It was officially unveiled in 1886.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-028",
+      "prompt": "After destroying Carthage, the Romans sowed its fields with salt.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "No ancient source mentions it; the story only appeared in the 19th century.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-029",
+      "prompt": "Julius Caesar was born by caesarean section.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "His mother Aurelia lived for decades more, which would have been impossible after such an operation back then.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-030",
+      "prompt": "At the ancient Olympic Games, athletes competed naked.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-031",
+      "prompt": "By today's calendar, the October Revolution took place in November.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Russia still used the Julian calendar then, which was 13 days behind.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-032",
+      "prompt": "On Christmas 1914, soldiers on the Western Front spontaneously stopped fighting and fraternised with the enemy.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It is known as the Christmas Truce.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-033",
+      "prompt": "Abraham Lincoln and Charles Darwin were born on the same day.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Both were born on 12 February 1809.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-034",
+      "prompt": "Cleopatra was of Egyptian descent.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "She came from the Macedonian-Greek Ptolemaic dynasty.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-035",
+      "prompt": "The Spanish flu first appeared in Spain.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Neutral Spain did not censor news of the disease, so it seemed to be worst there.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-036",
+      "prompt": "As early as the 14th century, Dubrovnik introduced quarantine for travellers and ships.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The decision was made in 1377 and is considered the first quarantine in the world.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-037",
+      "prompt": "The first Zagreb trams were pulled by horses.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The horse-drawn tram started in 1891 and the electric one in 1910.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-038",
+      "prompt": "Latin was the official language of the Croatian Parliament (Sabor) until 1847.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-039",
+      "prompt": "One of the pioneers of fingerprint identification was born on Hvar.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Ivan Vučetić developed his fingerprinting system in Argentina.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-040",
+      "prompt": "Marco Polo brought pasta from China to Italy.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Pasta is mentioned in Italy even before his return.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-041",
+      "prompt": "Galileo Galilei invented the telescope.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The Dutch optician Hans Lippershey applied for a patent in 1608; Galileo improved it.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-042",
+      "prompt": "Columbus was the first European to reach America.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The Vikings sailed to North America around the year 1000.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-043",
+      "prompt": "The iron maiden was a common medieval torture device.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "There is no evidence it was used in the Middle Ages; the surviving examples were assembled centuries later.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-044",
+      "prompt": "The shortest war in history lasted less than an hour.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The Anglo-Zanzibar War of 1896 ended in about 40 minutes.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-045",
+      "prompt": "The Eiffel Tower was meant to be a temporary structure.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The permit was valid for 20 years, and its role as a radio antenna saved it.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-046",
+      "prompt": "Crusaders put chastity belts on their wives before going off to war.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "There is no reliable medieval evidence; surviving examples are mostly from the 18th and 19th centuries.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-047",
+      "prompt": "Russian Tsar Peter the Great introduced a tax on beards.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Anyone who wanted to keep their beard in 1698 had to pay.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-048",
+      "prompt": "The United States bought Alaska from Russia.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "They paid 7.2 million dollars for it in 1867.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-049",
+      "prompt": "Adolf Hitler was born in Germany.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "He was born in Braunau am Inn, in Austria.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-050",
+      "prompt": "Benjamin Franklin was President of the USA.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "He was a statesman, diplomat and inventor, but never president.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-051",
+      "prompt": "In ancient Rome, a vomitorium was a room where people vomited during feasts.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "That was the name for the passages through which the audience left an amphitheatre.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-052",
+      "prompt": "Nikola Tesla and Thomas Edison shared a Nobel Prize.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "Neither of them ever received one.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-001",
+      "prompt": "In 1932 the Australian army lost a \"war\" against emus.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-002",
+      "prompt": "Finland introduced a four-day working week for all employees.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-003",
+      "prompt": "NASA lost a probe because one team used metric units and another used imperial units.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Mars Climate Orbiter, 1999.",
+      "placeholder": true
+    },
+    {
+      "id": "rfn-004",
+      "prompt": "Iceland abolished Monday as a working day.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-005",
+      "prompt": "In Switzerland it is illegal to keep just one guinea pig.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Guinea pigs are social animals, so they must have company.",
+      "placeholder": true
+    },
+    {
+      "id": "rfn-006",
+      "prompt": "In 1986 the city of Cleveland released a million and a half balloons at once and caused chaos.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Balloonfest: the balloons closed an airport and hampered rescuers on the lake.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-007",
+      "prompt": "Italy banned pineapple on pizza by law.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-008",
+      "prompt": "A Japanese man survived both atomic bombs, in Hiroshima and in Nagasaki.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Tsutomu Yamaguchi lived to be 93.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-009",
+      "prompt": "Norway introduced a tax on selfies at the most famous viewpoints.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-010",
+      "prompt": "A penguin from Edinburgh Zoo holds a high rank in the Norwegian army.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Sir Nils Olav is the mascot of the Norwegian King's Guard.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-011",
+      "prompt": "France limited the length of a baguette to 65 centimetres by law.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-012",
+      "prompt": "A cat was the honorary mayor of an Alaskan town for about twenty years.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Stubbs the cat, from Talkeetna.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-013",
+      "prompt": "Scientists confirmed: the Moon gets one metre closer to the Earth every year.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "In fact it is moving away, by about 3.8 centimetres a year.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-014",
+      "prompt": "A Norwegian town placed giant mirrors on a mountain to get sunlight on its square in winter.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Rjukan, 2013.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-015",
+      "prompt": "Sweden made a coffee break every two hours mandatory by law.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-016",
+      "prompt": "In an online poll to name a polar ship, Britons chose \"Boaty McBoatface\".",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "The ship was named after David Attenborough after all, and the name went to a small submarine.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-017",
+      "prompt": "A Belgian town elected a dog to its town council.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-018",
+      "prompt": "The Oxford Dictionary named an emoji its Word of the Year for 2015.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "It was the emoji crying with laughter.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-019",
+      "prompt": "The Vatican opened its first official nightclub.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-020",
+      "prompt": "At the Olympic Games, medals were once awarded for painting and literature.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Art competitions were held from 1912 to 1948.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-021",
+      "prompt": "Greenland is changing its name to \"Lushland\" to attract tourists.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-022",
+      "prompt": "In 2007, Swiss soldiers accidentally \"invaded\" Liechtenstein after getting lost across the border at night.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-023",
+      "prompt": "Denmark replaced all traffic lights in the country with roundabouts.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-024",
+      "prompt": "About 3,000 tonnes of maple syrup were stolen from a strategic reserve in Canada.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "The theft in Quebec was discovered in 2012.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-025",
+      "prompt": "New Zealand granted a river the status of a legal person.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "The Whanganui River, 2017.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-026",
+      "prompt": "In France, with the president's approval, you can marry a deceased person.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Posthumous marriage exists in the French civil code.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-027",
+      "prompt": "An American park ranger survived seven lightning strikes.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Roy Sullivan made it into the Guinness Book of Records with this.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-028",
+      "prompt": "Canada Post gave Santa Claus his own postcode: H0H 0H0.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-029",
+      "prompt": "Wombat droppings are cube-shaped.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-030",
+      "prompt": "In 1982 an American took off in a garden chair carried by helium balloons and rose to more than four kilometres.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Larry Walters took an air gun with him to pop the balloons for the descent.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-031",
+      "prompt": "In 1967 Sweden switched all its traffic from the left to the right side of the road in a single day.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "That day is known as Dagen H.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-032",
+      "prompt": "In 2011 Samoa skipped an entire day in the calendar.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "It moved to the other side of the International Date Line, so 30 December did not exist.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-033",
+      "prompt": "In 1925 a con man \"sold\" the Eiffel Tower to a scrap-metal dealer.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "His name was Victor Lustig.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-035",
+      "prompt": "A rooster whose head had been chopped off lived for another year and a half.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "Mike from Colorado lived without a head from 1945 to 1947.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-036",
+      "prompt": "A banana stuck to a wall with duct tape was sold at auction for more than six million dollars.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "The artwork \"Comedian\" by Maurizio Cattelan, 2024.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-037",
+      "prompt": "A Japanese railway company publicly apologised because a train left 20 seconds too early.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "It happened in 2017 on the Tsukuba Express line.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-038",
+      "prompt": "The national animal of Scotland is the unicorn.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-039",
+      "prompt": "Belgium functioned for more than 500 days without a new government.",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "It was in 2010 and 2011: 541 days passed between the election and the new government.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-040",
+      "prompt": "In 1911 the police questioned Pablo Picasso over the theft of the \"Mona Lisa\".",
+      "image": null,
+      "answer": "Real news",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "The painting was actually stolen by a former Louvre worker, Vincenzo Peruggia.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-042",
+      "prompt": "Japan introduced compulsory afternoon naps in offices by law.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-043",
+      "prompt": "Spain banned the siesta by law.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-044",
+      "prompt": "Amsterdam banned cycling in the city centre.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-045",
+      "prompt": "Austria introduced a fine for yodelling after 10 p.m.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-046",
+      "prompt": "Greece introduced a tax on plates smashed at weddings.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-047",
+      "prompt": "Ireland banned picking four-leaf clovers.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-048",
+      "prompt": "UNESCO added ćevapi to its World Heritage list.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-049",
+      "prompt": "NASA confirmed: the Great Wall of China is clearly visible to the naked eye from the Moon.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "That is a widespread myth; no man-made structure can be seen from the Moon.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-050",
+      "prompt": "Queen Elizabeth II had British passport number 1.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "She had no passport, because British passports were issued in her name.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-051",
+      "prompt": "Tokyo introduced underground train carriages where talking is banned by law.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-052",
+      "prompt": "Rome introduced a 500-euro fine for throwing coins into the Trevi Fountain.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "The coins are collected and given to charity.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-053",
+      "prompt": "Canada prints banknotes that smell of maple syrup.",
+      "image": null,
+      "answer": "Made up",
+      "accepted": null,
+      "options": [
+        "Real news",
+        "Made up"
+      ],
+      "funFact": "The rumour was so widespread that the central bank had to deny it.",
+      "placeholder": false
+    }
+  ]
+}

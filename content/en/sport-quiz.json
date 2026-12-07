@@ -1,0 +1,881 @@
+{
+  "roundType": "choice",
+  "id": "sport-quiz",
+  "category": "Sport",
+  "title": "Sports quiz",
+  "intro": "Four answers, one correct.",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "sp-001",
+      "prompt": "How many players from one team are on the court in volleyball?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-002",
+      "prompt": "How many minutes does one quarter last in the NBA?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "10",
+        "15",
+        "12",
+        "20"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-003",
+      "prompt": "In which year did Goran Ivanišević win Wimbledon?",
+      "image": null,
+      "answer": "2001",
+      "accepted": null,
+      "options": [
+        "1998",
+        "2001",
+        "2000",
+        "2003"
+      ],
+      "funFact": "He entered the tournament on a wildcard, as the world number 125.",
+      "placeholder": false
+    },
+    {
+      "id": "sp-004",
+      "prompt": "How long is a marathon?",
+      "image": null,
+      "answer": "42.195 km",
+      "accepted": null,
+      "options": [
+        "40 km",
+        "41.5 km",
+        "42.195 km",
+        "43.2 km"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-005",
+      "prompt": "How many points is the black ball worth in snooker?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-006",
+      "prompt": "How high is a basketball hoop?",
+      "image": null,
+      "answer": "3.05 m",
+      "accepted": null,
+      "options": [
+        "3.05 m",
+        "2.95 m",
+        "3.15 m",
+        "3.25 m"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-007",
+      "prompt": "In which event did Sandra Perković win two Olympic golds?",
+      "image": null,
+      "answer": "Discus throw",
+      "accepted": null,
+      "options": [
+        "Javelin throw",
+        "Discus throw",
+        "Shot put",
+        "Hammer throw"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-008",
+      "prompt": "In which city did the Croatian handball players win Olympic gold in 2004?",
+      "image": null,
+      "answer": "Athens",
+      "accepted": null,
+      "options": [
+        "Athens",
+        "Atlanta",
+        "Sydney",
+        "Beijing"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-009",
+      "prompt": "What is the maximum number of rounds in a professional world title boxing match?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "12",
+        "10",
+        "15",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-010",
+      "prompt": "In which sport is the Stanley Cup awarded?",
+      "image": null,
+      "answer": "Ice hockey",
+      "accepted": null,
+      "options": [
+        "American football",
+        "Baseball",
+        "Ice hockey",
+        "Golf"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-011",
+      "prompt": "How many players from one team, including the goalkeeper, play at the same time in water polo?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-012",
+      "prompt": "How many minutes does a handball match last without extra time?",
+      "image": null,
+      "answer": "60",
+      "accepted": null,
+      "options": [
+        "40",
+        "50",
+        "60",
+        "70"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-013",
+      "prompt": "What surface is Roland Garros played on?",
+      "image": null,
+      "answer": "Clay",
+      "accepted": null,
+      "options": [
+        "Grass",
+        "Concrete",
+        "Carpet",
+        "Clay"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-014",
+      "prompt": "In which city was Luka Modrić born?",
+      "image": null,
+      "answer": "Zadar",
+      "accepted": null,
+      "options": [
+        "Split",
+        "Šibenik",
+        "Zadar",
+        "Zagreb"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-015",
+      "prompt": "Who was the Croatia national football team manager at the 1998 World Cup?",
+      "image": null,
+      "answer": "Miroslav Blažević",
+      "accepted": null,
+      "options": [
+        "Otto Barić",
+        "Miroslav Blažević",
+        "Tomislav Ivić",
+        "Zlatko Kranjčar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-016",
+      "prompt": "Who was the top scorer at the 1998 FIFA World Cup?",
+      "image": null,
+      "answer": "Davor Šuker",
+      "accepted": null,
+      "options": [
+        "Ronaldo",
+        "Gabriel Batistuta",
+        "Zinédine Zidane",
+        "Davor Šuker"
+      ],
+      "funFact": "Šuker scored six goals and won the Golden Boot.",
+      "placeholder": false
+    },
+    {
+      "id": "sp-017",
+      "prompt": "How many Olympic gold medals did Janica Kostelić win in her career?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "funFact": "Three in Salt Lake City in 2002 and one in Turin in 2006.",
+      "placeholder": false
+    },
+    {
+      "id": "sp-018",
+      "prompt": "Which sport does the national team known as the All Blacks play?",
+      "image": null,
+      "answer": "Rugby",
+      "accepted": null,
+      "options": [
+        "Cricket",
+        "Rugby",
+        "Basketball",
+        "Field hockey"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-019",
+      "prompt": "How many holes does a standard golf course have?",
+      "image": null,
+      "answer": "18",
+      "accepted": null,
+      "options": [
+        "9",
+        "12",
+        "18",
+        "21"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-020",
+      "prompt": "What is the highest score you can get with three darts?",
+      "image": null,
+      "answer": "180",
+      "accepted": null,
+      "options": [
+        "150",
+        "160",
+        "180",
+        "200"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-021",
+      "prompt": "What colour is the jersey of the overall leader in the Tour de France?",
+      "image": null,
+      "answer": "Yellow",
+      "accepted": null,
+      "options": [
+        "Yellow",
+        "Pink",
+        "Green",
+        "Red"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-022",
+      "prompt": "How long is an Olympic swimming pool?",
+      "image": null,
+      "answer": "50 m",
+      "accepted": null,
+      "options": [
+        "25 m",
+        "50 m",
+        "75 m",
+        "100 m"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-023",
+      "prompt": "Which country does judo come from?",
+      "image": null,
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "China",
+        "South Korea",
+        "Japan",
+        "Thailand"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-024",
+      "prompt": "In which year were the first modern Olympic Games held?",
+      "image": null,
+      "answer": "1896",
+      "accepted": null,
+      "options": [
+        "1888",
+        "1896",
+        "1900",
+        "1912"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-025",
+      "prompt": "In which event was Blanka Vlašić a world champion?",
+      "image": null,
+      "answer": "High jump",
+      "accepted": null,
+      "options": [
+        "Long jump",
+        "Triple jump",
+        "Pole vault",
+        "High jump"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-026",
+      "prompt": "Which team did the Croatian basketball players play in the 1992 Olympic final?",
+      "image": null,
+      "answer": "USA",
+      "accepted": null,
+      "options": [
+        "Lithuania",
+        "USA",
+        "Spain",
+        "Australia"
+      ],
+      "funFact": "It was the first American \"Dream Team\", with Jordan, Bird and Magic Johnson.",
+      "placeholder": false
+    },
+    {
+      "id": "sp-027",
+      "prompt": "What place did Croatia finish in at the 2022 FIFA World Cup?",
+      "image": null,
+      "answer": "Third",
+      "accepted": null,
+      "options": [
+        "Second",
+        "Third",
+        "Fourth",
+        "Knocked out in the quarter-finals"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-028",
+      "prompt": "Which Grand Slam tournament is played on grass?",
+      "image": null,
+      "answer": "Wimbledon",
+      "accepted": null,
+      "options": [
+        "US Open",
+        "Australian Open",
+        "Wimbledon",
+        "Roland Garros"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-029",
+      "prompt": "What number did Dražen Petrović wear for the New Jersey Nets?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "3",
+        "4",
+        "10",
+        "44"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-030",
+      "prompt": "In which sport was Mate Parlov an Olympic, European and world champion?",
+      "image": null,
+      "answer": "Boxing",
+      "accepted": null,
+      "options": [
+        "Wrestling",
+        "Judo",
+        "Boxing",
+        "Weightlifting"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-031",
+      "prompt": "How many metres is the penalty spot from the goal?",
+      "image": null,
+      "answer": "11",
+      "accepted": null,
+      "options": [
+        "9",
+        "11",
+        "12",
+        "16"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-032",
+      "prompt": "How many sets must a man win to take a match at a Grand Slam tournament?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-033",
+      "prompt": "What is a score of one stroke under par called in golf?",
+      "image": null,
+      "answer": "Birdie",
+      "accepted": null,
+      "options": [
+        "Eagle",
+        "Bogey",
+        "Birdie",
+        "Albatross"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-034",
+      "prompt": "At which stadium does Liverpool play its home games?",
+      "image": null,
+      "answer": "Anfield",
+      "accepted": null,
+      "options": [
+        "Anfield",
+        "Old Trafford",
+        "Stamford Bridge",
+        "Goodison Park"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-035",
+      "prompt": "How long is one lap of an athletics track in an outdoor stadium?",
+      "image": null,
+      "answer": "400 m",
+      "accepted": null,
+      "options": [
+        "200 m",
+        "300 m",
+        "500 m",
+        "400 m"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-036",
+      "prompt": "Which Croatian skier won four Olympic silver medals?",
+      "image": null,
+      "answer": "Ivica Kostelić",
+      "accepted": null,
+      "options": [
+        "Filip Zubčić",
+        "Ivica Kostelić",
+        "Natko Zrnčić-Dim",
+        "Samuel Kolega"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-037",
+      "prompt": "In which sport are the Sinković brothers Olympic champions?",
+      "image": null,
+      "answer": "Rowing",
+      "accepted": null,
+      "options": [
+        "Sailing",
+        "Kayaking",
+        "Rowing",
+        "Swimming"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-038",
+      "prompt": "Which Croatian handball club were European champions in 1992 and 1993?",
+      "image": null,
+      "answer": "RK Zagreb",
+      "accepted": null,
+      "options": [
+        "RK Zagreb",
+        "RK Metković",
+        "RK Medveščak",
+        "RK Nexe"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-039",
+      "prompt": "Which basketball player is known by the nickname \"the Mozart of basketball\"?",
+      "image": null,
+      "answer": "Dražen Petrović",
+      "accepted": null,
+      "options": [
+        "Toni Kukoč",
+        "Dino Rađa",
+        "Krešimir Ćosić",
+        "Dražen Petrović"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-040",
+      "prompt": "With which NBA club did Toni Kukoč win three championships?",
+      "image": null,
+      "answer": "Chicago Bulls",
+      "accepted": null,
+      "options": [
+        "Los Angeles Lakers",
+        "Chicago Bulls",
+        "Boston Celtics",
+        "Detroit Pistons"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-041",
+      "prompt": "How many points is a touchdown worth in American football, without the extra kick?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-042",
+      "prompt": "In which city is the headquarters of the International Olympic Committee?",
+      "image": null,
+      "answer": "Lausanne",
+      "accepted": null,
+      "options": [
+        "Geneva",
+        "Zürich",
+        "Paris",
+        "Lausanne"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-043",
+      "prompt": "Which is the only national team to have played at every FIFA World Cup up to 2022?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Germany",
+        "Brazil",
+        "Italy",
+        "Argentina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-044",
+      "prompt": "How many squares does a chessboard have?",
+      "image": null,
+      "answer": "64",
+      "accepted": null,
+      "options": [
+        "36",
+        "49",
+        "64",
+        "81"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-045",
+      "prompt": "How many players from one team, including the goalkeeper, play at the same time in ice hockey?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-046",
+      "prompt": "How high is a football goal?",
+      "image": null,
+      "answer": "2.44 m",
+      "accepted": null,
+      "options": [
+        "2.00 m",
+        "2.24 m",
+        "2.64 m",
+        "2.44 m"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-047",
+      "prompt": "Which athlete had won the most Olympic gold medals in history up to 2024?",
+      "image": null,
+      "answer": "Michael Phelps",
+      "accepted": null,
+      "options": [
+        "Usain Bolt",
+        "Michael Phelps",
+        "Carl Lewis",
+        "Mark Spitz"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-048",
+      "prompt": "In which sport did Dragutin Šurbek become famous?",
+      "image": null,
+      "answer": "Table tennis",
+      "accepted": null,
+      "options": [
+        "Table tennis",
+        "Handball",
+        "Boxing",
+        "Tennis"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-049",
+      "prompt": "In which Croatian town has the ATP tournament Croatia Open been played since 1990?",
+      "image": null,
+      "answer": "Umag",
+      "accepted": null,
+      "options": [
+        "Poreč",
+        "Split",
+        "Umag",
+        "Zadar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-050",
+      "prompt": "In which French town is the famous \"24 Hours\" race held?",
+      "image": null,
+      "answer": "Le Mans",
+      "accepted": null,
+      "options": [
+        "Reims",
+        "Le Mans",
+        "Nice",
+        "Lyon"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-051",
+      "prompt": "How many minutes does one period last in ice hockey?",
+      "image": null,
+      "answer": "20",
+      "accepted": null,
+      "options": [
+        "15",
+        "25",
+        "20",
+        "30"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-052",
+      "prompt": "Who was the first to run a mile in under four minutes?",
+      "image": null,
+      "answer": "Roger Bannister",
+      "accepted": null,
+      "options": [
+        "Emil Zátopek",
+        "Jesse Owens",
+        "Sebastian Coe",
+        "Roger Bannister"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-053",
+      "prompt": "Who was the Croatia national football team manager at the 2018 World Cup?",
+      "image": null,
+      "answer": "Zlatko Dalić",
+      "accepted": null,
+      "options": [
+        "Slaven Bilić",
+        "Zlatko Dalić",
+        "Niko Kovač",
+        "Ante Čačić"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-054",
+      "prompt": "In which event did Sergey Bubka break world records?",
+      "image": null,
+      "answer": "Pole vault",
+      "accepted": null,
+      "options": [
+        "High jump",
+        "Triple jump",
+        "Pole vault",
+        "Javelin throw"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-055",
+      "prompt": "Which tennis player is called the \"King of Clay\" for his 14 Roland Garros titles?",
+      "image": null,
+      "answer": "Rafael Nadal",
+      "accepted": null,
+      "options": [
+        "Rafael Nadal",
+        "Björn Borg",
+        "Novak Đoković",
+        "Roger Federer"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-056",
+      "prompt": "How many minutes does one quarter of a water polo match last?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-057",
+      "prompt": "In which cycling race does the overall leader wear a pink jersey?",
+      "image": null,
+      "answer": "Giro d'Italia",
+      "accepted": null,
+      "options": [
+        "Vuelta a España",
+        "Tour de France",
+        "Giro d'Italia",
+        "Tour de Suisse"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "sp-058",
+      "prompt": "Which Croatian gymnast won an Olympic silver medal on the pommel horse in Beijing in 2008?",
+      "image": null,
+      "answer": "Filip Ude",
+      "accepted": null,
+      "options": [
+        "Tin Srbić",
+        "Marijo Možnik",
+        "Robert Seligman",
+        "Filip Ude"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

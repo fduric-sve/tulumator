@@ -1,0 +1,776 @@
+{
+  "roundType": "elimination",
+  "id": "elimination",
+  "category": "Opće znanje",
+  "title": "Ispadanje",
+  "intro": "Krivi odgovor te izbacuje. Tko preživi do kraja, dobiva bonus.",
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 6,
+  "questions": [
+    {
+      "id": "el-001",
+      "prompt": "Koji je glavni grad Australije?",
+      "image": null,
+      "answer": "Canberra",
+      "accepted": null,
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-002",
+      "prompt": "Koji je najveći unutarnji organ čovjeka?",
+      "image": null,
+      "answer": "Jetra",
+      "accepted": null,
+      "options": [
+        "Jetra",
+        "Pluća",
+        "Mozak",
+        "Srce"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-003",
+      "prompt": "Koliko stranica ima heptagon?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-004",
+      "prompt": "Koji je metal tekuć na sobnoj temperaturi?",
+      "image": null,
+      "answer": "Živa",
+      "accepted": null,
+      "options": [
+        "Olovo",
+        "Živa",
+        "Kositar",
+        "Cink"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-005",
+      "prompt": "Koja je najduža kost u ljudskom tijelu?",
+      "image": null,
+      "answer": "Bedrena",
+      "accepted": null,
+      "options": [
+        "Bedrena",
+        "Goljenična",
+        "Nadlaktična",
+        "Lisna"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-006",
+      "prompt": "Koja država proizvodi najviše kave?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Vijetnam",
+        "Kolumbija",
+        "Brazil",
+        "Etiopija"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-007",
+      "prompt": "Tko je naslikao „Djevojku s bisernom naušnicom”?",
+      "image": null,
+      "answer": "Johannes Vermeer",
+      "accepted": null,
+      "options": [
+        "Rembrandt",
+        "Vincent van Gogh",
+        "Johannes Vermeer",
+        "Peter Paul Rubens"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-008",
+      "prompt": "Koji je najmanji planet Sunčeva sustava?",
+      "image": null,
+      "answer": "Merkur",
+      "accepted": null,
+      "options": [
+        "Mars",
+        "Venera",
+        "Merkur",
+        "Neptun"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-009",
+      "prompt": "U kojem je mjestu rođen Nikola Tesla?",
+      "image": null,
+      "answer": "Smiljan",
+      "accepted": null,
+      "options": [
+        "Gospić",
+        "Karlovac",
+        "Šibenik",
+        "Smiljan"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-010",
+      "prompt": "Koliko bitova ima jedan bajt?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "4",
+        "8",
+        "16",
+        "10"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-011",
+      "prompt": "Koji je glavni grad Novog Zelanda?",
+      "image": null,
+      "answer": "Wellington",
+      "accepted": null,
+      "options": [
+        "Auckland",
+        "Christchurch",
+        "Wellington",
+        "Hamilton"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-012",
+      "prompt": "Koja je najduža rijeka Europe?",
+      "image": null,
+      "answer": "Volga",
+      "accepted": null,
+      "options": [
+        "Dunav",
+        "Dnjepar",
+        "Volga",
+        "Rajna"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-013",
+      "prompt": "Koji plin biljke uzimaju iz zraka za fotosintezu?",
+      "image": null,
+      "answer": "Ugljikov dioksid",
+      "accepted": null,
+      "options": [
+        "Kisik",
+        "Dušik",
+        "Ugljikov dioksid",
+        "Vodik"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-014",
+      "prompt": "Tko je napisao roman „1984.”?",
+      "image": null,
+      "answer": "George Orwell",
+      "accepted": null,
+      "options": [
+        "Aldous Huxley",
+        "Ray Bradbury",
+        "H. G. Wells",
+        "George Orwell"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-015",
+      "prompt": "U kojem se gradu nalazi Sagrada Família?",
+      "image": null,
+      "answer": "Barcelona",
+      "accepted": null,
+      "options": [
+        "Madrid",
+        "Sevilla",
+        "Barcelona",
+        "Valencia"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-016",
+      "prompt": "Koji je kemijski simbol natrija?",
+      "image": null,
+      "answer": "Na",
+      "accepted": null,
+      "options": [
+        "N",
+        "Na",
+        "Nt",
+        "So"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-017",
+      "prompt": "Tko je prva žena dobitnica Nobelove nagrade?",
+      "image": null,
+      "answer": "Marie Curie",
+      "accepted": null,
+      "options": [
+        "Marie Curie",
+        "Bertha von Suttner",
+        "Lise Meitner",
+        "Rosalind Franklin"
+      ],
+      "funFact": "Dobila ju je 1903. za fiziku, a 1911. i za kemiju.",
+      "placeholder": false
+    },
+    {
+      "id": "el-018",
+      "prompt": "Koliko zubi ima odrasli čovjek, računajući umnjake?",
+      "image": null,
+      "answer": "32",
+      "accepted": null,
+      "options": [
+        "28",
+        "32",
+        "30",
+        "36"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-019",
+      "prompt": "Iz koje države dolaze Lego kocke?",
+      "image": null,
+      "answer": "Danska",
+      "accepted": null,
+      "options": [
+        "Švedska",
+        "Nizozemska",
+        "Danska",
+        "Njemačka"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-020",
+      "prompt": "Kako se zove japanska umjetnost savijanja papira?",
+      "image": null,
+      "answer": "Origami",
+      "accepted": null,
+      "options": [
+        "Ikebana",
+        "Bonsai",
+        "Kirigami",
+        "Origami"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-021",
+      "prompt": "Koja je valuta Švicarske?",
+      "image": null,
+      "answer": "Franak",
+      "accepted": null,
+      "options": [
+        "Franak",
+        "Euro",
+        "Kruna",
+        "Marka"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-022",
+      "prompt": "Koji je najstariji hrvatski nacionalni park?",
+      "image": null,
+      "answer": "Plitvička jezera",
+      "accepted": null,
+      "options": [
+        "Plitvička jezera",
+        "Krka",
+        "Kornati",
+        "Mljet"
+      ],
+      "funFact": "Proglašen je 1949.",
+      "placeholder": false
+    },
+    {
+      "id": "el-023",
+      "prompt": "Koliko stupnjeva iznosi zbroj kutova u trokutu?",
+      "image": null,
+      "answer": "180",
+      "accepted": null,
+      "options": [
+        "180",
+        "90",
+        "270",
+        "360"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-024",
+      "prompt": "Tko je skladao „Odu radosti”?",
+      "image": null,
+      "answer": "Ludwig van Beethoven",
+      "accepted": null,
+      "options": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Johann Sebastian Bach",
+        "Franz Schubert"
+      ],
+      "funFact": "Završni je stavak njegove Devete simfonije i himna Europske unije.",
+      "placeholder": false
+    },
+    {
+      "id": "el-025",
+      "prompt": "Koji planet nazivamo Crvenim planetom?",
+      "image": null,
+      "answer": "Mars",
+      "accepted": null,
+      "options": [
+        "Venera",
+        "Mars",
+        "Jupiter",
+        "Merkur"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-026",
+      "prompt": "Koji je glavni grad Brazila?",
+      "image": null,
+      "answer": "Brasília",
+      "accepted": null,
+      "options": [
+        "Rio de Janeiro",
+        "Brasília",
+        "São Paulo",
+        "Salvador"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-027",
+      "prompt": "Koja je najveća kopnena životinja?",
+      "image": null,
+      "answer": "Afrički slon",
+      "accepted": null,
+      "options": [
+        "Afrički slon",
+        "Bijeli nosorog",
+        "Vodenkonj",
+        "Žirafa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-028",
+      "prompt": "Tko je napisao roman „Rat i mir”?",
+      "image": null,
+      "answer": "Lav Tolstoj",
+      "accepted": null,
+      "options": [
+        "Fjodor Dostojevski",
+        "Nikolaj Gogolj",
+        "Aleksandar Puškin",
+        "Lav Tolstoj"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-029",
+      "prompt": "Koji je kemijski simbol bakra?",
+      "image": null,
+      "answer": "Cu",
+      "accepted": null,
+      "options": [
+        "Ba",
+        "Co",
+        "Cu",
+        "Bk"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-030",
+      "prompt": "Koja afrička država ima najviše stanovnika?",
+      "image": null,
+      "answer": "Nigerija",
+      "accepted": null,
+      "options": [
+        "Egipat",
+        "Nigerija",
+        "Etiopija",
+        "Južnoafrička Republika"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-031",
+      "prompt": "Koliko iznosi 2 na desetu potenciju?",
+      "image": null,
+      "answer": "1024",
+      "accepted": null,
+      "options": [
+        "1024",
+        "512",
+        "1000",
+        "2048"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-032",
+      "prompt": "Koji hrvatski grad leži na četiri rijeke?",
+      "image": null,
+      "answer": "Karlovac",
+      "accepted": null,
+      "options": [
+        "Sisak",
+        "Ogulin",
+        "Slavonski Brod",
+        "Karlovac"
+      ],
+      "funFact": "To su Kupa, Korana, Mrežnica i Dobra.",
+      "placeholder": false
+    },
+    {
+      "id": "el-033",
+      "prompt": "Koju krvnu grupu nazivamo univerzalnim davateljem?",
+      "image": null,
+      "answer": "0 negativnu",
+      "accepted": null,
+      "options": [
+        "AB pozitivnu",
+        "A negativnu",
+        "0 negativnu",
+        "B pozitivnu"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-034",
+      "prompt": "Na kojem je planetu Velika crvena pjega?",
+      "image": null,
+      "answer": "Na Jupiteru",
+      "accepted": null,
+      "options": [
+        "Na Saturnu",
+        "Na Jupiteru",
+        "Na Marsu",
+        "Na Neptunu"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-035",
+      "prompt": "Tko je oslikao strop Sikstinske kapele?",
+      "image": null,
+      "answer": "Michelangelo",
+      "accepted": null,
+      "options": [
+        "Michelangelo",
+        "Rafael",
+        "Leonardo da Vinci",
+        "Botticelli"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-036",
+      "prompt": "Koja je valuta Poljske?",
+      "image": null,
+      "answer": "Zlot",
+      "accepted": null,
+      "options": [
+        "Kruna",
+        "Forinta",
+        "Lev",
+        "Zlot"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-037",
+      "prompt": "Koliko igrača jedne momčadi je na terenu u nogometu?",
+      "image": null,
+      "answer": "11",
+      "accepted": null,
+      "options": [
+        "10",
+        "12",
+        "11",
+        "9"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-038",
+      "prompt": "Koji je najveći gudački instrument u simfonijskom orkestru?",
+      "image": null,
+      "answer": "Kontrabas",
+      "accepted": null,
+      "options": [
+        "Violončelo",
+        "Kontrabas",
+        "Viola",
+        "Violina"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-039",
+      "prompt": "Tko je napisao „Starca i more”?",
+      "image": null,
+      "answer": "Ernest Hemingway",
+      "accepted": null,
+      "options": [
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "Jack London",
+        "Herman Melville"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-040",
+      "prompt": "Kojoj je državi glavni grad Rabat?",
+      "image": null,
+      "answer": "Maroku",
+      "accepted": null,
+      "options": [
+        "Tunisu",
+        "Alžiru",
+        "Libiji",
+        "Maroku"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-041",
+      "prompt": "Kako se zove najdublje mjesto u svjetskim oceanima?",
+      "image": null,
+      "answer": "Marijanska brazda",
+      "accepted": null,
+      "options": [
+        "Portorikanska brazda",
+        "Javanska brazda",
+        "Marijanska brazda",
+        "Tonganska brazda"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-042",
+      "prompt": "Manjak kojeg vitamina uzrokuje skorbut?",
+      "image": null,
+      "answer": "Vitamina C",
+      "accepted": null,
+      "options": [
+        "Vitamina A",
+        "Vitamina C",
+        "Vitamina D",
+        "Vitamina K"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-043",
+      "prompt": "Koliko kromosoma ima ljudska tjelesna stanica?",
+      "image": null,
+      "answer": "46",
+      "accepted": null,
+      "options": [
+        "46",
+        "23",
+        "44",
+        "48"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-044",
+      "prompt": "Tko je napisao „Zlatarovo zlato”?",
+      "image": null,
+      "answer": "August Šenoa",
+      "accepted": null,
+      "options": [
+        "Ksaver Šandor Gjalski",
+        "Eugen Kumičić",
+        "Ante Kovačić",
+        "August Šenoa"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-045",
+      "prompt": "Koja je najdulja rijeka Azije?",
+      "image": null,
+      "answer": "Jangce",
+      "accepted": null,
+      "options": [
+        "Mekong",
+        "Ganges",
+        "Jangce",
+        "Žuta rijeka"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-046",
+      "prompt": "Koji je glavni grad Škotske?",
+      "image": null,
+      "answer": "Edinburgh",
+      "accepted": null,
+      "options": [
+        "Glasgow",
+        "Edinburgh",
+        "Aberdeen",
+        "Cardiff"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-047",
+      "prompt": "Koja država ima javorov list na zastavi?",
+      "image": null,
+      "answer": "Kanada",
+      "accepted": null,
+      "options": [
+        "Kanada",
+        "Libanon",
+        "Irska",
+        "Cipar"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-048",
+      "prompt": "U kojem je sportu Janica Kostelić osvojila olimpijska zlata?",
+      "image": null,
+      "answer": "U alpskom skijanju",
+      "accepted": null,
+      "options": [
+        "U biatlonu",
+        "U skijaškom trčanju",
+        "U brzom klizanju",
+        "U alpskom skijanju"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-049",
+      "prompt": "Tko je autor teorije relativnosti?",
+      "image": null,
+      "answer": "Albert Einstein",
+      "accepted": null,
+      "options": [
+        "Isaac Newton",
+        "Niels Bohr",
+        "Albert Einstein",
+        "Max Planck"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-050",
+      "prompt": "Kako se zove strah od zatvorenog prostora?",
+      "image": null,
+      "answer": "Klaustrofobija",
+      "accepted": null,
+      "options": [
+        "Agorafobija",
+        "Klaustrofobija",
+        "Arahnofobija",
+        "Akrofobija"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "el-051",
+      "prompt": "Što je glavna sirovina za proizvodnju stakla?",
+      "image": null,
+      "answer": "Kvarcni pijesak",
+      "accepted": null,
+      "options": [
+        "Kvarcni pijesak",
+        "Vapnenac",
+        "Glina",
+        "Kuhinjska sol"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

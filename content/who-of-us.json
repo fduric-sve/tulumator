@@ -1,0 +1,631 @@
+{
+  "roundType": "who-of-us",
+  "id": "who-of-us",
+  "mode": "solo",
+  "category": "Ekipa",
+  "title": "Tko od nas",
+  "intro": "Glasaj za osobu u sobi. Svaki dobiveni glas nosi bodove.",
+  "timeLimitSeconds": 20,
+  "questions": [
+    {
+      "id": "wou-001",
+      "prompt": "Tko bi najvjerojatnije zakasnio na vlastito vjenčanje?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-002",
+      "prompt": "Tko bi prvi nastradao u horor filmu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-003",
+      "prompt": "Tko bi najvjerojatnije postao slavan zbog nečeg glupog?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-004",
+      "prompt": "Tko bi najdulje preživio na pustom otoku?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-005",
+      "prompt": "Tko bi najvjerojatnije zaspao usred vlastitog tuluma?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-006",
+      "prompt": "Tko bi se prvi izgubio u vlastitom gradu bez navigacije?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-007",
+      "prompt": "Tko bi dobitak na lotu potrošio u tjedan dana?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-008",
+      "prompt": "Tko bi se najvjerojatnije posvađao sa sucem na dječjoj utakmici?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-009",
+      "prompt": "Tko bi na poruku odgovorio nakon tri dana sa „sorry, tek sad vidim”?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-010",
+      "prompt": "Tko bi najvjerojatnije započeo razgovor sa strancem u liftu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-011",
+      "prompt": "Tko bi otišao na „samo jedno piće” i vratio se u zoru?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-012",
+      "prompt": "Tko bi najvjerojatnije udomio pet mačaka?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-013",
+      "prompt": "Tko bi pojeo tuđu hranu iz hladnjaka i okrivio nekog drugog?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-014",
+      "prompt": "Tko bi se najvjerojatnije prijavio u reality show?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-015",
+      "prompt": "Tko bi najvjerojatnije zaboravio gdje je parkirao?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-016",
+      "prompt": "Tko bi najlakše prevario detektor laži?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-017",
+      "prompt": "Tko bi najvjerojatnije zaplakao na reklamu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-018",
+      "prompt": "Tko ima najviše nepročitanih poruka i obavijesti?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-019",
+      "prompt": "Tko bi kupio nešto potpuno beskorisno samo zato što je na akciji?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-020",
+      "prompt": "Tko bi postao predstavnik stanara i shvatio to preozbiljno?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-021",
+      "prompt": "Tko bi prvi odustao od novogodišnje odluke?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-022",
+      "prompt": "Tko bi se najvjerojatnije preselio na drugi kraj svijeta bez najave?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-023",
+      "prompt": "Tko bi isti vic ispričao treći put u istoj večeri?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-024",
+      "prompt": "Tko bi na kvizu najsamouvjerenije dao potpuno krivi odgovor?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-025",
+      "prompt": "Tko bi za vikend-putovanje spakirao tri kofera?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-026",
+      "prompt": "Tko bi najdulje izdržao bez mobitela?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-027",
+      "prompt": "Tko bi prvi zaplesao na stolu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-028",
+      "prompt": "Tko bi se pokušao cjenkati na blagajni u dućanu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-029",
+      "prompt": "Tko bi najvjerojatnije napisao knjigu o ovoj ekipi?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-030",
+      "prompt": "Tko bi preživio zombi apokalipsu čistom srećom?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-031",
+      "prompt": "Tko bi najvjerojatnije razgovarao sa svojim biljkama?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-032",
+      "prompt": "Tko bi u escape roomu prvi počeo paničariti?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-033",
+      "prompt": "Tko bi dao otkaz i otvorio OPG na selu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-034",
+      "prompt": "Tko bi se izgubio u IKEA-i i izašao tek pred zatvaranje?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-035",
+      "prompt": "Tko bi nasjeo na poruku „osvojili ste novi mobitel”?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-036",
+      "prompt": "Tko bi vodio najgori podcast koji bismo svi svejedno slušali?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-037",
+      "prompt": "Tko bi zaboravio putovnicu na dan leta?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-038",
+      "prompt": "Tko bi na roštilju preuzeo hvataljku iako ga nitko nije pitao?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-039",
+      "prompt": "Tko bi se prvi rasplakao na svadbi?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-040",
+      "prompt": "Tko bi gledao seriju do četiri ujutro iako radi u sedam?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-041",
+      "prompt": "Tko bi napisao recenziju s jednom zvjezdicom zbog sitnice?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-042",
+      "prompt": "Tko bi poslao glasovnu poruku od pet minuta umjesto jedne rečenice?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-043",
+      "prompt": "Tko bi postao gradonačelnik malog mjesta?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-044",
+      "prompt": "Tko bi u snu izbrbljao tuđu tajnu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-045",
+      "prompt": "Tko bi kupio karte za koncert i došao dan prekasno?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-046",
+      "prompt": "Tko bi na kampiranje ponio fen za kosu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-047",
+      "prompt": "Tko bi najdulje raspravljao o tome gdje se jede najbolji burek?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-048",
+      "prompt": "Tko bi se iskrao s vlastite rođendanske zabave?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-049",
+      "prompt": "Tko bi se sprijateljio s carinikom na granici?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-050",
+      "prompt": "Tko bi usred ljeta navukao prehladu od klime?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-051",
+      "prompt": "Tko bi složio ormar bez uputa i ostao s viškom vijaka?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-052",
+      "prompt": "Tko bi svima dijelio zdravstvene savjete s interneta?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-053",
+      "prompt": "Tko bi otišao po kruh i vratio se s psom?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-054",
+      "prompt": "Tko bi prvi predložio „ajmo još jednu rundu”?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-055",
+      "prompt": "Tko bi za sve okrivio horoskop?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-056",
+      "prompt": "Tko bi se javio na nepoznati broj i pričao pola sata?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-057",
+      "prompt": "Tko bi osvojio nagradnu igru na koju se nije ni prijavio?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-058",
+      "prompt": "Tko bi u grupni chat poslao poruku namijenjenu nekom drugom?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-059",
+      "prompt": "Tko bi na maškare došao bez maske jer nije pročitao pozivnicu?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-060",
+      "prompt": "Tko bi konobaru vratio jelo jer „nije kao kod bake”?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-061",
+      "prompt": "Tko bi se učlanio u teretanu i otišao točno jednom?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "wou-062",
+      "prompt": "Tko bi u kvizu pred kamerama zaboravio vlastito ime?",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

@@ -1,0 +1,851 @@
+{
+  "roundType": "choice",
+  "id": "who-said-it",
+  "category": "Film & TV",
+  "title": "Who said it",
+  "intro": "The quote is on screen. Who said it?",
+  "timeLimitSeconds": 20,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "ws-001",
+      "prompt": "“I think, therefore I am.”",
+      "image": null,
+      "answer": "René Descartes",
+      "accepted": null,
+      "options": [
+        "Plato",
+        "Immanuel Kant",
+        "René Descartes",
+        "Friedrich Nietzsche"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-002",
+      "prompt": "“The die is cast.”",
+      "image": null,
+      "answer": "Julius Caesar",
+      "accepted": null,
+      "options": [
+        "Augustus",
+        "Julius Caesar",
+        "Nero",
+        "Hannibal"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-003",
+      "prompt": "“I know that I know nothing.”",
+      "image": null,
+      "answer": "Socrates",
+      "accepted": null,
+      "options": [
+        "Plato",
+        "Aristotle",
+        "Diogenes",
+        "Socrates"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-004",
+      "prompt": "“And yet it moves.”",
+      "image": null,
+      "answer": "Galileo Galilei",
+      "accepted": null,
+      "options": [
+        "Galileo Galilei",
+        "Nicolaus Copernicus",
+        "Johannes Kepler",
+        "Isaac Newton"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-005",
+      "prompt": "“I am the state.”",
+      "image": null,
+      "answer": "Louis XIV",
+      "accepted": null,
+      "options": [
+        "Napoleon Bonaparte",
+        "Louis XIV",
+        "Louis XVI",
+        "Charlemagne"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-006",
+      "prompt": "“Say hello to my little friend!”",
+      "image": null,
+      "answer": "Tony Montana",
+      "accepted": null,
+      "options": [
+        "Vito Corleone",
+        "Tyler Durden",
+        "Tony Montana",
+        "Travis Bickle"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-007",
+      "prompt": "“I am the one who knocks.”",
+      "image": null,
+      "answer": "Walter White",
+      "accepted": null,
+      "options": [
+        "Saul Goodman",
+        "Walter White",
+        "Tony Soprano",
+        "Jesse Pinkman"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-008",
+      "prompt": "“Why so serious?”",
+      "image": null,
+      "answer": "Joker",
+      "accepted": null,
+      "options": [
+        "Bane",
+        "The Riddler",
+        "The Penguin",
+        "Joker"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-009",
+      "prompt": "“Winter is coming.”",
+      "image": null,
+      "answer": "Ned Stark",
+      "accepted": null,
+      "options": [
+        "Ned Stark",
+        "Jon Snow",
+        "Tyrion Lannister",
+        "Cersei Lannister"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "ws-010",
+      "prompt": "“I am your father.”",
+      "image": null,
+      "answer": "Darth Vader",
+      "accepted": null,
+      "options": [
+        "Obi-Wan Kenobi",
+        "Darth Vader",
+        "Yoda",
+        "Emperor Palpatine"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-011",
+      "prompt": "“I’ll be back.”",
+      "image": null,
+      "answer": "Terminator",
+      "accepted": null,
+      "options": [
+        "Terminator",
+        "Rambo",
+        "Rocky Balboa",
+        "John McClane"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-012",
+      "prompt": "“I’m gonna make him an offer he can’t refuse.”",
+      "image": null,
+      "answer": "Vito Corleone",
+      "accepted": null,
+      "options": [
+        "Tony Soprano",
+        "Tony Montana",
+        "Al Capone",
+        "Vito Corleone"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-013",
+      "prompt": "“My precious...”",
+      "image": null,
+      "answer": "Gollum",
+      "accepted": null,
+      "options": [
+        "Saruman",
+        "Sauron",
+        "Gollum",
+        "Gandalf"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-014",
+      "prompt": "“Life is like a box of chocolates.”",
+      "image": null,
+      "answer": "Forrest Gump",
+      "accepted": null,
+      "options": [
+        "Willy Wonka",
+        "Forrest Gump",
+        "Rocky Balboa",
+        "Truman Burbank"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-015",
+      "prompt": "“I’m the king of the world!”",
+      "image": null,
+      "answer": "Jack Dawson (Titanic)",
+      "accepted": null,
+      "options": [
+        "Jack Dawson (Titanic)",
+        "Simba (The Lion King)",
+        "Tony Stark (Iron Man)",
+        "Jordan Belfort (The Wolf of Wall Street)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-016",
+      "prompt": "“To infinity and beyond!”",
+      "image": null,
+      "answer": "Buzz Lightyear",
+      "accepted": null,
+      "options": [
+        "Woody",
+        "WALL-E",
+        "Captain Kirk",
+        "Buzz Lightyear"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-017",
+      "prompt": "“You shall not pass!”",
+      "image": null,
+      "answer": "Gandalf",
+      "accepted": null,
+      "options": [
+        "Dumbledore",
+        "Aragorn",
+        "Gandalf",
+        "Obi-Wan Kenobi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-018",
+      "prompt": "“This time next year we’ll be millionaires!”",
+      "image": null,
+      "answer": "Del Boy",
+      "accepted": null,
+      "options": [
+        "Rodney",
+        "Del Boy",
+        "Trigger",
+        "Boycie"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-019",
+      "prompt": "“D’oh!”",
+      "image": null,
+      "answer": "Homer Simpson",
+      "accepted": null,
+      "options": [
+        "Homer Simpson",
+        "Peter Griffin",
+        "Fred Flintstone",
+        "Bart Simpson"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-020",
+      "prompt": "“How you doin’?”",
+      "image": null,
+      "answer": "Joey Tribbiani",
+      "accepted": null,
+      "options": [
+        "Chandler Bing",
+        "Ross Geller",
+        "Barney Stinson",
+        "Joey Tribbiani"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-021",
+      "prompt": "“Bazinga!”",
+      "image": null,
+      "answer": "Sheldon Cooper",
+      "accepted": null,
+      "options": [
+        "Leonard Hofstadter",
+        "Howard Wolowitz",
+        "Sheldon Cooper",
+        "Barney Stinson"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-022",
+      "prompt": "“Legen... wait for it... dary!”",
+      "image": null,
+      "answer": "Barney Stinson",
+      "accepted": null,
+      "options": [
+        "Ted Mosby",
+        "Barney Stinson",
+        "Joey Tribbiani",
+        "Charlie Harper"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-023",
+      "prompt": "“Everybody lies.”",
+      "image": null,
+      "answer": "Dr. House",
+      "accepted": null,
+      "options": [
+        "Dr. House",
+        "Sherlock Holmes",
+        "Tyrion Lannister",
+        "Inspector Columbo"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-024",
+      "prompt": "“You know nothing, Jon Snow.”",
+      "image": null,
+      "answer": "Ygritte",
+      "accepted": null,
+      "options": [
+        "Daenerys Targaryen",
+        "Arya Stark",
+        "Cersei Lannister",
+        "Ygritte"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-025",
+      "prompt": "“This is Sparta!”",
+      "image": null,
+      "answer": "Leonidas",
+      "accepted": null,
+      "options": [
+        "Maximus",
+        "Achilles",
+        "Leonidas",
+        "Spartacus"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-026",
+      "prompt": "“Do or do not. There is no try.”",
+      "image": null,
+      "answer": "Yoda",
+      "accepted": null,
+      "options": [
+        "Gandalf",
+        "Yoda",
+        "Mr. Miyagi",
+        "Morpheus"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-027",
+      "prompt": "“Drive, Miško!”",
+      "image": null,
+      "answer": "Conductor Krstić (Who’s Singin’ Over There?)",
+      "accepted": null,
+      "options": [
+        "Conductor Krstić (Who’s Singin’ Over There?)",
+        "Ilija Čvorović (Balkan Spy)",
+        "Laki Topalović (The Marathon Family)",
+        "Đuro (Whoever Sings Means No Harm)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-028",
+      "prompt": "“To be, or not to be, that is the question.”",
+      "image": null,
+      "answer": "Hamlet",
+      "accepted": null,
+      "options": [
+        "Macbeth",
+        "Hamlet",
+        "Romeo",
+        "King Lear"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-029",
+      "prompt": "“Elementary, my dear Watson.”",
+      "image": null,
+      "answer": "Sherlock Holmes",
+      "accepted": null,
+      "options": [
+        "Hercule Poirot",
+        "James Bond",
+        "Sherlock Holmes",
+        "Inspector Columbo"
+      ],
+      "funFact": "That line never appears in Arthur Conan Doyle’s books – stage and screen adaptations made it famous.",
+      "placeholder": false
+    },
+    {
+      "id": "ws-030",
+      "prompt": "“I have a dream.”",
+      "image": null,
+      "answer": "Martin Luther King",
+      "accepted": null,
+      "options": [
+        "Nelson Mandela",
+        "Martin Luther King",
+        "John F. Kennedy",
+        "Mahatma Gandhi"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-031",
+      "prompt": "“That’s one small step for man, one giant leap for mankind.”",
+      "image": null,
+      "answer": "Neil Armstrong",
+      "accepted": null,
+      "options": [
+        "Yuri Gagarin",
+        "Buzz Aldrin",
+        "John Glenn",
+        "Neil Armstrong"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-032",
+      "prompt": "“Eureka!”",
+      "image": null,
+      "answer": "Archimedes",
+      "accepted": null,
+      "options": [
+        "Archimedes",
+        "Pythagoras",
+        "Aristotle",
+        "Euclid"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-033",
+      "prompt": "“Everything flows.”",
+      "image": null,
+      "answer": "Heraclitus",
+      "accepted": null,
+      "options": [
+        "Socrates",
+        "Heraclitus",
+        "Plato",
+        "Diogenes"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-034",
+      "prompt": "“God is dead.”",
+      "image": null,
+      "answer": "Friedrich Nietzsche",
+      "accepted": null,
+      "options": [
+        "Karl Marx",
+        "Sigmund Freud",
+        "Friedrich Nietzsche",
+        "Jean-Paul Sartre"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-035",
+      "prompt": "“Religion is the opium of the people.”",
+      "image": null,
+      "answer": "Karl Marx",
+      "accepted": null,
+      "options": [
+        "Karl Marx",
+        "Vladimir Lenin",
+        "Friedrich Nietzsche",
+        "Voltaire"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-036",
+      "prompt": "“Hell is other people.”",
+      "image": null,
+      "answer": "Jean-Paul Sartre",
+      "accepted": null,
+      "options": [
+        "Albert Camus",
+        "Franz Kafka",
+        "Jean-Paul Sartre",
+        "Fyodor Dostoevsky"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-037",
+      "prompt": "“God does not play dice.”",
+      "image": null,
+      "answer": "Albert Einstein",
+      "accepted": null,
+      "options": [
+        "Isaac Newton",
+        "Stephen Hawking",
+        "Nikola Tesla",
+        "Albert Einstein"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-038",
+      "prompt": "“I have nothing to offer but blood, toil, tears and sweat.”",
+      "image": null,
+      "answer": "Winston Churchill",
+      "accepted": null,
+      "options": [
+        "Charles de Gaulle",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "Napoleon Bonaparte"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-039",
+      "prompt": "“Ich bin ein Berliner.”",
+      "image": null,
+      "answer": "John F. Kennedy",
+      "accepted": null,
+      "options": [
+        "Ronald Reagan",
+        "Willy Brandt",
+        "John F. Kennedy",
+        "Helmut Kohl"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-040",
+      "prompt": "“Mr. Gorbachev, tear down this wall!”",
+      "image": null,
+      "answer": "Ronald Reagan",
+      "accepted": null,
+      "options": [
+        "Ronald Reagan",
+        "John F. Kennedy",
+        "Margaret Thatcher",
+        "Helmut Kohl"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-041",
+      "prompt": "“Float like a butterfly, sting like a bee.”",
+      "image": null,
+      "answer": "Muhammad Ali",
+      "accepted": null,
+      "options": [
+        "Mike Tyson",
+        "Rocky Balboa",
+        "Bruce Lee",
+        "Muhammad Ali"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-043",
+      "prompt": "“I am Iron Man.”",
+      "image": null,
+      "answer": "Tony Stark",
+      "accepted": null,
+      "options": [
+        "Bruce Wayne",
+        "Steve Rogers",
+        "Tony Stark",
+        "Peter Parker"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-044",
+      "prompt": "“With great power comes great responsibility.”",
+      "image": null,
+      "answer": "Uncle Ben (Spider-Man)",
+      "accepted": null,
+      "options": [
+        "Alfred (Batman)",
+        "Uncle Ben (Spider-Man)",
+        "Professor X (X-Men)",
+        "Nick Fury (The Avengers)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-045",
+      "prompt": "“Just keep swimming, just keep swimming.”",
+      "image": null,
+      "answer": "Dory",
+      "accepted": null,
+      "options": [
+        "Nemo",
+        "Marlin",
+        "Ariel (The Little Mermaid)",
+        "Dory"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-046",
+      "prompt": "“E.T. phone home.”",
+      "image": null,
+      "answer": "E.T.",
+      "accepted": null,
+      "options": [
+        "E.T.",
+        "Alf",
+        "Yoda",
+        "WALL-E"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-047",
+      "prompt": "“The first rule of Fight Club is: you do not talk about Fight Club.”",
+      "image": null,
+      "answer": "Tyler Durden",
+      "accepted": null,
+      "options": [
+        "Tony Montana",
+        "Tyler Durden",
+        "Patrick Bateman",
+        "Travis Bickle"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-048",
+      "prompt": "“I see dead people.”",
+      "image": null,
+      "answer": "Cole (The Sixth Sense)",
+      "accepted": null,
+      "options": [
+        "Danny (The Shining)",
+        "Kevin (Home Alone)",
+        "Cole (The Sixth Sense)",
+        "Regan (The Exorcist)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-049",
+      "prompt": "“Here’s Johnny!”",
+      "image": null,
+      "answer": "Jack Torrance (The Shining)",
+      "accepted": null,
+      "options": [
+        "Jack Torrance (The Shining)",
+        "Hannibal Lecter (The Silence of the Lambs)",
+        "Norman Bates (Psycho)",
+        "Joker (The Dark Knight)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-050",
+      "prompt": "“You’re gonna need a bigger boat.”",
+      "image": null,
+      "answer": "Police Chief Brody (Jaws)",
+      "accepted": null,
+      "options": [
+        "Jack Sparrow (Pirates of the Caribbean)",
+        "Jack Dawson (Titanic)",
+        "Police Chief Brody (Jaws)",
+        "Captain Ahab (Moby Dick)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-051",
+      "prompt": "“Frankly, my dear, I don’t give a damn.”",
+      "image": null,
+      "answer": "Rhett Butler (Gone with the Wind)",
+      "accepted": null,
+      "options": [
+        "Rick Blaine (Casablanca)",
+        "Rhett Butler (Gone with the Wind)",
+        "James Bond",
+        "Vito Corleone (The Godfather)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-052",
+      "prompt": "“Keep your friends close, but your enemies closer.”",
+      "image": null,
+      "answer": "Michael Corleone",
+      "accepted": null,
+      "options": [
+        "Vito Corleone",
+        "Tony Soprano",
+        "Tony Montana",
+        "Michael Corleone"
+      ],
+      "funFact": "He says it in The Godfather Part II.",
+      "placeholder": false
+    },
+    {
+      "id": "ws-053",
+      "prompt": "“Run, Forrest, run!”",
+      "image": null,
+      "answer": "Jenny",
+      "accepted": null,
+      "options": [
+        "Forrest’s mum",
+        "Jenny",
+        "Lieutenant Dan",
+        "Bubba"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-054",
+      "prompt": "“It’s LeviOsa, not leviosAH.”",
+      "image": null,
+      "answer": "Hermione Granger",
+      "accepted": null,
+      "options": [
+        "Hermione Granger",
+        "Professor McGonagall",
+        "Ron Weasley",
+        "Albus Dumbledore"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-055",
+      "prompt": "“Dracarys.”",
+      "image": null,
+      "answer": "Daenerys Targaryen",
+      "accepted": null,
+      "options": [
+        "Cersei Lannister",
+        "Jon Snow",
+        "Daenerys Targaryen",
+        "Tyrion Lannister"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-056",
+      "prompt": "“We were on a break!”",
+      "image": null,
+      "answer": "Ross Geller",
+      "accepted": null,
+      "options": [
+        "Chandler Bing",
+        "Ross Geller",
+        "Joey Tribbiani",
+        "Rachel Green"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "ws-057",
+      "prompt": "“Say ‘what’ again!”",
+      "image": null,
+      "answer": "Jules Winnfield (Pulp Fiction)",
+      "accepted": null,
+      "options": [
+        "Vincent Vega (Pulp Fiction)",
+        "Tony Montana (Scarface)",
+        "Jules Winnfield (Pulp Fiction)",
+        "Tyler Durden (Fight Club)"
+      ],
+      "funFact": null,
+      "placeholder": false
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "roundType": "choice",
+  "id": "flags",
+  "category": "Geografija",
+  "title": "Zastave",
+  "intro": "Čija je zastava na ekranu?",
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 5,
+  "questions": [
+    {
+      "id": "fl-001",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ee.svg",
+      "answer": "Estonija",
+      "accepted": null,
+      "options": [
+        "Latvija",
+        "Estonija",
+        "Litva",
+        "Finska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-002",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-lt.svg",
+      "answer": "Litva",
+      "accepted": null,
+      "options": [
+        "Bolivija",
+        "Etiopija",
+        "Litva",
+        "Mjanmar"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-003",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-am.svg",
+      "answer": "Armenija",
+      "accepted": null,
+      "options": [
+        "Kolumbija",
+        "Venezuela",
+        "Azerbajdžan",
+        "Armenija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-004",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ie.svg",
+      "answer": "Irska",
+      "accepted": null,
+      "options": [
+        "Irska",
+        "Obala Bjelokosti",
+        "Italija",
+        "Indija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-005",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ga.svg",
+      "answer": "Gabon",
+      "accepted": null,
+      "options": [
+        "Sijera Leone",
+        "Gabon",
+        "Ruanda",
+        "Tanzanija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-006",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-lu.svg",
+      "answer": "Luksemburg",
+      "accepted": null,
+      "options": [
+        "Nizozemska",
+        "Paragvaj",
+        "Luksemburg",
+        "Rusija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-007",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-mu.svg",
+      "answer": "Mauricijus",
+      "accepted": null,
+      "options": [
+        "Sejšeli",
+        "Komori",
+        "Madagaskar",
+        "Mauricijus"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-008",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-bw.svg",
+      "answer": "Bocvana",
+      "accepted": null,
+      "options": [
+        "Bocvana",
+        "Estonija",
+        "Lesoto",
+        "Argentina"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-009",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-is.svg",
+      "answer": "Island",
+      "accepted": null,
+      "options": [
+        "Norveška",
+        "Island",
+        "Danska",
+        "Finska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-010",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-bj.svg",
+      "answer": "Benin",
+      "accepted": null,
+      "options": [
+        "Madagaskar",
+        "Gvineja",
+        "Mali",
+        "Benin"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-011",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-th.svg",
+      "answer": "Tajland",
+      "accepted": null,
+      "options": [
+        "Tajland",
+        "Kostarika",
+        "Sjeverna Koreja",
+        "Nizozemska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-012",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ml.svg",
+      "answer": "Mali",
+      "accepted": null,
+      "options": [
+        "Gvineja",
+        "Mali",
+        "Senegal",
+        "Kamerun"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-013",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-bd.svg",
+      "answer": "Bangladeš",
+      "accepted": null,
+      "options": [
+        "Japan",
+        "Palau",
+        "Bangladeš",
+        "Laos"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-014",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-cz.svg",
+      "answer": "Češka",
+      "accepted": null,
+      "options": [
+        "Filipini",
+        "Slovačka",
+        "Poljska",
+        "Češka"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-015",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-hu.svg",
+      "answer": "Mađarska",
+      "accepted": null,
+      "options": [
+        "Mađarska",
+        "Italija",
+        "Bugarska",
+        "Iran"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-016",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-fr.svg",
+      "answer": "Francuska",
+      "accepted": null,
+      "options": [
+        "Francuska",
+        "Italija",
+        "Nizozemska",
+        "Rusija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-017",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-it.svg",
+      "answer": "Italija",
+      "accepted": null,
+      "options": [
+        "Meksiko",
+        "Italija",
+        "Irska",
+        "Mađarska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-018",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-de.svg",
+      "answer": "Njemačka",
+      "accepted": null,
+      "options": [
+        "Austrija",
+        "Litva",
+        "Njemačka",
+        "Belgija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-019",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-be.svg",
+      "answer": "Belgija",
+      "accepted": null,
+      "options": [
+        "Njemačka",
+        "Rumunjska",
+        "Uganda",
+        "Belgija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-020",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-nl.svg",
+      "answer": "Nizozemska",
+      "accepted": null,
+      "options": [
+        "Nizozemska",
+        "Rusija",
+        "Francuska",
+        "Slovačka"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-021",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ru.svg",
+      "answer": "Rusija",
+      "accepted": null,
+      "options": [
+        "Srbija",
+        "Rusija",
+        "Nizozemska",
+        "Slovenija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-022",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-bg.svg",
+      "answer": "Bugarska",
+      "accepted": null,
+      "options": [
+        "Italija",
+        "Iran",
+        "Bugarska",
+        "Mađarska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-023",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ro.svg",
+      "answer": "Rumunjska",
+      "accepted": null,
+      "options": [
+        "Belgija",
+        "Kolumbija",
+        "Moldavija",
+        "Rumunjska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-024",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-at.svg",
+      "answer": "Austrija",
+      "accepted": null,
+      "options": [
+        "Austrija",
+        "Latvija",
+        "Poljska",
+        "Danska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-025",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-pl.svg",
+      "answer": "Poljska",
+      "accepted": null,
+      "options": [
+        "Austrija",
+        "Poljska",
+        "Indonezija",
+        "Monako"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-026",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ua.svg",
+      "answer": "Ukrajina",
+      "accepted": null,
+      "options": [
+        "Kazahstan",
+        "Palau",
+        "Ukrajina",
+        "Švedska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-027",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-se.svg",
+      "answer": "Švedska",
+      "accepted": null,
+      "options": [
+        "Finska",
+        "Norveška",
+        "Danska",
+        "Švedska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-028",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-fi.svg",
+      "answer": "Finska",
+      "accepted": null,
+      "options": [
+        "Finska",
+        "Švedska",
+        "Island",
+        "Grčka"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-029",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-dk.svg",
+      "answer": "Danska",
+      "accepted": null,
+      "options": [
+        "Austrija",
+        "Danska",
+        "Norveška",
+        "Švicarska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-030",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-no.svg",
+      "answer": "Norveška",
+      "accepted": null,
+      "options": [
+        "Danska",
+        "Finska",
+        "Norveška",
+        "Island"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-031",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ch.svg",
+      "answer": "Švicarska",
+      "accepted": null,
+      "options": [
+        "Danska",
+        "Tonga",
+        "Gruzija",
+        "Švicarska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-032",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-jp.svg",
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "Japan",
+        "Bangladeš",
+        "Južna Koreja",
+        "Palau"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-033",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-id.svg",
+      "answer": "Indonezija",
+      "accepted": null,
+      "options": [
+        "Singapur",
+        "Indonezija",
+        "Poljska",
+        "Austrija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-034",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ng.svg",
+      "answer": "Nigerija",
+      "accepted": null,
+      "options": [
+        "Obala Bjelokosti",
+        "Pakistan",
+        "Nigerija",
+        "Irska"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-035",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-co.svg",
+      "answer": "Kolumbija",
+      "accepted": null,
+      "options": [
+        "Venezuela",
+        "Rumunjska",
+        "Litva",
+        "Kolumbija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-036",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ye.svg",
+      "answer": "Jemen",
+      "accepted": null,
+      "options": [
+        "Jemen",
+        "Egipat",
+        "Sirija",
+        "Irak"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-037",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-sl.svg",
+      "answer": "Sijera Leone",
+      "accepted": null,
+      "options": [
+        "Uzbekistan",
+        "Sijera Leone",
+        "Gabon",
+        "Lesoto"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-038",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-lv.svg",
+      "answer": "Latvija",
+      "accepted": null,
+      "options": [
+        "Poljska",
+        "Katar",
+        "Latvija",
+        "Austrija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-039",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-pe.svg",
+      "answer": "Peru",
+      "accepted": null,
+      "options": [
+        "Kanada",
+        "Austrija",
+        "Malta",
+        "Peru"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-040",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-mg.svg",
+      "answer": "Madagaskar",
+      "accepted": null,
+      "options": [
+        "Madagaskar",
+        "Benin",
+        "Bjelorusija",
+        "Oman"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-041",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ae.svg",
+      "answer": "Ujedinjeni Arapski Emirati",
+      "accepted": null,
+      "options": [
+        "Sudan",
+        "Ujedinjeni Arapski Emirati",
+        "Kuvajt",
+        "Jordan"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-042",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-gr.svg",
+      "answer": "Grčka",
+      "accepted": null,
+      "options": [
+        "Finska",
+        "Izrael",
+        "Grčka",
+        "Urugvaj"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-043",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-gn.svg",
+      "answer": "Gvineja",
+      "accepted": null,
+      "options": [
+        "Mali",
+        "Senegal",
+        "Kamerun",
+        "Gvineja"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-044",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-ci.svg",
+      "answer": "Obala Bjelokosti",
+      "accepted": null,
+      "options": [
+        "Obala Bjelokosti",
+        "Irska",
+        "Indija",
+        "Niger"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-045",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-cr.svg",
+      "answer": "Kostarika",
+      "accepted": null,
+      "options": [
+        "Kuba",
+        "Kostarika",
+        "Tajland",
+        "Sjeverna Koreja"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-046",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-gm.svg",
+      "answer": "Gambija",
+      "accepted": null,
+      "options": [
+        "Malavi",
+        "Sijera Leone",
+        "Gambija",
+        "Kenija"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-047",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-la.svg",
+      "answer": "Laos",
+      "accepted": null,
+      "options": [
+        "Tajland",
+        "Kambodža",
+        "Mjanmar",
+        "Laos"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "fl-048",
+      "prompt": "Čija je ovo zastava?",
+      "image": "flag-pw.svg",
+      "answer": "Palau",
+      "accepted": null,
+      "options": [
+        "Palau",
+        "Japan",
+        "Bangladeš",
+        "Kazahstan"
+      ],
+      "funFact": null,
+      "placeholder": true
+    }
+  ]
+}

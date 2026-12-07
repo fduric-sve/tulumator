@@ -1,0 +1,2039 @@
+{
+  "roundType": "choice",
+  "id": "true-false",
+  "category": "Opće znanje",
+  "title": "Točno ili netočno",
+  "intro": "Tvrdnje i bizarni naslovi: što je istina, a što samo dobro zvuči?",
+  "timeLimitSeconds": 10,
+  "defaultQuestions": 6,
+  "questions": [
+    {
+      "id": "tf-001",
+      "prompt": "Kineski zid vidi se golim okom iz svemira.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-002",
+      "prompt": "Banana je, botanički gledano, bobica, a jagoda nije.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-003",
+      "prompt": "Dan na Veneri traje dulje od njezine godine.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Venera se oko osi okrene za 243, a Sunce obiđe za 225 zemaljskih dana.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-004",
+      "prompt": "Ljudi koriste samo deset posto mozga.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-005",
+      "prompt": "Vrh Mount Everesta najudaljenija je točka od središta Zemlje.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "To je vrh Chimboraza u Ekvadoru, jer je Zemlja spljoštena na polovima.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-006",
+      "prompt": "Zvuk putuje brže kroz vodu nego kroz zrak.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-007",
+      "prompt": "Australija je šira od Mjeseca.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Australija je široka oko 4000 km, a promjer Mjeseca je 3474 km.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-008",
+      "prompt": "Polarni medvjed ispod krzna ima bijelu kožu.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Koža mu je crna.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-009",
+      "prompt": "Sahara je najveća pustinja na svijetu.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Najveća je pustinja Antarktika.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-010",
+      "prompt": "Med se, pravilno spremljen, praktički nikad ne pokvari.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-011",
+      "prompt": "Rajčica je, botanički gledano, voće.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-012",
+      "prompt": "Munja nikad ne udara dvaput u isto mjesto.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "U Empire State Building udari dvadesetak puta godišnje.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-013",
+      "prompt": "Morski psi su sisavci.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Oni su ribe hrskavičnjače.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-014",
+      "prompt": "Zlatna ribica pamti samo tri sekunde.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Pamti mjesecima.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-015",
+      "prompt": "Vatikan je najmanja država na svijetu.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-016",
+      "prompt": "Noj zabija glavu u pijesak kad se uplaši.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-017",
+      "prompt": "Tiranosaur je živio vremenski bliže nama nego stegosauru.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Stegosaur je izumro oko 80 milijuna godina prije pojave tiranosaura.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-018",
+      "prompt": "Na vrhu visoke planine voda vrije na nižoj temperaturi nego na razini mora.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-019",
+      "prompt": "Šišmiši su slijepi.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-020",
+      "prompt": "Švicarska je članica Europske unije.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-021",
+      "prompt": "Odrastao čovjek ima više kostiju od novorođenčeta.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Beba ih ima oko 270, a mnoge kasnije srastu.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-022",
+      "prompt": "Pingvini u divljini žive na Sjevernom polu.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-023",
+      "prompt": "Zimske olimpijske igre 1984. održane su u Sarajevu.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-024",
+      "prompt": "Kikiriki je orašasti plod.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Kikiriki je mahunarka, rođak graha i graška.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-025",
+      "prompt": "Venera je najtopliji planet Sunčeva sustava.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Toplija je i od Merkura, koji je bliže Suncu.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-026",
+      "prompt": "Deve u grbama nose zalihu vode.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "U grbama je mast.",
+      "placeholder": false
+    },
+    {
+      "id": "tf-027",
+      "prompt": "Brazil je jedina država Južne Amerike u kojoj je službeni jezik portugalski.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-028",
+      "prompt": "Hobotnica ima plavu krv.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-029",
+      "prompt": "Mjesec sam proizvodi svjetlost kojom sja.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-030",
+      "prompt": "Koala je vrsta medvjeda.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-031",
+      "prompt": "Dupini su sisavci.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-032",
+      "prompt": "Voda se širi kad se smrzava.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-033",
+      "prompt": "Atlantski ocean veći je od Tihog.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-034",
+      "prompt": "Dijamant je građen od ugljika.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-035",
+      "prompt": "Pauci su kukci.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-036",
+      "prompt": "Dunav se ulijeva u Crno more.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-037",
+      "prompt": "Hrvatska ima kopnenu granicu s Italijom.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-038",
+      "prompt": "Kosa i nokti nastavljaju rasti nakon smrti.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-039",
+      "prompt": "Zvuk se ne može širiti kroz vakuum.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-040",
+      "prompt": "Hrvatska ima više od tisuću otoka, otočića i hridi.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-041",
+      "prompt": "Bika u areni razjaruje crvena boja plašta.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-042",
+      "prompt": "Brojke koje zovemo arapskima potječu iz Indije.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-043",
+      "prompt": "Čokolada je otrovna za pse.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-044",
+      "prompt": "Paški sir radi se od kravljeg mlijeka.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-045",
+      "prompt": "Zmije trepću.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-046",
+      "prompt": "Ljetne olimpijske igre 2004. održane su u Ateni.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-047",
+      "prompt": "Toranj u Pisi namjerno je sagrađen nakošen.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-048",
+      "prompt": "Kitovi dišu plućima.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-049",
+      "prompt": "Luka Modrić osvojio je Zlatnu loptu 2018.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-050",
+      "prompt": "Rijeka Neretva izvire u Hrvatskoj.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-051",
+      "prompt": "Litra vode ima masu od otprilike jednog kilograma.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-052",
+      "prompt": "Pluton se i danas službeno ubraja među planete.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "tf-053",
+      "prompt": "Dubrovnik se u povijesti zvao i Ragusa.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-001",
+      "prompt": "Napoleon je bio izrazito nizak za svoje doba.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bio je visok oko 169 cm, što je tada bio prosjek.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-002",
+      "prompt": "Vikinzi su u bitkama nosili kacige s rogovima.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Rogove su im dodali kostimografi u 19. stoljeću.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-003",
+      "prompt": "Kleopatra je živjela bliže slijetanju na Mjesec nego gradnji Keopsove piramide.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-004",
+      "prompt": "Sveučilište u Oxfordu starije je od Astečkog Carstva.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Na Oxfordu se predaje od 11. stoljeća, a Tenochtitlán je osnovan 1325.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-005",
+      "prompt": "U srednjem vijeku učeni su ljudi vjerovali da je Zemlja ravna ploča.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-006",
+      "prompt": "Posljednje pogubljenje giljotinom u Francuskoj izvršeno je nakon premijere prvih „Ratova zvijezda”.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bilo je to u rujnu 1977.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-007",
+      "prompt": "Albert Einstein je u školi pao matematiku.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-008",
+      "prompt": "Nintendo je osnovan prije potonuća Titanica.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Osnovan je 1889. kao proizvođač igraćih karata.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-009",
+      "prompt": "Marija Antoaneta rekla je: „Ako nemaju kruha, neka jedu kolače.”",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nema dokaza da je to ikad izgovorila.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-010",
+      "prompt": "U Salemu su osuđene „vještice” spaljivane na lomači.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bile su obješene.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-011",
+      "prompt": "Piramide u Gizi gradili su robovi.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Gradili su ih plaćeni radnici, koje su hranili i liječili.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-012",
+      "prompt": "Faks je izumljen prije telefona.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Alexander Bain patentirao ga je 1843., a telefon je stigao 1876.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-013",
+      "prompt": "Posljednji mamuti još su živjeli kad su građene piramide u Gizi.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Na Wrangelovu otoku preživjeli su do oko 2000. pr. Kr.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-014",
+      "prompt": "Neron je svirao violinu dok je Rim gorio.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Violina je nastala tek 1500 godina kasnije.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-015",
+      "prompt": "Dubrovačka Republika zabranila je trgovinu robljem još u 15. stoljeću.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Odluka je donesena 1416.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-016",
+      "prompt": "George Washington imao je drvene zube.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Proteze su mu bile od slonovače, metala i tuđih zubi.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-017",
+      "prompt": "Na Titanicu je bilo dovoljno čamaca za spašavanje za sve putnike.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bilo je mjesta za otprilike polovicu ljudi na brodu.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-018",
+      "prompt": "Coca-Cola je izvorno sadržavala ekstrakt lista koke.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-019",
+      "prompt": "Newton je otkrio gravitaciju kad mu je jabuka pala na glavu.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Jabuku je, prema vlastitoj priči, samo vidio kako pada.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-020",
+      "prompt": "Thomas Edison prvi je izumio električnu žarulju.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Žarulje su postojale i prije; Edison je napravio prvu praktičnu i isplativu.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-021",
+      "prompt": "Faust Vrančić objavio je nacrt padobrana prije 1700. godine.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Njegov „Homo volans” objavljen je početkom 17. stoljeća.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-022",
+      "prompt": "Zagrebačka uspinjača starija je od zagrebačkog tramvaja.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Uspinjača vozi od 1890., a konjski tramvaj krenuo je 1891.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-023",
+      "prompt": "Bizant je pao nakon što je Kolumbo stigao u Ameriku.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Carigrad je pao 1453., a Kolumbo je isplovio 1492.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-024",
+      "prompt": "Švicarke su pravo glasa na saveznim izborima dobile tek 1971.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-025",
+      "prompt": "Vitezove su u punom oklopu na konja morali dizati dizalicom.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bojni oklop težio je 20 do 25 kg i u njemu se moglo trčati.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-026",
+      "prompt": "Stogodišnji rat trajao je točno sto godina.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Trajao je, s prekidima, 116 godina: od 1337. do 1453.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-027",
+      "prompt": "Kip slobode dar je Francuske Sjedinjenim Američkim Državama.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Svečano je otkriven 1886.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-028",
+      "prompt": "Rimljani su nakon razaranja Kartage njezina polja posuli solju.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nijedan antički izvor to ne spominje; priča se pojavila tek u 19. stoljeću.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-029",
+      "prompt": "Julije Cezar rođen je carskim rezom.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Njegova majka Aurelija živjela je još desetljećima, što bi tada nakon takvog zahvata bilo nemoguće.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-030",
+      "prompt": "Na antičkim olimpijskim igrama atletičari su se natjecali goli.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-031",
+      "prompt": "Oktobarska revolucija dogodila se, po današnjem kalendaru, u studenome.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Rusija je tada još koristila julijanski kalendar, koji je kasnio 13 dana.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-032",
+      "prompt": "Na Božić 1914. vojnici na Zapadnom bojištu spontano su prekinuli borbe i družili se s neprijateljem.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Poznato je kao Božićno primirje.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-033",
+      "prompt": "Abraham Lincoln i Charles Darwin rođeni su istoga dana.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Obojica su rođena 12. veljače 1809.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-034",
+      "prompt": "Kleopatra je bila egipatskog podrijetla.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Potjecala je iz makedonsko-grčke dinastije Ptolemejevića.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-035",
+      "prompt": "Španjolska gripa prvo se pojavila u Španjolskoj.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Neutralna Španjolska nije cenzurirala vijesti o bolesti, pa se činilo da je ondje najgore.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-036",
+      "prompt": "Dubrovnik je još u 14. stoljeću uveo karantenu za putnike i brodove.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Odluka je donesena 1377. i smatra se prvom karantenom u svijetu.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-037",
+      "prompt": "Prve zagrebačke tramvaje vukli su konji.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Konjski tramvaj krenuo je 1891., a električni 1910.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-038",
+      "prompt": "Latinski je bio službeni jezik Hrvatskog sabora sve do 1847.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "hm-039",
+      "prompt": "Jedan od pionira identifikacije po otiscima prstiju rođen je na Hvaru.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Ivan Vučetić razvio je svoj sustav daktiloskopije u Argentini.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-040",
+      "prompt": "Marko Polo donio je tjesteninu iz Kine u Italiju.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Tjestenina se u Italiji spominje i prije njegova povratka.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-041",
+      "prompt": "Galileo Galilei izumio je teleskop.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Patent je 1608. prijavio nizozemski optičar Hans Lippershey; Galileo ga je usavršio.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-042",
+      "prompt": "Kolumbo je bio prvi Europljanin koji je stigao do Amerike.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Vikinzi su do Sjeverne Amerike doplovili oko 1000. godine.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-043",
+      "prompt": "Željezna djevica bila je uobičajena srednjovjekovna sprava za mučenje.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nema dokaza da se koristila u srednjem vijeku; primjerci su sklopljeni stoljećima poslije.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-044",
+      "prompt": "Najkraći rat u povijesti trajao je manje od sat vremena.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Anglo-zanzibarski rat 1896. završio je za oko 40 minuta.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-045",
+      "prompt": "Eiffelov toranj bio je zamišljen kao privremena građevina.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Dozvola je vrijedila 20 godina, a spasila ga je uloga radijske antene.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-046",
+      "prompt": "Križari su suprugama pred odlazak u rat stavljali pojaseve nevinosti.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nema pouzdanih srednjovjekovnih dokaza; sačuvani primjerci uglavnom su iz 18. i 19. stoljeća.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-047",
+      "prompt": "Ruski car Petar Veliki uveo je porez na brade.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Tko je 1698. htio zadržati bradu, morao je platiti.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-048",
+      "prompt": "Sjedinjene Američke Države kupile su Aljasku od Rusije.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Platile su je 1867. godine 7,2 milijuna dolara.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-049",
+      "prompt": "Adolf Hitler rođen je u Njemačkoj.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Rođen je u Braunauu na Innu, u Austriji.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-050",
+      "prompt": "Benjamin Franklin bio je predsjednik SAD-a.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Bio je državnik, diplomat i izumitelj, ali nikad predsjednik.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-051",
+      "prompt": "Vomitorij je u starom Rimu bio prostorija u kojoj se povraćalo tijekom gozbi.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Tako su se zvali prolazi kroz koje je publika izlazila iz amfiteatra.",
+      "placeholder": false
+    },
+    {
+      "id": "hm-052",
+      "prompt": "Nikola Tesla i Thomas Edison podijelili su Nobelovu nagradu.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Nijedan od njih nikad je nije dobio.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-001",
+      "prompt": "Australska vojska 1932. izgubila je „rat” protiv ptica emua.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-002",
+      "prompt": "Finska uvela četverodnevni radni tjedan za sve zaposlene.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-003",
+      "prompt": "NASA izgubila sondu jer je jedan tim računao u metričkim, a drugi u angloameričkim jedinicama.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Mars Climate Orbiter, 1999.",
+      "placeholder": true
+    },
+    {
+      "id": "rfn-004",
+      "prompt": "Island ukinuo ponedjeljak kao radni dan.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": true
+    },
+    {
+      "id": "rfn-005",
+      "prompt": "U Švicarskoj je zabranjeno držati samo jednog zamorca.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Zamorci su društvene životinje pa moraju imati društvo.",
+      "placeholder": true
+    },
+    {
+      "id": "rfn-006",
+      "prompt": "Grad Cleveland 1986. pustio je milijun i pol balona odjednom i izazvao kaos.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Balloonfest: baloni su zatvorili zračnu luku i ometali spasioce na jezeru.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-007",
+      "prompt": "Italija zakonom zabranila ananas na pizzi.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-008",
+      "prompt": "Japanac je preživio obje atomske bombe, i u Hirošimi i u Nagasakiju.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Tsutomu Yamaguchi doživio je 93 godine.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-009",
+      "prompt": "Norveška uvela porez na selfije na najpoznatijim vidikovcima.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-010",
+      "prompt": "Pingvin iz zoološkog vrta u Edinburghu ima visoki čin u norveškoj vojsci.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Sir Nils Olav maskota je norveške Kraljevske garde.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-011",
+      "prompt": "Francuska zakonom ograničila duljinu bageta na 65 centimetara.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-012",
+      "prompt": "Mačak je dvadesetak godina bio počasni gradonačelnik mjesta na Aljasci.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Mačak Stubbs iz mjesta Talkeetna.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-013",
+      "prompt": "Znanstvenici potvrdili: Mjesec se svake godine približi Zemlji za jedan metar.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Zapravo se udaljava, oko 3,8 centimetara godišnje.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-014",
+      "prompt": "Norveški gradić postavio je golema zrcala na planinu da bi zimi imao sunca na trgu.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Rjukan, 2013.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-015",
+      "prompt": "Švedska zakonom propisala obaveznu pauzu za kavu svaka dva sata.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-016",
+      "prompt": "Britanci su na internetskom glasovanju za ime polarnog broda izabrali „Boaty McBoatface”.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Brod je ipak nazvan po Davidu Attenboroughu, a ime je dobila mala podmornica.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-017",
+      "prompt": "Belgijski gradić izabrao psa u gradsko vijeće.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-018",
+      "prompt": "Oxfordski rječnik za riječ godine 2015. proglasio je emoji.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Bio je to emoji koji plače od smijeha.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-019",
+      "prompt": "Vatikan otvorio prvi službeni noćni klub.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-020",
+      "prompt": "Na Olimpijskim igrama nekad su se dijelile medalje za slikarstvo i književnost.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Umjetnička natjecanja održavala su se od 1912. do 1948.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-021",
+      "prompt": "Grenland mijenja ime u „Zelenland” kako bi privukao turiste.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-022",
+      "prompt": "Švicarski vojnici 2007. zabunom su „napali” Lihtenštajn jer su noću zalutali preko granice.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-023",
+      "prompt": "Danska zamijenila sve semafore u državi kružnim tokovima.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-024",
+      "prompt": "U Kanadi je iz strateške rezerve ukradeno oko 3000 tona javorova sirupa.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Krađa u Quebecu otkrivena je 2012.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-025",
+      "prompt": "Novi Zeland jednoj je rijeci priznao status pravne osobe.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Rijeka Whanganui, 2017.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-026",
+      "prompt": "U Francuskoj se uz odobrenje predsjednika možete vjenčati s preminulom osobom.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Posmrtni brak postoji u francuskom građanskom zakoniku.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-027",
+      "prompt": "Američki čuvar parka preživio je sedam udara groma.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Roy Sullivan s time je ušao u Guinnessovu knjigu rekorda.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-028",
+      "prompt": "Kanadska pošta Djedu Mrazu dodijelila je vlastiti poštanski broj: H0H 0H0.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-029",
+      "prompt": "Izmet vombata ima oblik kocke.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-030",
+      "prompt": "Amerikanac je 1982. poletio u vrtnoj stolici s helijskim balonima i popeo se na više od četiri kilometra visine.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Larry Walters sa sobom je ponio i zračnu pušku da probuši balone za spuštanje.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-031",
+      "prompt": "Švedska je 1967. u jednom danu cijeli promet prebacila s lijeve na desnu stranu ceste.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Taj je dan poznat kao Dagen H.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-032",
+      "prompt": "Samoa je 2011. preskočila cijeli jedan dan u kalendaru.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Prešla je na drugu stranu datumske granice pa 30. prosinca nije postojao.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-033",
+      "prompt": "Prevarant je 1925. „prodao” Eiffelov toranj trgovcu starim željezom.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Zvao se Victor Lustig.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-035",
+      "prompt": "Pijetao kojem su odsjekli glavu živio je još godinu i pol.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Mike iz Colorada živio je bez glave od 1945. do 1947.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-036",
+      "prompt": "Banana zalijepljena ljepljivom trakom za zid prodana je na dražbi za više od šest milijuna dolara.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Djelo „Comedian” Maurizija Cattelana, 2024.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-037",
+      "prompt": "Japanska željeznica javno se ispričala jer je vlak krenuo 20 sekundi prerano.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Dogodilo se 2017. na liniji Tsukuba Express.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-038",
+      "prompt": "Nacionalna životinja Škotske je jednorog.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-039",
+      "prompt": "Belgija je više od 500 dana funkcionirala bez nove vlade.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Bilo je to 2010. i 2011.: od izbora do nove vlade prošao je 541 dan.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-040",
+      "prompt": "Policija je 1911. zbog krađe „Mona Lise” ispitivala Pabla Picassa.",
+      "image": null,
+      "answer": "Stvarna vijest",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Sliku je zapravo ukrao bivši radnik Louvrea Vincenzo Peruggia.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-042",
+      "prompt": "Japan zakonom uveo obavezno popodnevno spavanje u uredima.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-043",
+      "prompt": "Španjolska zakonom zabranila siestu.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-044",
+      "prompt": "Amsterdam zabranio vožnju bicikla u središtu grada.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-045",
+      "prompt": "Austrija uvela kaznu za jodlanje nakon 22 sata.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-046",
+      "prompt": "Grčka uvela porez na tanjure razbijene na svadbama.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-047",
+      "prompt": "Irska zabranila branje djeteline s četiri lista.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-048",
+      "prompt": "UNESCO uvrstio ćevape na popis svjetske baštine.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-049",
+      "prompt": "NASA potvrdila: Kineski zid jasno se vidi golim okom s Mjeseca.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "To je raširen mit; s Mjeseca se ne vidi nijedna građevina.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-050",
+      "prompt": "Kraljica Elizabeta II. imala je britansku putovnicu s brojem 1.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Nije imala putovnicu jer su se britanske putovnice izdavale u njezino ime.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-051",
+      "prompt": "Tokio uveo vagone podzemne željeznice u kojima je zakonom zabranjeno govoriti.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": null,
+      "placeholder": false
+    },
+    {
+      "id": "rfn-052",
+      "prompt": "Rim uveo kaznu od 500 eura za bacanje novčića u Fontanu di Trevi.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Novčići se skupljaju i daju u dobrotvorne svrhe.",
+      "placeholder": false
+    },
+    {
+      "id": "rfn-053",
+      "prompt": "Kanada tiska novčanice koje mirišu na javorov sirup.",
+      "image": null,
+      "answer": "Izmišljeno",
+      "accepted": null,
+      "options": [
+        "Stvarna vijest",
+        "Izmišljeno"
+      ],
+      "funFact": "Glasina je bila toliko raširena da ju je središnja banka morala demantirati.",
+      "placeholder": false
+    }
+  ]
+}
