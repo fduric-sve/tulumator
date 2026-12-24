@@ -264,7 +264,7 @@ do pola svojih bodova).
 **Paket (`Tulumator.exe`) to radi sam, besplatno.** Uz igru pokrene i `cloudflared.exe` (Cloudflare) i dobije privremenu
 adresu `https://….trycloudflare.com`. TV ostaje na `localhost:5000/host`, a QR kod vodi na tu adresu. Bez interneta QR vodi na
 adresu u kućnoj mreži. Isključuje se u Postavkama, Wi-Fi: „Igra preko interneta”. Adresa je pri svakom pokretanju
-nova, a Cloudflare za nju ne jamči.
+nova, a Cloudflare za nju ne jamči. Igra je pokaže tek kad se izvana stvarno otvara (od nekoliko sekundi do dvije minute); ako ne proradi, sama traži novu.
 
 Uz `npm start` isto se dobije s putanjom do programa: `npm start -- --Tunnel=C:/putanja/cloudflared.exe`.
 
