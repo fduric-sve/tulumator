@@ -1,0 +1,272 @@
+# igra|težina|pitanje|točan;krivi;krivi;krivi|question|right;wrong;wrong;wrong (= isto)|članak na en.wikipedia.org|dokaz (regex u članku)|zanimljivost|fun fact
+classic-quiz|2|U kojem je gradu muzej Prado?|Madrid;Barcelona;Lisabon;Sevilla|In which city is the Prado museum?|Madrid;Barcelona;Lisbon;Seville|Museo del Prado|central Madrid||
+classic-quiz|3|Koliko zvjezdica ima zastava Europske unije?|12;15;27;10|How many stars are on the flag of the European Union?|=|Flag of Europe|twelve|Broj nema veze s brojem članica: dvanaest je simbol cjelovitosti.|The number has nothing to do with the member states: twelve stands for completeness.
+classic-quiz|2|Koja je životinja na logotipu Ferrarija?|Konj;Bik;Lav;Jaguar|Which animal is on the Ferrari logo?|Horse;Bull;Lion;Jaguar|Ferrari|[Pp]rancing [Hh]orse||
+classic-quiz|3|Koji grad leži na dva kontinenta?|Istanbul;Kairo;Atena;Tbilisi|Which city lies on two continents?|Istanbul;Cairo;Athens;Tbilisi|Istanbul|straddles|Bospor ga dijeli na europsku i azijsku stranu.|The Bosphorus splits it into a European and an Asian side.
+classic-quiz|2|Tko je autor lika Sherlocka Holmesa?|Arthur Conan Doyle;Agatha Christie;Edgar Allan Poe;Ian Fleming|Who created Sherlock Holmes?|=|Sherlock Holmes|Arthur Conan Doyle||
+classic-quiz|1|Koliko igrača sjedi za stolom u klasičnom bridžu?|4;2;3;6|How many people play at one table in contract bridge?|=|Contract bridge|four players||
+classic-quiz|2|U kojoj je državi izumljen papir?|Kina;Egipat;Indija;Grčka|In which country was paper invented?|China;Egypt;India;Greece|History of paper|China|Pripisuje se dvorskom službeniku Cai Lunu, oko 105. godine.|It is credited to the court official Cai Lun, around the year 105.
+classic-quiz|2|U kojoj je državi nastala IKEA?|Švedska;Danska;Norveška;Finska|In which country was IKEA founded?|Sweden;Denmark;Norway;Finland|IKEA|Sweden|Ime čine inicijali osnivača te imanje i selo gdje je odrastao.|The name is made of the founder's initials and the farm and village where he grew up.
+classic-quiz|3|Koliko država graniči s Hrvatskom?|5;4;6;3|How many countries border Croatia?|=|Croatia|Slovenia to the northwest|Slovenija, Mađarska, Srbija, Bosna i Hercegovina i Crna Gora.|Slovenia, Hungary, Serbia, Bosnia and Herzegovina and Montenegro.
+classic-quiz|2|Koji je najgušće naseljeni kontinent?|Azija;Europa;Afrika;Sjeverna Amerika|Which continent is the most densely populated?|Asia;Europe;Africa;North America|List of continents and continental subregions by population|Asia||
+classic-quiz|2|Koji sir ide u klasičnu tiramisu kremu?|Mascarpone;Ricotta;Mozzarella;Feta|Which cheese goes into a classic tiramisu?|=|Tiramisu|mascarpone||
+classic-quiz|3|Kako se zove strah od pauka?|Arahnofobija;Klaustrofobija;Akrofobija;Ofidiofobija|What is the fear of spiders called?|Arachnophobia;Claustrophobia;Acrophobia;Ophidiophobia|Arachnophobia|spiders||
+classic-quiz|2|Koja je tvrtka napravila prvi iPhone?|Apple;Nokia;Samsung;BlackBerry|Which company made the first iPhone?|=|IPhone (1st generation)|Apple||
+classic-quiz|3|Koji je glavni sastojak japanskog misa?|Soja;Riža;Alge;Riba|What is the main ingredient of Japanese miso?|Soybeans;Rice;Seaweed;Fish|Miso|soybeans||
+classic-quiz|2|Koja rijeka teče kroz Beč, Budimpeštu i Beograd?|Dunav;Sava;Rajna;Drava|Which river flows through Vienna, Budapest and Belgrade?|Danube;Sava;Rhine;Drava|Danube|Budapest|Prolazi kroz deset država, više od bilo koje druge rijeke.|It passes through ten countries, more than any other river.
+classic-quiz|2|Tko je naslikao „Krik”?|Edvard Munch;Gustav Klimt;Vincent van Gogh;Egon Schiele|Who painted “The Scream”?|=|The Scream|Edvard Munch||
+classic-quiz|3|Koliko je punih dana trajao prvi put oko svijeta balonom bez slijetanja 1999.?|19;80;7;45|How many full days did the first non-stop balloon flight around the world take in 1999?|=|Breitling Orbiter|19 days||
+classic-quiz|1|Koju boju dobiješ miješanjem plave i žute tempere?|Zelenu;Ljubičastu;Narančastu;Smeđu|Which colour do you get by mixing blue and yellow paint?|Green;Purple;Orange;Brown|Green|yellow and blue||
+classic-quiz|2|Koja je država SAD-u poklonila Kip slobode?|Francuska;Ujedinjeno Kraljevstvo;Italija;Španjolska|Which country gave the Statue of Liberty to the USA?|France;United Kingdom;Italy;Spain|Statue of Liberty|gift to the United States from the people of France||
+history-quiz|2|Koji je grad 79. godine uništila erupcija Vezuva?|Pompeji;Kartaga;Efez;Siracusa|Which city was destroyed by Vesuvius in the year 79?|Pompeii;Carthage;Ephesus;Syracuse|Pompeii|79 AD||
+history-quiz|2|Tko je vodio normansko osvajanje Engleske 1066.?|Vilim Osvajač;Rikard Lavljeg Srca;Henrik VIII.;Harald Hardrada|Who led the Norman conquest of England in 1066?|William the Conqueror;Richard the Lionheart;Henry VIII;Harald Hardrada|Norman Conquest|William the Conqueror||
+history-quiz|3|Koliko je žena imao engleski kralj Henrik VIII.?|6;4;8;3|How many wives did King Henry VIII of England have?|=|Henry VIII|six marriages||
+history-quiz|2|Koja je bolest u 14. stoljeću pobila velik dio Europe?|Kuga;Kolera;Velike boginje;Tifus|Which disease killed much of Europe in the 14th century?|Plague;Cholera;Smallpox;Typhus|Black Death|bubonic plague||
+history-quiz|2|Koji je francuski kralj pogubljen giljotinom 1793.?|Luj XVI.;Luj XIV.;Karlo X.;Napoleon|Which king of France was guillotined in 1793?|Louis XVI;Louis XIV;Charles X;Napoleon|Louis XVI|guillotine||
+history-quiz|2|Na kojem je otoku umro Napoleon?|Sveta Helena;Elba;Korzika;Malta|On which island did Napoleon die?|Saint Helena;Elba;Corsica;Malta|Napoleon|Saint Helena||
+history-quiz|3|Koji je car dao sagraditi Taj Mahal?|Šah Džahan;Akbar;Babur;Aurangzeb|Which emperor had the Taj Mahal built?|Shah Jahan;Akbar;Babur;Aurangzeb|Taj Mahal|Shah Jahan|Sagradio ga je kao grobnicu svojoj ženi Mumtaz Mahal.|He built it as a tomb for his wife Mumtaz Mahal.
+history-quiz|2|Koji je brod potonuo nakon sudara s ledenim brijegom 1912.?|Titanic;Lusitania;Britannic;Bismarck|Which ship sank after hitting an iceberg in 1912?|=|Titanic|iceberg||
+history-quiz|2|Tko je bila posljednja aktivna vladarica ptolemejskog Egipta?|Kleopatra;Nefertiti;Hatšepsut;Berenika|Who was the last active ruler of Ptolemaic Egypt?|Cleopatra;Nefertiti;Hatshepsut;Berenice|Cleopatra|last active|Bila je makedonsko-grčkog podrijetla.|She was of Macedonian Greek descent.
+history-quiz|1|Koji je zid pao 1989.?|Berlinski;Kineski;Hadrijanov;Zapadni|Which wall fell in 1989?|Berlin;Great Wall of China;Hadrian's;Western|Berlin Wall|1989||
+history-quiz|3|Koliko je trajao Stogodišnji rat?|116 godina;100 godina;99 godina;87 godina|How long did the Hundred Years' War last?|116 years;100 years;99 years;87 years|Hundred Years' War|116 years||
+history-quiz|3|U kojem su gradu europske sile 1884. i 1885. dogovarale podjelu Afrike?|Berlin;Pariz;London;Bruxelles|In which city was the 1884–85 conference on Africa held?|Berlin;Paris;London;Brussels|Berlin Conference|Berlin||
+history-quiz|2|Tko je ubijen u Sarajevu 28. lipnja 1914.?|Franjo Ferdinand;Franjo Josip I.;Karlo I.;Rudolf|Who was assassinated in Sarajevo on 28 June 1914?|Franz Ferdinand;Franz Joseph I;Charles I;Rudolf|Assassination of Archduke Franz Ferdinand|Sarajevo||
+history-quiz|2|Koja je tajna služba djelovala u Istočnoj Njemačkoj?|Stasi;KGB;Gestapo;Securitate|Which secret police operated in East Germany?|=|Stasi|East Germany||
+history-quiz|2|Čiju je grobnicu 1922. otkrio Howard Carter?|Tutankamonovu;Ramzesovu;Keopsovu;Kleopatrinu|Whose tomb did Howard Carter discover in 1922?|Tutankhamun's;Ramesses';Khufu's;Cleopatra's|Howard Carter|Tutankhamun||
+history-quiz|3|Koji je dan u povijesti poznat kao „Dan D”?|6. lipnja 1944.;8. svibnja 1945.;1. rujna 1939.;7. prosinca 1941.|Which date is known as D-Day?|6 June 1944;8 May 1945;1 September 1939;7 December 1941|Normandy landings|6 June 1944||
+history-quiz|2|Koji je vođa indijskog pokreta za neovisnost zagovarao nenasilje?|Mahatma Gandhi;Jawaharlal Nehru;Indira Gandhi;Subhas Chandra Bose|Which leader of the Indian independence movement preached non-violence?|=|Mahatma Gandhi|nonviolent||
+history-quiz|3|Gdje je 1871. proglašeno Njemačko Carstvo?|Versailles;Beč;Berlin;München|Where was the German Empire proclaimed in 1871?|Versailles;Vienna;Berlin;Munich|Proclamation of the German Empire|Versailles||
+science-quiz|2|Koji vitamin tijelo stvara na suncu?|D;A;C;K|Which vitamin does the body make in sunlight?|=|Vitamin D|sunlight||
+science-quiz|3|Koji je kemijski element s oznakom K?|Kalij;Kripton;Kobalt;Kalcij|Which chemical element has the symbol K?|Potassium;Krypton;Cobalt;Calcium|Potassium|symbol K||
+science-quiz|2|Kako se zove proces kojim biljke iz svjetla stvaraju hranu?|Fotosinteza;Osmoza;Fermentacija;Respiracija|What is the process by which plants turn light into food?|Photosynthesis;Osmosis;Fermentation;Respiration|Photosynthesis|light energy||
+science-quiz|3|Koji element ima najviše talište od svih metala?|Volfram;Željezo;Titanij;Platina|Which metal has the highest melting point?|Tungsten;Iron;Titanium;Platinum|Tungsten|highest melting point||
+science-quiz|3|Koji je najveći mjesec u Sunčevu sustavu?|Ganimed;Titan;Kalisto;Io|What is the largest moon in the Solar System?|Ganymede;Titan;Callisto;Io|Ganymede (moon)|largest||
+science-quiz|2|Koji je plin u balonima koji lebde?|Helij;Neon;Argon;Kisik|Which gas makes party balloons float?|Helium;Neon;Argon;Oxygen|Helium|balloons||
+science-quiz|3|Koja je najveća živuća vrsta guštera?|Komodski varan;Zelena iguana;Kameleon;Gekon|What is the largest living species of lizard?|Komodo dragon;Green iguana;Chameleon;Gecko|Komodo dragon|largest||
+science-quiz|3|Što je astronomska jedinica?|Udaljenost Zemlje od Sunca;Udaljenost Zemlje od Mjeseca;Put svjetlosti u godini;Promjer Sunca|What is an astronomical unit?|Distance from Earth to the Sun;Distance from Earth to the Moon;What light travels in a year;Diameter of the Sun|Astronomical unit|Earth||
+science-quiz|1|Kako Englezi zovu mladunče klokana?|Joey;Cub;Calf;Pup|What is a baby kangaroo called?|Joey;Cub;Calf;Pup|Kangaroo|joey||
+science-quiz|3|Koji je najlakši metal?|Litij;Aluminij;Magnezij;Titanij|What is the lightest metal?|Lithium;Aluminium;Magnesium;Titanium|Lithium|least dense metal||
+sport-quiz|2|Tko drži svjetski rekord na 100 metara, 9,58 sekundi?|Usain Bolt;Carl Lewis;Tyson Gay;Yohan Blake|Who holds the 100 metres world record, 9.58 seconds?|=|Usain Bolt|9\.58||
+sport-quiz|2|U kojem gradu igra klub Boca Juniors?|Buenos Aires;Rio de Janeiro;Montevideo;Santiago|In which city does Boca Juniors play?|=|Boca Juniors|Buenos Aires||
+sport-quiz|2|Koja je država osvojila najviše svjetskih nogometnih prvenstava?|Brazil;Njemačka;Italija;Argentina|Which country has won the most men's football World Cups?|Brazil;Germany;Italy;Argentina|FIFA World Cup|Brazil||
+sport-quiz|2|Iz koje države dolazi tenisač Rafael Nadal?|Španjolska;Argentina;Portugal;Italija|Which country is tennis player Rafael Nadal from?|Spain;Argentina;Portugal;Italy|Rafael Nadal|Spanish||
+sport-quiz|3|Koliko je Grand Slam turnira pojedinačno osvojio Roger Federer?|20;18;22;17|How many singles Grand Slams did Roger Federer win?|=|Roger Federer|20||
+sport-quiz|3|A koje je boje majica vodećeg na Giru d'Italia?|Ružičasta;Žuta;Zelena;Plava|What colour is the leader's jersey in the Giro d'Italia?|Pink;Yellow;Green;Blue|Giro d'Italia|pink|Boja dolazi od papira novina La Gazzetta dello Sport, koje su pokrenule utrku.|The colour comes from the paper of La Gazzetta dello Sport, which started the race.
+sport-quiz|2|U kojem gradu su održane Olimpijske igre 2012.?|London;Peking;Atena;Pariz|Which city hosted the 2012 Olympic Games?|London;Beijing;Athens;Paris|2012 Summer Olympics|London||
+sport-quiz|2|Što se u curlingu gura po ledu?|Kamen;Pak;Lopta;Disk|What do players slide in curling?|Stones;Pucks;Balls;Discs|Curling|stones||
+sport-quiz|2|U kojem se sportu natjecao Muhammad Ali?|Boks;Hrvanje;Atletika;Judo|Which sport did Muhammad Ali compete in?|Boxing;Wrestling;Athletics;Judo|Muhammad Ali|boxer||
+sport-quiz|3|Tko je najbolji strijelac hrvatske nogometne reprezentacije?|Davor Šuker;Mario Mandžukić;Ivan Perišić;Andrej Kramarić|Who is the top scorer of the Croatian national football team?|=|Croatia national football team|Davor Šuker||
+sport-quiz|3|Koliko je olimpijskih medalja osvojila Janica Kostelić?|6;4;5;3|How many Olympic medals did Janica Kostelić win?|=|Janica Kostelić|[Oo]lympic|Četiri su zlatne.|Four of them are gold.
+sport-quiz|2|Kako se zove rezultat 40:40 u tenisu?|Izjednačenje (deuce);Tie-break;Set lopta;Ljubav (love)|What is the score 40–40 in tennis called?|Deuce;Tie-break;Set point;Love|Tennis scoring system|[Dd]euce||
+music-quiz|2|Koji je skladatelj na kraju života bio gluh?|Ludwig van Beethoven;Franz Schubert;Johannes Brahms;Joseph Haydn|Which composer was deaf at the end of his life?|=|Ludwig van Beethoven|deaf||
+music-quiz|3|S kojom su pjesmom Let 3 nastupili na Euroviziji 2023.?|Mama ŠČ!;Rim Tim Tagi Dim;Tick-Tock;Guilty Pleasure|Which song did Let 3 perform at Eurovision 2023?|=|Mama ŠČ!|2023||
+music-quiz|2|Koji je instrument svirao Jimi Hendrix?|Gitaru;Bubnjeve;Klavir;Saksofon|Which instrument is Jimi Hendrix famous for?|Guitar;Drums;Piano;Saxophone|Jimi Hendrix|guitarist||
+music-quiz|2|Koja je grupa snimila album „Nevermind”?|Nirvana;Pearl Jam;Soundgarden;Foo Fighters|Which band recorded the album “Nevermind”?|=|Nevermind|Nirvana||
+music-quiz|2|Koja pjevačica nastupa kao Lady Gaga?|Stefani Germanotta;Alecia Moore;Katheryn Hudson;Robyn Fenty|What is Lady Gaga's real name?|=|Lady Gaga|Stefani||
+music-quiz|3|Koji je hrvatski duo violončelista proslavila obrada pjesme „Smooth Criminal”?|2Cellos;Apocalyptica;Zagrebački solisti;Il Divo|Which cello duo became famous with a cover of “Smooth Criminal”?|=|2Cellos|Smooth Criminal||
+music-quiz|3|Iz koje je opere poznata „Habanera”?|Carmen;Aida;Tosca;La traviata|Which opera is the “Habanera” from?|=|Carmen|Habanera||
+music-quiz|2|Koji je plesni hit Psy objavio 2012.?|Gangnam Style;Macarena;Harlem Shake;Butter|Which dance hit did Psy release in 2012?|=|Gangnam Style|2012|Prvi je video na YouTubeu s milijardu pregleda.|It was the first YouTube video to reach a billion views.
+music-quiz|2|Kako se zvao bend Kurta Cobaina?|Nirvana;Hole;Green Day;The Smashing Pumpkins|What was Kurt Cobain's band called?|=|Kurt Cobain|Nirvana||
+music-quiz|2|Koje je godine umro Elvis Presley?|1977.;1970.;1982.;1989.|In which year did Elvis Presley die?|1977;1970;1982;1989|Elvis Presley|1977||
+music-quiz|3|Koliko crnih tipki ima jedna oktava na klaviru?|5;7;6;4|How many black keys are there in one octave on a piano?|=|Musical keyboard|five||
+true-false|2|Dan na Veneri traje dulje od njezine godine.|Točno|A day on Venus lasts longer than its year.|True|Venus|243|Oko osi se okrene za 243 zemaljska dana, a oko Sunca za 225.|It turns on its axis in 243 Earth days and orbits the Sun in 225.
+true-false|2|Kip slobode izvorno je bio crvenkastosmeđe boje bakra.|Točno|The Statue of Liberty was originally the reddish-brown colour of copper.|True|Statue of Liberty|patina||
+true-false|2|Bikove razjaruje crvena boja.|Netočno|Bulls are enraged by the colour red.|False|Bull|colou?r|Razjaruje ih pokret plašta; crvenu ne razlikuju dobro.|It is the movement of the cape; they cannot see red well.
+true-false|2|Vombati imaju izmet u obliku kocke.|Točno|Wombats have cube-shaped droppings.|True|Wombat|cub||
+true-false|2|Olimpijske igre nekad su dodjeljivale medalje za umjetnost.|Točno|The Olympic Games once gave medals for art.|True|Art competitions at the Summer Olympics|1912||
+true-false|2|Ledeni medvjed ispod bijelog krzna ima crnu kožu.|Točno|A polar bear has black skin under its white fur.|True|Polar bear|black||
+true-false|2|Eiffelov toranj ljeti je nešto viši nego zimi.|Točno|The Eiffel Tower is slightly taller in summer than in winter.|True|Eiffel Tower|(thermal|[0-9] ?cm[^.]{0,80}temperature|temperature[^.]{0,80}cm|expansion)||
+true-false|3|Najkraći rat u povijesti trajao je manje od sat vremena.|Točno|The shortest war in history lasted less than an hour.|True|Anglo-Zanzibar War|38|Rat Ujedinjenog Kraljevstva i Zanzibara 1896. trajao je oko 38 minuta.|The Anglo-Zanzibar War of 1896 took about 38 minutes.
+true-false|2|Vinova loza se na Hvaru uzgaja još od doba starih Grka.|Točno|Vines have been grown on the Croatian island of Hvar since the ancient Greeks.|True|Stari Grad Plain|Greek||
+true-false|3|Na Islandu sve do 2025. nije bilo komaraca.|Točno|Until 2025 Iceland was free of mosquitoes.|True|Mosquito|Iceland||
+finale|1|Koliko stranica ima šesterokut?|6;5;8;7|How many sides does a hexagon have?|=|Hexagon|six||
+finale|1|Najveća životinja na svijetu?|Plavi kit;Slon;Žirafa;Kitopsina|The largest animal in the world?|Blue whale;Elephant;Giraffe;Whale shark|Blue whale|largest||
+finale|1|Koliko je 12 na kvadrat?|144;124;142;164|What is 12 squared?|=|144 (number)|12||
+finale|1|Koliko patuljaka prati Snjeguljicu?|7;6;8;5|How many dwarfs does Snow White have?|=|Snow White|seven||
+finale|1|Boja smaragda?|Zelena;Plava;Crvena;Žuta|The colour of an emerald?|Green;Blue;Red;Yellow|Emerald|green||
+finale|1|Koja je država u obliku čizme?|Italija;Grčka;Španjolska;Hrvatska|Which country is shaped like a boot?|Italy;Greece;Spain;Croatia|Italian Peninsula|boot||
+finale|1|Kako se zove Harryjev školski dvorac?|Hogwarts;Narnia;Mordor;Durmstrang|What is Harry Potter's school called?|=|Hogwarts|Harry Potter||
+finale|1|Od čega se radi čokolada?|Kakaovca;Kave;Rogača;Kole|What is chocolate made from?|Cocoa beans;Coffee beans;Carob;Kola nuts|Chocolate|(cocoa|cacao)||
+finale|1|Koliko krakova ima morska zvijezda najčešće?|5;6;8;4|How many arms does a starfish usually have?|=|Starfish|five||
+finale|1|Tko je bio brat Romula?|Rem;Remigije;Neron;Numa|Who was the brother of Romulus?|Remus;Remigius;Nero;Numa|Romulus and Remus|Remus||
+duel|2|Koji je najdulji mišić ljudskog tijela?|Krojački;Biceps;Listni;Veliki prsni|What is the longest muscle in the human body?|Sartorius;Biceps;Calf;Pectoralis major|Sartorius muscle|longest||
+duel|2|Koja je najveća rijeka po količini vode?|Amazona;Nil;Kongo;Jangce|Which river carries the most water?|Amazon;Nile;Congo;Yangtze|Amazon River|largest||
+duel|2|Koji je najviši vodopad na svijetu?|Anđeoski slap;Niagara;Viktorijini slapovi;Iguaçu|What is the tallest waterfall in the world?|Angel Falls;Niagara Falls;Victoria Falls;Iguazu Falls|Angel Falls|tallest||
+duel|2|Iz koje države dolazi pizza Margherita?|Italija;SAD;Grčka;Francuska|Which country does pizza Margherita come from?|Italy;USA;Greece;France|Pizza Margherita|(Naples|Neapolitan)||
+duel|2|Tko je režirao „Titanic”?|James Cameron;Steven Spielberg;Ridley Scott;Martin Scorsese|Who directed “Titanic”?|=|Titanic (1997 film)|James Cameron||
+duel|2|Koji grad zovu „Velika jabuka”?|New York;Los Angeles;Chicago;Boston|Which city is called the “Big Apple”?|=|Big Apple|New York City||
+duel|2|Koji je najveći sisavac na kopnu?|Afrički slon;Nosorog;Nilski konj;Žirafa|What is the largest land mammal?|African elephant;Rhinoceros;Hippopotamus;Giraffe|African bush elephant|largest||
+duel|2|Koji grčki bog ima trozubac?|Posejdon;Zeus;Had;Ares|Which Greek god carries a trident?|Poseidon;Zeus;Hades;Ares|Poseidon|trident||
+duel|2|Koji je jezik po broju izvornih govornika prvi na svijetu?|Mandarinski kineski;Engleski;Španjolski;Hindski|Which language has the most native speakers?|Mandarin Chinese;English;Spanish;Hindi|List of languages by number of native speakers|Mandarin||
+duel|2|Tko je izmislio Jamesa Bonda?|Ian Fleming;John le Carré;Tom Clancy;Graham Greene|Who created James Bond?|=|James Bond|Ian Fleming||
+elimination|2|U kojoj je državi Transilvanija?|Rumunjska;Mađarska;Bugarska;Slovačka|In which country is Transylvania?|Romania;Hungary;Bulgaria;Slovakia|Transylvania|Romania||
+elimination|2|Koja je životinja na logotipu Lacostea?|Krokodil;Gušter;Konj;Flamingo|Which animal is on the Lacoste logo?|Crocodile;Lizard;Horse;Flamingo|Lacoste|crocodile||
+elimination|2|Koja je najveća država po broju stanovnika?|Indija;Kina;SAD;Indonezija|Which country has the largest population?|India;China;USA;Indonesia|India|most populous|Kinu je prestigla 2023.|It overtook China in 2023.
+elimination|2|Kako se zove Shrekov brbljavi prijatelj?|Magarac;Mačak u čizmama;Pinokio;Medenjak|Who is Shrek's talkative friend?|Donkey;Puss in Boots;Pinocchio;Gingerbread Man|Shrek|Donkey||
+elimination|2|Koji sport igra LeBron James?|Košarku;Bejzbol;Američki nogomet;Hokej|Which sport does LeBron James play?|Basketball;Baseball;American football;Ice hockey|LeBron James|basketball||
+sport-quiz|2|Tko je zabio jedini gol u finalu SP-a 2026.?|Ferran Torres;Lamine Yamal;Mikel Oyarzabal;Nico Williams|Who scored the only goal of the 2026 World Cup final?|=|2026 FIFA World Cup final|Ferran Torres scored|Španjolska je u produžetku svladala Argentinu 1:0.|Spain beat Argentina 1–0 in extra time.
+sport-quiz|2|Tko je bio najbolji strijelac SP-a 2026.?|Kylian Mbappé;Harry Kane;Lionel Messi;Erling Haaland|Who was the top scorer of the 2026 World Cup?|=|2026 FIFA World Cup|Kylian Mbappé won his second consecutive Golden Boot|Zabio je deset golova.|He scored ten goals.
+sport-quiz|3|Tko je proglašen najboljim igračem SP-a 2026.?|Rodri;Lamine Yamal;Kylian Mbappé;Lionel Messi|Who was named best player of the 2026 World Cup?|=|2026 FIFA World Cup|Rodri won the Golden Ball||
+sport-quiz|2|Koliko je reprezentacija igralo na SP-u 2026.?|48;32;40;64|How many teams played at the 2026 World Cup?|=|2026 FIFA World Cup|first to include 48 teams||
+sport-quiz|2|U kojoj je fazi Hrvatska ispala na SP-u 2026.?|U šesnaestini finala;U skupini;U osmini finala;U četvrtfinalu|At which stage did Croatia go out of the 2026 World Cup?|Round of 32;Group stage;Round of 16;Quarter-final|Croatia at the FIFA World Cup|2026\|\|Round of 32||
+sport-quiz|2|Koju su medalju hrvatski rukometaši osvojili na EP-u 2026.?|Broncu;Zlato;Srebro;Nijednu|Which medal did Croatia's handballers win at the 2026 European Championship?|Bronze;Gold;Silver;None|2026 European Men's Handball Championship|Croatia captured the bronze medal|U borbi za broncu svladali su Island.|They beat Iceland in the bronze medal match.
+sport-quiz|3|Tko je europski rukometni prvak 2026.?|Danska;Njemačka;Francuska;Švedska|Who won the 2026 European Men's Handball Championship?|Denmark;Germany;France;Sweden|2026 European Men's Handball Championship|Denmark won their third title||
+sport-quiz|2|Tko je 2026. osvojio nogometnu Ligu prvaka?|Paris Saint-Germain;Arsenal;Real Madrid;Bayern München|Who won the 2026 Champions League?|Paris Saint-Germain;Arsenal;Real Madrid;Bayern Munich|2026 UEFA Champions League final|Paris Saint-Germain won the match 4–3 on penalties||
+sport-quiz|2|Tko je 2026. dobio Zlatnu loptu?|Harry Kane;Kylian Mbappé;Lamine Yamal;Ousmane Dembélé|Who won the 2026 Ballon d'Or?|=|2026 Ballon d'Or|2026 Ballon d'Or winner, Harry Kane||
+sport-quiz|2|Tko je 2026. osvojio Wimbledon u muškoj konkurenciji?|Jannik Sinner;Carlos Alcaraz;Alexander Zverev;Novak Đoković|Who won the men's singles at Wimbledon in 2026?|Jannik Sinner;Carlos Alcaraz;Alexander Zverev;Novak Djokovic|2026 Wimbledon Championships|Jannik Sinner defeated||
+sport-quiz|2|Tko je 2026. peti put osvojio Tour de France?|Tadej Pogačar;Jonas Vingegaard;Remco Evenepoel;Primož Roglič|Who won the Tour de France for the fifth time in 2026?|=|2026 Tour de France|won the general classification for the fifth time||
+sport-quiz|3|Tko je svjetski prvak Formule 1 za 2026.?|Kimi Antonelli;Max Verstappen;Lando Norris;George Russell|Who is the 2026 Formula One world champion?|=|2026 Formula One World Championship|Drivers' Champion: Kimi Antonelli||
+sport-quiz|2|Koja je država osvojila najviše medalja na Zimskim olimpijskim igrama 2026.?|Norveška;SAD;Italija;Njemačka|Which country won the most medals at the 2026 Winter Olympics?|Norway;USA;Italy;Germany|2026 Winter Olympics|Norway finished at the top of the medal table|Rekordnih 41, od toga 18 zlatnih.|A record 41, 18 of them gold.
+sport-quiz|3|Koji je sport prvi put bio na Zimskim olimpijskim igrama 2026.?|Turno skijanje;Curling;Skeleton;Skijaški skokovi|Which sport made its Winter Olympic debut in 2026?|Ski mountaineering;Curling;Skeleton;Ski jumping|2026 Winter Olympics|debut of ski mountaineering||
+sport-quiz|2|Tko je nastupio u poluvremenu Super Bowla 2026.?|Bad Bunny;Taylor Swift;Kendrick Lamar;Drake|Who headlined the 2026 Super Bowl halftime show?|=|Super Bowl LX|headlined by Puerto Rican rapper Bad Bunny||
+music-quiz|1|Koja je država pobijedila na Euroviziji 2026.?|Bugarska;Austrija;Finska;Izrael|Which country won Eurovision 2026?|Bulgaria;Austria;Finland;Israel|Eurovision Song Contest 2026|The winner was .{0,30}Bulgaria|Bila je to prva bugarska pobjeda.|It was Bulgaria's first win.
+music-quiz|2|Kako se zove pobjednička pjesma Eurovizije 2026.?|Bangaranga;Andromeda;Wasted Love;My System|What is the winning song of Eurovision 2026?|=|Eurovision Song Contest 2026|with the song "Bangaranga"||
+music-quiz|2|Tko je predstavljao Hrvatsku na Euroviziji 2026.?|Lelek;Baby Lasagna;Marko Bošnjak;Let 3|Who represented Croatia at Eurovision 2026?|=|Croatia in the Eurovision Song Contest 2026|Lelek|S pjesmom „Andromeda” došle su do finala i 15. mjesta.|With “Andromeda” they reached the final and came 15th.
+music-quiz|3|U kojem je gradu Eurovizija 2027.?|Burgas;Sofija;Beč;Plovdiv|Which city hosts Eurovision 2027?|Burgas;Sofia;Vienna;Plovdiv|Eurovision Song Contest 2027|Burgas, Bulgaria||
+music-quiz|3|Čiji je album 2026. dobio Grammy za album godine?|Bad Bunny;Kendrick Lamar;Lady Gaga;Billie Eilish|Whose album won the Grammy for Album of the Year in 2026?|=|68th Annual Grammy Awards|Album of the Year for Debí|Prvi je album na španjolskom kojem je to uspjelo.|It is the first Spanish-language album to do so.
+classic-quiz|2|Koji je film dobio Oscara za najbolji film 2026.?|Jedna bitka za drugom;Grešnici;Hamnet;Marty Supreme|Which film won Best Picture at the 2026 Oscars?|One Battle After Another;Sinners;Hamnet;Marty Supreme|98th Academy Awards|One Battle After Another won the most awards with six, including Best Picture||
+classic-quiz|3|Tko je 2026. dobio Oscara za najboljeg glumca?|Michael B. Jordan;Timothée Chalamet;Leonardo DiCaprio;Ethan Hawke|Who won the Oscar for Best Actor in 2026?|=|98th Academy Awards|Michael B\. Jordan, Best Actor winner|U „Grešnicima” glumi blizance.|He plays twins in “Sinners”.
+classic-quiz|2|Koji je film prvi po svjetskoj zaradi u 2026.?|Spider-Man: Brand New Day;The Odyssey;Toy Story 5;Michael|Which film earned the most worldwide in 2026?|=|2026 in film|!1[^!]{0,80}Spider-Man: Brand New Day||
+classic-quiz|2|Koliko je astronauta 2026. obletjelo Mjesec u misiji Artemis II?|4;2;3;7|How many astronauts flew around the Moon on Artemis II in 2026?|=|Artemis II|four crew members|Otišli su dalje od Zemlje nego itko prije njih.|They travelled farther from Earth than anyone before.
+classic-quiz|3|Tko je 2026. dobio Nobelovu nagradu za mir?|Navi Pillay;Malala Yousafzai;Greta Thunberg;Barack Obama|Who won the 2026 Nobel Peace Prize?|=|2026 Nobel Peace Prize|awarded to South African jurist Navi Pillay||
+finale|1|Svjetski nogometni prvak 2026.?|Španjolska;Argentina;Francuska;Engleska|The 2026 football world champion?|Spain;Argentina;France;England|2026 FIFA World Cup|Spain winning the championship||
+finale|1|Koja je država uz SAD i Meksiko bila domaćin SP-a 2026.?|Kanada;Brazil;Kuba;Kostarika|Which country co-hosted the 2026 World Cup with the USA and Mexico?|Canada;Brazil;Cuba;Costa Rica|2026 FIFA World Cup|Mexico, and 2 in Canada||
+true-false|2|Finale SP-a 2026. prvo je u povijesti imalo glazbeni nastup u poluvremenu.|Točno|The 2026 World Cup final was the first ever to have a halftime show.|True|2026 FIFA World Cup final|first ever World Cup final to include a halftime show||
+true-false|2|Misija Artemis II 2026. spustila je ljude na Mjesec.|Netočno|The Artemis II mission landed people on the Moon in 2026.|False|Artemis II|free-return trajectory|Samo su ga obletjeli; spuštanje tek slijedi.|They only flew around it; the landing is still to come.
+true-false|3|Posada misije Artemis II oborila je rekord udaljenosti od Zemlje koji je držao Apollo 13.|Točno|The Artemis II crew broke the distance record held by Apollo 13.|True|Artemis II|broke Apollo 13's record||
+classic-quiz|2|Što Španjolci pojedu u ponoć na Staru godinu?|12 zrna grožđa;12 maslina;Komad torte;Žlicu leće|What do Spaniards eat at midnight on New Year's Eve?|12 grapes;12 olives;A slice of cake;A spoon of lentils|Twelve Grapes|twelve grapes|Po jedno zrno na svaki otkucaj sata.|One grape for each stroke of the clock.
+classic-quiz|2|Kako Škoti zovu doček Nove godine?|Hogmanay;Samhain;Burns Night;Beltane|What do the Scots call New Year's Eve?|=|Hogmanay|Scots word for the last day||
+classic-quiz|3|Koliko mjeseci ima etiopski kalendar?|13;12;10;14|How many months does the Ethiopian calendar have?|=|Ethiopian calendar|(13|thirteen)|Dvanaest ih ima po 30 dana, a trinaesti samo pet ili šest.|Twelve have 30 days and the thirteenth only five or six.
+classic-quiz|2|Koja država prva dočeka Novu godinu?|Kiribati;Novi Zeland;Japan;Australija|Which country is the first to enter the New Year?|Kiribati;New Zealand;Japan;Australia|Line Islands|UTC\+14:00||
+classic-quiz|2|Po kome je Stara godina u Hrvatskoj dobila ime Silvestrovo?|Po papi;Po caru;Po pjesniku;Po vinaru|Who is Saint Sylvester's Day, 31 December, named after?|A pope;An emperor;A poet;A winemaker|Pope Sylvester I|bishop of Rome|Papa Silvestar I. umro je 31. prosinca 335.|Pope Sylvester I died on 31 December 335.
+classic-quiz|3|Čija je kineska godina koja počinje u veljači 2027.?|Koze;Konja;Majmuna;Zmaja|Which animal's Chinese year starts in February 2027?|Goat;Horse;Monkey;Dragon|Chinese zodiac|2027/02/06[^|]*\|\|\s*Goat||
+classic-quiz|2|Kojeg datuma stiže Nova godina po julijanskom kalendaru?|14. siječnja;6. siječnja;1. veljače;25. prosinca|On which date does the New Year fall by the Julian calendar?|14 January;6 January;1 February;25 December|Old New Year|14 January||
+classic-quiz|3|Koliko puta u Japanu zvone hramska zvona za Novu godinu?|108;12;100;365|How many times do temple bells ring in Japan for the New Year?|=|Japanese New Year|108|Jednom za svaku ljudsku želju prema budističkom vjerovanju.|Once for each human desire, by Buddhist belief.
+classic-quiz|3|Što Grci sakriju u novogodišnji kolač vasilopitu?|Novčić;Prsten;Badem;Papirić|What do Greeks hide in the New Year's cake, vasilopita?|A coin;A ring;An almond;A note|Vasilopita|coin|Tko ga nađe, ima sreće cijelu godinu.|Whoever finds it has luck all year.
+music-quiz|2|Tko je napisao stihove novogodišnje „Auld Lang Syne”?|Robert Burns;William Shakespeare;Charles Dickens;Oscar Wilde|Who wrote the words of the New Year song “Auld Lang Syne”?|=|Auld Lang Syne|Robert Burns||
+music-quiz|2|Kojom skladbom tradicionalno završava Novogodišnji koncert u Beču?|Radetzky marš;Na lijepom plavom Dunavu;Oda radosti;Turski marš|Which piece traditionally ends the Vienna New Year's Concert?|Radetzky March;The Blue Danube;Ode to Joy;Turkish March|Vienna New Year's Concert|Radetzky March|Publika plješće u ritmu.|The audience claps along.
+music-quiz|2|Tko izvodi božićnicu „Last Christmas”?|Wham!;Queen;Slade;Band Aid|Who performs “Last Christmas”?|=|Last Christmas|Wham!||
+music-quiz|1|Tko pjeva „All I Want for Christmas Is You”?|Mariah Carey;Whitney Houston;Céline Dion;Madonna|Who sings “All I Want for Christmas Is You”?|=|All I Want for Christmas Is You|Mariah Carey||
+music-quiz|1|Koja je grupa snimila pjesmu „Happy New Year”?|ABBA;Bee Gees;Boney M.;Roxette|Which group recorded the song “Happy New Year”?|=|Happy New Year (song)|ABBA||
+true-false|2|Na Times Squareu se kugla za Novu godinu prvi put spustila 1907.|Točno|The New Year's ball in Times Square first dropped in 1907.|True|Times Square Ball|1907||
+true-false|2|U Rusiji se darovi tradicionalno otvaraju za Novu godinu, a ne na zapadni Božić.|Točno|In Russia presents are traditionally given at New Year.|True|Ded Moroz|New Year||
+true-false|3|Stari Rimljani Novu su godinu nekad slavili u ožujku.|Točno|The early Romans used to begin the year in March.|True|Roman calendar|(began|begin|start)[^.]{0,60}March||
+history-quiz|2|Gdje je 1666. počeo veliki požar u Londonu?|U pekarnici;U crkvi;U pivnici;U kovačnici|Where did the Great Fire of London start in 1666?|In a bakery;In a church;In a pub;In a smithy|Great Fire of London|baker||
+history-quiz|3|Cijena kojeg je cvijeća u 17. stoljeću u Nizozemskoj narasla pa pukla kao balon?|Tulipana;Ruža;Orhideja;Ljiljana|Which flower caused a price bubble in the 17th-century Netherlands?|Tulips;Roses;Orchids;Lilies|Tulip mania|tulip||
+history-quiz|2|U kojem je gradu brod Vasa potonuo na prvoj plovidbi 1628.?|Stockholm;Oslo;Kopenhagen;Amsterdam|In which city did the ship Vasa sink on its maiden voyage in 1628?|Stockholm;Oslo;Copenhagen;Amsterdam|Vasa (ship)|Stockholm|Prešao je jedva 1300 metara.|It sailed barely 1,300 metres.
+history-quiz|3|Koji je Viking stigao do Amerike oko 500 godina prije Kolumba?|Leif Eriksson;Erik Crveni;Ragnar Lodbrok;Harald Plavozubi|Which Viking reached America about 500 years before Columbus?|Leif Erikson;Erik the Red;Ragnar Lodbrok;Harald Bluetooth|Leif Erikson|half a millennium before||
+history-quiz|2|Koji se cepelin zapalio pri slijetanju 1937.?|Hindenburg;Graf Zeppelin;Italia;Norge|Which airship caught fire while landing in 1937?|=|Hindenburg disaster|1937||
+history-quiz|2|Što su kolonisti 1773. bacili u more u Bostonu?|Čaj;Kavu;Rum;Duhan|What did colonists throw into the sea in Boston in 1773?|Tea;Coffee;Rum;Tobacco|Boston Tea Party|tea||
+history-quiz|3|Koji je hrvatski grad bio glavni grad do požara 1776.?|Varaždin;Sisak;Karlovac;Križevci|Which town was the capital of Croatia until the fire of 1776?|=|Varaždin|capital of all of Croatia||
+history-quiz|3|Koji je Hrvat uveo prepoznavanje ljudi po otiscima prstiju?|Ivan Vučetić;Slavoljub Penkala;Faust Vrančić;Andrija Mohorovičić|Which Croat pioneered identifying people by fingerprints?|=|Juan Vucetich|fingerprint|Radio je u argentinskoj policiji.|He worked for the Argentine police.
+history-quiz|3|Koji je Šibenčanin nacrtao padobran oko 1615.?|Faust Vrančić;Ruđer Bošković;Marin Držić;Juraj Dalmatinac|Which man from Šibenik drew a parachute around 1615?|=|Fausto Veranzio|parachute||
+history-quiz|2|Koji je pas prvi obišao Zemlju u svemirskom brodu?|Lajka;Strelka;Belka;Bobika|Which dog was the first to orbit the Earth?|Laika;Strelka;Belka;Bobika|Laika|first animals? (in space and the first )?to orbit||
+history-quiz|2|Koji je vladar po legendi htio konja postaviti za konzula?|Kaligula;Neron;Cezar;Klaudije|Which emperor supposedly planned to make his horse a consul?|Caligula;Nero;Caesar;Claudius|Incitatus|consul||
+history-quiz|3|Koji je kamen omogućio čitanje hijeroglifa?|Kamen iz Rosette;Kamen mudraca;Kaaba;Stonehenge|Which stone made it possible to read hieroglyphs?|Rosetta Stone;Philosopher's stone;Kaaba;Stonehenge|Rosetta Stone|hieroglyph||
+history-quiz|2|U kojoj je današnjoj državi Černobil?|Ukrajina;Rusija;Bjelorusija;Litva|In which present-day country is Chernobyl?|Ukraine;Russia;Belarus;Lithuania|Chernobyl disaster|Ukrain||
+history-quiz|3|Što je brod Carpathia učinio 1912.?|Spasio preživjele s Titanica;Otkrio Južni pol;Preplovio Panamski kanal;Potopio podmornicu|What did the ship Carpathia do in 1912?|Rescued Titanic survivors;Reached the South Pole;First crossed the Panama Canal;Sank a submarine|RMS Carpathia|survivors||
+science-quiz|2|Kod koje životinje mužjak rađa mlade?|Morski konjić;Pingvin;Hobotnica;Klokan|In which animal does the male give birth?|Seahorse;Penguin;Octopus;Kangaroo|Seahorse|male[^.]{0,120}(birth|pouch|pregnan)||
+science-quiz|2|Zašto su plamenci ružičasti?|Zbog hrane;Zbog sunca;Zbog slane vode;Zbog perja majke|Why are flamingos pink?|Their food;The sun;Salt water;Their mother's feathers|Flamingo|carotenoid|Boju daju karotenoidi iz račića i algi.|The colour comes from carotenoids in shrimp and algae.
+science-quiz|3|Što je zapravo kljova narvala?|Zub;Rog;Kost nosa;Peraja|What is a narwhal's tusk actually?|A tooth;A horn;A nose bone;A fin|Narwhal|canine tooth||
+science-quiz|2|Kako se zvala prva klonirana ovca?|Dolly;Molly;Polly;Shaun|What was the first cloned sheep called?|=|Dolly (sheep)|cloned|Ime je dobila po pjevačici Dolly Parton.|She was named after the singer Dolly Parton.
+science-quiz|2|Koje je godine Pluton prestao biti planet?|2006.;1999.;2012.;1986.|In which year did Pluto stop being a planet?|2006;1999;2012;1986|Pluto|2006||
+science-quiz|3|Koja je životinja prva preživjela boravak u otvorenom svemiru?|Dugoživac;Žohar;Štakor;Mrav|Which animal was the first to survive exposure to open space?|Tardigrade;Cockroach;Rat;Ant|Tardigrade|space||
+science-quiz|2|Kraj kojeg je grada CERN?|Ženeva;Zürich;Bruxelles;München|Near which city is CERN?|Geneva;Zurich;Brussels;Munich|CERN|Geneva||
+science-quiz|2|Tko je izumio World Wide Web?|Tim Berners-Lee;Bill Gates;Steve Jobs;Alan Turing|Who invented the World Wide Web?|=|World Wide Web|Tim Berners-Lee||
+science-quiz|3|Po kome je Bluetooth dobio ime?|Po danskom kralju;Po psu izumitelja;Po gusaru;Po stomatologu|What is Bluetooth named after?|A Danish king;The inventor's dog;A pirate;A dentist|Bluetooth|Harald Bluetooth||
+science-quiz|3|Tko se smatra prvom programerkom?|Ada Lovelace;Marie Curie;Grace Hopper;Hedy Lamarr|Who is regarded as the first computer programmer?|=|Ada Lovelace|programmer||
+science-quiz|2|Na koliko se Fahrenheita ledi voda?|32;0;100;12|At how many degrees Fahrenheit does water freeze?|=|Fahrenheit|32||
+science-quiz|3|Kako se zove granica između Zemljine kore i plašta?|Mohorovičićev diskontinuitet;Boškovićeva ploha;Teslina zona;Vrančićev sloj|What is the boundary between the Earth's crust and mantle called?|Mohorovičić discontinuity;Bošković surface;Tesla zone;Vrančić layer|Mohorovičić discontinuity|crust|Otkrio ju je Andrija Mohorovičić iz Voloskog.|It was discovered by Andrija Mohorovičić from Volosko.
+science-quiz|2|Od čega je rog nosoroga?|Keratina;Kosti;Slonovače;Hrskavice|What is a rhino's horn made of?|Keratin;Bone;Ivory;Cartilage|Rhinoceros|keratin|Od istog su materijala i naši nokti.|Our nails are made of the same stuff.
+science-quiz|2|Kojim se jedinicama mjeri glasnoća zvuka?|Decibelima;Hercima;Lumenima;Paskalima|Which unit is used for the loudness of sound?|Decibels;Hertz;Lumens;Pascals|Decibel|sound||
+classic-quiz|2|Koji alkohol ide u mojito?|Rum;Votka;Džin;Tekila|Which spirit goes into a mojito?|Rum;Vodka;Gin;Tequila|Mojito|rum||
+classic-quiz|2|Što daje okus džinu?|Borovica;Mažuran;Anis;Hmelj|What gives gin its flavour?|Juniper;Marjoram;Anise;Hops|Gin|juniper||
+classic-quiz|2|Koji je sok u koktelu Bloody Mary?|Od rajčice;Od brusnice;Od cikle;Od naranče|Which juice is in a Bloody Mary?|Tomato;Cranberry;Beetroot;Orange|Bloody Mary (cocktail)|tomato juice||
+classic-quiz|2|Koji orah je u Nutelli?|Lješnjak;Badem;Orah;Kikiriki|Which nut is in Nutella?|Hazelnut;Almond;Walnut;Peanut|Nutella|hazelnut||
+classic-quiz|3|Koja biljka daje vaniliju?|Orhideja;Palma;Kaktus;Trava|Which plant does vanilla come from?|Orchid;Palm;Cactus;Grass|Vanilla|orchid||
+classic-quiz|2|Ikra koje ribe je pravi crni kavijar?|Jesetre;Lososa;Tune;Šarana|Which fish does real black caviar come from?|Sturgeon;Salmon;Tuna;Carp|Caviar|sturgeon||
+classic-quiz|2|Kako se zove kafić u „Prijateljima”?|Central Perk;Monk's Café;MacLaren's;Moe's|What is the coffee shop in “Friends” called?|=|Friends|Central Perk||
+classic-quiz|2|U kojem gradu žive Simpsoni?|Springfield;Quahog;South Park;Shelbyville|Which town do the Simpsons live in?|=|The Simpsons|Springfield||
+classic-quiz|3|U kojem se gradu odvija radnja „Breaking Bad”?|Albuquerque;Phoenix;El Paso;Las Vegas|In which city is “Breaking Bad” set?|=|Breaking Bad|Albuquerque||
+classic-quiz|2|Iz koje države dolazi serija „Squid Game”?|Južna Koreja;Japan;Kina;Tajland|Which country does the series “Squid Game” come from?|South Korea;Japan;China;Thailand|Squid Game|South Korea||
+classic-quiz|2|Koji je auto vremeplov u „Povratku u budućnost”?|DeLorean;Ford Mustang;Cadillac;Corvette|Which car is the time machine in “Back to the Future”?|=|DeLorean time machine|DeLorean||
+classic-quiz|2|Koja je riba Nemo?|Klaun;Zlatna ribica;Kirurg;Piranha|What kind of fish is Nemo?|Clownfish;Goldfish;Surgeonfish;Piranha|Finding Nemo|clownfish||
+classic-quiz|2|Kamo obitelj odlazi za Božić bez Kevina u „Sam u kući”?|U Pariz;U London;Na Floridu;U Rim|Where does the family go for Christmas without Kevin in “Home Alone”?|Paris;London;Florida;Rome|Home Alone|Paris||
+classic-quiz|3|Tko je režirao film „Barbie” iz 2023.?|Greta Gerwig;Sofia Coppola;Chloé Zhao;Patty Jenkins|Who directed the 2023 film “Barbie”?|=|Barbie (film)|Greta Gerwig||
+classic-quiz|2|Tko glumi Mr. Beana?|Rowan Atkinson;John Cleese;Hugh Laurie;Stephen Fry|Who plays Mr. Bean?|=|Mr. Bean|Rowan Atkinson||
+classic-quiz|2|U kojem je dijelu Londona stan braće Trotter iz „Mućki”?|Peckham;Brixton;Camden;Soho|Which part of London do the Trotters of “Only Fools and Horses” live in?|=|Only Fools and Horses|Peckham||
+classic-quiz|3|Koji je prvi film na stranom jeziku koji je dobio Oscara za najbolji film?|Parazit;Roma;Tigar i zmaj;Život je lijep|Which was the first film not in English to win Best Picture?|Parasite;Roma;Crouching Tiger, Hidden Dragon;Life Is Beautiful|Parasite (2019 film)|first (non-English|film not in English)||
+classic-quiz|2|Iz koje je zemlje izumitelj Rubikove kocke?|Mađarska;Poljska;Češka;Rumunjska|Which country is the inventor of the Rubik's Cube from?|Hungary;Poland;Czechia;Romania|Rubik's Cube|Hungarian||
+classic-quiz|3|Tko je izmislio Tetris?|Aleksej Pažitnov;Shigeru Miyamoto;Garri Kasparov;Hideo Kojima|Who created Tetris?|Alexey Pajitnov;Shigeru Miyamoto;Garry Kasparov;Hideo Kojima|Tetris|Alexey Pajitnov||
+classic-quiz|3|Koja je životinja na prvom videu na YouTubeu, „Me at the zoo”?|Slon;Žirafa;Majmun;Lav|Which animal is in the first YouTube video, “Me at the zoo”?|Elephant;Giraffe;Monkey;Lion|Me at the zoo|elephant||
+classic-quiz|2|U kojoj su državi nastali emojiji kakve danas znamo?|Japan;SAD;Južna Koreja;Finska|In which country did emoji as we know them originate?|Japan;USA;South Korea;Finland|Emoji|Japan||
+classic-quiz|2|U kojem se gradu trči Alka?|Sinj;Knin;Imotski;Trilj|In which town is the Alka tournament held?|=|Sinjska alka|Sinj||
+classic-quiz|3|Koji se istarski gradić zove najmanjim gradom na svijetu?|Hum;Grožnjan;Motovun;Roč|Which Istrian town is called the smallest in the world?|=|Hum, Croatia|smallest||
+classic-quiz|2|U kojoj špilji kraj Visa more svijetli plavo?|U Modroj špilji;U Baraćevoj špilji;U Postojnskoj jami;U Cerovačkoj špilji|Which cave near Vis glows blue?|Blue Cave;Barać Cave;Postojna Cave;Cerovac Caves|Blue Grotto (Biševo)|(blue|Biševo)||
+classic-quiz|2|Koji grad glumi Kraljev grudobran u „Igri prijestolja”?|Dubrovnik;Split;Šibenik;Zadar|Which city plays King's Landing in “Game of Thrones”?|=|Dubrovnik|King's Landing||
+sport-quiz|2|Kojim se plesom Novozelanđani zagrijavaju prije utakmice ragbija?|Haka;Samba;Hula;Capoeira|Which dance do New Zealand's rugby players perform before a match?|=|Haka|All Blacks||
+sport-quiz|2|Koji je najbolji mogući rezultat u kuglanju s deset čunjeva?|300;200;100;250|What is a perfect score in ten-pin bowling?|=|Perfect game (bowling)|300||
+sport-quiz|2|Koja dva sporta čine biatlon?|Skijaško trčanje i streljaštvo;Plivanje i trčanje;Skijaški skokovi i trčanje;Biciklizam i veslanje|Which two sports make up the biathlon?|Cross-country skiing and shooting;Swimming and running;Ski jumping and running;Cycling and rowing|Biathlon|rifle shooting||
+sport-quiz|3|U kojoj je disciplini Dick Fosbury 1968. promijenio tehniku?|Skok u vis;Skok u dalj;Skok s motkom;Bacanje koplja|In which event did Dick Fosbury change the technique in 1968?|High jump;Long jump;Pole vault;Javelin|Fosbury flop|high jump||
+sport-quiz|3|Gdje su održane prve Zimske olimpijske igre 1924.?|Chamonix;St. Moritz;Innsbruck;Lake Placid|Where were the first Winter Olympics held in 1924?|=|1924 Winter Olympics|Chamonix||
+sport-quiz|2|Iz koje je države šahist Magnus Carlsen?|Norveška;Švedska;Danska;Island|Which country is chess player Magnus Carlsen from?|Norway;Sweden;Denmark;Iceland|Magnus Carlsen|Norwegian||
+sport-quiz|3|Kako su novinari zvali Dražena Petrovića?|Mozart košarke;Leteći Šibenčanin;Kralj trice;Bijeli Jordan|What did journalists call Dražen Petrović?|Mozart of basketball;The Flying Šibenik;King of threes;White Jordan|Dražen Petrović|Mozart||
+sport-quiz|3|Tko je prvi istrčao maraton ispod dva sata, u Beču 2019.?|Eliud Kipchoge;Mo Farah;Haile Gebrselassie;Kenenisa Bekele|Who first ran a marathon distance under two hours, in Vienna in 2019?|=|Eliud Kipchoge|Vienna|Zbog posebnih uvjeta nije se računalo kao rekord.|Because of the special conditions it did not count as a record.
+music-quiz|2|Iz koje države dolazi Rihanna?|Barbados;Jamajka;Kuba;Bahami|Which country is Rihanna from?|Barbados;Jamaica;Cuba;Bahamas|Rihanna|Barbadian||
+music-quiz|2|Iz koje države dolazi Björk?|Island;Norveška;Finska;Danska|Which country is Björk from?|Iceland;Norway;Finland;Denmark|Björk|Icelandic||
+music-quiz|2|Kako se zovu posvađana braća iz grupe Oasis?|Gallagher;Gibb;Jackson;Young|What is the surname of the quarrelling brothers from Oasis?|=|Oasis (band)|Gallagher||
+music-quiz|2|Koja je grupa poznata po robotskim kacigama?|Daft Punk;Gorillaz;Kraftwerk;Muse|Which duo is known for robot helmets?|=|Daft Punk|helmets||
+music-quiz|3|Koja je pjevačica 1988. pobijedila na Euroviziji za Švicarsku?|Céline Dion;Lara Fabian;Mireille Mathieu;Patricia Kaas|Which singer won Eurovision for Switzerland in 1988?|=|Céline Dion|1988||
+music-quiz|2|S čime je Severina 2006. nastupila na Euroviziji?|Moja štikla;Virujen u te;Djevojka sa sela;Dobrodošao u klub|What did Severina perform at Eurovision 2006?|=|Moja štikla|2006||
+music-quiz|2|Tko izvodi „Despacito”?|Luis Fonsi;Enrique Iglesias;Ricky Martin;Juanes|Who performs “Despacito”?|=|Despacito|Luis Fonsi||
+music-quiz|2|Što su naslovi albuma „19”, „21” i „25” pjevačice Adele?|Njezine godine;Kućni brojevi;Broj pjesama;Dani u studiju|What are the titles of Adele's albums “19”, “21” and “25”?|Her age;House numbers;Number of songs;Days in the studio|Adele|age||
+music-quiz|2|Tko izvodi „The Final Countdown”?|Europe;Asia;Scorpions;Toto|Who performs “The Final Countdown”?|=|The Final Countdown (song)|Europe|Grupa je iz Švedske.|The band is from Sweden.
+music-quiz|3|Koji se instrument svira bez dodirivanja?|Teremin;Harmonij;Melodika;Cimbal|Which instrument is played without touching it?|Theremin;Harmonium;Melodica;Cimbalom|Theremin|without (any )?physical contact||
+music-quiz|3|U kojem je talijanskom gradu Stradivari radio violine?|Cremona;Venecija;Firenca;Milano|In which Italian city did Stradivari make his violins?|Cremona;Venice;Florence;Milan|Antonio Stradivari|Cremona||
+music-quiz|2|Uz koje otočje vežemo ukulele?|Havaje;Maldive;Kanare;Azore|Which islands is the ukulele associated with?|Hawaii;Maldives;Canary Islands;Azores|Ukulele|Hawaii||
+music-quiz|2|Koliko je djevojaka bilo u izvornom sastavu Spice Girls?|5;4;3;6|How many members did the original Spice Girls have?|=|Spice Girls|Geri||
+music-quiz|2|Pravo ime kojeg je repera Marshall Mathers?|Eminem;50 Cent;Snoop Dogg;Jay-Z|Which rapper's real name is Marshall Mathers?|=|Eminem|Marshall||
+music-quiz|3|Tko je skladao „Bolero”?|Maurice Ravel;Claude Debussy;Georges Bizet;Erik Satie|Who composed “Boléro”?|=|Boléro|Ravel||
+music-quiz|2|Čiji je logotip crveni jezik?|The Rolling Stones;Kiss;Aerosmith;Queen|Whose logo is a red tongue?|=|The Rolling Stones|tongue||
+music-quiz|2|Odakle dolazi Shakira?|Iz Kolumbije;Iz Brazila;Iz Meksika;Iz Španjolske|Where is Shakira from?|Colombia;Brazil;Mexico;Spain|Shakira|Colombian||
+duel|2|Na kojem je kontinentu Južni pol?|Antarktika;Južna Amerika;Australija;Afrika|On which continent is the South Pole?|Antarctica;South America;Australia;Africa|South Pole|Antarctica||
+duel|2|Tko glumi Jacka u „Piratima s Kariba”?|Johnny Depp;Orlando Bloom;Brad Pitt;Tom Cruise|Who plays Jack Sparrow in “Pirates of the Caribbean”?|=|Jack Sparrow|Johnny Depp||
+duel|2|Koji grad ima kanale i Most uzdaha?|Venecija;Amsterdam;Bruges;Sankt Peterburg|Which city has the Bridge of Sighs over a canal?|Venice;Amsterdam;Bruges;Saint Petersburg|Bridge of Sighs|Venice||
+duel|2|Koliko je karata u špilu bez jokera?|52;48;54;56|How many cards are in a deck without jokers?|=|Standard 52-card deck|52||
+duel|2|Glavni sastojak kimchija?|Kineski kupus;Riža;Tofu;Riba|The main ingredient of kimchi?|Napa cabbage;Rice;Tofu;Fish|Kimchi|napa cabbage||
+duel|2|Iz koje bajke dolazi staklena cipelica?|Pepeljuga;Snjeguljica;Trnoružica;Matovilka|Which fairy tale has the glass slipper?|Cinderella;Snow White;Sleeping Beauty;Rapunzel|Cinderella|slipper||
+duel|2|Koji datum postoji samo u prijestupnoj godini?|29. veljače;31. prosinca;30. veljače;31. lipnja|Which day comes only in leap years?|29 February;31 December;30 February;31 June|February 29|leap||
+duel|2|Tko živi u ananasu na dnu mora?|Spužva Bob;Patrick;Nemo;Ariel|Who lives in a pineapple under the sea?|SpongeBob;Patrick;Nemo;Ariel|SpongeBob SquarePants (character)|pineapple||
+elimination|2|Koja zemlja je domovina suma?|Japan;Kina;Mongolija;Koreja|Which country does sumo come from?|Japan;China;Mongolia;Korea|Sumo|Japan||
+elimination|2|Koji je lik Supermanov alter ego?|Clark Kent;Bruce Wayne;Peter Parker;Tony Stark|What is Superman's alter ego?|=|Superman|Clark Kent||
+elimination|2|Od čega se pravi sake?|Riže;Ječma;Trešnje;Krumpira|What is sake made from?|Rice;Barley;Cherries;Potatoes|Sake|rice||
+elimination|2|Koji grad ima podzemnu zvanu „Tube”?|London;Pariz;New York;Berlin|Which city's underground is called the “Tube”?|London;Paris;New York;Berlin|London Underground|Tube||
+elimination|2|Koju životinju predstavlja Pumba?|Bradavičastu svinju;Tvora;Mungosa;Vepra|What animal is Pumbaa?|Warthog;Skunk;Mongoose;Boar|Timon and Pumbaa|warthog||
+elimination|2|Koliko kontinenata predstavljaju olimpijski krugovi?|5;6;7;4|How many inhabited continents do the Olympic rings stand for?|=|Olympic symbols|five||
+finale|1|Tko se vozi na saonicama koje vuku sobovi?|Djed Božićnjak;Sveti Nikola;Krampus;Vještica Befana|Who drives a sleigh with reindeer?|Santa Claus;Saint Nicholas;Krampus;Befana|Santa Claus|reindeer||
+finale|1|Boja sretnog donjeg rublja za Novu godinu u Italiji?|Crvena;Bijela;Plava;Crna|The colour of lucky New Year underwear in Italy?|Red;White;Blue;Black|New Year's Eve|red underwear||
+finale|1|Iz koje francuske pokrajine dolazi šampanjac?|Champagne;Bordeaux;Provansa;Alzas|Which French region does champagne come from?|Champagne;Bordeaux;Provence;Alsace|Champagne|Champagne wine region||
+finale|1|Boja nosa soba Rudolfa?|Crvena;Crna;Žuta;Plava|The colour of Rudolph the reindeer's nose?|Red;Black;Yellow;Blue|Rudolph the Red-Nosed Reindeer|red||
+finale|1|Koliko sekundi ima deset minuta?|600;1000;100;360|How many seconds are in ten minutes?|=|Minute|60 seconds||
+finale|1|Kako se zove Shrekova žena?|Fiona;Aurora;Ariel;Belle|What is Shrek's wife called?|=|Princess Fiona|Shrek||
+finale|1|Koja zemlja ima tulipane, klompe i vjetrenjače?|Nizozemska;Danska;Belgija;Njemačka|Which country is known for clogs, tulips and windmills?|Netherlands;Denmark;Belgium;Germany|Clog|Netherlands||
+finale|1|Čiji je pas Snoopy?|Charlieja Browna;Tintina;Garfielda;Popaja|Whose dog is Snoopy?|Charlie Brown's;Tintin's;Garfield's;Popeye's|Snoopy|Charlie Brown||
+finale|1|Koja je životinja Winnie Pooh?|Medvjed;Tigar;Prasac;Magarac|What animal is Winnie-the-Pooh?|Bear;Tiger;Piglet;Donkey|Winnie-the-Pooh|bear||
+finale|1|U kojem je gradu Big Ben?|London;Dublin;Edinburgh;New York|In which city is Big Ben?|=|Big Ben|London||
+true-false|2|Sunce je po sastavu uglavnom vodik i helij.|Točno|The Sun is mostly hydrogen and helium.|True|Sun|hydrogen||
+true-false|2|Vikinzi su nosili šljemove s rogovima.|Netočno|Vikings wore horned helmets.|False|Horned helmet|Viking||
+true-false|2|Krokodil ne može isplaziti jezik.|Točno|A crocodile cannot stick out its tongue.|True|Crocodile|tongue||
+true-false|3|Mačke ne osjećaju slatko.|Točno|Cats cannot taste sweetness.|True|Cat|sweet||
+true-false|2|Einstein je kao dijete pao iz matematike.|Netočno|Einstein failed maths as a child.|False|Albert Einstein|(failed|calculus)||
+true-false|2|U Zagrebu je jedna od najkraćih uspinjača na svijetu.|Točno|Zagreb has one of the shortest funiculars in the world.|True|Zagreb Funicular|short|Duga je samo 66 metara.|It is only 66 metres long.
+true-false|2|Dalmatinci se rađaju bez točkica.|Točno|Dalmatian puppies are born without spots.|True|Dalmatian dog|born||
+guess-year||Koje je godine otvoren Pelješki most?|2022;1950;2030|In which year did the Pelješac Bridge open?|=|Pelješac Bridge|2022||
+guess-year||Koje je godine objavljena pjesma „Last Christmas”?|1984;1950;2030|In which year was the song “Last Christmas” released?|=|Last Christmas|1984||
+guess-year||Koje je godine nastala Rubikova kocka?|1974;1950;2030|In which year was the Rubik's Cube invented?|=|Rubik's Cube|1974||
+guess-year||Koje je godine prikazana prva epizoda „Prijatelja”?|1994;1950;2030|In which year did the first episode of “Friends” air?|=|Friends|September 22, 1994||
+guess-year||Koje je godine prikazana prva epizoda „Igre prijestolja”?|2011;1950;2030|In which year did the first episode of “Game of Thrones” air?|=|Game of Thrones|2011||
+guess-year||Koje je godine pokrenut WhatsApp?|2009;1950;2030|In which year was WhatsApp launched?|=|WhatsApp|2009||
+guess-year||Koje je godine potonuo švedski brod Vasa?|1628;1400;1900|In which year did the Swedish ship Vasa sink?|=|Vasa (ship)|1628||
+guess-year||Koje je godine izbio veliki požar u Londonu?|1666;1400;2030|In which year was the Great Fire of London?|=|Great Fire of London|1666||
+guess-year||Koje je godine otvoren tunel ispod La Manchea?|1994;1900;2030|In which year did the Channel Tunnel open?|=|Channel Tunnel|1994||
+guess-year||Koje je godine osnovan LEGO?|1932;1850;2030|In which year was LEGO founded?|=|The Lego Group|1932||

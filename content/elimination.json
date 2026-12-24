@@ -702,6 +702,171 @@
       ],
       "funFact": null,
       "level": 2
+    },
+    {
+      "id": "el-052",
+      "prompt": "U kojoj je državi Transilvanija?",
+      "image": null,
+      "answer": "Rumunjska",
+      "accepted": null,
+      "options": [
+        "Rumunjska",
+        "Mađarska",
+        "Bugarska",
+        "Slovačka"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-053",
+      "prompt": "Koja je životinja na logotipu Lacostea?",
+      "image": null,
+      "answer": "Krokodil",
+      "accepted": null,
+      "options": [
+        "Flamingo",
+        "Krokodil",
+        "Gušter",
+        "Konj"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-054",
+      "prompt": "Koja je najveća država po broju stanovnika?",
+      "image": null,
+      "answer": "Indija",
+      "accepted": null,
+      "options": [
+        "SAD",
+        "Indonezija",
+        "Indija",
+        "Kina"
+      ],
+      "funFact": "Kinu je prestigla 2023.",
+      "level": 2
+    },
+    {
+      "id": "el-055",
+      "prompt": "Kako se zove Shrekov brbljavi prijatelj?",
+      "image": null,
+      "answer": "Magarac",
+      "accepted": null,
+      "options": [
+        "Mačak u čizmama",
+        "Pinokio",
+        "Medenjak",
+        "Magarac"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-056",
+      "prompt": "Koji sport igra LeBron James?",
+      "image": null,
+      "answer": "Košarku",
+      "accepted": null,
+      "options": [
+        "Košarku",
+        "Bejzbol",
+        "Američki nogomet",
+        "Hokej"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-057",
+      "prompt": "Koja zemlja je domovina suma?",
+      "image": null,
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "Koreja",
+        "Japan",
+        "Kina",
+        "Mongolija"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-058",
+      "prompt": "Koji je lik Supermanov alter ego?",
+      "image": null,
+      "answer": "Clark Kent",
+      "accepted": null,
+      "options": [
+        "Peter Parker",
+        "Tony Stark",
+        "Clark Kent",
+        "Bruce Wayne"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-059",
+      "prompt": "Od čega se pravi sake?",
+      "image": null,
+      "answer": "Riže",
+      "accepted": null,
+      "options": [
+        "Ječma",
+        "Trešnje",
+        "Krumpira",
+        "Riže"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-060",
+      "prompt": "Koji grad ima podzemnu zvanu „Tube”?",
+      "image": null,
+      "answer": "London",
+      "accepted": null,
+      "options": [
+        "London",
+        "Pariz",
+        "New York",
+        "Berlin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-061",
+      "prompt": "Koju životinju predstavlja Pumba?",
+      "image": null,
+      "answer": "Bradavičastu svinju",
+      "accepted": null,
+      "options": [
+        "Vepra",
+        "Bradavičastu svinju",
+        "Tvora",
+        "Mungosa"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-062",
+      "prompt": "Koliko kontinenata predstavljaju olimpijski krugovi?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "7",
+        "4",
+        "5",
+        "6"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

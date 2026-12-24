@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react'
+import { DICE, GUESTS, OBJECTS, type Mood } from './objects'
 
 // Marks are drawn in a 48 x 48 box with currentColor. Keys are game ids (with the game's own colour) and quiz category names.
 const ART: Record<string, [color: string, mark: ReactNode]> = {
@@ -146,8 +147,8 @@ function markOf(id: string, group: string): ReactNode {
   return ART[id]?.[1] ?? MARKS[id] ?? (ART[group] ?? ART.quiz)[1]
 }
 
-// Every game in the box, in a fixed order: a game's place in this list decides its colour and how its character looks,
-// so no two characters are the same. A game that is not listed yet gets its looks from its name.
+// Every game in the box, in a fixed order: a game's place in this list decides its colour.
+// A game that is not listed yet gets its colour from its name.
 const GAMES = [
   'classic-quiz', 'bluff', 'flags', 'bad-movie-descriptions', 'music-quiz', 'science-quiz', 'sport-quiz', 'history-quiz',
   'draw', 'map-world', 'impostor', 'who-sings', 'estimate', 'meme-caption', 'explain', 'true-false',
@@ -164,25 +165,22 @@ const GAMES = [
 const PALETTE = ['#e5322d', '#7a3ff2', '#0a8fd6', '#e8590c', '#00a36c', '#e0218a', '#ffc21a', '#2643e9', '#0e9488', '#8b5a2b', '#ff3d5a', '#3b3350']
 const LIGHT = ['#ffc21a'] // light enough that what sits on it is ink rather than white
 
-type Look = { color: string; ink: boolean; body: number; eyes: number; hat: number; mark: ReactNode }
-
-/** How a game looks everywhere: its colour and mark on tiles, and the body, eyes and headgear of its character. */
 const SHELVES: Record<string, string> = {
   'General knowledge': 'Opće znanje', Geography: 'Geografija', History: 'Povijest', 'Film & TV': 'Film i serije', Music: 'Glazba',
   'Science & nature': 'Znanost i priroda', Pictures: 'Slike', Logic: 'Logika', 'Internet & words': 'Internet i riječi',
 }
 
-export function art(id: string, group = ''): Look {
+/** A game's colour, whether ink goes on it, and its mark. */
+export function art(id: string, group = ''): { color: string; ink: boolean; mark: ReactNode } {
   id = SHELVES[id] ?? id
   group = SHELVES[group] ?? group
   const listed = GAMES.indexOf(id)
   const i = listed >= 0 ? listed : [...id].reduce((sum, ch) => sum * 31 + ch.charCodeAt(0), 7) % 997
-  const row = Math.floor(i / 8)
   const color = ART[id]?.[0] ?? PALETTE[i % PALETTE.length]
-  return { color, ink: LIGHT.includes(color), body: i % 8, eyes: (i * 3 + row) % 4, hat: (i * 5 + row) % 8, mark: markOf(id, group) }
+  return { color, ink: LIGHT.includes(color), mark: markOf(id, group) }
 }
 
-/** Inline style that hands a game's colour (--c) and what goes on it (--on) to a tile, a badge or the character. */
+/** Inline style that hands a game's colour (--c) and what goes on it (--on) to a tile or a badge. */
 export const tint = (id: string, group = '') => {
   const { color, ink } = art(id, group)
   return { '--c': color, '--on': ink ? '#17130f' : '#fff', '--drop': ink ? '#fff8' : undefined } as CSSProperties
@@ -197,88 +195,38 @@ export function Mark({ of, group }: { of: string; group?: string }) {
 }
 
 const INK = '#17130f'
-// Eight bodies in a 200 x 200 box; the top is left free for headgear.
-const BODIES = [
-  'M100 40c44 0 72 30 72 74s-26 70-72 70-72-26-72-70 28-74 72-74z',
-  'M54 42h92a26 26 0 0 1 26 26v90a26 26 0 0 1-26 26H54a26 26 0 0 1-26-26V68a26 26 0 0 1 26-26z',
-  'M28 184v-72a72 72 0 0 1 144 0v72l-24-16-24 16-24-16-24 16-24-16z',
-  'M100 36c36 0 60 42 60 86s-24 62-60 62-60-18-60-62 24-86 60-86z',
-  'M30 110c0-42 32-68 70-68s70 26 70 68c6 42-24 74-70 74s-76-32-70-74z',
-  'M100 38c10 0 18 6 24 16l48 94c10 20-4 36-24 36H52c-20 0-34-16-24-36l48-94c6-10 14-16 24-16z',
-  'M100 40l60 32v70l-60 42-60-42V72z',
-  'M58 184a40 40 0 0 1-14-76 46 46 0 0 1 88-22 40 40 0 0 1 28 74c-6 14-18 24-34 24z',
-]
-// Eyes: centre x, centre y, radius of the white. The pupil is drawn inside and wanders.
-const EYES: [number, number, number][][] = [
-  [[78, 100, 16], [122, 100, 16]],
-  [[84, 102, 11], [116, 102, 11]],
-  [[100, 100, 24]],
-  [[76, 98, 18], [124, 104, 12]],
-]
-// Headgear, drawn over the top of the body.
-const HATS: ReactNode[] = [
-  null,
-  <><path d="M62 52c8-26 68-26 76 0z" fill={INK} /><path d="M58 54h100" stroke={INK} strokeWidth="9" strokeLinecap="round" /></>,
-  <><path d="M100 44V20" stroke={INK} strokeWidth="6" strokeLinecap="round" /><circle cx="100" cy="14" r="10" fill="#f7b500" stroke={INK} strokeWidth="5" /></>,
-  <><path d="M72 46h56l-6-34H78z" fill={INK} /><path d="M58 46h84" stroke={INK} strokeWidth="9" strokeLinecap="round" /><path d="M77 34h46" stroke="#f7b500" strokeWidth="6" /></>,
-  <path d="M84 46c-6-18 4-30 10-34 0 10 6 12 8 20 4-10 12-14 18-14-4 10 2 18-6 28z" fill={INK} />,
-  <><path d="M62 60L54 24l24 22z" fill={INK} /><path d="M138 60l8-36-24 22z" fill={INK} /></>,
-  <><path d="M70 30l30 14 30-14v26l-30-12-30 12z" fill="#f7b500" stroke={INK} strokeWidth="5" strokeLinejoin="round" /><circle cx="100" cy="44" r="7" fill={INK} /></>,
-  <><ellipse cx="96" cy="42" rx="40" ry="14" fill={INK} /><path d="M118 32l14-14" stroke={INK} strokeWidth="6" strokeLinecap="round" /></>,
-]
-
-/**
- * The character of a game. Every game has its own: one of eight bodies, four sets of eyes and eight kinds of headgear,
- * in the game's colour, holding a sign with the game's mark. It looks around while the clock runs, gets nervous in
- * the last seconds and laughs when the answer is revealed.
- */
-export function Buddy({ of, group, mood }: { of: string; group?: string; mood?: 'low' | 'reveal' }) {
-  const { body, eyes, hat, mark } = art(of, group)
-  return <Figure className={`buddy ${mood ?? ''}`} style={tint(of, group)} body={body} eyes={eyes} hat={hat} sign={mark} />
-}
-
-export const AVATARS = 12
-
-/** A player's face: the same parts as the game characters, in the player's own colour and without a sign. */
-export function Face({ avatar, color, photo }: { avatar: number; color: string; photo?: string | null }) {
-  // The player's own picture, in a ring of their colour.
-  if (photo) return <img className="buddy face photo" style={{ '--c': color } as CSSProperties} src={photo} alt="" />
+/** A sticker: everything in it has the ink outline unless it says otherwise. */
+function Drawing({ className, children }: { className: string; children: ReactNode }) {
   return (
-    <Figure
-      className="buddy face"
-      style={{ '--c': color } as CSSProperties}
-      body={avatar % 8}
-      eyes={(avatar * 3 + 1) % 4}
-      hat={(avatar * 5 + 2 + Math.floor(avatar / 8) * 3) % 8}
-    />
+    <svg className={className} viewBox="0 0 200 200" aria-hidden>
+      <g fill="none" stroke={INK} strokeWidth="8" strokeLinejoin="round" strokeLinecap="round">
+        {children}
+      </g>
+    </svg>
   )
 }
 
-function Figure({ className, style, body, eyes, hat, sign }: { className: string; style: CSSProperties; body: number; eyes: number; hat: number; sign?: ReactNode }) {
+/** The object of a game (objects.tsx). It shivers in the last seconds and hops when the answer is revealed. */
+export function Buddy({ of, mood }: { of: string; mood?: 'low' | 'reveal' }) {
+  return <Drawing className={`buddy ${mood ?? ''}`}>{OBJECTS[of] ?? DICE}</Drawing>
+}
+
+/** A player: something from the party in a badge of the player's colour, its top peeking over the edge; or their own picture. */
+export function Face({ avatar, color, photo, mood }: { avatar: number; color: string; photo?: string | null; mood?: Mood }) {
+  // The player's own picture, in a ring of their colour.
+  if (photo) return <img className="buddy face photo" style={{ '--c': color } as CSSProperties} src={photo} alt="" />
   return (
-    <svg className={className} style={style} viewBox="0 0 200 200" aria-hidden>
-      <path className="skin" d={BODIES[body]} strokeLinejoin="round" />
-      {HATS[hat]}
-      {EYES[eyes].map(([x, y, r], i) => (
-        <g key={i}>
-          <circle cx={x} cy={y} r={r} fill="#fff" />
-          <circle className="pupil" cx={x} cy={y} r={r * 0.45} fill={INK} />
-          <path className="brow" d={`M${x - r} ${y - r - 6}l${r * 2} ${i ? -8 : 8}`} stroke={INK} strokeWidth="6" strokeLinecap="round" />
-        </g>
-      ))}
-      <path className="m-calm" d="M86 138q14 12 28 0" fill="none" stroke={INK} strokeWidth="6" strokeLinecap="round" />
-      <circle className="m-low" cx="100" cy="142" r="9" fill={INK} />
-      <path className="m-win" d="M76 132q24 34 48 0z" fill={INK} />
-      {/* The sign a game's character holds up: the game's mark. */}
-      {sign && (
-        <g className="sign" transform="translate(138 8)">
-          <rect x="0" y="0" width="58" height="58" rx="14" fill={INK} stroke="#fff" strokeWidth="5" />
-          <svg x="11" y="11" width="36" height="36" viewBox="0 0 48 48" color="#fff">
-            {sign}
-          </svg>
-        </g>
-      )}
-    </svg>
+    <Drawing className="buddy face">
+      <circle cx="100" cy="104" r="88" fill={color} />
+      {/* The same shape in every badge, so it does not matter which of them the id finds. */}
+      <clipPath id="badge">
+        <path d="M-20 104V-30H220V104H188A88 88 0 0 1 12 104z" />
+      </clipPath>
+      <g clipPath="url(#badge)">
+        <g transform="translate(4 16) scale(.96)">{GUESTS[avatar % GUESTS.length][1](mood)}</g>
+      </g>
+      <path d="M12 104a88 88 0 0 0 176 0" />
+    </Drawing>
   )
 }
 

@@ -746,6 +746,876 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "cq-054",
+      "prompt": "In which city is the Prado museum?",
+      "image": null,
+      "answer": "Madrid",
+      "accepted": null,
+      "options": [
+        "Madrid",
+        "Barcelona",
+        "Lisbon",
+        "Seville"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-055",
+      "prompt": "How many stars are on the flag of the European Union?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "10",
+        "12",
+        "15",
+        "27"
+      ],
+      "funFact": "The number has nothing to do with the member states: twelve stands for completeness.",
+      "level": 3
+    },
+    {
+      "id": "cq-056",
+      "prompt": "Which animal is on the Ferrari logo?",
+      "image": null,
+      "answer": "Horse",
+      "accepted": null,
+      "options": [
+        "Lion",
+        "Jaguar",
+        "Horse",
+        "Bull"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-057",
+      "prompt": "Which city lies on two continents?",
+      "image": null,
+      "answer": "Istanbul",
+      "accepted": null,
+      "options": [
+        "Cairo",
+        "Athens",
+        "Tbilisi",
+        "Istanbul"
+      ],
+      "funFact": "The Bosphorus splits it into a European and an Asian side.",
+      "level": 3
+    },
+    {
+      "id": "cq-058",
+      "prompt": "Who created Sherlock Holmes?",
+      "image": null,
+      "answer": "Arthur Conan Doyle",
+      "accepted": null,
+      "options": [
+        "Arthur Conan Doyle",
+        "Agatha Christie",
+        "Edgar Allan Poe",
+        "Ian Fleming"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-059",
+      "prompt": "How many people play at one table in contract bridge?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "6",
+        "4",
+        "2",
+        "3"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cq-060",
+      "prompt": "In which country was paper invented?",
+      "image": null,
+      "answer": "China",
+      "accepted": null,
+      "options": [
+        "India",
+        "Greece",
+        "China",
+        "Egypt"
+      ],
+      "funFact": "It is credited to the court official Cai Lun, around the year 105.",
+      "level": 2
+    },
+    {
+      "id": "cq-061",
+      "prompt": "In which country was IKEA founded?",
+      "image": null,
+      "answer": "Sweden",
+      "accepted": null,
+      "options": [
+        "Denmark",
+        "Norway",
+        "Finland",
+        "Sweden"
+      ],
+      "funFact": "The name is made of the founder's initials and the farm and village where he grew up.",
+      "level": 2
+    },
+    {
+      "id": "cq-062",
+      "prompt": "How many countries border Croatia?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "funFact": "Slovenia, Hungary, Serbia, Bosnia and Herzegovina and Montenegro.",
+      "level": 3
+    },
+    {
+      "id": "cq-063",
+      "prompt": "Which continent is the most densely populated?",
+      "image": null,
+      "answer": "Asia",
+      "accepted": null,
+      "options": [
+        "North America",
+        "Asia",
+        "Europe",
+        "Africa"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-064",
+      "prompt": "Which cheese goes into a classic tiramisu?",
+      "image": null,
+      "answer": "Mascarpone",
+      "accepted": null,
+      "options": [
+        "Mozzarella",
+        "Feta",
+        "Mascarpone",
+        "Ricotta"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-065",
+      "prompt": "What is the fear of spiders called?",
+      "image": null,
+      "answer": "Arachnophobia",
+      "accepted": null,
+      "options": [
+        "Claustrophobia",
+        "Acrophobia",
+        "Ophidiophobia",
+        "Arachnophobia"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-066",
+      "prompt": "Which company made the first iPhone?",
+      "image": null,
+      "answer": "Apple",
+      "accepted": null,
+      "options": [
+        "Apple",
+        "Nokia",
+        "Samsung",
+        "BlackBerry"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-067",
+      "prompt": "What is the main ingredient of Japanese miso?",
+      "image": null,
+      "answer": "Soybeans",
+      "accepted": null,
+      "options": [
+        "Fish",
+        "Soybeans",
+        "Rice",
+        "Seaweed"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-068",
+      "prompt": "Which river flows through Vienna, Budapest and Belgrade?",
+      "image": null,
+      "answer": "Danube",
+      "accepted": null,
+      "options": [
+        "Rhine",
+        "Drava",
+        "Danube",
+        "Sava"
+      ],
+      "funFact": "It passes through ten countries, more than any other river.",
+      "level": 2
+    },
+    {
+      "id": "cq-069",
+      "prompt": "Who painted “The Scream”?",
+      "image": null,
+      "answer": "Edvard Munch",
+      "accepted": null,
+      "options": [
+        "Gustav Klimt",
+        "Vincent van Gogh",
+        "Egon Schiele",
+        "Edvard Munch"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-070",
+      "prompt": "How many full days did the first non-stop balloon flight around the world take in 1999?",
+      "image": null,
+      "answer": "19",
+      "accepted": null,
+      "options": [
+        "19",
+        "80",
+        "7",
+        "45"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-071",
+      "prompt": "Which colour do you get by mixing blue and yellow paint?",
+      "image": null,
+      "answer": "Green",
+      "accepted": null,
+      "options": [
+        "Brown",
+        "Green",
+        "Purple",
+        "Orange"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cq-072",
+      "prompt": "Which country gave the Statue of Liberty to the USA?",
+      "image": null,
+      "answer": "France",
+      "accepted": null,
+      "options": [
+        "Italy",
+        "Spain",
+        "France",
+        "United Kingdom"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-073",
+      "prompt": "Which film won Best Picture at the 2026 Oscars?",
+      "image": null,
+      "answer": "One Battle After Another",
+      "accepted": null,
+      "options": [
+        "Sinners",
+        "Hamnet",
+        "Marty Supreme",
+        "One Battle After Another"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-074",
+      "prompt": "Who won the Oscar for Best Actor in 2026?",
+      "image": null,
+      "answer": "Michael B. Jordan",
+      "accepted": null,
+      "options": [
+        "Michael B. Jordan",
+        "Timothée Chalamet",
+        "Leonardo DiCaprio",
+        "Ethan Hawke"
+      ],
+      "funFact": "He plays twins in “Sinners”.",
+      "level": 3
+    },
+    {
+      "id": "cq-075",
+      "prompt": "Which film earned the most worldwide in 2026?",
+      "image": null,
+      "answer": "Spider-Man: Brand New Day",
+      "accepted": null,
+      "options": [
+        "Michael",
+        "Spider-Man: Brand New Day",
+        "The Odyssey",
+        "Toy Story 5"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-076",
+      "prompt": "How many astronauts flew around the Moon on Artemis II in 2026?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "3",
+        "7",
+        "4",
+        "2"
+      ],
+      "funFact": "They travelled farther from Earth than anyone before.",
+      "level": 2
+    },
+    {
+      "id": "cq-077",
+      "prompt": "Who won the 2026 Nobel Peace Prize?",
+      "image": null,
+      "answer": "Navi Pillay",
+      "accepted": null,
+      "options": [
+        "Malala Yousafzai",
+        "Greta Thunberg",
+        "Barack Obama",
+        "Navi Pillay"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-078",
+      "prompt": "What do Spaniards eat at midnight on New Year's Eve?",
+      "image": null,
+      "answer": "12 grapes",
+      "accepted": null,
+      "options": [
+        "12 grapes",
+        "12 olives",
+        "A slice of cake",
+        "A spoon of lentils"
+      ],
+      "funFact": "One grape for each stroke of the clock.",
+      "level": 2
+    },
+    {
+      "id": "cq-079",
+      "prompt": "What do the Scots call New Year's Eve?",
+      "image": null,
+      "answer": "Hogmanay",
+      "accepted": null,
+      "options": [
+        "Beltane",
+        "Hogmanay",
+        "Samhain",
+        "Burns Night"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-080",
+      "prompt": "How many months does the Ethiopian calendar have?",
+      "image": null,
+      "answer": "13",
+      "accepted": null,
+      "options": [
+        "10",
+        "14",
+        "13",
+        "12"
+      ],
+      "funFact": "Twelve have 30 days and the thirteenth only five or six.",
+      "level": 3
+    },
+    {
+      "id": "cq-081",
+      "prompt": "Which country is the first to enter the New Year?",
+      "image": null,
+      "answer": "Kiribati",
+      "accepted": null,
+      "options": [
+        "New Zealand",
+        "Japan",
+        "Australia",
+        "Kiribati"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-082",
+      "prompt": "Who is Saint Sylvester's Day, 31 December, named after?",
+      "image": null,
+      "answer": "A pope",
+      "accepted": null,
+      "options": [
+        "A pope",
+        "An emperor",
+        "A poet",
+        "A winemaker"
+      ],
+      "funFact": "Pope Sylvester I died on 31 December 335.",
+      "level": 2
+    },
+    {
+      "id": "cq-083",
+      "prompt": "Which animal's Chinese year starts in February 2027?",
+      "image": null,
+      "answer": "Goat",
+      "accepted": null,
+      "options": [
+        "Dragon",
+        "Goat",
+        "Horse",
+        "Monkey"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-084",
+      "prompt": "On which date does the New Year fall by the Julian calendar?",
+      "image": null,
+      "answer": "14 January",
+      "accepted": null,
+      "options": [
+        "1 February",
+        "25 December",
+        "14 January",
+        "6 January"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-085",
+      "prompt": "How many times do temple bells ring in Japan for the New Year?",
+      "image": null,
+      "answer": "108",
+      "accepted": null,
+      "options": [
+        "12",
+        "100",
+        "365",
+        "108"
+      ],
+      "funFact": "Once for each human desire, by Buddhist belief.",
+      "level": 3
+    },
+    {
+      "id": "cq-086",
+      "prompt": "What do Greeks hide in the New Year's cake, vasilopita?",
+      "image": null,
+      "answer": "A coin",
+      "accepted": null,
+      "options": [
+        "A coin",
+        "A ring",
+        "An almond",
+        "A note"
+      ],
+      "funFact": "Whoever finds it has luck all year.",
+      "level": 3
+    },
+    {
+      "id": "cq-087",
+      "prompt": "Which spirit goes into a mojito?",
+      "image": null,
+      "answer": "Rum",
+      "accepted": null,
+      "options": [
+        "Tequila",
+        "Rum",
+        "Vodka",
+        "Gin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-088",
+      "prompt": "What gives gin its flavour?",
+      "image": null,
+      "answer": "Juniper",
+      "accepted": null,
+      "options": [
+        "Anise",
+        "Hops",
+        "Juniper",
+        "Marjoram"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-089",
+      "prompt": "Which juice is in a Bloody Mary?",
+      "image": null,
+      "answer": "Tomato",
+      "accepted": null,
+      "options": [
+        "Cranberry",
+        "Beetroot",
+        "Orange",
+        "Tomato"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-090",
+      "prompt": "Which nut is in Nutella?",
+      "image": null,
+      "answer": "Hazelnut",
+      "accepted": null,
+      "options": [
+        "Hazelnut",
+        "Almond",
+        "Walnut",
+        "Peanut"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-091",
+      "prompt": "Which plant does vanilla come from?",
+      "image": null,
+      "answer": "Orchid",
+      "accepted": null,
+      "options": [
+        "Grass",
+        "Orchid",
+        "Palm",
+        "Cactus"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-092",
+      "prompt": "Which fish does real black caviar come from?",
+      "image": null,
+      "answer": "Sturgeon",
+      "accepted": null,
+      "options": [
+        "Tuna",
+        "Carp",
+        "Sturgeon",
+        "Salmon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-093",
+      "prompt": "What is the coffee shop in “Friends” called?",
+      "image": null,
+      "answer": "Central Perk",
+      "accepted": null,
+      "options": [
+        "Monk's Café",
+        "MacLaren's",
+        "Moe's",
+        "Central Perk"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-094",
+      "prompt": "Which town do the Simpsons live in?",
+      "image": null,
+      "answer": "Springfield",
+      "accepted": null,
+      "options": [
+        "Springfield",
+        "Quahog",
+        "South Park",
+        "Shelbyville"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-095",
+      "prompt": "In which city is “Breaking Bad” set?",
+      "image": null,
+      "answer": "Albuquerque",
+      "accepted": null,
+      "options": [
+        "Las Vegas",
+        "Albuquerque",
+        "Phoenix",
+        "El Paso"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-096",
+      "prompt": "Which country does the series “Squid Game” come from?",
+      "image": null,
+      "answer": "South Korea",
+      "accepted": null,
+      "options": [
+        "China",
+        "Thailand",
+        "South Korea",
+        "Japan"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-097",
+      "prompt": "Which car is the time machine in “Back to the Future”?",
+      "image": null,
+      "answer": "DeLorean",
+      "accepted": null,
+      "options": [
+        "Ford Mustang",
+        "Cadillac",
+        "Corvette",
+        "DeLorean"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-098",
+      "prompt": "What kind of fish is Nemo?",
+      "image": null,
+      "answer": "Clownfish",
+      "accepted": null,
+      "options": [
+        "Clownfish",
+        "Goldfish",
+        "Surgeonfish",
+        "Piranha"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-099",
+      "prompt": "Where does the family go for Christmas without Kevin in “Home Alone”?",
+      "image": null,
+      "answer": "Paris",
+      "accepted": null,
+      "options": [
+        "Rome",
+        "Paris",
+        "London",
+        "Florida"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-100",
+      "prompt": "Who directed the 2023 film “Barbie”?",
+      "image": null,
+      "answer": "Greta Gerwig",
+      "accepted": null,
+      "options": [
+        "Chloé Zhao",
+        "Patty Jenkins",
+        "Greta Gerwig",
+        "Sofia Coppola"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-101",
+      "prompt": "Who plays Mr. Bean?",
+      "image": null,
+      "answer": "Rowan Atkinson",
+      "accepted": null,
+      "options": [
+        "John Cleese",
+        "Hugh Laurie",
+        "Stephen Fry",
+        "Rowan Atkinson"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-102",
+      "prompt": "Which part of London do the Trotters of “Only Fools and Horses” live in?",
+      "image": null,
+      "answer": "Peckham",
+      "accepted": null,
+      "options": [
+        "Peckham",
+        "Brixton",
+        "Camden",
+        "Soho"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-103",
+      "prompt": "Which was the first film not in English to win Best Picture?",
+      "image": null,
+      "answer": "Parasite",
+      "accepted": null,
+      "options": [
+        "Life Is Beautiful",
+        "Parasite",
+        "Roma",
+        "Crouching Tiger, Hidden Dragon"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-104",
+      "prompt": "Which country is the inventor of the Rubik's Cube from?",
+      "image": null,
+      "answer": "Hungary",
+      "accepted": null,
+      "options": [
+        "Czechia",
+        "Romania",
+        "Hungary",
+        "Poland"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-105",
+      "prompt": "Who created Tetris?",
+      "image": null,
+      "answer": "Alexey Pajitnov",
+      "accepted": null,
+      "options": [
+        "Shigeru Miyamoto",
+        "Garry Kasparov",
+        "Hideo Kojima",
+        "Alexey Pajitnov"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-106",
+      "prompt": "Which animal is in the first YouTube video, “Me at the zoo”?",
+      "image": null,
+      "answer": "Elephant",
+      "accepted": null,
+      "options": [
+        "Elephant",
+        "Giraffe",
+        "Monkey",
+        "Lion"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-107",
+      "prompt": "In which country did emoji as we know them originate?",
+      "image": null,
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "Finland",
+        "Japan",
+        "USA",
+        "South Korea"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-108",
+      "prompt": "In which town is the Alka tournament held?",
+      "image": null,
+      "answer": "Sinj",
+      "accepted": null,
+      "options": [
+        "Imotski",
+        "Trilj",
+        "Sinj",
+        "Knin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-109",
+      "prompt": "Which Istrian town is called the smallest in the world?",
+      "image": null,
+      "answer": "Hum",
+      "accepted": null,
+      "options": [
+        "Grožnjan",
+        "Motovun",
+        "Roč",
+        "Hum"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-110",
+      "prompt": "Which cave near Vis glows blue?",
+      "image": null,
+      "answer": "Blue Cave",
+      "accepted": null,
+      "options": [
+        "Blue Cave",
+        "Barać Cave",
+        "Postojna Cave",
+        "Cerovac Caves"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-111",
+      "prompt": "Which city plays King's Landing in “Game of Thrones”?",
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": null,
+      "options": [
+        "Zadar",
+        "Dubrovnik",
+        "Split",
+        "Šibenik"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

@@ -648,6 +648,527 @@
       "options": null,
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "cp-065",
+      "prompt": "Koji je glavni grad Maroka?",
+      "image": null,
+      "answer": "Rabat",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-066",
+      "prompt": "Koji je glavni grad Alžira?",
+      "image": null,
+      "answer": "Alžir",
+      "accepted": [
+        "Algiers",
+        "Alger"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-067",
+      "prompt": "Koji je glavni grad Tunisa?",
+      "image": null,
+      "answer": "Tunis",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-068",
+      "prompt": "Koji je glavni grad Libije?",
+      "image": null,
+      "answer": "Tripoli",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-069",
+      "prompt": "Koji je glavni grad Sudana?",
+      "image": null,
+      "answer": "Kartum",
+      "accepted": [
+        "Khartoum"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-070",
+      "prompt": "Koji je glavni grad Somalije?",
+      "image": null,
+      "answer": "Mogadishu",
+      "accepted": [
+        "Mogadiš"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-071",
+      "prompt": "Koji je glavni grad Ugande?",
+      "image": null,
+      "answer": "Kampala",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-072",
+      "prompt": "Koji je glavni grad Ruande?",
+      "image": null,
+      "answer": "Kigali",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-073",
+      "prompt": "Koji je glavni grad Zambije?",
+      "image": null,
+      "answer": "Lusaka",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-074",
+      "prompt": "Koji je glavni grad Zimbabvea?",
+      "image": null,
+      "answer": "Harare",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-075",
+      "prompt": "Koji je glavni grad Angole?",
+      "image": null,
+      "answer": "Luanda",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-076",
+      "prompt": "Koji je glavni grad Mozambika?",
+      "image": null,
+      "answer": "Maputo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-077",
+      "prompt": "Koji je glavni grad Namibije?",
+      "image": null,
+      "answer": "Windhoek",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-078",
+      "prompt": "Koji je glavni grad Bocvane?",
+      "image": null,
+      "answer": "Gaborone",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-079",
+      "prompt": "Koji je glavni grad Madagaskara?",
+      "image": null,
+      "answer": "Antananarivo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-080",
+      "prompt": "Koji je glavni grad Obale Bjelokosti?",
+      "image": null,
+      "answer": "Yamoussoukro",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-081",
+      "prompt": "Koji je glavni grad Malija?",
+      "image": null,
+      "answer": "Bamako",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-082",
+      "prompt": "Koji je glavni grad DR Konga?",
+      "image": null,
+      "answer": "Kinshasa",
+      "accepted": [
+        "Kinšasa"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-083",
+      "prompt": "Koji je glavni grad Iraka?",
+      "image": null,
+      "answer": "Bagdad",
+      "accepted": [
+        "Baghdad"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-084",
+      "prompt": "Koji je glavni grad Sirije?",
+      "image": null,
+      "answer": "Damask",
+      "accepted": [
+        "Damascus"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-085",
+      "prompt": "Koji je glavni grad Katara?",
+      "image": null,
+      "answer": "Doha",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-086",
+      "prompt": "Koji je glavni grad Omana?",
+      "image": null,
+      "answer": "Muskat",
+      "accepted": [
+        "Muscat"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-087",
+      "prompt": "Koji je glavni grad Jemena?",
+      "image": null,
+      "answer": "Sana",
+      "accepted": [
+        "Sanaa"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-088",
+      "prompt": "Koji je glavni grad Afganistana?",
+      "image": null,
+      "answer": "Kabul",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-089",
+      "prompt": "Koji je glavni grad Bangladeša?",
+      "image": null,
+      "answer": "Dhaka",
+      "accepted": [
+        "Daka"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-090",
+      "prompt": "Koji je glavni grad Mjanmara?",
+      "image": null,
+      "answer": "Naypyidaw",
+      "accepted": [
+        "Nay Pyi Taw"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-091",
+      "prompt": "Koji je glavni grad Laosa?",
+      "image": null,
+      "answer": "Vientiane",
+      "accepted": [
+        "Vijentijan"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-092",
+      "prompt": "Koji je glavni grad Kambodže?",
+      "image": null,
+      "answer": "Phnom Penh",
+      "accepted": [
+        "Pnom Pen"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-093",
+      "prompt": "Koji je glavni grad Malezije?",
+      "image": null,
+      "answer": "Kuala Lumpur",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-094",
+      "prompt": "Koji je glavni grad Kirgistana?",
+      "image": null,
+      "answer": "Biškek",
+      "accepted": [
+        "Bishkek"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-095",
+      "prompt": "Koji je glavni grad Turkmenistana?",
+      "image": null,
+      "answer": "Ašgabat",
+      "accepted": [
+        "Ashgabat"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-096",
+      "prompt": "Koji je glavni grad Tadžikistana?",
+      "image": null,
+      "answer": "Dušanbe",
+      "accepted": [
+        "Dushanbe"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-097",
+      "prompt": "Koji je glavni grad Sjeverne Koreje?",
+      "image": null,
+      "answer": "Pjongjang",
+      "accepted": [
+        "Pyongyang"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-099",
+      "prompt": "Koji je glavni grad Fidžija?",
+      "image": null,
+      "answer": "Suva",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-100",
+      "prompt": "Koji je glavni grad Papue Nove Gvineje?",
+      "image": null,
+      "answer": "Port Moresby",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-101",
+      "prompt": "Koji je glavni grad Jamajke?",
+      "image": null,
+      "answer": "Kingston",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-102",
+      "prompt": "Koji je glavni grad Kostarike?",
+      "image": null,
+      "answer": "San José",
+      "accepted": [
+        "San Jose"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-103",
+      "prompt": "Koji je glavni grad Hondurasa?",
+      "image": null,
+      "answer": "Tegucigalpa",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-104",
+      "prompt": "Koji je glavni grad Nikaragve?",
+      "image": null,
+      "answer": "Managua",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-105",
+      "prompt": "Koji je glavni grad Paragvaja?",
+      "image": null,
+      "answer": "Asunción",
+      "accepted": [
+        "Asuncion"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-106",
+      "prompt": "Koji je glavni grad Dominikanske Republike?",
+      "image": null,
+      "answer": "Santo Domingo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-107",
+      "prompt": "Koji je glavni grad Haitija?",
+      "image": null,
+      "answer": "Port-au-Prince",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-108",
+      "prompt": "Koji je glavni grad Bahama?",
+      "image": null,
+      "answer": "Nassau",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-109",
+      "prompt": "Koji je glavni grad Barbadosa?",
+      "image": null,
+      "answer": "Bridgetown",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-111",
+      "prompt": "Koji je glavni grad Švedske?",
+      "image": null,
+      "answer": "Stockholm",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-113",
+      "prompt": "Koji je glavni grad Rumunjske?",
+      "image": null,
+      "answer": "Bukurešt",
+      "accepted": [
+        "Bucharest"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-114",
+      "prompt": "Koji je glavni grad Ukrajine?",
+      "image": null,
+      "answer": "Kijev",
+      "accepted": [
+        "Kyiv"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-116",
+      "prompt": "Koji je glavni grad Nizozemske?",
+      "image": null,
+      "answer": "Amsterdam",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 1
     }
   ]
 }

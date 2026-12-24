@@ -1104,6 +1104,314 @@
         "16"
       ],
       "funFact": null
+    },
+    {
+      "id": "fi-086",
+      "prompt": "How many sides does a hexagon have?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-087",
+      "prompt": "The largest animal in the world?",
+      "image": null,
+      "answer": "Blue whale",
+      "accepted": null,
+      "options": [
+        "Whale shark",
+        "Blue whale",
+        "Elephant",
+        "Giraffe"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-088",
+      "prompt": "What is 12 squared?",
+      "image": null,
+      "answer": "144",
+      "accepted": null,
+      "options": [
+        "142",
+        "164",
+        "144",
+        "124"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-089",
+      "prompt": "How many dwarfs does Snow White have?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "8",
+        "5",
+        "7"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-090",
+      "prompt": "The colour of an emerald?",
+      "image": null,
+      "answer": "Green",
+      "accepted": null,
+      "options": [
+        "Green",
+        "Blue",
+        "Red",
+        "Yellow"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-091",
+      "prompt": "Which country is shaped like a boot?",
+      "image": null,
+      "answer": "Italy",
+      "accepted": null,
+      "options": [
+        "Croatia",
+        "Italy",
+        "Greece",
+        "Spain"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-092",
+      "prompt": "What is Harry Potter's school called?",
+      "image": null,
+      "answer": "Hogwarts",
+      "accepted": null,
+      "options": [
+        "Mordor",
+        "Durmstrang",
+        "Hogwarts",
+        "Narnia"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-093",
+      "prompt": "What is chocolate made from?",
+      "image": null,
+      "answer": "Cocoa beans",
+      "accepted": null,
+      "options": [
+        "Coffee beans",
+        "Carob",
+        "Kola nuts",
+        "Cocoa beans"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-094",
+      "prompt": "How many arms does a starfish usually have?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "4"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-095",
+      "prompt": "Who was the brother of Romulus?",
+      "image": null,
+      "answer": "Remus",
+      "accepted": null,
+      "options": [
+        "Numa",
+        "Remus",
+        "Remigius",
+        "Nero"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-096",
+      "prompt": "The 2026 football world champion?",
+      "image": null,
+      "answer": "Spain",
+      "accepted": null,
+      "options": [
+        "France",
+        "England",
+        "Spain",
+        "Argentina"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-097",
+      "prompt": "Which country co-hosted the 2026 World Cup with the USA and Mexico?",
+      "image": null,
+      "answer": "Canada",
+      "accepted": null,
+      "options": [
+        "Brazil",
+        "Cuba",
+        "Costa Rica",
+        "Canada"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-098",
+      "prompt": "Who drives a sleigh with reindeer?",
+      "image": null,
+      "answer": "Santa Claus",
+      "accepted": null,
+      "options": [
+        "Santa Claus",
+        "Saint Nicholas",
+        "Krampus",
+        "Befana"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-099",
+      "prompt": "The colour of lucky New Year underwear in Italy?",
+      "image": null,
+      "answer": "Red",
+      "accepted": null,
+      "options": [
+        "Black",
+        "Red",
+        "White",
+        "Blue"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-100",
+      "prompt": "Which French region does champagne come from?",
+      "image": null,
+      "answer": "Champagne",
+      "accepted": null,
+      "options": [
+        "Provence",
+        "Alsace",
+        "Champagne",
+        "Bordeaux"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-101",
+      "prompt": "The colour of Rudolph the reindeer's nose?",
+      "image": null,
+      "answer": "Red",
+      "accepted": null,
+      "options": [
+        "Black",
+        "Yellow",
+        "Blue",
+        "Red"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-102",
+      "prompt": "How many seconds are in ten minutes?",
+      "image": null,
+      "answer": "600",
+      "accepted": null,
+      "options": [
+        "600",
+        "1000",
+        "100",
+        "360"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-103",
+      "prompt": "What is Shrek's wife called?",
+      "image": null,
+      "answer": "Fiona",
+      "accepted": null,
+      "options": [
+        "Belle",
+        "Fiona",
+        "Aurora",
+        "Ariel"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-104",
+      "prompt": "Which country is known for clogs, tulips and windmills?",
+      "image": null,
+      "answer": "Netherlands",
+      "accepted": null,
+      "options": [
+        "Belgium",
+        "Germany",
+        "Netherlands",
+        "Denmark"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-105",
+      "prompt": "Whose dog is Snoopy?",
+      "image": null,
+      "answer": "Charlie Brown's",
+      "accepted": null,
+      "options": [
+        "Tintin's",
+        "Garfield's",
+        "Popeye's",
+        "Charlie Brown's"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-106",
+      "prompt": "What animal is Winnie-the-Pooh?",
+      "image": null,
+      "answer": "Bear",
+      "accepted": null,
+      "options": [
+        "Bear",
+        "Tiger",
+        "Piglet",
+        "Donkey"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-107",
+      "prompt": "In which city is Big Ben?",
+      "image": null,
+      "answer": "London",
+      "accepted": null,
+      "options": [
+        "New York",
+        "London",
+        "Dublin",
+        "Edinburgh"
+      ],
+      "funFact": null
     }
   ]
 }

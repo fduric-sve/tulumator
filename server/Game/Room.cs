@@ -80,8 +80,12 @@ public record GameConfig(List<PlaylistItem>? Playlist, bool Jokers = true, bool 
     public bool PhonePoints { get; init; } = true;
     /// <summary>Sound on every screen, 0 to 100.</summary>
     public int Volume { get; init; } = 100;
-    /// <summary>Background music on the TV: a tune in the menu and a pulse while the clock runs.</summary>
-    public bool Music { get; init; } // off until somebody turns it on in the settings
+    /// <summary>Background music on the TV: in the menu, while the clock runs and at the final table.</summary>
+    public bool Music { get; init; } = true;
+    /// <summary>On New Year's Eve the TV counts down to midnight and pauses the game for it.</summary>
+    public bool Midnight { get; init; } = true;
+    /// <summary>The QR code leads over the internet when there is a tunnel (see Tunnel.cs), else over the Wi-Fi.</summary>
+    public bool Internet { get; init; } = true;
     /// <summary>A party ends with the quick-fire finale for double points.</summary>
     public bool Finale { get; init; } = true;
     /// <summary>A party is played in teams: a team's points are the average of its players.</summary>
@@ -276,6 +280,10 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     /// Deadline, which means "answers are open".
     /// </summary>
     DateTimeOffset? autoAt;
+    /// <summary>Until then the screens keep the right answer to themselves and drop the wrong ones, one every holdStep seconds.</summary>
+    DateTimeOffset? holdUntil;
+    double holdStep;
+    public const double HoldLast = 1.1, HoldStep = 0.6, HoldDrops = 2.4;
     /// <summary>When to look whether a player who dropped out was the last one a step was waiting for.</summary>
     DateTimeOffset? graceAt;
     /// <summary>What "Još vremena" has added to the current step so far.</summary>
@@ -869,7 +877,8 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         }
         else
         {
-            if (!InModuleStep || steps[stepIndex].Multi || waiting.Any(p => !ctx!.For(Phase).ContainsKey(p.Id))) return false;
+            // A step nobody ever hands in (everybody draws until time is up) is not waiting for the one who dropped out.
+            if (!InModuleStep || steps[stepIndex].Multi || Players.All(p => InputFor(p) is not { Passive: false }) || waiting.Any(p => !ctx!.For(Phase).ContainsKey(p.Id))) return false;
             EndStep(now);
         }
         return true;
@@ -1299,6 +1308,20 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         ctx.Revealed = true;
         ApplyGains();
         ArmAuto(now);
+        Hold(now);
+    }
+
+    /// <summary>One right answer among three or more, and not in the quick finale: worth a moment of suspense.</summary>
+    void Hold(DateTimeOffset now)
+    {
+        holdUntil = null;
+        if (Current.Def.IsFinale || tiebreak || Current.Type.HostView(ctx!)?.Options is not { Count: > 2 } options) return;
+        var wrong = options.Count(o => o.State == "wrong");
+        if (wrong != options.Count - 1 || options.All(o => o.State != "correct")) return;
+        holdStep = Math.Min(HoldStep, HoldDrops / wrong);
+        var hold = TimeSpan.FromSeconds(wrong * holdStep + HoldLast);
+        holdUntil = now + hold;
+        autoAt += hold;
     }
 
     void Advance(DateTimeOffset now)
@@ -1515,6 +1538,9 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             Deadline = Deadline is { } deadline ? serverNow + (long)(deadline - (pausedAt ?? now)).TotalMilliseconds : (long?)null,
             DurationMs = Deadline != null ? (long)stepDuration.TotalMilliseconds : (long?)null,
             AutoAt = AutoAtMs(now),
+            // The suspense before the right answer: the points and the result are already in here, the screens wait with them.
+            HoldUntil = Phase == Phases.Reveal && holdUntil > now ? holdUntil.Value.ToUnixTimeMilliseconds() : (long?)null,
+            HoldStepMs = holdStep * 1000,
             Players = Players.Select(p =>
             {
                 var answered = Answered(p);
@@ -1603,6 +1629,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             Audience = Audience.Count(s => s.ConnectionId != null),
             Single = single,
             Config.Music,
+            Config.Midnight,
             Awards = Phase == Phases.FinalResults ? Awards() : null,
             Highlights = me == null && Phase == Phases.FinalResults ? highlights.OrderByDescending(h => h.Votes).Take(4).ToList() : null,
             // A party in teams: the team table, best first.

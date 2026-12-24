@@ -74,6 +74,15 @@ const EXACT: Record<string, string> = {
   ', igre: ': ', games: ',
   ' od 4 uključeno': ' of 4 on',
   ', s glazbom': ', with music',
+  'U izborniku, dok sat teče i na konačnoj tablici.': 'In the menu, while the clock runs and at the final table.',
+  'Igra preko interneta': 'Play over the internet',
+  'QR kod vodi na internetsku adresu. Isključi ako internet zapinje, a svi su na istom Wi-Fi-ju.':
+    'The QR code leads to an internet address. Turn it off if the internet is slow and everyone is on the same Wi-Fi.',
+  'Radi s bilo koje mreže, i s mobilnim podacima.': 'Works from any network, mobile data too.',
+  'Odbrojavanje do ponoći': 'Countdown to midnight',
+  'Na Staru godinu TV odbrojava, a igra se pauzira.': "On New Year's Eve the TV counts down and the game pauses.",
+  'Isprobaj odbrojavanje': 'Try the countdown',
+  'Točan odgovor je…': 'The right answer is…',
   ', bez glazbe': ', no music',
   'Ugrađeni izazovi': 'Built-in dares',
   ' vlastitih': ' of your own',
@@ -90,7 +99,6 @@ const EXACT: Record<string, string> = {
   'Zvukovi igre na TV-u.': 'The sounds of the game on the TV.',
   isključen: 'off',
   Glazba: 'Music',
-  'Melodija u izborniku i tiha podloga dok sat teče.': 'A tune in the menu and a quiet bed while the clock runs.',
   'Igra se na bodove': 'Play for points',
   'Bez toga nema tablica, samo zabava.': 'Without it there are no tables, just fun.',
   'Bodovi na mobitelu': 'Points on the phone',
@@ -555,6 +563,10 @@ function plural(n: number, one: string, few: string, many: string): string {
 /** Texts with something inside them: a name, a number, an answer. The captures are translated in turn where it helps. */
 const RULES: Rule[] = [
   // Client
+  [/^Do ponoći (.*)$/, m => `Midnight in ${m[1]}`],
+  [/^Do (\d+)\. ostalo je još$/, m => `${m[1]} starts in`],
+  [/^Sretna (\d+)\.!$/, m => `Happy ${m[1]}!`],
+  [/^Na vrhu u ponoć: (.*)$/, m => `On top at midnight: ${m[1]}`],
   [/^Tablica nakon igre (.*)$/, m => `Table after ${m[1]}`],
   [/^Soba (\w+)$/, m => `Room ${m[1]}`],
   [/^soba (\w+)$/, m => `room ${m[1]}`],

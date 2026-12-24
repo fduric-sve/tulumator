@@ -9,8 +9,9 @@ Pokretanje
    Ako Windows upozori na nepoznat program ("Windows je zastitio vase racunalo"),
    klikni "Vise informacija" pa "Svejedno pokreni".
 3. Preglednik se sam otvara na http://localhost:5000/host . Taj ekran ide na TV.
-4. Igraci mobitelom skeniraju QR kod s ekrana. Mobiteli moraju biti na istom Wi-Fi-ju
-   kao racunalo.
+4. Igraci mobitelom skeniraju QR kod s ekrana. Nekoliko sekundi nakon pokretanja kod vodi na
+   internetsku adresu, pa mobiteli mogu biti na bilo kojoj mrezi, i na mobilnim podacima.
+   Ako racunalo nema interneta, kod vodi na adresu za isti Wi-Fi.
 
 Gasenje
 -------
@@ -18,7 +19,11 @@ Zatvori crni prozor.
 
 Ako nesto ne radi
 -----------------
-- Mobitel ne moze otvoriti stranicu: provjeri da je na istom Wi-Fi-ju i da je u koraku 2
+- Internet zapinje ili adresa ne radi: Postavke, Wi-Fi, iskljuci "Igra preko interneta".
+  Tada svi trebaju biti na istom Wi-Fi-ju i ponovno skenirati kod.
+- Adresa je pri svakom pokretanju nova. Ako igru ugasis i upalis, svi ponovno skeniraju kod i
+  upisu isto ime.
+- Mobitel preko Wi-Fi-ja ne moze otvoriti stranicu: provjeri da je na istom Wi-Fi-ju i da je u koraku 2
   dopustena mreza. Na "gostujucim" mrezama uredaji se cesto ne vide medusobno.
 - Netko je ispao iz igre: skenira mali QR kod u donjem desnom kutu TV-a i upise isto ime.
 - Netko je otisao kuci: u glavnom izborniku klikni X uz njegovo ime i mjesto je slobodno.

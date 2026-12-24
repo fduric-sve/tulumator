@@ -836,6 +836,531 @@
       ],
       "funFact": null,
       "level": 2
+    },
+    {
+      "id": "sp-059",
+      "prompt": "Tko drži svjetski rekord na 100 metara, 9,58 sekundi?",
+      "image": null,
+      "answer": "Usain Bolt",
+      "accepted": null,
+      "options": [
+        "Usain Bolt",
+        "Carl Lewis",
+        "Tyson Gay",
+        "Yohan Blake"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-060",
+      "prompt": "U kojem gradu igra klub Boca Juniors?",
+      "image": null,
+      "answer": "Buenos Aires",
+      "accepted": null,
+      "options": [
+        "Santiago",
+        "Buenos Aires",
+        "Rio de Janeiro",
+        "Montevideo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-061",
+      "prompt": "Koja je država osvojila najviše svjetskih nogometnih prvenstava?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Italija",
+        "Argentina",
+        "Brazil",
+        "Njemačka"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-062",
+      "prompt": "Iz koje države dolazi tenisač Rafael Nadal?",
+      "image": null,
+      "answer": "Španjolska",
+      "accepted": null,
+      "options": [
+        "Argentina",
+        "Portugal",
+        "Italija",
+        "Španjolska"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-063",
+      "prompt": "Koliko je Grand Slam turnira pojedinačno osvojio Roger Federer?",
+      "image": null,
+      "answer": "20",
+      "accepted": null,
+      "options": [
+        "20",
+        "18",
+        "22",
+        "17"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-064",
+      "prompt": "A koje je boje majica vodećeg na Giru d'Italia?",
+      "image": null,
+      "answer": "Ružičasta",
+      "accepted": null,
+      "options": [
+        "Plava",
+        "Ružičasta",
+        "Žuta",
+        "Zelena"
+      ],
+      "funFact": "Boja dolazi od papira novina La Gazzetta dello Sport, koje su pokrenule utrku.",
+      "level": 3
+    },
+    {
+      "id": "sp-065",
+      "prompt": "U kojem gradu su održane Olimpijske igre 2012.?",
+      "image": null,
+      "answer": "London",
+      "accepted": null,
+      "options": [
+        "Atena",
+        "Pariz",
+        "London",
+        "Peking"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-066",
+      "prompt": "Što se u curlingu gura po ledu?",
+      "image": null,
+      "answer": "Kamen",
+      "accepted": null,
+      "options": [
+        "Pak",
+        "Lopta",
+        "Disk",
+        "Kamen"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-067",
+      "prompt": "U kojem se sportu natjecao Muhammad Ali?",
+      "image": null,
+      "answer": "Boks",
+      "accepted": null,
+      "options": [
+        "Boks",
+        "Hrvanje",
+        "Atletika",
+        "Judo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-068",
+      "prompt": "Tko je najbolji strijelac hrvatske nogometne reprezentacije?",
+      "image": null,
+      "answer": "Davor Šuker",
+      "accepted": null,
+      "options": [
+        "Andrej Kramarić",
+        "Davor Šuker",
+        "Mario Mandžukić",
+        "Ivan Perišić"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-069",
+      "prompt": "Koliko je olimpijskih medalja osvojila Janica Kostelić?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "5",
+        "3",
+        "6",
+        "4"
+      ],
+      "funFact": "Četiri su zlatne.",
+      "level": 3
+    },
+    {
+      "id": "sp-070",
+      "prompt": "Kako se zove rezultat 40:40 u tenisu?",
+      "image": null,
+      "answer": "Izjednačenje (deuce)",
+      "accepted": null,
+      "options": [
+        "Tie-break",
+        "Set lopta",
+        "Ljubav (love)",
+        "Izjednačenje (deuce)"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-071",
+      "prompt": "Tko je zabio jedini gol u finalu SP-a 2026.?",
+      "image": null,
+      "answer": "Ferran Torres",
+      "accepted": null,
+      "options": [
+        "Ferran Torres",
+        "Lamine Yamal",
+        "Mikel Oyarzabal",
+        "Nico Williams"
+      ],
+      "funFact": "Španjolska je u produžetku svladala Argentinu 1:0.",
+      "level": 2
+    },
+    {
+      "id": "sp-072",
+      "prompt": "Tko je bio najbolji strijelac SP-a 2026.?",
+      "image": null,
+      "answer": "Kylian Mbappé",
+      "accepted": null,
+      "options": [
+        "Erling Haaland",
+        "Kylian Mbappé",
+        "Harry Kane",
+        "Lionel Messi"
+      ],
+      "funFact": "Zabio je deset golova.",
+      "level": 2
+    },
+    {
+      "id": "sp-073",
+      "prompt": "Tko je proglašen najboljim igračem SP-a 2026.?",
+      "image": null,
+      "answer": "Rodri",
+      "accepted": null,
+      "options": [
+        "Kylian Mbappé",
+        "Lionel Messi",
+        "Rodri",
+        "Lamine Yamal"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-074",
+      "prompt": "Koliko je reprezentacija igralo na SP-u 2026.?",
+      "image": null,
+      "answer": "48",
+      "accepted": null,
+      "options": [
+        "32",
+        "40",
+        "64",
+        "48"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-075",
+      "prompt": "U kojoj je fazi Hrvatska ispala na SP-u 2026.?",
+      "image": null,
+      "answer": "U šesnaestini finala",
+      "accepted": null,
+      "options": [
+        "U šesnaestini finala",
+        "U skupini",
+        "U osmini finala",
+        "U četvrtfinalu"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-076",
+      "prompt": "Koju su medalju hrvatski rukometaši osvojili na EP-u 2026.?",
+      "image": null,
+      "answer": "Broncu",
+      "accepted": null,
+      "options": [
+        "Nijednu",
+        "Broncu",
+        "Zlato",
+        "Srebro"
+      ],
+      "funFact": "U borbi za broncu svladali su Island.",
+      "level": 2
+    },
+    {
+      "id": "sp-077",
+      "prompt": "Tko je europski rukometni prvak 2026.?",
+      "image": null,
+      "answer": "Danska",
+      "accepted": null,
+      "options": [
+        "Francuska",
+        "Švedska",
+        "Danska",
+        "Njemačka"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-078",
+      "prompt": "Tko je 2026. osvojio nogometnu Ligu prvaka?",
+      "image": null,
+      "answer": "Paris Saint-Germain",
+      "accepted": null,
+      "options": [
+        "Arsenal",
+        "Real Madrid",
+        "Bayern München",
+        "Paris Saint-Germain"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-079",
+      "prompt": "Tko je 2026. dobio Zlatnu loptu?",
+      "image": null,
+      "answer": "Harry Kane",
+      "accepted": null,
+      "options": [
+        "Harry Kane",
+        "Kylian Mbappé",
+        "Lamine Yamal",
+        "Ousmane Dembélé"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-080",
+      "prompt": "Tko je 2026. osvojio Wimbledon u muškoj konkurenciji?",
+      "image": null,
+      "answer": "Jannik Sinner",
+      "accepted": null,
+      "options": [
+        "Novak Đoković",
+        "Jannik Sinner",
+        "Carlos Alcaraz",
+        "Alexander Zverev"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-081",
+      "prompt": "Tko je 2026. peti put osvojio Tour de France?",
+      "image": null,
+      "answer": "Tadej Pogačar",
+      "accepted": null,
+      "options": [
+        "Remco Evenepoel",
+        "Primož Roglič",
+        "Tadej Pogačar",
+        "Jonas Vingegaard"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-082",
+      "prompt": "Tko je svjetski prvak Formule 1 za 2026.?",
+      "image": null,
+      "answer": "Kimi Antonelli",
+      "accepted": null,
+      "options": [
+        "Max Verstappen",
+        "Lando Norris",
+        "George Russell",
+        "Kimi Antonelli"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-083",
+      "prompt": "Koja je država osvojila najviše medalja na Zimskim olimpijskim igrama 2026.?",
+      "image": null,
+      "answer": "Norveška",
+      "accepted": null,
+      "options": [
+        "Norveška",
+        "SAD",
+        "Italija",
+        "Njemačka"
+      ],
+      "funFact": "Rekordnih 41, od toga 18 zlatnih.",
+      "level": 2
+    },
+    {
+      "id": "sp-084",
+      "prompt": "Koji je sport prvi put bio na Zimskim olimpijskim igrama 2026.?",
+      "image": null,
+      "answer": "Turno skijanje",
+      "accepted": null,
+      "options": [
+        "Skijaški skokovi",
+        "Turno skijanje",
+        "Curling",
+        "Skeleton"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-085",
+      "prompt": "Tko je nastupio u poluvremenu Super Bowla 2026.?",
+      "image": null,
+      "answer": "Bad Bunny",
+      "accepted": null,
+      "options": [
+        "Kendrick Lamar",
+        "Drake",
+        "Bad Bunny",
+        "Taylor Swift"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-086",
+      "prompt": "Kojim se plesom Novozelanđani zagrijavaju prije utakmice ragbija?",
+      "image": null,
+      "answer": "Haka",
+      "accepted": null,
+      "options": [
+        "Samba",
+        "Hula",
+        "Capoeira",
+        "Haka"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-087",
+      "prompt": "Koji je najbolji mogući rezultat u kuglanju s deset čunjeva?",
+      "image": null,
+      "answer": "300",
+      "accepted": null,
+      "options": [
+        "300",
+        "200",
+        "100",
+        "250"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-088",
+      "prompt": "Koja dva sporta čine biatlon?",
+      "image": null,
+      "answer": "Skijaško trčanje i streljaštvo",
+      "accepted": null,
+      "options": [
+        "Biciklizam i veslanje",
+        "Skijaško trčanje i streljaštvo",
+        "Plivanje i trčanje",
+        "Skijaški skokovi i trčanje"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-089",
+      "prompt": "U kojoj je disciplini Dick Fosbury 1968. promijenio tehniku?",
+      "image": null,
+      "answer": "Skok u vis",
+      "accepted": null,
+      "options": [
+        "Skok s motkom",
+        "Bacanje koplja",
+        "Skok u vis",
+        "Skok u dalj"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-090",
+      "prompt": "Gdje su održane prve Zimske olimpijske igre 1924.?",
+      "image": null,
+      "answer": "Chamonix",
+      "accepted": null,
+      "options": [
+        "St. Moritz",
+        "Innsbruck",
+        "Lake Placid",
+        "Chamonix"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-091",
+      "prompt": "Iz koje je države šahist Magnus Carlsen?",
+      "image": null,
+      "answer": "Norveška",
+      "accepted": null,
+      "options": [
+        "Norveška",
+        "Švedska",
+        "Danska",
+        "Island"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-092",
+      "prompt": "Kako su novinari zvali Dražena Petrovića?",
+      "image": null,
+      "answer": "Mozart košarke",
+      "accepted": null,
+      "options": [
+        "Bijeli Jordan",
+        "Mozart košarke",
+        "Leteći Šibenčanin",
+        "Kralj trice"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-093",
+      "prompt": "Tko je prvi istrčao maraton ispod dva sata, u Beču 2019.?",
+      "image": null,
+      "answer": "Eliud Kipchoge",
+      "accepted": null,
+      "options": [
+        "Haile Gebrselassie",
+        "Kenenisa Bekele",
+        "Eliud Kipchoge",
+        "Mo Farah"
+      ],
+      "funFact": "Zbog posebnih uvjeta nije se računalo kao rekord.",
+      "level": 3
     }
   ]
 }

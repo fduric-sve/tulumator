@@ -1815,6 +1815,116 @@
       "funFact": null,
       "min": 1950,
       "max": 2030
+    },
+    {
+      "id": "gy-056",
+      "prompt": "Koje je godine otvoren Pelješki most?",
+      "image": null,
+      "answer": "2022",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-057",
+      "prompt": "Koje je godine objavljena pjesma „Last Christmas”?",
+      "image": null,
+      "answer": "1984",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-058",
+      "prompt": "Koje je godine nastala Rubikova kocka?",
+      "image": null,
+      "answer": "1974",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-059",
+      "prompt": "Koje je godine prikazana prva epizoda „Prijatelja”?",
+      "image": null,
+      "answer": "1994",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-060",
+      "prompt": "Koje je godine prikazana prva epizoda „Igre prijestolja”?",
+      "image": null,
+      "answer": "2011",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-061",
+      "prompt": "Koje je godine pokrenut WhatsApp?",
+      "image": null,
+      "answer": "2009",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-062",
+      "prompt": "Koje je godine potonuo švedski brod Vasa?",
+      "image": null,
+      "answer": "1628",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1400,
+      "max": 1900
+    },
+    {
+      "id": "gy-063",
+      "prompt": "Koje je godine izbio veliki požar u Londonu?",
+      "image": null,
+      "answer": "1666",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1400,
+      "max": 2030
+    },
+    {
+      "id": "gy-064",
+      "prompt": "Koje je godine otvoren tunel ispod La Manchea?",
+      "image": null,
+      "answer": "1994",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1900,
+      "max": 2030
+    },
+    {
+      "id": "gy-065",
+      "prompt": "Koje je godine osnovan LEGO?",
+      "image": null,
+      "answer": "1932",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1850,
+      "max": 2030
     }
   ]
 }

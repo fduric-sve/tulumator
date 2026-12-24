@@ -25,6 +25,46 @@ public class PlayFeatureTests : IDisposable
 
     static GameConfig With(Func<GameConfig, GameConfig> change) => change(new GameConfig(null));
 
+    // ---- 0. the suspense before the right answer ----
+
+    [Fact]
+    public void Screens_are_told_how_long_to_keep_the_right_answer()
+    {
+        static long? Hold(JsonElement view) => view.GetProperty("HoldUntil") is { ValueKind: JsonValueKind.Number } at ? at.GetInt64() - view.GetProperty("ServerNow").GetInt64() : null;
+        var (room, p) = Play([Game("a", 1), Game("b", 1)], players: 2, config: With(c => c with { AutoNext = 5 }));
+        Assert.Null(Hold(View(room, 0)));
+        foreach (var player in p) room.Submit(player, J(1), At(1));
+        Assert.Equal(Phases.Reveal, room.Phase);
+        // Three wrong answers drop, then the last moment; the wait before the next screen starts after it.
+        var hold = 3 * Room.HoldStep + Room.HoldLast;
+        Assert.Equal((long)(1000 * hold), Hold(View(room, 1)));
+        Assert.Equal((long)(1000 * hold), Hold(View(room, 1, p[0])));
+        Assert.Equal(At(1 + hold + 5), room.NextWake);
+        Assert.Null(Hold(View(room, 1 + hold))); // a phone that comes back later sees the answer at once
+
+        var typed = Play([GameOf(TextGuess, "t", Q(new { id = "t1", prompt = "?", answer = "Pariz" }))], players: 1);
+        typed.Room.Submit(typed.Players[0], J("Pariz"), At(1));
+        Assert.Null(Hold(View(typed.Room, 1))); // nothing to drop
+    }
+
+    [Fact]
+    public void A_phone_that_drops_out_does_not_end_the_drawing_for_everybody()
+    {
+        var (room, p) = Play(new GalleryRound(), [Q(new { id = "g1", prompt = "mačka" })]);
+        Assert.Equal("Draw", room.Phase);
+        p[0].ConnectionId = null;
+        room.Dropped(At(1));
+        room.Tick(At(10));
+        Assert.Equal("Draw", room.Phase);
+    }
+
+    [Fact]
+    public void The_internet_address_is_read_from_what_cloudflared_writes()
+    {
+        Assert.Equal("https://calm-red-fox.trycloudflare.com", Tunnel.Find("2026-12-24T12:00:00Z INF |  https://calm-red-fox.trycloudflare.com   |"));
+        Assert.Null(Tunnel.Find("ERR failed to request quick Tunnel: Post \"https://api.trycloudflare.com/tunnel\": no such host"));
+    }
+
     // ---- 1. auto-advance ----
 
     [Fact]

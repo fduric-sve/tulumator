@@ -118,7 +118,8 @@ Sve se uključuje i isključuje u **Postavkama**.
 - **Vlastiti izazovi:** u postavkama upiši svoje izazove za zadnjeg, svaki u svom retku. Prazno polje = ugrađeni izazovi.
 - **Timski party:** svi na mobitelu odaberu tim; bodovi tima su prosjek bodova njegovih igrača i timovi imaju svoju
   tablicu iznad igrača. U dvoranu slavnih upisuje se tim.
-- **Glazba:** melodija u izborniku i tiha podloga dok sat teče. Sintetizirana je (nema audio datoteka).
+- **Glazba** (Postavke, zvuk; uključena dok je ne ugasiš): pjesma u izborniku, tiha podloga dok sat teče, pjesma na
+  završnoj tablici i u ponoć. Pjesme su CC0 s OpenGameArta; popis je u `content/media/sound/IZVORI.txt`.
 
 ## Nove igre
 
@@ -167,7 +168,7 @@ pitanja u spojenoj igri, jer bi se id-jevi ponovili (`node paket/check-content.c
 
 ## Lik, reakcije i publika
 
-- **Lik:** svatko u izborniku na mobitelu odabere jedno od dvanaest lica ili učita svoju sliku (iz galerije ili kamerom).
+- **Lik:** svatko u izborniku na mobitelu odabere jednog od dvanaest gostiju (pizza, limun, balon…) ili učita svoju sliku (iz galerije ili kamerom).
   Slika se na mobitelu izreže u kvadrat i smanji, a na TV-u je u krugu u boji igrača. Čuva se samo u memoriji servera
   dok soba traje; odabirom nacrtanog lica slika se skida.
 - **Reakcije:** dok ne odgovaraš, na mobitelu je red od šest emojija koji polete preko TV-a s tvojim imenom.
@@ -195,8 +196,13 @@ pitanja u spojenoj igri, jer bi se id-jevi ponovili (`node paket/check-content.c
 - **Postavke i soba preživljavaju gašenje:** postavke se pamte u `data/settings.json`, a soba (igrači, bodovi, party u
   tijeku) u `data/rooms.json`. Nakon ponovnog pokretanja TV i mobiteli se sami vrate, a izbornik nudi „Nastavi party”;
   igra koja je bila u tijeku igra se ispočetka. U tim datotekama su i lozinka za Wi-Fi i ključevi igrača, u čitljivom obliku.
-- **Vlastiti zvukovi:** stavi `menu.mp3`, `clock.mp3`, `reveal.mp3`, `board.mp3` ili `final.mp3` u `content/media/sound/`
-  i zamijenit će sintetizirani zvuk; koga nema, ostaje sintetiziran.
+- **Vlastita glazba:** zamijeni `menu.mp3`, `clock.mp3`, `final.mp3` ili `midnight.mp3` u `content/media/sound/`; pjesme se
+  vrte u krug. Možeš dodati i `reveal.mp3` i `board.mp3` (jedan kratki zvuk). Koje datoteke nema, taj je zvuk sintetiziran.
+- **Napeto otkrivanje:** na pitanjima s ponuđenim odgovorima krivi otpadaju jedan po jedan, a bodovi se broje prema gore.
+  Mobiteli čekaju TV. Razmak (Dalje) preskače čekanje.
+- **Odbrojavanje do ponoći** (Postavke, Tijek partyja; uključeno): 15 minuta prije ponoći TV pokaže sat, zadnju minutu
+  igra stane i odbrojava, a u ponoć ide vatromet i tko je tada na vrhu. „Isprobaj odbrojavanje” pokaže to odmah.
+  Gleda sat na laptopu.
 
 ## Dodaci koje sam uključuješ
 
@@ -245,14 +251,12 @@ do pola svojih bodova).
 
 ## Igranje preko interneta (HTTPS)
 
-**Tunel s laptopa, besplatno.** Server radi lokalno, a tunel mu daje javni HTTPS URL:
+**Paket (`Tulumator.exe`) to radi sam, besplatno.** Uz igru pokrene i `cloudflared.exe` (Cloudflare) i dobije privremenu
+adresu `https://….trycloudflare.com`. TV ostaje na `localhost:5000/host`, a QR kod vodi na tu adresu. Bez interneta QR vodi na
+adresu u kućnoj mreži. Isključuje se u Postavkama, Wi-Fi: „Igra preko interneta”. Adresa je pri svakom pokretanju
+nova, a Cloudflare za nju ne jamči.
 
-```
-npm start
-cloudflared tunnel --url http://localhost:5000
-```
-
-Host ekran otvori preko URL-a koji tunel ispiše (`https://….trycloudflare.com/host`), da QR vodi na njega.
+Uz `npm start` isto se dobije s putanjom do programa: `npm start -- --Tunnel=C:/putanja/cloudflared.exe`.
 
 **Cloud.** `Dockerfile` pakira sve u jedan servis koji sluša na portu 8080. Primjer za Fly.io:
 

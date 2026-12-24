@@ -791,6 +791,576 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "mq-057",
+      "prompt": "Which composer was deaf at the end of his life?",
+      "image": null,
+      "answer": "Ludwig van Beethoven",
+      "accepted": null,
+      "options": [
+        "Ludwig van Beethoven",
+        "Franz Schubert",
+        "Johannes Brahms",
+        "Joseph Haydn"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-058",
+      "prompt": "Which song did Let 3 perform at Eurovision 2023?",
+      "image": null,
+      "answer": "Mama ŠČ!",
+      "accepted": null,
+      "options": [
+        "Guilty Pleasure",
+        "Mama ŠČ!",
+        "Rim Tim Tagi Dim",
+        "Tick-Tock"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-059",
+      "prompt": "Which instrument is Jimi Hendrix famous for?",
+      "image": null,
+      "answer": "Guitar",
+      "accepted": null,
+      "options": [
+        "Piano",
+        "Saxophone",
+        "Guitar",
+        "Drums"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-060",
+      "prompt": "Which band recorded the album “Nevermind”?",
+      "image": null,
+      "answer": "Nirvana",
+      "accepted": null,
+      "options": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Foo Fighters",
+        "Nirvana"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-061",
+      "prompt": "What is Lady Gaga's real name?",
+      "image": null,
+      "answer": "Stefani Germanotta",
+      "accepted": null,
+      "options": [
+        "Stefani Germanotta",
+        "Alecia Moore",
+        "Katheryn Hudson",
+        "Robyn Fenty"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-062",
+      "prompt": "Which cello duo became famous with a cover of “Smooth Criminal”?",
+      "image": null,
+      "answer": "2Cellos",
+      "accepted": null,
+      "options": [
+        "Il Divo",
+        "2Cellos",
+        "Apocalyptica",
+        "Zagrebački solisti"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-063",
+      "prompt": "Which opera is the “Habanera” from?",
+      "image": null,
+      "answer": "Carmen",
+      "accepted": null,
+      "options": [
+        "Tosca",
+        "La traviata",
+        "Carmen",
+        "Aida"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-064",
+      "prompt": "Which dance hit did Psy release in 2012?",
+      "image": null,
+      "answer": "Gangnam Style",
+      "accepted": null,
+      "options": [
+        "Macarena",
+        "Harlem Shake",
+        "Butter",
+        "Gangnam Style"
+      ],
+      "funFact": "It was the first YouTube video to reach a billion views.",
+      "level": 2
+    },
+    {
+      "id": "mq-065",
+      "prompt": "What was Kurt Cobain's band called?",
+      "image": null,
+      "answer": "Nirvana",
+      "accepted": null,
+      "options": [
+        "Nirvana",
+        "Hole",
+        "Green Day",
+        "The Smashing Pumpkins"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-066",
+      "prompt": "In which year did Elvis Presley die?",
+      "image": null,
+      "answer": "1977",
+      "accepted": null,
+      "options": [
+        "1989",
+        "1977",
+        "1970",
+        "1982"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-067",
+      "prompt": "How many black keys are there in one octave on a piano?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-068",
+      "prompt": "Which country won Eurovision 2026?",
+      "image": null,
+      "answer": "Bulgaria",
+      "accepted": null,
+      "options": [
+        "Austria",
+        "Finland",
+        "Israel",
+        "Bulgaria"
+      ],
+      "funFact": "It was Bulgaria's first win.",
+      "level": 1
+    },
+    {
+      "id": "mq-069",
+      "prompt": "What is the winning song of Eurovision 2026?",
+      "image": null,
+      "answer": "Bangaranga",
+      "accepted": null,
+      "options": [
+        "Bangaranga",
+        "Andromeda",
+        "Wasted Love",
+        "My System"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-070",
+      "prompt": "Who represented Croatia at Eurovision 2026?",
+      "image": null,
+      "answer": "Lelek",
+      "accepted": null,
+      "options": [
+        "Let 3",
+        "Lelek",
+        "Baby Lasagna",
+        "Marko Bošnjak"
+      ],
+      "funFact": "With “Andromeda” they reached the final and came 15th.",
+      "level": 2
+    },
+    {
+      "id": "mq-071",
+      "prompt": "Which city hosts Eurovision 2027?",
+      "image": null,
+      "answer": "Burgas",
+      "accepted": null,
+      "options": [
+        "Vienna",
+        "Plovdiv",
+        "Burgas",
+        "Sofia"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-072",
+      "prompt": "Whose album won the Grammy for Album of the Year in 2026?",
+      "image": null,
+      "answer": "Bad Bunny",
+      "accepted": null,
+      "options": [
+        "Kendrick Lamar",
+        "Lady Gaga",
+        "Billie Eilish",
+        "Bad Bunny"
+      ],
+      "funFact": "It is the first Spanish-language album to do so.",
+      "level": 3
+    },
+    {
+      "id": "mq-073",
+      "prompt": "Who wrote the words of the New Year song “Auld Lang Syne”?",
+      "image": null,
+      "answer": "Robert Burns",
+      "accepted": null,
+      "options": [
+        "Robert Burns",
+        "William Shakespeare",
+        "Charles Dickens",
+        "Oscar Wilde"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-074",
+      "prompt": "Which piece traditionally ends the Vienna New Year's Concert?",
+      "image": null,
+      "answer": "Radetzky March",
+      "accepted": null,
+      "options": [
+        "Turkish March",
+        "Radetzky March",
+        "The Blue Danube",
+        "Ode to Joy"
+      ],
+      "funFact": "The audience claps along.",
+      "level": 2
+    },
+    {
+      "id": "mq-075",
+      "prompt": "Who performs “Last Christmas”?",
+      "image": null,
+      "answer": "Wham!",
+      "accepted": null,
+      "options": [
+        "Slade",
+        "Band Aid",
+        "Wham!",
+        "Queen"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-076",
+      "prompt": "Who sings “All I Want for Christmas Is You”?",
+      "image": null,
+      "answer": "Mariah Carey",
+      "accepted": null,
+      "options": [
+        "Whitney Houston",
+        "Céline Dion",
+        "Madonna",
+        "Mariah Carey"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "mq-077",
+      "prompt": "Which group recorded the song “Happy New Year”?",
+      "image": null,
+      "answer": "ABBA",
+      "accepted": null,
+      "options": [
+        "ABBA",
+        "Bee Gees",
+        "Boney M.",
+        "Roxette"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "mq-078",
+      "prompt": "Which country is Rihanna from?",
+      "image": null,
+      "answer": "Barbados",
+      "accepted": null,
+      "options": [
+        "Bahamas",
+        "Barbados",
+        "Jamaica",
+        "Cuba"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-079",
+      "prompt": "Which country is Björk from?",
+      "image": null,
+      "answer": "Iceland",
+      "accepted": null,
+      "options": [
+        "Finland",
+        "Denmark",
+        "Iceland",
+        "Norway"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-080",
+      "prompt": "What is the surname of the quarrelling brothers from Oasis?",
+      "image": null,
+      "answer": "Gallagher",
+      "accepted": null,
+      "options": [
+        "Gibb",
+        "Jackson",
+        "Young",
+        "Gallagher"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-081",
+      "prompt": "Which duo is known for robot helmets?",
+      "image": null,
+      "answer": "Daft Punk",
+      "accepted": null,
+      "options": [
+        "Daft Punk",
+        "Gorillaz",
+        "Kraftwerk",
+        "Muse"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-082",
+      "prompt": "Which singer won Eurovision for Switzerland in 1988?",
+      "image": null,
+      "answer": "Céline Dion",
+      "accepted": null,
+      "options": [
+        "Patricia Kaas",
+        "Céline Dion",
+        "Lara Fabian",
+        "Mireille Mathieu"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-083",
+      "prompt": "What did Severina perform at Eurovision 2006?",
+      "image": null,
+      "answer": "Moja štikla",
+      "accepted": null,
+      "options": [
+        "Djevojka sa sela",
+        "Dobrodošao u klub",
+        "Moja štikla",
+        "Virujen u te"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-084",
+      "prompt": "Who performs “Despacito”?",
+      "image": null,
+      "answer": "Luis Fonsi",
+      "accepted": null,
+      "options": [
+        "Enrique Iglesias",
+        "Ricky Martin",
+        "Juanes",
+        "Luis Fonsi"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-085",
+      "prompt": "What are the titles of Adele's albums “19”, “21” and “25”?",
+      "image": null,
+      "answer": "Her age",
+      "accepted": null,
+      "options": [
+        "Her age",
+        "House numbers",
+        "Number of songs",
+        "Days in the studio"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-086",
+      "prompt": "Who performs “The Final Countdown”?",
+      "image": null,
+      "answer": "Europe",
+      "accepted": null,
+      "options": [
+        "Toto",
+        "Europe",
+        "Asia",
+        "Scorpions"
+      ],
+      "funFact": "The band is from Sweden.",
+      "level": 2
+    },
+    {
+      "id": "mq-087",
+      "prompt": "Which instrument is played without touching it?",
+      "image": null,
+      "answer": "Theremin",
+      "accepted": null,
+      "options": [
+        "Melodica",
+        "Cimbalom",
+        "Theremin",
+        "Harmonium"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-088",
+      "prompt": "In which Italian city did Stradivari make his violins?",
+      "image": null,
+      "answer": "Cremona",
+      "accepted": null,
+      "options": [
+        "Venice",
+        "Florence",
+        "Milan",
+        "Cremona"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-089",
+      "prompt": "Which islands is the ukulele associated with?",
+      "image": null,
+      "answer": "Hawaii",
+      "accepted": null,
+      "options": [
+        "Hawaii",
+        "Maldives",
+        "Canary Islands",
+        "Azores"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-090",
+      "prompt": "How many members did the original Spice Girls have?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-091",
+      "prompt": "Which rapper's real name is Marshall Mathers?",
+      "image": null,
+      "answer": "Eminem",
+      "accepted": null,
+      "options": [
+        "Snoop Dogg",
+        "Jay-Z",
+        "Eminem",
+        "50 Cent"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-092",
+      "prompt": "Who composed “Boléro”?",
+      "image": null,
+      "answer": "Maurice Ravel",
+      "accepted": null,
+      "options": [
+        "Claude Debussy",
+        "Georges Bizet",
+        "Erik Satie",
+        "Maurice Ravel"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-093",
+      "prompt": "Whose logo is a red tongue?",
+      "image": null,
+      "answer": "The Rolling Stones",
+      "accepted": null,
+      "options": [
+        "The Rolling Stones",
+        "Kiss",
+        "Aerosmith",
+        "Queen"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-094",
+      "prompt": "Where is Shakira from?",
+      "image": null,
+      "answer": "Colombia",
+      "accepted": null,
+      "options": [
+        "Spain",
+        "Colombia",
+        "Brazil",
+        "Mexico"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

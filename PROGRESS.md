@@ -29,6 +29,18 @@ Provjereno u pregledniku s osam igrača: jedan cijeli party (Klasični kviz, Kar
 niz, Najbolji crtež, Mini-igre, Poredaj (nakon njih); svih 853 pitanja s ponuđenim odgovorima stane i s osam imena na jednom odgovoru.
 Nije provjereno: pravi TV i mobiteli, engleski, ostale igre. Paket u `dist/` je i dalje star.
 
+## Novi likovi, ponoć i više pitanja (24. 12. 2026.)
+
+- **Likovi:** igre su predmeti bez lica, igrači su gosti s licem (`web/src/objects.tsx`, prijedlozi u
+  `dizajn/likovi-prijedlozi.html`).
+- **Ponoć** (`web/src/midnight.tsx`), **napeto otkrivanje** (`HoldUntil` u stanju sobe) i **živ ekran** dok ekipa crta i piše.
+- **Glazba:** četiri CC0 pjesme, u petlji, uključene od početka.
+- **Ispravak:** ako je u Najboljem crtežu nekome ispao mobitel, crtanje bi svima završilo nakon pet sekundi. Sad traje do kraja.
+- **Bilo koja mreža:** `Tulumator.exe` sam otvori internetsku adresu preko `cloudflared` (`server/Tunnel.cs`), a bez interneta
+  ostaje na Wi-Fi-ju.
+- **Pitanja:** 485 novih, na hrvatskom i engleskom, među njima cijela 2026. (SP, Eurovizija, Oscari, Artemis II) i novogodišnji
+  običaji. Izvori i postupak: `provjera/nova-pitanja.md`.
+
 ## Ispravci nakon pregleda cijele aplikacije (7. 12. 2026.)
 
 Vlasnik je nakon pregleda tražio „ispravi sve”. Projekt je od sada u gitu; stanje prije ispravaka je commit `aeee9e7`.

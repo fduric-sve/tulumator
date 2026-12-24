@@ -836,6 +836,531 @@
       ],
       "funFact": null,
       "level": 2
+    },
+    {
+      "id": "sp-059",
+      "prompt": "Who holds the 100 metres world record, 9.58 seconds?",
+      "image": null,
+      "answer": "Usain Bolt",
+      "accepted": null,
+      "options": [
+        "Usain Bolt",
+        "Carl Lewis",
+        "Tyson Gay",
+        "Yohan Blake"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-060",
+      "prompt": "In which city does Boca Juniors play?",
+      "image": null,
+      "answer": "Buenos Aires",
+      "accepted": null,
+      "options": [
+        "Santiago",
+        "Buenos Aires",
+        "Rio de Janeiro",
+        "Montevideo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-061",
+      "prompt": "Which country has won the most men's football World Cups?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Italy",
+        "Argentina",
+        "Brazil",
+        "Germany"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-062",
+      "prompt": "Which country is tennis player Rafael Nadal from?",
+      "image": null,
+      "answer": "Spain",
+      "accepted": null,
+      "options": [
+        "Argentina",
+        "Portugal",
+        "Italy",
+        "Spain"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-063",
+      "prompt": "How many singles Grand Slams did Roger Federer win?",
+      "image": null,
+      "answer": "20",
+      "accepted": null,
+      "options": [
+        "20",
+        "18",
+        "22",
+        "17"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-064",
+      "prompt": "What colour is the leader's jersey in the Giro d'Italia?",
+      "image": null,
+      "answer": "Pink",
+      "accepted": null,
+      "options": [
+        "Blue",
+        "Pink",
+        "Yellow",
+        "Green"
+      ],
+      "funFact": "The colour comes from the paper of La Gazzetta dello Sport, which started the race.",
+      "level": 3
+    },
+    {
+      "id": "sp-065",
+      "prompt": "Which city hosted the 2012 Olympic Games?",
+      "image": null,
+      "answer": "London",
+      "accepted": null,
+      "options": [
+        "Athens",
+        "Paris",
+        "London",
+        "Beijing"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-066",
+      "prompt": "What do players slide in curling?",
+      "image": null,
+      "answer": "Stones",
+      "accepted": null,
+      "options": [
+        "Pucks",
+        "Balls",
+        "Discs",
+        "Stones"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-067",
+      "prompt": "Which sport did Muhammad Ali compete in?",
+      "image": null,
+      "answer": "Boxing",
+      "accepted": null,
+      "options": [
+        "Boxing",
+        "Wrestling",
+        "Athletics",
+        "Judo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-068",
+      "prompt": "Who is the top scorer of the Croatian national football team?",
+      "image": null,
+      "answer": "Davor Šuker",
+      "accepted": null,
+      "options": [
+        "Andrej Kramarić",
+        "Davor Šuker",
+        "Mario Mandžukić",
+        "Ivan Perišić"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-069",
+      "prompt": "How many Olympic medals did Janica Kostelić win?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "5",
+        "3",
+        "6",
+        "4"
+      ],
+      "funFact": "Four of them are gold.",
+      "level": 3
+    },
+    {
+      "id": "sp-070",
+      "prompt": "What is the score 40–40 in tennis called?",
+      "image": null,
+      "answer": "Deuce",
+      "accepted": null,
+      "options": [
+        "Tie-break",
+        "Set point",
+        "Love",
+        "Deuce"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-071",
+      "prompt": "Who scored the only goal of the 2026 World Cup final?",
+      "image": null,
+      "answer": "Ferran Torres",
+      "accepted": null,
+      "options": [
+        "Ferran Torres",
+        "Lamine Yamal",
+        "Mikel Oyarzabal",
+        "Nico Williams"
+      ],
+      "funFact": "Spain beat Argentina 1–0 in extra time.",
+      "level": 2
+    },
+    {
+      "id": "sp-072",
+      "prompt": "Who was the top scorer of the 2026 World Cup?",
+      "image": null,
+      "answer": "Kylian Mbappé",
+      "accepted": null,
+      "options": [
+        "Erling Haaland",
+        "Kylian Mbappé",
+        "Harry Kane",
+        "Lionel Messi"
+      ],
+      "funFact": "He scored ten goals.",
+      "level": 2
+    },
+    {
+      "id": "sp-073",
+      "prompt": "Who was named best player of the 2026 World Cup?",
+      "image": null,
+      "answer": "Rodri",
+      "accepted": null,
+      "options": [
+        "Kylian Mbappé",
+        "Lionel Messi",
+        "Rodri",
+        "Lamine Yamal"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-074",
+      "prompt": "How many teams played at the 2026 World Cup?",
+      "image": null,
+      "answer": "48",
+      "accepted": null,
+      "options": [
+        "32",
+        "40",
+        "64",
+        "48"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-075",
+      "prompt": "At which stage did Croatia go out of the 2026 World Cup?",
+      "image": null,
+      "answer": "Round of 32",
+      "accepted": null,
+      "options": [
+        "Round of 32",
+        "Group stage",
+        "Round of 16",
+        "Quarter-final"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-076",
+      "prompt": "Which medal did Croatia's handballers win at the 2026 European Championship?",
+      "image": null,
+      "answer": "Bronze",
+      "accepted": null,
+      "options": [
+        "None",
+        "Bronze",
+        "Gold",
+        "Silver"
+      ],
+      "funFact": "They beat Iceland in the bronze medal match.",
+      "level": 2
+    },
+    {
+      "id": "sp-077",
+      "prompt": "Who won the 2026 European Men's Handball Championship?",
+      "image": null,
+      "answer": "Denmark",
+      "accepted": null,
+      "options": [
+        "France",
+        "Sweden",
+        "Denmark",
+        "Germany"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-078",
+      "prompt": "Who won the 2026 Champions League?",
+      "image": null,
+      "answer": "Paris Saint-Germain",
+      "accepted": null,
+      "options": [
+        "Arsenal",
+        "Real Madrid",
+        "Bayern Munich",
+        "Paris Saint-Germain"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-079",
+      "prompt": "Who won the 2026 Ballon d'Or?",
+      "image": null,
+      "answer": "Harry Kane",
+      "accepted": null,
+      "options": [
+        "Harry Kane",
+        "Kylian Mbappé",
+        "Lamine Yamal",
+        "Ousmane Dembélé"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-080",
+      "prompt": "Who won the men's singles at Wimbledon in 2026?",
+      "image": null,
+      "answer": "Jannik Sinner",
+      "accepted": null,
+      "options": [
+        "Novak Djokovic",
+        "Jannik Sinner",
+        "Carlos Alcaraz",
+        "Alexander Zverev"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-081",
+      "prompt": "Who won the Tour de France for the fifth time in 2026?",
+      "image": null,
+      "answer": "Tadej Pogačar",
+      "accepted": null,
+      "options": [
+        "Remco Evenepoel",
+        "Primož Roglič",
+        "Tadej Pogačar",
+        "Jonas Vingegaard"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-082",
+      "prompt": "Who is the 2026 Formula One world champion?",
+      "image": null,
+      "answer": "Kimi Antonelli",
+      "accepted": null,
+      "options": [
+        "Max Verstappen",
+        "Lando Norris",
+        "George Russell",
+        "Kimi Antonelli"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-083",
+      "prompt": "Which country won the most medals at the 2026 Winter Olympics?",
+      "image": null,
+      "answer": "Norway",
+      "accepted": null,
+      "options": [
+        "Norway",
+        "USA",
+        "Italy",
+        "Germany"
+      ],
+      "funFact": "A record 41, 18 of them gold.",
+      "level": 2
+    },
+    {
+      "id": "sp-084",
+      "prompt": "Which sport made its Winter Olympic debut in 2026?",
+      "image": null,
+      "answer": "Ski mountaineering",
+      "accepted": null,
+      "options": [
+        "Ski jumping",
+        "Ski mountaineering",
+        "Curling",
+        "Skeleton"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-085",
+      "prompt": "Who headlined the 2026 Super Bowl halftime show?",
+      "image": null,
+      "answer": "Bad Bunny",
+      "accepted": null,
+      "options": [
+        "Kendrick Lamar",
+        "Drake",
+        "Bad Bunny",
+        "Taylor Swift"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-086",
+      "prompt": "Which dance do New Zealand's rugby players perform before a match?",
+      "image": null,
+      "answer": "Haka",
+      "accepted": null,
+      "options": [
+        "Samba",
+        "Hula",
+        "Capoeira",
+        "Haka"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-087",
+      "prompt": "What is a perfect score in ten-pin bowling?",
+      "image": null,
+      "answer": "300",
+      "accepted": null,
+      "options": [
+        "300",
+        "200",
+        "100",
+        "250"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-088",
+      "prompt": "Which two sports make up the biathlon?",
+      "image": null,
+      "answer": "Cross-country skiing and shooting",
+      "accepted": null,
+      "options": [
+        "Cycling and rowing",
+        "Cross-country skiing and shooting",
+        "Swimming and running",
+        "Ski jumping and running"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-089",
+      "prompt": "In which event did Dick Fosbury change the technique in 1968?",
+      "image": null,
+      "answer": "High jump",
+      "accepted": null,
+      "options": [
+        "Pole vault",
+        "Javelin",
+        "High jump",
+        "Long jump"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-090",
+      "prompt": "Where were the first Winter Olympics held in 1924?",
+      "image": null,
+      "answer": "Chamonix",
+      "accepted": null,
+      "options": [
+        "St. Moritz",
+        "Innsbruck",
+        "Lake Placid",
+        "Chamonix"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-091",
+      "prompt": "Which country is chess player Magnus Carlsen from?",
+      "image": null,
+      "answer": "Norway",
+      "accepted": null,
+      "options": [
+        "Norway",
+        "Sweden",
+        "Denmark",
+        "Iceland"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-092",
+      "prompt": "What did journalists call Dražen Petrović?",
+      "image": null,
+      "answer": "Mozart of basketball",
+      "accepted": null,
+      "options": [
+        "White Jordan",
+        "Mozart of basketball",
+        "The Flying Šibenik",
+        "King of threes"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-093",
+      "prompt": "Who first ran a marathon distance under two hours, in Vienna in 2019?",
+      "image": null,
+      "answer": "Eliud Kipchoge",
+      "accepted": null,
+      "options": [
+        "Haile Gebrselassie",
+        "Kenenisa Bekele",
+        "Eliud Kipchoge",
+        "Mo Farah"
+      ],
+      "funFact": "Because of the special conditions it did not count as a record.",
+      "level": 3
     }
   ]
 }

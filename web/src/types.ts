@@ -105,6 +105,10 @@ export type GameConfig = {
   phonePoints: boolean
   volume: number
   music: boolean
+  /** The QR code leads over the internet when the game has an address there. */
+  internet?: boolean
+  /** Count down to midnight on New Year's Eve. */
+  midnight?: boolean
   /** A party ends with the quick-fire finale. */
   finale: boolean
   /** A party is played in teams. */
@@ -233,6 +237,10 @@ export type Snapshot = {
   /** One game from the menu: its table is the end and the points stay. */
   single: boolean
   music: boolean
+  midnight?: boolean
+  /** The suspense at a reveal: until then (server time) only the wrong answers drop, one every holdStepMs. */
+  holdUntil?: number | null
+  holdStepMs?: number
   /** The titles handed out with the final table. */
   awards: { title: string; player: string; color: string; text: string }[] | null
   /** The final screen's second page: what players wrote and drew that the others liked best (TV only). */

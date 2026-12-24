@@ -746,6 +746,486 @@
       ],
       "funFact": null,
       "level": 2
+    },
+    {
+      "id": "hq-051",
+      "prompt": "Which city was destroyed by Vesuvius in the year 79?",
+      "image": null,
+      "answer": "Pompeii",
+      "accepted": null,
+      "options": [
+        "Pompeii",
+        "Carthage",
+        "Ephesus",
+        "Syracuse"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-052",
+      "prompt": "Who led the Norman conquest of England in 1066?",
+      "image": null,
+      "answer": "William the Conqueror",
+      "accepted": null,
+      "options": [
+        "Harald Hardrada",
+        "William the Conqueror",
+        "Richard the Lionheart",
+        "Henry VIII"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-053",
+      "prompt": "How many wives did King Henry VIII of England have?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "8",
+        "3",
+        "6",
+        "4"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-054",
+      "prompt": "Which disease killed much of Europe in the 14th century?",
+      "image": null,
+      "answer": "Plague",
+      "accepted": null,
+      "options": [
+        "Cholera",
+        "Smallpox",
+        "Typhus",
+        "Plague"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-055",
+      "prompt": "Which king of France was guillotined in 1793?",
+      "image": null,
+      "answer": "Louis XVI",
+      "accepted": null,
+      "options": [
+        "Louis XVI",
+        "Louis XIV",
+        "Charles X",
+        "Napoleon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-056",
+      "prompt": "On which island did Napoleon die?",
+      "image": null,
+      "answer": "Saint Helena",
+      "accepted": null,
+      "options": [
+        "Malta",
+        "Saint Helena",
+        "Elba",
+        "Corsica"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-057",
+      "prompt": "Which emperor had the Taj Mahal built?",
+      "image": null,
+      "answer": "Shah Jahan",
+      "accepted": null,
+      "options": [
+        "Babur",
+        "Aurangzeb",
+        "Shah Jahan",
+        "Akbar"
+      ],
+      "funFact": "He built it as a tomb for his wife Mumtaz Mahal.",
+      "level": 3
+    },
+    {
+      "id": "hq-058",
+      "prompt": "Which ship sank after hitting an iceberg in 1912?",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": null,
+      "options": [
+        "Lusitania",
+        "Britannic",
+        "Bismarck",
+        "Titanic"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-059",
+      "prompt": "Who was the last active ruler of Ptolemaic Egypt?",
+      "image": null,
+      "answer": "Cleopatra",
+      "accepted": null,
+      "options": [
+        "Cleopatra",
+        "Nefertiti",
+        "Hatshepsut",
+        "Berenice"
+      ],
+      "funFact": "She was of Macedonian Greek descent.",
+      "level": 2
+    },
+    {
+      "id": "hq-060",
+      "prompt": "Which wall fell in 1989?",
+      "image": null,
+      "answer": "Berlin",
+      "accepted": null,
+      "options": [
+        "Western",
+        "Berlin",
+        "Great Wall of China",
+        "Hadrian's"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-061",
+      "prompt": "How long did the Hundred Years' War last?",
+      "image": null,
+      "answer": "116 years",
+      "accepted": null,
+      "options": [
+        "99 years",
+        "87 years",
+        "116 years",
+        "100 years"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-062",
+      "prompt": "In which city was the 1884–85 conference on Africa held?",
+      "image": null,
+      "answer": "Berlin",
+      "accepted": null,
+      "options": [
+        "Paris",
+        "London",
+        "Brussels",
+        "Berlin"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-063",
+      "prompt": "Who was assassinated in Sarajevo on 28 June 1914?",
+      "image": null,
+      "answer": "Franz Ferdinand",
+      "accepted": null,
+      "options": [
+        "Franz Ferdinand",
+        "Franz Joseph I",
+        "Charles I",
+        "Rudolf"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-064",
+      "prompt": "Which secret police operated in East Germany?",
+      "image": null,
+      "answer": "Stasi",
+      "accepted": null,
+      "options": [
+        "Securitate",
+        "Stasi",
+        "KGB",
+        "Gestapo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-065",
+      "prompt": "Whose tomb did Howard Carter discover in 1922?",
+      "image": null,
+      "answer": "Tutankhamun's",
+      "accepted": null,
+      "options": [
+        "Khufu's",
+        "Cleopatra's",
+        "Tutankhamun's",
+        "Ramesses'"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-066",
+      "prompt": "Which date is known as D-Day?",
+      "image": null,
+      "answer": "6 June 1944",
+      "accepted": null,
+      "options": [
+        "8 May 1945",
+        "1 September 1939",
+        "7 December 1941",
+        "6 June 1944"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-067",
+      "prompt": "Which leader of the Indian independence movement preached non-violence?",
+      "image": null,
+      "answer": "Mahatma Gandhi",
+      "accepted": null,
+      "options": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Indira Gandhi",
+        "Subhas Chandra Bose"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-068",
+      "prompt": "Where was the German Empire proclaimed in 1871?",
+      "image": null,
+      "answer": "Versailles",
+      "accepted": null,
+      "options": [
+        "Munich",
+        "Versailles",
+        "Vienna",
+        "Berlin"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-069",
+      "prompt": "Where did the Great Fire of London start in 1666?",
+      "image": null,
+      "answer": "In a bakery",
+      "accepted": null,
+      "options": [
+        "In a pub",
+        "In a smithy",
+        "In a bakery",
+        "In a church"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-070",
+      "prompt": "Which flower caused a price bubble in the 17th-century Netherlands?",
+      "image": null,
+      "answer": "Tulips",
+      "accepted": null,
+      "options": [
+        "Roses",
+        "Orchids",
+        "Lilies",
+        "Tulips"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-071",
+      "prompt": "In which city did the ship Vasa sink on its maiden voyage in 1628?",
+      "image": null,
+      "answer": "Stockholm",
+      "accepted": null,
+      "options": [
+        "Stockholm",
+        "Oslo",
+        "Copenhagen",
+        "Amsterdam"
+      ],
+      "funFact": "It sailed barely 1,300 metres.",
+      "level": 2
+    },
+    {
+      "id": "hq-072",
+      "prompt": "Which Viking reached America about 500 years before Columbus?",
+      "image": null,
+      "answer": "Leif Erikson",
+      "accepted": null,
+      "options": [
+        "Harald Bluetooth",
+        "Leif Erikson",
+        "Erik the Red",
+        "Ragnar Lodbrok"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-073",
+      "prompt": "Which airship caught fire while landing in 1937?",
+      "image": null,
+      "answer": "Hindenburg",
+      "accepted": null,
+      "options": [
+        "Italia",
+        "Norge",
+        "Hindenburg",
+        "Graf Zeppelin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-074",
+      "prompt": "What did colonists throw into the sea in Boston in 1773?",
+      "image": null,
+      "answer": "Tea",
+      "accepted": null,
+      "options": [
+        "Coffee",
+        "Rum",
+        "Tobacco",
+        "Tea"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-075",
+      "prompt": "Which town was the capital of Croatia until the fire of 1776?",
+      "image": null,
+      "answer": "Varaždin",
+      "accepted": null,
+      "options": [
+        "Varaždin",
+        "Sisak",
+        "Karlovac",
+        "Križevci"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-076",
+      "prompt": "Which Croat pioneered identifying people by fingerprints?",
+      "image": null,
+      "answer": "Ivan Vučetić",
+      "accepted": null,
+      "options": [
+        "Andrija Mohorovičić",
+        "Ivan Vučetić",
+        "Slavoljub Penkala",
+        "Faust Vrančić"
+      ],
+      "funFact": "He worked for the Argentine police.",
+      "level": 3
+    },
+    {
+      "id": "hq-077",
+      "prompt": "Which man from Šibenik drew a parachute around 1615?",
+      "image": null,
+      "answer": "Faust Vrančić",
+      "accepted": null,
+      "options": [
+        "Marin Držić",
+        "Juraj Dalmatinac",
+        "Faust Vrančić",
+        "Ruđer Bošković"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-078",
+      "prompt": "Which dog was the first to orbit the Earth?",
+      "image": null,
+      "answer": "Laika",
+      "accepted": null,
+      "options": [
+        "Strelka",
+        "Belka",
+        "Bobika",
+        "Laika"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-079",
+      "prompt": "Which emperor supposedly planned to make his horse a consul?",
+      "image": null,
+      "answer": "Caligula",
+      "accepted": null,
+      "options": [
+        "Caligula",
+        "Nero",
+        "Caesar",
+        "Claudius"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-080",
+      "prompt": "Which stone made it possible to read hieroglyphs?",
+      "image": null,
+      "answer": "Rosetta Stone",
+      "accepted": null,
+      "options": [
+        "Stonehenge",
+        "Rosetta Stone",
+        "Philosopher's stone",
+        "Kaaba"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-081",
+      "prompt": "In which present-day country is Chernobyl?",
+      "image": null,
+      "answer": "Ukraine",
+      "accepted": null,
+      "options": [
+        "Belarus",
+        "Lithuania",
+        "Ukraine",
+        "Russia"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-082",
+      "prompt": "What did the ship Carpathia do in 1912?",
+      "image": null,
+      "answer": "Rescued Titanic survivors",
+      "accepted": null,
+      "options": [
+        "Reached the South Pole",
+        "First crossed the Panama Canal",
+        "Sank a submarine",
+        "Rescued Titanic survivors"
+      ],
+      "funFact": null,
+      "level": 3
     }
   ]
 }

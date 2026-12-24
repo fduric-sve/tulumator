@@ -1883,6 +1883,305 @@
       ],
       "funFact": "The rumour was so widespread that the central bank had to deny it.",
       "level": 3
+    },
+    {
+      "id": "tf-054",
+      "prompt": "A day on Venus lasts longer than its year.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It turns on its axis in 243 Earth days and orbits the Sun in 225.",
+      "level": 2
+    },
+    {
+      "id": "tf-055",
+      "prompt": "The Statue of Liberty was originally the reddish-brown colour of copper.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-056",
+      "prompt": "Bulls are enraged by the colour red.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It is the movement of the cape; they cannot see red well.",
+      "level": 2
+    },
+    {
+      "id": "tf-057",
+      "prompt": "Wombats have cube-shaped droppings.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-058",
+      "prompt": "The Olympic Games once gave medals for art.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-059",
+      "prompt": "A polar bear has black skin under its white fur.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-060",
+      "prompt": "The Eiffel Tower is slightly taller in summer than in winter.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-061",
+      "prompt": "The shortest war in history lasted less than an hour.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "The Anglo-Zanzibar War of 1896 took about 38 minutes.",
+      "level": 3
+    },
+    {
+      "id": "tf-062",
+      "prompt": "Vines have been grown on the Croatian island of Hvar since the ancient Greeks.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-063",
+      "prompt": "Until 2025 Iceland was free of mosquitoes.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "tf-064",
+      "prompt": "The 2026 World Cup final was the first ever to have a halftime show.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-065",
+      "prompt": "The Artemis II mission landed people on the Moon in 2026.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "They only flew around it; the landing is still to come.",
+      "level": 2
+    },
+    {
+      "id": "tf-066",
+      "prompt": "The Artemis II crew broke the distance record held by Apollo 13.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "tf-067",
+      "prompt": "The New Year's ball in Times Square first dropped in 1907.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-068",
+      "prompt": "In Russia presents are traditionally given at New Year.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-069",
+      "prompt": "The early Romans used to begin the year in March.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "tf-070",
+      "prompt": "The Sun is mostly hydrogen and helium.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-071",
+      "prompt": "Vikings wore horned helmets.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-072",
+      "prompt": "A crocodile cannot stick out its tongue.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-073",
+      "prompt": "Cats cannot taste sweetness.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "tf-074",
+      "prompt": "Einstein failed maths as a child.",
+      "image": null,
+      "answer": "False",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-075",
+      "prompt": "Zagreb has one of the shortest funiculars in the world.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": "It is only 66 metres long.",
+      "level": 2
+    },
+    {
+      "id": "tf-076",
+      "prompt": "Dalmatian puppies are born without spots.",
+      "image": null,
+      "answer": "True",
+      "accepted": null,
+      "options": [
+        "True",
+        "False"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

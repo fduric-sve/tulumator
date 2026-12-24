@@ -1104,6 +1104,314 @@
         "16"
       ],
       "funFact": null
+    },
+    {
+      "id": "fi-086",
+      "prompt": "Koliko stranica ima šesterokut?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-087",
+      "prompt": "Najveća životinja na svijetu?",
+      "image": null,
+      "answer": "Plavi kit",
+      "accepted": null,
+      "options": [
+        "Kitopsina",
+        "Plavi kit",
+        "Slon",
+        "Žirafa"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-088",
+      "prompt": "Koliko je 12 na kvadrat?",
+      "image": null,
+      "answer": "144",
+      "accepted": null,
+      "options": [
+        "142",
+        "164",
+        "144",
+        "124"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-089",
+      "prompt": "Koliko patuljaka prati Snjeguljicu?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "8",
+        "5",
+        "7"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-090",
+      "prompt": "Boja smaragda?",
+      "image": null,
+      "answer": "Zelena",
+      "accepted": null,
+      "options": [
+        "Zelena",
+        "Plava",
+        "Crvena",
+        "Žuta"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-091",
+      "prompt": "Koja je država u obliku čizme?",
+      "image": null,
+      "answer": "Italija",
+      "accepted": null,
+      "options": [
+        "Hrvatska",
+        "Italija",
+        "Grčka",
+        "Španjolska"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-092",
+      "prompt": "Kako se zove Harryjev školski dvorac?",
+      "image": null,
+      "answer": "Hogwarts",
+      "accepted": null,
+      "options": [
+        "Mordor",
+        "Durmstrang",
+        "Hogwarts",
+        "Narnia"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-093",
+      "prompt": "Od čega se radi čokolada?",
+      "image": null,
+      "answer": "Kakaovca",
+      "accepted": null,
+      "options": [
+        "Kave",
+        "Rogača",
+        "Kole",
+        "Kakaovca"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-094",
+      "prompt": "Koliko krakova ima morska zvijezda najčešće?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "4"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-095",
+      "prompt": "Tko je bio brat Romula?",
+      "image": null,
+      "answer": "Rem",
+      "accepted": null,
+      "options": [
+        "Numa",
+        "Rem",
+        "Remigije",
+        "Neron"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-096",
+      "prompt": "Svjetski nogometni prvak 2026.?",
+      "image": null,
+      "answer": "Španjolska",
+      "accepted": null,
+      "options": [
+        "Francuska",
+        "Engleska",
+        "Španjolska",
+        "Argentina"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-097",
+      "prompt": "Koja je država uz SAD i Meksiko bila domaćin SP-a 2026.?",
+      "image": null,
+      "answer": "Kanada",
+      "accepted": null,
+      "options": [
+        "Brazil",
+        "Kuba",
+        "Kostarika",
+        "Kanada"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-098",
+      "prompt": "Tko se vozi na saonicama koje vuku sobovi?",
+      "image": null,
+      "answer": "Djed Božićnjak",
+      "accepted": null,
+      "options": [
+        "Djed Božićnjak",
+        "Sveti Nikola",
+        "Krampus",
+        "Vještica Befana"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-099",
+      "prompt": "Boja sretnog donjeg rublja za Novu godinu u Italiji?",
+      "image": null,
+      "answer": "Crvena",
+      "accepted": null,
+      "options": [
+        "Crna",
+        "Crvena",
+        "Bijela",
+        "Plava"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-100",
+      "prompt": "Iz koje francuske pokrajine dolazi šampanjac?",
+      "image": null,
+      "answer": "Champagne",
+      "accepted": null,
+      "options": [
+        "Provansa",
+        "Alzas",
+        "Champagne",
+        "Bordeaux"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-101",
+      "prompt": "Boja nosa soba Rudolfa?",
+      "image": null,
+      "answer": "Crvena",
+      "accepted": null,
+      "options": [
+        "Crna",
+        "Žuta",
+        "Plava",
+        "Crvena"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-102",
+      "prompt": "Koliko sekundi ima deset minuta?",
+      "image": null,
+      "answer": "600",
+      "accepted": null,
+      "options": [
+        "600",
+        "1000",
+        "100",
+        "360"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-103",
+      "prompt": "Kako se zove Shrekova žena?",
+      "image": null,
+      "answer": "Fiona",
+      "accepted": null,
+      "options": [
+        "Belle",
+        "Fiona",
+        "Aurora",
+        "Ariel"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-104",
+      "prompt": "Koja zemlja ima tulipane, klompe i vjetrenjače?",
+      "image": null,
+      "answer": "Nizozemska",
+      "accepted": null,
+      "options": [
+        "Belgija",
+        "Njemačka",
+        "Nizozemska",
+        "Danska"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-105",
+      "prompt": "Čiji je pas Snoopy?",
+      "image": null,
+      "answer": "Charlieja Browna",
+      "accepted": null,
+      "options": [
+        "Tintina",
+        "Garfielda",
+        "Popaja",
+        "Charlieja Browna"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-106",
+      "prompt": "Koja je životinja Winnie Pooh?",
+      "image": null,
+      "answer": "Medvjed",
+      "accepted": null,
+      "options": [
+        "Medvjed",
+        "Tigar",
+        "Prasac",
+        "Magarac"
+      ],
+      "funFact": null
+    },
+    {
+      "id": "fi-107",
+      "prompt": "U kojem je gradu Big Ben?",
+      "image": null,
+      "answer": "London",
+      "accepted": null,
+      "options": [
+        "New York",
+        "London",
+        "Dublin",
+        "Edinburgh"
+      ],
+      "funFact": null
     }
   ]
 }

@@ -5,7 +5,8 @@ import { Buddy, Crown, Face, Mark, tint } from './art'
 import { Confetti } from './confetti'
 import { bodovi, igre, language } from './i18n'
 import { OwnQuestions } from './own'
-import { store, useAutoLeft, useHub, useRemaining } from './hub'
+import { store, useAutoLeft, useHold, useHub, useRemaining } from './hub'
+import { Midnight } from './midnight'
 import { deal, pool, PRESETS, suits, type Preset } from './party'
 import { keepResult } from './picture'
 import { Still } from './draw'
@@ -18,7 +19,7 @@ const MAX_ROUNDS = 10
 
 const TEAMS = 'ABCD'
 
-type HostInfo = { code: string; hostToken: string; lanAddress: string | null; devMode: boolean }
+type HostInfo = { code: string; hostToken: string; lanAddress: string | null; publicAddress: string | null; devMode: boolean }
 type Send = (method: string, ...args: unknown[]) => void
 
 const STORAGE_KEY = 'trivia:host'
@@ -53,7 +54,24 @@ export default function Host() {
     setInfo(room)
     return true
   })
+  // The internet address comes some seconds after the start, and may be lost on the way.
+  useEffect(() => {
+    if (!conn || !online) return
+    const id = setInterval(() => {
+      conn
+        .invoke<Pick<HostInfo, 'lanAddress' | 'publicAddress'>>('Address')
+        .then(now => setInfo(was => (was && (was.publicAddress !== now.publicAddress || was.lanAddress !== now.lanAddress) ? { ...was, ...now } : was)))
+        .catch(() => {})
+    }, 4000)
+    return () => clearInterval(id)
+  }, [conn, online])
   const silent = useAudioLocked()
+  // The suspense at a reveal; "Dalje" in the middle of it shows the answer at once.
+  const [skipped, setSkipped] = useState<number | null>(null)
+  const standing = useHold(snap, skipped)
+  const held = standing != null
+  const [rehearsal, setRehearsal] = useState<number | null>(null)
+  const next = () => (held ? setSkipped(snap!.holdUntil!) : void conn?.invoke('NextStep').catch(console.error))
 
   // Keys for whoever sits at the laptop (or holds a presenter's clicker): Space or Enter moves on, P pauses, T adds time.
   // Never while typing, and never in the menu, where they belong to whatever has the focus.
@@ -62,12 +80,12 @@ export default function Host() {
     if (!snap || snap.phase === 'Lobby' || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return
     if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return
     const key = e.key.toLowerCase()
-    const next = key === ' ' || key === 'enter'
-    if (!next && key !== 'p' && key !== 't') return
+    const onward = key === ' ' || key === 'enter'
+    if (!onward && key !== 'p' && key !== 't') return
     // A button clicked earlier still has the focus and would be pressed by the same key: take the focus off it.
     e.preventDefault()
     if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
-    if (next) snap.paused || void conn?.invoke('NextStep').catch(console.error)
+    if (onward) snap.paused || next()
     else if (key === 'p') (snap.deadline != null || snap.autoAt != null || snap.paused) && void conn?.invoke('Pause').catch(console.error)
     else snap.deadline != null && !snap.paused && void conn?.invoke('AddTime').catch(console.error)
   }
@@ -87,8 +105,8 @@ export default function Host() {
   const volume = snap?.volume
   useEffect(() => setVolume((volume ?? 100) / 100), [volume])
 
-  // Music: a tune in the menu, a pulse while a question's clock runs.
-  const tune = !snap?.music ? null : snap.phase === 'Lobby' ? 'menu' : snap.deadline != null && !snap.paused && !CORE_PHASES.includes(snap.phase) ? 'tension' : null
+  // Music: in the menu, while a question's clock runs and at the final table.
+  const tune = !snap?.music ? null : snap.phase === 'Lobby' ? 'menu' : snap.deadline != null && !snap.paused && !CORE_PHASES.includes(snap.phase) ? 'clock' : snap.phase === 'FinalResults' ? 'final' : null
   useEffect(() => music(tune), [tune])
   useEffect(() => () => music(null), [])
 
@@ -96,12 +114,15 @@ export default function Host() {
   useEffect(() => setRecap(false), [phaseNow])
   useEffect(() => {
     if (!phaseNow || phaseNow === 'Lobby' || phaseNow === 'RoundIntro') return
-    if (phaseNow === 'Reveal') sounds.reveal()
+    if (phaseNow === 'Reveal') held || sounds.reveal()
     else if (phaseNow === 'RoundPick') sounds.pick()
     else if (phaseNow === 'Scoreboard') sounds.board()
     else if (phaseNow === 'FinalResults') sounds.fanfare()
     else sounds.start()
-  }, [phaseNow])
+  }, [phaseNow, held])
+  useEffect(() => {
+    if (standing != null) sounds.drop()
+  }, [standing])
 
   if (!snap || !info) return <div className="splash">{trouble ? 'Ne mogu se spojiti. Pokušavam ponovno…' : 'Spajanje…'}</div>
 
@@ -109,12 +130,14 @@ export default function Host() {
   const { phase, players, round, question } = snap
   const timed = snap.deadline != null
   const inStep = !CORE_PHASES.includes(phase)
-  const top = Math.max(...players.map(p => p.score))
+  // What the lineup shows: until the answer is out, the points from before it.
+  const points = (p: PlayerInfo) => (held ? p.score - (p.gain ?? 0) : p.score)
+  const top = Math.max(...players.map(points))
 
   return (
     <div className="host">
       {phase === 'Lobby' ? (
-        <Lobby snap={snap} info={info} send={send} conn={conn} />
+        <Lobby snap={snap} info={info} send={send} conn={conn} rehearse={() => setRehearsal(Date.now() + 15_000)} />
       ) : (
         <>
           {/* Score bug: where the evening is, what is being asked for, and the clock. */}
@@ -146,7 +169,7 @@ export default function Host() {
           <main>
             {phase === 'RoundIntro' && round && (
               <div className="intro">
-                <Buddy of={round.id} group={round.category} />
+                <Buddy of={round.id} />
                 <div>
                   <h1>{round.title}</h1>
                   {round.tiebreak ? (
@@ -177,8 +200,9 @@ export default function Host() {
                 </div>
               </div>
             )}
-            {question?.prompt && round && phase !== 'RoundPick' && <OnAir snap={snap} of={round.id} group={round.category} />}
-            {question && <QuestionView key={`${round?.index}-${round?.questionIndex}`} q={question} snap={snap} conn={conn} act={action => send('HostAction', action)} />}
+            {question?.prompt && round && phase !== 'RoundPick' && <OnAir snap={snap} of={round.id} held={held} />}
+            {question && <QuestionView key={`${round?.index}-${round?.questionIndex}`} q={question} snap={snap} conn={conn} standing={standing} act={action => send('HostAction', action)} />}
+            {inStep && phase !== 'Ready' && question && !onScreen(question) && <Crowd snap={snap} />}
             {snap.challenge && (
               <p className="dare">
                 <b>Izazov za: {snap.challenge.player}</b> {snap.challenge.text}
@@ -266,12 +290,12 @@ export default function Host() {
                 </>
               )}
               {players.map(p => {
-                const reveal = phase === 'Reveal'
+                const reveal = phase === 'Reveal' && !held
                 const lit = reveal ? (p.gain ?? 0) > 0 : p.answered
                 const marked = reveal || p.answered || p.waiting
                 return (
-                  <div key={p.id} className={`${p.connected ? '' : 'offline'} ${marked ? (lit ? 'in' : 'out') : ''} ${snap.showPoints && p.score > 0 && p.score === top ? 'lead' : ''}`}>
-                    <Face avatar={p.avatar} color={p.color} photo={p.photo} />
+                  <div key={p.id} className={`${p.connected ? '' : 'offline'} ${marked ? (lit ? 'in' : 'out') : ''} ${snap.showPoints && points(p) > 0 && points(p) === top ? 'lead' : ''}`}>
+                    <Face avatar={p.avatar} color={p.color} photo={p.photo} mood={!reveal || !p.gain ? undefined : p.gain > 0 ? 'win' : 'low'} />
                     {/* The name on a line of its own, so the badges under it never push it out. */}
                     <span>
                       <i className={p.name.length > 8 ? 'long' : ''}>{p.name}</i>
@@ -280,7 +304,7 @@ export default function Host() {
                           {p.jokers.map(j => (
                             <em key={j}>{JOKER_BADGES[j]}</em>
                           ))}
-                          {p.streak >= 3 && <em className="hot">niz {p.streak}</em>}
+                          {!held && p.streak >= 3 && <em className="hot">niz {p.streak}</em>}
                           {p.fans > 0 && <em className="fans">navija {p.fans}</em>}
                         </small>
                       )}
@@ -288,7 +312,7 @@ export default function Host() {
                     {snap.showPoints && (
                       <u>
                         {reveal && !!p.gain && <small className={p.gain < 0 ? 'loss' : ''}>{p.gain > 0 ? `+${p.gain}` : p.gain}</small>}
-                        {p.score}
+                        <CountUp value={points(p)} />
                       </u>
                     )}
                     {marked && <b aria-label={reveal ? (lit ? 'osvojio bodove' : 'bez bodova') : lit ? 'odgovor je stigao' : 'čekamo odgovor'} />}
@@ -316,7 +340,7 @@ export default function Host() {
             {players.some(p => p.score !== 0) && <button onClick={() => send('ClearScores')}>Bodovi na nulu</button>}
           </>
         ) : (
-          <button className="primary" title="Razmak ili Enter" disabled={snap.paused} onClick={() => send('NextStep')}>
+          <button className="primary" title="Razmak ili Enter" disabled={snap.paused} onClick={next}>
             {timed ? 'Završi korak' : phase === 'FinalResults' || (phase === 'Scoreboard' && snap.single) ? 'Natrag u izbornik' : 'Dalje'}
             <AutoLeft snap={snap} />
           </button>
@@ -377,6 +401,7 @@ export default function Host() {
       <Reactions conn={conn} />
       <AutoBar snap={snap} />
       {snap.paused && <div className="overlay">Pauza</div>}
+      <Midnight snap={snap} send={send} rehearsal={rehearsal} done={() => (setRehearsal(null), music(tune))} />
       {!online && <div className="toast">Veza je prekinuta, spajam se ponovno…</div>}
       {/* The browser plays nothing until somebody has clicked or pressed a key on this page. */}
       {silent && snap.volume > 0 && <div className="mute">Klikni za zvuk</div>}
@@ -412,16 +437,62 @@ function wifiCode(name: string, password: string | null | undefined) {
   return password ? `WIFI:T:WPA;S:${safe(name)};P:${safe(password)};;` : `WIFI:T:nopass;S:${safe(name)};;`
 }
 
-/** The character over the question card: nervous in the last five seconds, hops at the reveal. */
-function OnAir({ snap, of, group }: { snap: Snapshot; of: string; group: string }) {
+/** Whether a step has something of its own to look at under the question. */
+const onScreen = (q: NonNullable<Snapshot['question']>) => !!(q.options || q.answers?.length || q.image || q.map || q.strokes || q.grid || q.gallery || q.race || q.flash)
+
+/** While everybody writes or draws on the phone: who is still at it (and sweating in the last seconds) and who is done. */
+function Crowd({ snap }: { snap: Snapshot }) {
   const remaining = useRemaining(snap)
-  const low = remaining != null && remaining <= 5000 && !snap.paused
-  return <Buddy of={of} group={group} mood={snap.phase === 'Reveal' ? 'reveal' : low ? 'low' : undefined} />
+  const low = remaining != null && remaining <= 5000
+  const busy = snap.players.filter(p => p.answered || p.waiting)
+  return (
+    <div className="crowd" aria-hidden>
+      {/* Nobody hands in a drawing, it just runs until time is up: then everybody is at it. */}
+      {(busy.length ? busy : snap.players).map(p => (
+          <span key={p.id} className={p.answered ? 'done' : ''}>
+            <Face avatar={p.avatar} color={p.color} photo={p.photo} mood={p.answered ? 'win' : low ? 'low' : undefined} />
+            <i>{p.answered ? '✓' : '…'}</i>
+            <b>{p.name}</b>
+          </span>
+        ))}
+    </div>
+  )
 }
 
-/** Where phones join. The TV usually runs on localhost, which phones cannot reach, so point them at the laptop's LAN address. */
+/** Points that run up (or down) to their new value. */
+function CountUp({ value }: { value: number }) {
+  const [shown, setShown] = useState(value)
+  const from = useRef(value)
+  useEffect(() => {
+    const start = from.current
+    from.current = value
+    if (start === value) return
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return setShown(value)
+    const began = performance.now()
+    let frame = requestAnimationFrame(function step(now) {
+      const t = Math.min(1, Math.max(0, (now - began) / 800))
+      setShown(Math.round(start + (value - start) * (1 - (1 - t) ** 3)))
+      if (t < 1) frame = requestAnimationFrame(step)
+    })
+    return () => {
+      cancelAnimationFrame(frame)
+      setShown(value)
+    }
+  }, [value])
+  return <>{shown}</>
+}
+
+/** The game's object over the question card: nervous in the last five seconds, hops at the reveal. */
+function OnAir({ snap, of, held }: { snap: Snapshot; of: string; held: boolean }) {
+  const remaining = useRemaining(snap)
+  const low = remaining != null && remaining <= 5000 && !snap.paused
+  return <Buddy of={of} mood={held ? 'low' : snap.phase === 'Reveal' ? 'reveal' : low ? 'low' : undefined} />
+}
+
+/** Where phones join. The TV usually runs on localhost, which phones cannot reach: point them at the internet address, or without one at the laptop's LAN address. */
 function joinOrigin(info: HostInfo) {
   const local = ['localhost', '127.0.0.1'].includes(location.hostname)
+  if (info.publicAddress) return info.publicAddress
   return local && info.lanAddress ? `${location.protocol}//${info.lanAddress}${location.port ? `:${location.port}` : ''}` : location.origin
 }
 // The link says which language the room speaks, so a phone shows the right one before it has joined.
@@ -436,7 +507,7 @@ const MODES = [
 type View = 'home' | 'mix' | 'custom' | 'single' | 'options'
 
 /** The main menu: four choices under the title, and behind three of them the games to pick from. */
-function Lobby({ snap, info, send, conn }: { snap: Snapshot; info: HostInfo; send: Send; conn: HubConnection | null }) {
+function Lobby({ snap, info, send, conn, rehearse }: { snap: Snapshot; info: HostInfo; send: Send; conn: HubConnection | null; rehearse: () => void }) {
   const [view, setView] = useState<View>('home')
   // The games of the party being put together, in order (mix and custom).
   const [picked, setPicked] = useState<string[]>([])
@@ -532,7 +603,7 @@ function Lobby({ snap, info, send, conn }: { snap: Snapshot; info: HostInfo; sen
               <button onClick={() => setView('home')}>Natrag</button>
               <h1>Postavke</h1>
             </div>
-            {snap.lobby && <Setup lobby={snap.lobby} send={send} conn={conn} />}
+            {snap.lobby && <Setup lobby={snap.lobby} send={send} conn={conn} rehearse={rehearse} />}
           </>
         ) : (
           <>
@@ -593,7 +664,7 @@ function Lobby({ snap, info, send, conn }: { snap: Snapshot; info: HostInfo; sen
                     onFocus={() => setHover(g.id)}
                     onBlur={() => setHover(null)}
                   >
-                    <Buddy of={g.id} group={g.group} />
+                    <Buddy of={g.id} />
                     {place >= 0 && <i>{place + 1}</i>}
                     {g.problem ? (
                       <small>{g.problem}</small>
@@ -681,7 +752,7 @@ function Lobby({ snap, info, send, conn }: { snap: Snapshot; info: HostInfo; sen
         )}
         <Qr url={url} />
         {!wifi && <p>Skeniraj ili otvori</p>}
-        <p className="url">{origin.replace(/^https?:\/\//, '')}/play</p>
+        <p className={info.publicAddress ? 'url long' : 'url'}>{origin.replace(/^https?:\/\//, '')}/play</p>
         {!wifi && <p>Kod sobe</p>}
         <p className="code">{snap.code}</p>
         {/* An empty room shows how to get in instead of who won last time: there is room for one of the two. */}
@@ -691,7 +762,8 @@ function Lobby({ snap, info, send, conn }: { snap: Snapshot; info: HostInfo; sen
             {snap.lobby.hall.wins[0] && ` · najviše pobjeda: ${snap.lobby.hall.wins.map(w => `${w.name} ${w.wins}`).join(', ')}`}
           </p>
         )}
-        {!wifi && empty && <p className="help">Stranica se ne otvara? Mobitel mora biti na istom Wi-Fi-ju, a Windows vatrozid mora dopustiti igru na privatnim mrežama.</p>}
+        {!wifi && info.publicAddress && <p className="help">Radi s bilo koje mreže, i s mobilnim podacima.</p>}
+        {!wifi && empty && !info.publicAddress && <p className="help">Stranica se ne otvara? Mobitel mora biti na istom Wi-Fi-ju, a Windows vatrozid mora dopustiti igru na privatnim mrežama.</p>}
         <p className="plan">
           Igrača: {snap.players.length}/{MAX_PLAYERS}
           {snap.audience > 0 && ` · publika: ${snap.audience}`}
@@ -747,7 +819,7 @@ function Crew({ snap, send }: { snap: Snapshot; send: Send }) {
  * Settings, as a page of the menu: the topics down the left as big bars, each saying how things stand, and the topic
  * that is open on the right.
  */
-function Setup({ lobby, send, conn }: { lobby: LobbyInfo; send: Send; conn: HubConnection | null }) {
+function Setup({ lobby, send, conn, rehearse }: { lobby: LobbyInfo; send: Send; conn: HubConnection | null; rehearse: () => void }) {
   const { config } = lobby
   const [tab, setTab] = useState('pace')
   const update = (patch: Partial<GameConfig>) => send('Configure', { ...config, ...patch })
@@ -765,6 +837,7 @@ function Setup({ lobby, send, conn }: { lobby: LobbyInfo; send: Send; conn: HubC
     ['anyoneNext', 'Svi mogu pritisnuti Dalje', 'Inače samo kapetan i laptop.'],
     ['twists', 'Preokreti između igara', 'Nakon tablice karta mijenja pravila sljedeće igre.'],
     ['noTv', 'Igra bez TV-a', 'Pitanja se vide i na mobitelu.'],
+    ['midnight', 'Odbrojavanje do ponoći', 'Na Staru godinu TV odbrojava, a igra se pauzira.'],
   ]
   // Off in a new room, so a first evening has little to learn. Each adds something to keep track of.
   const extras: Toggle[] = [
@@ -773,6 +846,7 @@ function Setup({ lobby, send, conn }: { lobby: LobbyInfo; send: Send; conn: HubC
     ['voteNext', 'Glasanje za igru', 'Svaki drugi put sljedeću igru biraju svi.'],
     ['mini', 'Mini-igre između igara', 'Nakon svake tablice kratka igra na mobitelima.'],
   ]
+  const internet: Toggle = ['internet', 'Igra preko interneta', 'QR kod vodi na internetsku adresu. Isključi ako internet zapinje, a svi su na istom Wi-Fi-ju.']
   const on = (toggles: Toggle[]) => toggles.filter(([key]) => config[key]).length
   const dares = config.challenges?.length ?? 0
   const english = config.language === 'en'
@@ -854,7 +928,14 @@ function Setup({ lobby, send, conn }: { lobby: LobbyInfo; send: Send; conn: HubC
           </>
         )}
         {tab === 'points' && points.map(toggle)}
-        {tab === 'flow' && flow.map(toggle)}
+        {tab === 'flow' && (
+          <>
+            {flow.map(toggle)}
+            <button className="try" onClick={rehearse}>
+              Isprobaj odbrojavanje
+            </button>
+          </>
+        )}
         {tab === 'extras' && (
           <>
             <p className="lead">Za ekipu koja igru već zna. Svaki dodatak donosi još nešto na što treba paziti.</p>
@@ -871,7 +952,7 @@ function Setup({ lobby, send, conn }: { lobby: LobbyInfo; send: Send; conn: HubC
               <input type="range" min={0} max={100} step={10} value={config.volume} onChange={e => update({ volume: Number(e.target.value) })} />
               <em>{config.volume ? `${config.volume} %` : 'isključen'}</em>
             </label>
-            {toggle(['music', 'Glazba', 'Melodija u izborniku i tiha podloga dok sat teče.'])}
+            {toggle(['music', 'Glazba', 'U izborniku, dok sat teče i na konačnoj tablici.'])}
           </>
         )}
         {tab === 'own' && <OwnQuestions conn={conn} />}
@@ -888,6 +969,7 @@ function Setup({ lobby, send, conn }: { lobby: LobbyInfo; send: Send; conn: HubC
         )}
         {tab === 'wifi' && (
           <>
+            {toggle(internet)}
             {field('wifiName', 'Ime mreže', 'Gosti se spoje skeniranjem koda na TV-u.')}
             {field('wifiPassword', 'Lozinka', 'Prazno: mreža bez lozinke.')}
           </>
@@ -992,12 +1074,14 @@ function Board({ players, title, final }: { players: PlayerInfo[]; title: string
               <span className="lane">
                 <span className="bar" style={{ background: p.color, width: `${25 + (75 * Math.max(0, shown(p))) / top}%` }}>
                   {final && rank(p) === 1 && settled && <Crown />}
-                  <Face avatar={p.avatar} color={p.color} photo={p.photo} />
+                  <Face avatar={p.avatar} color={p.color} photo={p.photo} mood={final && settled && rank(p) === 1 ? 'win' : undefined} />
                   {p.name}
                 </span>
               </span>
               <span className={`gain ${(p.gain ?? 0) < 0 ? 'loss' : ''}`}>{p.gain ? (p.gain > 0 ? `+${p.gain}` : p.gain) : ''}</span>
-              <span className="score">{shown(p)}</span>
+              <span className="score">
+                <CountUp value={shown(p)} />
+              </span>
             </li>
           )
         })}

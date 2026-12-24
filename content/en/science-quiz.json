@@ -731,6 +731,366 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "sq-060",
+      "prompt": "Which vitamin does the body make in sunlight?",
+      "image": null,
+      "answer": "D",
+      "accepted": null,
+      "options": [
+        "D",
+        "A",
+        "C",
+        "K"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-061",
+      "prompt": "Which chemical element has the symbol K?",
+      "image": null,
+      "answer": "Potassium",
+      "accepted": null,
+      "options": [
+        "Calcium",
+        "Potassium",
+        "Krypton",
+        "Cobalt"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-062",
+      "prompt": "What is the process by which plants turn light into food?",
+      "image": null,
+      "answer": "Photosynthesis",
+      "accepted": null,
+      "options": [
+        "Fermentation",
+        "Respiration",
+        "Photosynthesis",
+        "Osmosis"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-063",
+      "prompt": "Which metal has the highest melting point?",
+      "image": null,
+      "answer": "Tungsten",
+      "accepted": null,
+      "options": [
+        "Iron",
+        "Titanium",
+        "Platinum",
+        "Tungsten"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-064",
+      "prompt": "What is the largest moon in the Solar System?",
+      "image": null,
+      "answer": "Ganymede",
+      "accepted": null,
+      "options": [
+        "Ganymede",
+        "Titan",
+        "Callisto",
+        "Io"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-065",
+      "prompt": "Which gas makes party balloons float?",
+      "image": null,
+      "answer": "Helium",
+      "accepted": null,
+      "options": [
+        "Oxygen",
+        "Helium",
+        "Neon",
+        "Argon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-066",
+      "prompt": "What is the largest living species of lizard?",
+      "image": null,
+      "answer": "Komodo dragon",
+      "accepted": null,
+      "options": [
+        "Chameleon",
+        "Gecko",
+        "Komodo dragon",
+        "Green iguana"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-067",
+      "prompt": "What is an astronomical unit?",
+      "image": null,
+      "answer": "Distance from Earth to the Sun",
+      "accepted": null,
+      "options": [
+        "Distance from Earth to the Moon",
+        "What light travels in a year",
+        "Diameter of the Sun",
+        "Distance from Earth to the Sun"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-068",
+      "prompt": "What is a baby kangaroo called?",
+      "image": null,
+      "answer": "Joey",
+      "accepted": null,
+      "options": [
+        "Joey",
+        "Cub",
+        "Calf",
+        "Pup"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-069",
+      "prompt": "What is the lightest metal?",
+      "image": null,
+      "answer": "Lithium",
+      "accepted": null,
+      "options": [
+        "Titanium",
+        "Lithium",
+        "Aluminium",
+        "Magnesium"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-070",
+      "prompt": "In which animal does the male give birth?",
+      "image": null,
+      "answer": "Seahorse",
+      "accepted": null,
+      "options": [
+        "Octopus",
+        "Kangaroo",
+        "Seahorse",
+        "Penguin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-071",
+      "prompt": "Why are flamingos pink?",
+      "image": null,
+      "answer": "Their food",
+      "accepted": null,
+      "options": [
+        "The sun",
+        "Salt water",
+        "Their mother's feathers",
+        "Their food"
+      ],
+      "funFact": "The colour comes from carotenoids in shrimp and algae.",
+      "level": 2
+    },
+    {
+      "id": "sq-072",
+      "prompt": "What is a narwhal's tusk actually?",
+      "image": null,
+      "answer": "A tooth",
+      "accepted": null,
+      "options": [
+        "A tooth",
+        "A horn",
+        "A nose bone",
+        "A fin"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-073",
+      "prompt": "What was the first cloned sheep called?",
+      "image": null,
+      "answer": "Dolly",
+      "accepted": null,
+      "options": [
+        "Shaun",
+        "Dolly",
+        "Molly",
+        "Polly"
+      ],
+      "funFact": "She was named after the singer Dolly Parton.",
+      "level": 2
+    },
+    {
+      "id": "sq-074",
+      "prompt": "In which year did Pluto stop being a planet?",
+      "image": null,
+      "answer": "2006",
+      "accepted": null,
+      "options": [
+        "2012",
+        "1986",
+        "2006",
+        "1999"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-075",
+      "prompt": "Which animal was the first to survive exposure to open space?",
+      "image": null,
+      "answer": "Tardigrade",
+      "accepted": null,
+      "options": [
+        "Cockroach",
+        "Rat",
+        "Ant",
+        "Tardigrade"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-076",
+      "prompt": "Near which city is CERN?",
+      "image": null,
+      "answer": "Geneva",
+      "accepted": null,
+      "options": [
+        "Geneva",
+        "Zurich",
+        "Brussels",
+        "Munich"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-077",
+      "prompt": "Who invented the World Wide Web?",
+      "image": null,
+      "answer": "Tim Berners-Lee",
+      "accepted": null,
+      "options": [
+        "Alan Turing",
+        "Tim Berners-Lee",
+        "Bill Gates",
+        "Steve Jobs"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-078",
+      "prompt": "What is Bluetooth named after?",
+      "image": null,
+      "answer": "A Danish king",
+      "accepted": null,
+      "options": [
+        "A pirate",
+        "A dentist",
+        "A Danish king",
+        "The inventor's dog"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-079",
+      "prompt": "Who is regarded as the first computer programmer?",
+      "image": null,
+      "answer": "Ada Lovelace",
+      "accepted": null,
+      "options": [
+        "Marie Curie",
+        "Grace Hopper",
+        "Hedy Lamarr",
+        "Ada Lovelace"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-080",
+      "prompt": "At how many degrees Fahrenheit does water freeze?",
+      "image": null,
+      "answer": "32",
+      "accepted": null,
+      "options": [
+        "32",
+        "0",
+        "100",
+        "12"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-081",
+      "prompt": "What is the boundary between the Earth's crust and mantle called?",
+      "image": null,
+      "answer": "Mohorovičić discontinuity",
+      "accepted": null,
+      "options": [
+        "Vrančić layer",
+        "Mohorovičić discontinuity",
+        "Bošković surface",
+        "Tesla zone"
+      ],
+      "funFact": "It was discovered by Andrija Mohorovičić from Volosko.",
+      "level": 3
+    },
+    {
+      "id": "sq-082",
+      "prompt": "What is a rhino's horn made of?",
+      "image": null,
+      "answer": "Keratin",
+      "accepted": null,
+      "options": [
+        "Ivory",
+        "Cartilage",
+        "Keratin",
+        "Bone"
+      ],
+      "funFact": "Our nails are made of the same stuff.",
+      "level": 2
+    },
+    {
+      "id": "sq-083",
+      "prompt": "Which unit is used for the loudness of sound?",
+      "image": null,
+      "answer": "Decibels",
+      "accepted": null,
+      "options": [
+        "Hertz",
+        "Lumens",
+        "Pascals",
+        "Decibels"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

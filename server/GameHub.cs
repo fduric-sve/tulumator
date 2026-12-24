@@ -14,7 +14,16 @@ public class GameHub(GameService game) : Hub
 
     // ---- host ----
 
-    public object CreateRoom() => AttachHost(game.Create());
+    public object CreateRoom()
+    {
+        // Through the tunnel come guests. The game is opened on the laptop, so a guest cannot start rooms or change the settings.
+        if (Tunnel.Address != null && Context.GetHttpContext()?.Request.Headers.ContainsKey("Cf-Connecting-Ip") == true)
+            throw new HubException("Igra se otvara na laptopu.");
+        return AttachHost(game.Create());
+    }
+
+    /// <summary>Where phones join. The TV asks every few seconds, because the internet address comes late and may go.</summary>
+    public object Address() => new { lanAddress = GameService.LanAddress(), publicAddress = Room?.Config.Internet == true ? Tunnel.Address : null };
 
     public object? RejoinHost(string code, string hostToken) =>
         game.Find(code) is { } room && room.HostToken == hostToken ? AttachHost(room) : null;
@@ -224,7 +233,7 @@ public class GameHub(GameService game) : Hub
         Context.Items["room"] = room;
         Context.Items["host"] = true;
         game.Act(room, (r, _) => r.HostConnections.Add(Context.ConnectionId));
-        return new { code = room.Code, hostToken = room.HostToken, lanAddress = GameService.LanAddress(), devMode = game.DevMode };
+        return new { code = room.Code, hostToken = room.HostToken, lanAddress = GameService.LanAddress(), publicAddress = room.Config.Internet ? Tunnel.Address : null, devMode = game.DevMode };
     }
 
     void AttachPlayer(Room room, Player player)

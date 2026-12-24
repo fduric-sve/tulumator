@@ -81,13 +81,16 @@ if (packaged)
         Console.WriteLine($"""
 
               Tulumator radi. TV ekran: {host}
-              Mobiteli skeniraju QR kod s tog ekrana (isti Wi-Fi).
+              Mobiteli skeniraju QR kod s tog ekrana.
               Za gašenje zatvori ovaj prozor.
 
             """);
         try { System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(host) { UseShellExecute = true }); }
         catch { /* no browser to open: the address is printed above */ }
     });
+// Phones join from any network when cloudflared is there to open a way in.
+if (app.Configuration["Tunnel"] is { Length: > 0 } tunnel && Path.GetFullPath(tunnel, app.Environment.ContentRootPath) is var program && File.Exists(program))
+    app.Lifetime.ApplicationStarted.Register(() => _ = Tunnel.Run(program, "http://127.0.0.1:" + new Uri(app.Urls.First()).Port, app.Lifetime.ApplicationStopping));
 // A laptop that falls asleep takes the room and everybody's points with it: keep Windows and the screen awake while we run.
 if (OperatingSystem.IsWindows()) SetThreadExecutionState(0x80000000 | 0x1 | 0x2); // ES_CONTINUOUS | ES_SYSTEM_REQUIRED | ES_DISPLAY_REQUIRED
 try

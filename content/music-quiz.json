@@ -791,6 +791,576 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "mq-057",
+      "prompt": "Koji je skladatelj na kraju života bio gluh?",
+      "image": null,
+      "answer": "Ludwig van Beethoven",
+      "accepted": null,
+      "options": [
+        "Ludwig van Beethoven",
+        "Franz Schubert",
+        "Johannes Brahms",
+        "Joseph Haydn"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-058",
+      "prompt": "S kojom su pjesmom Let 3 nastupili na Euroviziji 2023.?",
+      "image": null,
+      "answer": "Mama ŠČ!",
+      "accepted": null,
+      "options": [
+        "Guilty Pleasure",
+        "Mama ŠČ!",
+        "Rim Tim Tagi Dim",
+        "Tick-Tock"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-059",
+      "prompt": "Koji je instrument svirao Jimi Hendrix?",
+      "image": null,
+      "answer": "Gitaru",
+      "accepted": null,
+      "options": [
+        "Klavir",
+        "Saksofon",
+        "Gitaru",
+        "Bubnjeve"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-060",
+      "prompt": "Koja je grupa snimila album „Nevermind”?",
+      "image": null,
+      "answer": "Nirvana",
+      "accepted": null,
+      "options": [
+        "Pearl Jam",
+        "Soundgarden",
+        "Foo Fighters",
+        "Nirvana"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-061",
+      "prompt": "Koja pjevačica nastupa kao Lady Gaga?",
+      "image": null,
+      "answer": "Stefani Germanotta",
+      "accepted": null,
+      "options": [
+        "Stefani Germanotta",
+        "Alecia Moore",
+        "Katheryn Hudson",
+        "Robyn Fenty"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-062",
+      "prompt": "Koji je hrvatski duo violončelista proslavila obrada pjesme „Smooth Criminal”?",
+      "image": null,
+      "answer": "2Cellos",
+      "accepted": null,
+      "options": [
+        "Il Divo",
+        "2Cellos",
+        "Apocalyptica",
+        "Zagrebački solisti"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-063",
+      "prompt": "Iz koje je opere poznata „Habanera”?",
+      "image": null,
+      "answer": "Carmen",
+      "accepted": null,
+      "options": [
+        "Tosca",
+        "La traviata",
+        "Carmen",
+        "Aida"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-064",
+      "prompt": "Koji je plesni hit Psy objavio 2012.?",
+      "image": null,
+      "answer": "Gangnam Style",
+      "accepted": null,
+      "options": [
+        "Macarena",
+        "Harlem Shake",
+        "Butter",
+        "Gangnam Style"
+      ],
+      "funFact": "Prvi je video na YouTubeu s milijardu pregleda.",
+      "level": 2
+    },
+    {
+      "id": "mq-065",
+      "prompt": "Kako se zvao bend Kurta Cobaina?",
+      "image": null,
+      "answer": "Nirvana",
+      "accepted": null,
+      "options": [
+        "Nirvana",
+        "Hole",
+        "Green Day",
+        "The Smashing Pumpkins"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-066",
+      "prompt": "Koje je godine umro Elvis Presley?",
+      "image": null,
+      "answer": "1977.",
+      "accepted": null,
+      "options": [
+        "1989.",
+        "1977.",
+        "1970.",
+        "1982."
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-067",
+      "prompt": "Koliko crnih tipki ima jedna oktava na klaviru?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "6",
+        "4",
+        "5",
+        "7"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-068",
+      "prompt": "Koja je država pobijedila na Euroviziji 2026.?",
+      "image": null,
+      "answer": "Bugarska",
+      "accepted": null,
+      "options": [
+        "Austrija",
+        "Finska",
+        "Izrael",
+        "Bugarska"
+      ],
+      "funFact": "Bila je to prva bugarska pobjeda.",
+      "level": 1
+    },
+    {
+      "id": "mq-069",
+      "prompt": "Kako se zove pobjednička pjesma Eurovizije 2026.?",
+      "image": null,
+      "answer": "Bangaranga",
+      "accepted": null,
+      "options": [
+        "Bangaranga",
+        "Andromeda",
+        "Wasted Love",
+        "My System"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-070",
+      "prompt": "Tko je predstavljao Hrvatsku na Euroviziji 2026.?",
+      "image": null,
+      "answer": "Lelek",
+      "accepted": null,
+      "options": [
+        "Let 3",
+        "Lelek",
+        "Baby Lasagna",
+        "Marko Bošnjak"
+      ],
+      "funFact": "S pjesmom „Andromeda” došle su do finala i 15. mjesta.",
+      "level": 2
+    },
+    {
+      "id": "mq-071",
+      "prompt": "U kojem je gradu Eurovizija 2027.?",
+      "image": null,
+      "answer": "Burgas",
+      "accepted": null,
+      "options": [
+        "Beč",
+        "Plovdiv",
+        "Burgas",
+        "Sofija"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-072",
+      "prompt": "Čiji je album 2026. dobio Grammy za album godine?",
+      "image": null,
+      "answer": "Bad Bunny",
+      "accepted": null,
+      "options": [
+        "Kendrick Lamar",
+        "Lady Gaga",
+        "Billie Eilish",
+        "Bad Bunny"
+      ],
+      "funFact": "Prvi je album na španjolskom kojem je to uspjelo.",
+      "level": 3
+    },
+    {
+      "id": "mq-073",
+      "prompt": "Tko je napisao stihove novogodišnje „Auld Lang Syne”?",
+      "image": null,
+      "answer": "Robert Burns",
+      "accepted": null,
+      "options": [
+        "Robert Burns",
+        "William Shakespeare",
+        "Charles Dickens",
+        "Oscar Wilde"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-074",
+      "prompt": "Kojom skladbom tradicionalno završava Novogodišnji koncert u Beču?",
+      "image": null,
+      "answer": "Radetzky marš",
+      "accepted": null,
+      "options": [
+        "Turski marš",
+        "Radetzky marš",
+        "Na lijepom plavom Dunavu",
+        "Oda radosti"
+      ],
+      "funFact": "Publika plješće u ritmu.",
+      "level": 2
+    },
+    {
+      "id": "mq-075",
+      "prompt": "Tko izvodi božićnicu „Last Christmas”?",
+      "image": null,
+      "answer": "Wham!",
+      "accepted": null,
+      "options": [
+        "Slade",
+        "Band Aid",
+        "Wham!",
+        "Queen"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-076",
+      "prompt": "Tko pjeva „All I Want for Christmas Is You”?",
+      "image": null,
+      "answer": "Mariah Carey",
+      "accepted": null,
+      "options": [
+        "Whitney Houston",
+        "Céline Dion",
+        "Madonna",
+        "Mariah Carey"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "mq-077",
+      "prompt": "Koja je grupa snimila pjesmu „Happy New Year”?",
+      "image": null,
+      "answer": "ABBA",
+      "accepted": null,
+      "options": [
+        "ABBA",
+        "Bee Gees",
+        "Boney M.",
+        "Roxette"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "mq-078",
+      "prompt": "Iz koje države dolazi Rihanna?",
+      "image": null,
+      "answer": "Barbados",
+      "accepted": null,
+      "options": [
+        "Bahami",
+        "Barbados",
+        "Jamajka",
+        "Kuba"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-079",
+      "prompt": "Iz koje države dolazi Björk?",
+      "image": null,
+      "answer": "Island",
+      "accepted": null,
+      "options": [
+        "Finska",
+        "Danska",
+        "Island",
+        "Norveška"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-080",
+      "prompt": "Kako se zovu posvađana braća iz grupe Oasis?",
+      "image": null,
+      "answer": "Gallagher",
+      "accepted": null,
+      "options": [
+        "Gibb",
+        "Jackson",
+        "Young",
+        "Gallagher"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-081",
+      "prompt": "Koja je grupa poznata po robotskim kacigama?",
+      "image": null,
+      "answer": "Daft Punk",
+      "accepted": null,
+      "options": [
+        "Daft Punk",
+        "Gorillaz",
+        "Kraftwerk",
+        "Muse"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-082",
+      "prompt": "Koja je pjevačica 1988. pobijedila na Euroviziji za Švicarsku?",
+      "image": null,
+      "answer": "Céline Dion",
+      "accepted": null,
+      "options": [
+        "Patricia Kaas",
+        "Céline Dion",
+        "Lara Fabian",
+        "Mireille Mathieu"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-083",
+      "prompt": "S čime je Severina 2006. nastupila na Euroviziji?",
+      "image": null,
+      "answer": "Moja štikla",
+      "accepted": null,
+      "options": [
+        "Djevojka sa sela",
+        "Dobrodošao u klub",
+        "Moja štikla",
+        "Virujen u te"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-084",
+      "prompt": "Tko izvodi „Despacito”?",
+      "image": null,
+      "answer": "Luis Fonsi",
+      "accepted": null,
+      "options": [
+        "Enrique Iglesias",
+        "Ricky Martin",
+        "Juanes",
+        "Luis Fonsi"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-085",
+      "prompt": "Što su naslovi albuma „19”, „21” i „25” pjevačice Adele?",
+      "image": null,
+      "answer": "Njezine godine",
+      "accepted": null,
+      "options": [
+        "Njezine godine",
+        "Kućni brojevi",
+        "Broj pjesama",
+        "Dani u studiju"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-086",
+      "prompt": "Tko izvodi „The Final Countdown”?",
+      "image": null,
+      "answer": "Europe",
+      "accepted": null,
+      "options": [
+        "Toto",
+        "Europe",
+        "Asia",
+        "Scorpions"
+      ],
+      "funFact": "Grupa je iz Švedske.",
+      "level": 2
+    },
+    {
+      "id": "mq-087",
+      "prompt": "Koji se instrument svira bez dodirivanja?",
+      "image": null,
+      "answer": "Teremin",
+      "accepted": null,
+      "options": [
+        "Melodika",
+        "Cimbal",
+        "Teremin",
+        "Harmonij"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-088",
+      "prompt": "U kojem je talijanskom gradu Stradivari radio violine?",
+      "image": null,
+      "answer": "Cremona",
+      "accepted": null,
+      "options": [
+        "Venecija",
+        "Firenca",
+        "Milano",
+        "Cremona"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-089",
+      "prompt": "Uz koje otočje vežemo ukulele?",
+      "image": null,
+      "answer": "Havaje",
+      "accepted": null,
+      "options": [
+        "Havaje",
+        "Maldive",
+        "Kanare",
+        "Azore"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-090",
+      "prompt": "Koliko je djevojaka bilo u izvornom sastavu Spice Girls?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-091",
+      "prompt": "Pravo ime kojeg je repera Marshall Mathers?",
+      "image": null,
+      "answer": "Eminem",
+      "accepted": null,
+      "options": [
+        "Snoop Dogg",
+        "Jay-Z",
+        "Eminem",
+        "50 Cent"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-092",
+      "prompt": "Tko je skladao „Bolero”?",
+      "image": null,
+      "answer": "Maurice Ravel",
+      "accepted": null,
+      "options": [
+        "Claude Debussy",
+        "Georges Bizet",
+        "Erik Satie",
+        "Maurice Ravel"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "mq-093",
+      "prompt": "Čiji je logotip crveni jezik?",
+      "image": null,
+      "answer": "The Rolling Stones",
+      "accepted": null,
+      "options": [
+        "The Rolling Stones",
+        "Kiss",
+        "Aerosmith",
+        "Queen"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "mq-094",
+      "prompt": "Odakle dolazi Shakira?",
+      "image": null,
+      "answer": "Iz Kolumbije",
+      "accepted": null,
+      "options": [
+        "Iz Španjolske",
+        "Iz Kolumbije",
+        "Iz Brazila",
+        "Iz Meksika"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

@@ -12,7 +12,15 @@ const WorldMap = lazy(() => import('./map'))
  * Everything the TV can show for a question. Games fill in the parts they need on the server
  * (HostQuestion), so a new game usually needs no code here.
  */
-export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Snapshot; act: (action: unknown) => void; conn: HubConnection | null }) {
+export function QuestionView({ q, snap, act, conn, standing = null }: { q: HostQuestion; snap: Snapshot; act: (action: unknown) => void; conn: HubConnection | null; standing?: number | null }) {
+  // The suspense at a reveal (useHold): wrong answers drop one by one, those that nobody picked first, and the rest waits.
+  const held = standing != null
+  const dropped = !held ? [] : q.options!
+    .map((option, i) => ({ i, wrong: option.state === 'wrong', picks: option.players?.length ?? 0 }))
+    .filter(option => option.wrong)
+    .sort((a, b) => a.picks - b.picks || ((a.i * 7) % 5) - ((b.i * 7) % 5))
+    .slice(0, -standing || undefined)
+    .map(option => option.i)
   const chips = (ids: string[] | null) =>
     ids?.map(id => {
       const player = snap.players.find(p => p.id === id)
@@ -28,7 +36,7 @@ export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Sn
   const visual = !!(q.image || q.map || q.strokes || q.grid)
   const color = (id: string) => snap.players.find(p => p.id === id)?.color ?? '#fff'
   const many = (q.options?.length ?? 0) > 4
-  const result = (
+  const result = held ? null : (
     <>
       {q.answer && <p className="answer">{q.answer}</p>}
       {q.answers && (
@@ -88,14 +96,14 @@ export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Sn
           {q.options.map((option, i) => (
             <div
               key={i}
-              className={`option c${i % 6} ${option.state ?? ''}`}
+              className={`option c${i % 6} ${held ? (dropped.includes(i) ? 'wrong' : 'held') : (option.state ?? '')}`}
               style={option.color ? ({ '--c': option.color } as CSSProperties) : undefined}
             >
               {/* An option that carries a player's colour shows that colour as a plain block, without a letter. */}
               <span className="letter">{option.color ? null : (option.label ?? LETTERS[i])}</span>
               <span className="text">
                 {option.text}
-                {option.note && <small>{option.note}</small>}
+                {!held && option.note && <small>{option.note}</small>}
               </span>
               <span className={(option.players?.length ?? 0) > 4 ? 'picks crowd' : 'picks'}>{chips(option.players)}</span>
             </div>
@@ -103,9 +111,9 @@ export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Sn
         </div>
       )}
       {!visual && result}
-      {q.note && <p className="note">{q.note}</p>}
+      {q.note && !held && <p className="note">{q.note}</p>}
       {/* Always there under a set of options, so the bars do not move when the fun fact arrives. */}
-      {(q.funFact || q.options) && <p className="funfact">{q.funFact}</p>}
+      {(q.funFact || q.options) && <p className="funfact">{!held && q.funFact}</p>}
     </>
   )
 }

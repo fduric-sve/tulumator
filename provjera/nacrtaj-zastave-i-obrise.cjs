@@ -101,6 +101,7 @@ function outline(id, near) {
 }
 
 // ISO number, Croatian answer and other accepted spellings, the same in English.
+// Left out because this map draws them differently from what people know: Ukraine, Cyprus, Somalia, Morocco.
 const OUTLINES = [
   ['380', 'Italija', [], 'Italy', []],
   ['392', 'Japan', [], 'Japan', []],
@@ -126,6 +127,34 @@ const OUTLINES = [
   ['144', 'Šri Lanka', [], 'Sri Lanka', []],
   ['604', 'Peru', [], 'Peru', []],
   ['496', 'Mongolija', [], 'Mongolia', []],
+  ['840', 'Sjedinjene Američke Države', ['SAD', 'Amerika'], 'United States', ['USA', 'US', 'America'], 30], // without Alaska and the Aleutians
+  ['156', 'Kina', [], 'China', []],
+  ['710', 'Južnoafrička Republika', ['Južna Afrika', 'JAR'], 'South Africa', []],
+  ['682', 'Saudijska Arabija', [], 'Saudi Arabia', []],
+  ['364', 'Iran', [], 'Iran', []],
+  ['208', 'Danska', [], 'Denmark', []],
+  ['528', 'Nizozemska', ['Holandija'], 'Netherlands', ['Holland', 'The Netherlands']],
+  ['756', 'Švicarska', [], 'Switzerland', []],
+  ['056', 'Belgija', [], 'Belgium', []],
+  ['203', 'Češka', ['Češka Republika'], 'Czechia', ['Czech Republic']],
+  ['703', 'Slovačka', [], 'Slovakia', []],
+  ['705', 'Slovenija', [], 'Slovenia', []],
+  ['070', 'Bosna i Hercegovina', ['BiH', 'Bosna'], 'Bosnia and Herzegovina', ['Bosnia']],
+  ['688', 'Srbija', [], 'Serbia', []],
+  ['499', 'Crna Gora', [], 'Montenegro', []],
+  ['008', 'Albanija', [], 'Albania', []],
+  ['100', 'Bugarska', [], 'Bulgaria', []],
+  ['170', 'Kolumbija', [], 'Colombia', []],
+  ['862', 'Venezuela', [], 'Venezuela', []],
+  ['068', 'Bolivija', [], 'Bolivia', []],
+  ['434', 'Libija', [], 'Libya', []],
+  ['404', 'Kenija', [], 'Kenya', []],
+  ['566', 'Nigerija', [], 'Nigeria', []],
+  ['360', 'Indonezija', [], 'Indonesia', []],
+  ['608', 'Filipini', [], 'Philippines', ['The Philippines']],
+  ['586', 'Pakistan', [], 'Pakistan', []],
+  ['398', 'Kazahstan', [], 'Kazakhstan', []],
+  ['233', 'Estonija', [], 'Estonia', []],
 ];
 
 // ---------- write ----------
@@ -149,11 +178,11 @@ for (const [id, , , , , near] of OUTLINES) fs.writeFileSync(path.join(media, `ou
 
 const flags = lang => FLAGS.map(([code, , hr, en], i) => {
   const names = lang === 'hr' ? hr : en;
-  return { image: `flag-${code}.svg`, question: { prompt: lang === 'hr' ? 'Čija je ovo zastava?' : 'Whose flag is this?', image: `flag-${code}.svg`, answer: names[0], accepted: null, options: turn(names, i), funFact: null, placeholder: true } };
+  return { image: `flag-${code}.svg`, question: { prompt: lang === 'hr' ? 'Čija je ovo zastava?' : 'Whose flag is this?', image: `flag-${code}.svg`, answer: names[0], accepted: null, options: turn(names, i), funFact: null } };
 });
 const outlines = lang => OUTLINES.map(([id, hr, hrAlso, en, enAlso]) => ({
   image: `outline-${id}.svg`,
-  question: { prompt: lang === 'hr' ? 'Koja je ovo država?' : 'Which country is this?', image: `outline-${id}.svg`, answer: lang === 'hr' ? hr : en, accepted: lang === 'hr' ? hrAlso : enAlso, options: null, funFact: null, placeholder: true },
+  question: { prompt: lang === 'hr' ? 'Koja je ovo država?' : 'Which country is this?', image: `outline-${id}.svg`, answer: lang === 'hr' ? hr : en, accepted: lang === 'hr' ? hrAlso : enAlso, options: null, funFact: null },
 }));
 console.log('flags hr', add('content/flags.json', 'fl', flags('hr')), 'en', add('content/en/flags.json', 'fl', flags('en')));
 console.log('outlines hr', add('content/outlines.json', 'ou', outlines('hr')), 'en', add('content/en/outlines.json', 'ou', outlines('en')));

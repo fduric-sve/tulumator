@@ -624,6 +624,527 @@
       "options": null,
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "cp-065",
+      "prompt": "What is the capital of Morocco?",
+      "image": null,
+      "answer": "Rabat",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-066",
+      "prompt": "What is the capital of Algeria?",
+      "image": null,
+      "answer": "Algiers",
+      "accepted": [
+        "Alžir",
+        "Alger"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-067",
+      "prompt": "What is the capital of Tunisia?",
+      "image": null,
+      "answer": "Tunis",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-068",
+      "prompt": "What is the capital of Libya?",
+      "image": null,
+      "answer": "Tripoli",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-069",
+      "prompt": "What is the capital of Sudan?",
+      "image": null,
+      "answer": "Khartoum",
+      "accepted": [
+        "Kartum"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-070",
+      "prompt": "What is the capital of Somalia?",
+      "image": null,
+      "answer": "Mogadishu",
+      "accepted": [
+        "Mogadiš"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-071",
+      "prompt": "What is the capital of Uganda?",
+      "image": null,
+      "answer": "Kampala",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-072",
+      "prompt": "What is the capital of Rwanda?",
+      "image": null,
+      "answer": "Kigali",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-073",
+      "prompt": "What is the capital of Zambia?",
+      "image": null,
+      "answer": "Lusaka",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-074",
+      "prompt": "What is the capital of Zimbabwe?",
+      "image": null,
+      "answer": "Harare",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-075",
+      "prompt": "What is the capital of Angola?",
+      "image": null,
+      "answer": "Luanda",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-076",
+      "prompt": "What is the capital of Mozambique?",
+      "image": null,
+      "answer": "Maputo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-077",
+      "prompt": "What is the capital of Namibia?",
+      "image": null,
+      "answer": "Windhoek",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-078",
+      "prompt": "What is the capital of Botswana?",
+      "image": null,
+      "answer": "Gaborone",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-079",
+      "prompt": "What is the capital of Madagascar?",
+      "image": null,
+      "answer": "Antananarivo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-080",
+      "prompt": "What is the capital of Ivory Coast?",
+      "image": null,
+      "answer": "Yamoussoukro",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-081",
+      "prompt": "What is the capital of Mali?",
+      "image": null,
+      "answer": "Bamako",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-082",
+      "prompt": "What is the capital of the DR Congo?",
+      "image": null,
+      "answer": "Kinshasa",
+      "accepted": [
+        "Kinšasa"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-083",
+      "prompt": "What is the capital of Iraq?",
+      "image": null,
+      "answer": "Baghdad",
+      "accepted": [
+        "Bagdad"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-084",
+      "prompt": "What is the capital of Syria?",
+      "image": null,
+      "answer": "Damascus",
+      "accepted": [
+        "Damask"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-085",
+      "prompt": "What is the capital of Qatar?",
+      "image": null,
+      "answer": "Doha",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-086",
+      "prompt": "What is the capital of Oman?",
+      "image": null,
+      "answer": "Muscat",
+      "accepted": [
+        "Muskat"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-087",
+      "prompt": "What is the capital of Yemen?",
+      "image": null,
+      "answer": "Sanaa",
+      "accepted": [
+        "Sana"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-088",
+      "prompt": "What is the capital of Afghanistan?",
+      "image": null,
+      "answer": "Kabul",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-089",
+      "prompt": "What is the capital of Bangladesh?",
+      "image": null,
+      "answer": "Dhaka",
+      "accepted": [
+        "Daka"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-090",
+      "prompt": "What is the capital of Myanmar?",
+      "image": null,
+      "answer": "Naypyidaw",
+      "accepted": [
+        "Nay Pyi Taw"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-091",
+      "prompt": "What is the capital of Laos?",
+      "image": null,
+      "answer": "Vientiane",
+      "accepted": [
+        "Vijentijan"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-092",
+      "prompt": "What is the capital of Cambodia?",
+      "image": null,
+      "answer": "Phnom Penh",
+      "accepted": [
+        "Pnom Pen"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-093",
+      "prompt": "What is the capital of Malaysia?",
+      "image": null,
+      "answer": "Kuala Lumpur",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-094",
+      "prompt": "What is the capital of Kyrgyzstan?",
+      "image": null,
+      "answer": "Bishkek",
+      "accepted": [
+        "Biškek"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-095",
+      "prompt": "What is the capital of Turkmenistan?",
+      "image": null,
+      "answer": "Ashgabat",
+      "accepted": [
+        "Ašgabat"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-096",
+      "prompt": "What is the capital of Tajikistan?",
+      "image": null,
+      "answer": "Dushanbe",
+      "accepted": [
+        "Dušanbe"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-097",
+      "prompt": "What is the capital of North Korea?",
+      "image": null,
+      "answer": "Pyongyang",
+      "accepted": [
+        "Pjongjang"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-099",
+      "prompt": "What is the capital of Fiji?",
+      "image": null,
+      "answer": "Suva",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-100",
+      "prompt": "What is the capital of Papua New Guinea?",
+      "image": null,
+      "answer": "Port Moresby",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-101",
+      "prompt": "What is the capital of Jamaica?",
+      "image": null,
+      "answer": "Kingston",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cp-102",
+      "prompt": "What is the capital of Costa Rica?",
+      "image": null,
+      "answer": "San José",
+      "accepted": [
+        "San Jose"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-103",
+      "prompt": "What is the capital of Honduras?",
+      "image": null,
+      "answer": "Tegucigalpa",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-104",
+      "prompt": "What is the capital of Nicaragua?",
+      "image": null,
+      "answer": "Managua",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-105",
+      "prompt": "What is the capital of Paraguay?",
+      "image": null,
+      "answer": "Asunción",
+      "accepted": [
+        "Asuncion"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-106",
+      "prompt": "What is the capital of the Dominican Republic?",
+      "image": null,
+      "answer": "Santo Domingo",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-107",
+      "prompt": "What is the capital of Haiti?",
+      "image": null,
+      "answer": "Port-au-Prince",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-108",
+      "prompt": "What is the capital of the Bahamas?",
+      "image": null,
+      "answer": "Nassau",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-109",
+      "prompt": "What is the capital of Barbados?",
+      "image": null,
+      "answer": "Bridgetown",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cp-111",
+      "prompt": "What is the capital of Sweden?",
+      "image": null,
+      "answer": "Stockholm",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-113",
+      "prompt": "What is the capital of Romania?",
+      "image": null,
+      "answer": "Bucharest",
+      "accepted": [
+        "Bukurešt"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-114",
+      "prompt": "What is the capital of Ukraine?",
+      "image": null,
+      "answer": "Kyiv",
+      "accepted": [
+        "Kijev"
+      ],
+      "options": null,
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cp-116",
+      "prompt": "What is the capital of the Netherlands?",
+      "image": null,
+      "answer": "Amsterdam",
+      "accepted": [],
+      "options": null,
+      "funFact": null,
+      "level": 1
     }
   ]
 }

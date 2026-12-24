@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { sounds } from './sound'
 
 const INK = '#17130f'
 const PIECES = 90 // per cannon and salvo
@@ -73,6 +74,81 @@ export function Confetti({ colors }: { colors: string[] }) {
         c.restore()
       }
       if (left) frame = requestAnimationFrame(step)
+    }
+    frame = requestAnimationFrame(step)
+    return () => cancelAnimationFrame(frame)
+  }, [])
+  return <canvas ref={canvas} className="confetti" aria-hidden />
+}
+
+/** Fireworks for midnight: rockets that rise from the bottom edge and burst, for as long as the screen stands. */
+export function Fireworks({ colors }: { colors: string[] }) {
+  const canvas = useRef<HTMLCanvasElement>(null)
+  useEffect(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const c = canvas.current!.getContext('2d')!
+    const box = canvas.current!.getBoundingClientRect()
+    c.canvas.width = box.width
+    c.canvas.height = box.height
+    const unit = box.height / 100
+    const wide = box.width / unit
+    const paint = [...colors, '#f7b500', '#fff3d6', '#e5322d']
+    const pick = (from: number, to: number) => from + Math.random() * (to - from)
+    const one = () => paint[Math.floor(Math.random() * paint.length)]
+    type Spark = { x: number; y: number; vx: number; vy: number; r: number; age: number; life: number; color: string }
+    let rockets: { x: number; y: number; vx: number; vy: number; color: string }[] = []
+    let sparks: Spark[] = []
+    let wait = 0
+    let last = performance.now()
+    let frame = 0
+    const step = (now: number) => {
+      const dt = Math.min(0.04, (now - last) / 1000)
+      last = now
+      wait -= dt
+      if (wait <= 0) {
+        wait = pick(0.15, 0.55)
+        rockets.push({ x: pick(0.08, 0.92) * wide, y: 102, vx: pick(-6, 6), vy: -pick(105, 142), color: one() })
+      }
+      c.clearRect(0, 0, c.canvas.width, c.canvas.height)
+      c.strokeStyle = INK
+      c.lineWidth = 0.3 * unit
+      const dot = (x: number, y: number, r: number, color: string) => {
+        c.fillStyle = color
+        c.beginPath()
+        c.arc(x * unit, y * unit, r * unit, 0, 6.3)
+        c.fill()
+        c.stroke()
+      }
+      rockets = rockets.filter(r => {
+        r.vy += 72 * dt
+        r.x += r.vx * dt
+        r.y += r.vy * dt
+        if (r.vy < -14) {
+          dot(r.x, r.y, 1.3, r.color)
+          return true
+        }
+        sounds.boom()
+        const count = 44
+        const second = one()
+        const speed = pick(34, 62)
+        for (let i = 0; i < count; i++) {
+          const ring = i % 2 ? 1 : 0.55
+          const angle = (i / count) * 6.283
+          sparks.push({ x: r.x, y: r.y, vx: Math.cos(angle) * speed * ring, vy: Math.sin(angle) * speed * ring, r: pick(1.3, 2.2), age: 0, life: pick(1.3, 2.2), color: i % 2 ? r.color : second })
+        }
+        return false
+      })
+      sparks = sparks.filter(s => {
+        s.age += dt
+        s.vx *= 1 - 1.5 * dt
+        s.vy = s.vy * (1 - 1.5 * dt) + 14 * dt
+        s.x += s.vx * dt
+        s.y += s.vy * dt
+        if (s.age >= s.life) return false
+        dot(s.x, s.y, s.r * (1 - (s.age / s.life) ** 3), s.color)
+        return true
+      })
+      frame = requestAnimationFrame(step)
     }
     frame = requestAnimationFrame(step)
     return () => cancelAnimationFrame(frame)

@@ -732,6 +732,276 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "du-051",
+      "prompt": "Koji je najdulji mišić ljudskog tijela?",
+      "image": null,
+      "answer": "Krojački",
+      "accepted": null,
+      "options": [
+        "Krojački",
+        "Biceps",
+        "Listni",
+        "Veliki prsni"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-052",
+      "prompt": "Koja je najveća rijeka po količini vode?",
+      "image": null,
+      "answer": "Amazona",
+      "accepted": null,
+      "options": [
+        "Jangce",
+        "Amazona",
+        "Nil",
+        "Kongo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-053",
+      "prompt": "Koji je najviši vodopad na svijetu?",
+      "image": null,
+      "answer": "Anđeoski slap",
+      "accepted": null,
+      "options": [
+        "Viktorijini slapovi",
+        "Iguaçu",
+        "Anđeoski slap",
+        "Niagara"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-054",
+      "prompt": "Iz koje države dolazi pizza Margherita?",
+      "image": null,
+      "answer": "Italija",
+      "accepted": null,
+      "options": [
+        "SAD",
+        "Grčka",
+        "Francuska",
+        "Italija"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-055",
+      "prompt": "Tko je režirao „Titanic”?",
+      "image": null,
+      "answer": "James Cameron",
+      "accepted": null,
+      "options": [
+        "James Cameron",
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Martin Scorsese"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-056",
+      "prompt": "Koji grad zovu „Velika jabuka”?",
+      "image": null,
+      "answer": "New York",
+      "accepted": null,
+      "options": [
+        "Boston",
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-057",
+      "prompt": "Koji je najveći sisavac na kopnu?",
+      "image": null,
+      "answer": "Afrički slon",
+      "accepted": null,
+      "options": [
+        "Nilski konj",
+        "Žirafa",
+        "Afrički slon",
+        "Nosorog"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-058",
+      "prompt": "Koji grčki bog ima trozubac?",
+      "image": null,
+      "answer": "Posejdon",
+      "accepted": null,
+      "options": [
+        "Zeus",
+        "Had",
+        "Ares",
+        "Posejdon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-059",
+      "prompt": "Koji je jezik po broju izvornih govornika prvi na svijetu?",
+      "image": null,
+      "answer": "Mandarinski kineski",
+      "accepted": null,
+      "options": [
+        "Mandarinski kineski",
+        "Engleski",
+        "Španjolski",
+        "Hindski"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-060",
+      "prompt": "Tko je izmislio Jamesa Bonda?",
+      "image": null,
+      "answer": "Ian Fleming",
+      "accepted": null,
+      "options": [
+        "Graham Greene",
+        "Ian Fleming",
+        "John le Carré",
+        "Tom Clancy"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-061",
+      "prompt": "Na kojem je kontinentu Južni pol?",
+      "image": null,
+      "answer": "Antarktika",
+      "accepted": null,
+      "options": [
+        "Australija",
+        "Afrika",
+        "Antarktika",
+        "Južna Amerika"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-062",
+      "prompt": "Tko glumi Jacka u „Piratima s Kariba”?",
+      "image": null,
+      "answer": "Johnny Depp",
+      "accepted": null,
+      "options": [
+        "Orlando Bloom",
+        "Brad Pitt",
+        "Tom Cruise",
+        "Johnny Depp"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-063",
+      "prompt": "Koji grad ima kanale i Most uzdaha?",
+      "image": null,
+      "answer": "Venecija",
+      "accepted": null,
+      "options": [
+        "Venecija",
+        "Amsterdam",
+        "Bruges",
+        "Sankt Peterburg"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-064",
+      "prompt": "Koliko je karata u špilu bez jokera?",
+      "image": null,
+      "answer": "52",
+      "accepted": null,
+      "options": [
+        "56",
+        "52",
+        "48",
+        "54"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-065",
+      "prompt": "Glavni sastojak kimchija?",
+      "image": null,
+      "answer": "Kineski kupus",
+      "accepted": null,
+      "options": [
+        "Tofu",
+        "Riba",
+        "Kineski kupus",
+        "Riža"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-066",
+      "prompt": "Iz koje bajke dolazi staklena cipelica?",
+      "image": null,
+      "answer": "Pepeljuga",
+      "accepted": null,
+      "options": [
+        "Snjeguljica",
+        "Trnoružica",
+        "Matovilka",
+        "Pepeljuga"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-067",
+      "prompt": "Koji datum postoji samo u prijestupnoj godini?",
+      "image": null,
+      "answer": "29. veljače",
+      "accepted": null,
+      "options": [
+        "29. veljače",
+        "31. prosinca",
+        "30. veljače",
+        "31. lipnja"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-068",
+      "prompt": "Tko živi u ananasu na dnu mora?",
+      "image": null,
+      "answer": "Spužva Bob",
+      "accepted": null,
+      "options": [
+        "Ariel",
+        "Spužva Bob",
+        "Patrick",
+        "Nemo"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

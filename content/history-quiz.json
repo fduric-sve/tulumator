@@ -746,6 +746,486 @@
       ],
       "funFact": null,
       "level": 2
+    },
+    {
+      "id": "hq-051",
+      "prompt": "Koji je grad 79. godine uništila erupcija Vezuva?",
+      "image": null,
+      "answer": "Pompeji",
+      "accepted": null,
+      "options": [
+        "Pompeji",
+        "Kartaga",
+        "Efez",
+        "Siracusa"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-052",
+      "prompt": "Tko je vodio normansko osvajanje Engleske 1066.?",
+      "image": null,
+      "answer": "Vilim Osvajač",
+      "accepted": null,
+      "options": [
+        "Harald Hardrada",
+        "Vilim Osvajač",
+        "Rikard Lavljeg Srca",
+        "Henrik VIII."
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-053",
+      "prompt": "Koliko je žena imao engleski kralj Henrik VIII.?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "8",
+        "3",
+        "6",
+        "4"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-054",
+      "prompt": "Koja je bolest u 14. stoljeću pobila velik dio Europe?",
+      "image": null,
+      "answer": "Kuga",
+      "accepted": null,
+      "options": [
+        "Kolera",
+        "Velike boginje",
+        "Tifus",
+        "Kuga"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-055",
+      "prompt": "Koji je francuski kralj pogubljen giljotinom 1793.?",
+      "image": null,
+      "answer": "Luj XVI.",
+      "accepted": null,
+      "options": [
+        "Luj XVI.",
+        "Luj XIV.",
+        "Karlo X.",
+        "Napoleon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-056",
+      "prompt": "Na kojem je otoku umro Napoleon?",
+      "image": null,
+      "answer": "Sveta Helena",
+      "accepted": null,
+      "options": [
+        "Malta",
+        "Sveta Helena",
+        "Elba",
+        "Korzika"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-057",
+      "prompt": "Koji je car dao sagraditi Taj Mahal?",
+      "image": null,
+      "answer": "Šah Džahan",
+      "accepted": null,
+      "options": [
+        "Babur",
+        "Aurangzeb",
+        "Šah Džahan",
+        "Akbar"
+      ],
+      "funFact": "Sagradio ga je kao grobnicu svojoj ženi Mumtaz Mahal.",
+      "level": 3
+    },
+    {
+      "id": "hq-058",
+      "prompt": "Koji je brod potonuo nakon sudara s ledenim brijegom 1912.?",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": null,
+      "options": [
+        "Lusitania",
+        "Britannic",
+        "Bismarck",
+        "Titanic"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-059",
+      "prompt": "Tko je bila posljednja aktivna vladarica ptolemejskog Egipta?",
+      "image": null,
+      "answer": "Kleopatra",
+      "accepted": null,
+      "options": [
+        "Kleopatra",
+        "Nefertiti",
+        "Hatšepsut",
+        "Berenika"
+      ],
+      "funFact": "Bila je makedonsko-grčkog podrijetla.",
+      "level": 2
+    },
+    {
+      "id": "hq-060",
+      "prompt": "Koji je zid pao 1989.?",
+      "image": null,
+      "answer": "Berlinski",
+      "accepted": null,
+      "options": [
+        "Zapadni",
+        "Berlinski",
+        "Kineski",
+        "Hadrijanov"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-061",
+      "prompt": "Koliko je trajao Stogodišnji rat?",
+      "image": null,
+      "answer": "116 godina",
+      "accepted": null,
+      "options": [
+        "99 godina",
+        "87 godina",
+        "116 godina",
+        "100 godina"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-062",
+      "prompt": "U kojem su gradu europske sile 1884. i 1885. dogovarale podjelu Afrike?",
+      "image": null,
+      "answer": "Berlin",
+      "accepted": null,
+      "options": [
+        "Pariz",
+        "London",
+        "Bruxelles",
+        "Berlin"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-063",
+      "prompt": "Tko je ubijen u Sarajevu 28. lipnja 1914.?",
+      "image": null,
+      "answer": "Franjo Ferdinand",
+      "accepted": null,
+      "options": [
+        "Franjo Ferdinand",
+        "Franjo Josip I.",
+        "Karlo I.",
+        "Rudolf"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-064",
+      "prompt": "Koja je tajna služba djelovala u Istočnoj Njemačkoj?",
+      "image": null,
+      "answer": "Stasi",
+      "accepted": null,
+      "options": [
+        "Securitate",
+        "Stasi",
+        "KGB",
+        "Gestapo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-065",
+      "prompt": "Čiju je grobnicu 1922. otkrio Howard Carter?",
+      "image": null,
+      "answer": "Tutankamonovu",
+      "accepted": null,
+      "options": [
+        "Keopsovu",
+        "Kleopatrinu",
+        "Tutankamonovu",
+        "Ramzesovu"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-066",
+      "prompt": "Koji je dan u povijesti poznat kao „Dan D”?",
+      "image": null,
+      "answer": "6. lipnja 1944.",
+      "accepted": null,
+      "options": [
+        "8. svibnja 1945.",
+        "1. rujna 1939.",
+        "7. prosinca 1941.",
+        "6. lipnja 1944."
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-067",
+      "prompt": "Koji je vođa indijskog pokreta za neovisnost zagovarao nenasilje?",
+      "image": null,
+      "answer": "Mahatma Gandhi",
+      "accepted": null,
+      "options": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Indira Gandhi",
+        "Subhas Chandra Bose"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-068",
+      "prompt": "Gdje je 1871. proglašeno Njemačko Carstvo?",
+      "image": null,
+      "answer": "Versailles",
+      "accepted": null,
+      "options": [
+        "München",
+        "Versailles",
+        "Beč",
+        "Berlin"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-069",
+      "prompt": "Gdje je 1666. počeo veliki požar u Londonu?",
+      "image": null,
+      "answer": "U pekarnici",
+      "accepted": null,
+      "options": [
+        "U pivnici",
+        "U kovačnici",
+        "U pekarnici",
+        "U crkvi"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-070",
+      "prompt": "Cijena kojeg je cvijeća u 17. stoljeću u Nizozemskoj narasla pa pukla kao balon?",
+      "image": null,
+      "answer": "Tulipana",
+      "accepted": null,
+      "options": [
+        "Ruža",
+        "Orhideja",
+        "Ljiljana",
+        "Tulipana"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-071",
+      "prompt": "U kojem je gradu brod Vasa potonuo na prvoj plovidbi 1628.?",
+      "image": null,
+      "answer": "Stockholm",
+      "accepted": null,
+      "options": [
+        "Stockholm",
+        "Oslo",
+        "Kopenhagen",
+        "Amsterdam"
+      ],
+      "funFact": "Prešao je jedva 1300 metara.",
+      "level": 2
+    },
+    {
+      "id": "hq-072",
+      "prompt": "Koji je Viking stigao do Amerike oko 500 godina prije Kolumba?",
+      "image": null,
+      "answer": "Leif Eriksson",
+      "accepted": null,
+      "options": [
+        "Harald Plavozubi",
+        "Leif Eriksson",
+        "Erik Crveni",
+        "Ragnar Lodbrok"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-073",
+      "prompt": "Koji se cepelin zapalio pri slijetanju 1937.?",
+      "image": null,
+      "answer": "Hindenburg",
+      "accepted": null,
+      "options": [
+        "Italia",
+        "Norge",
+        "Hindenburg",
+        "Graf Zeppelin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-074",
+      "prompt": "Što su kolonisti 1773. bacili u more u Bostonu?",
+      "image": null,
+      "answer": "Čaj",
+      "accepted": null,
+      "options": [
+        "Kavu",
+        "Rum",
+        "Duhan",
+        "Čaj"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-075",
+      "prompt": "Koji je hrvatski grad bio glavni grad do požara 1776.?",
+      "image": null,
+      "answer": "Varaždin",
+      "accepted": null,
+      "options": [
+        "Varaždin",
+        "Sisak",
+        "Karlovac",
+        "Križevci"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-076",
+      "prompt": "Koji je Hrvat uveo prepoznavanje ljudi po otiscima prstiju?",
+      "image": null,
+      "answer": "Ivan Vučetić",
+      "accepted": null,
+      "options": [
+        "Andrija Mohorovičić",
+        "Ivan Vučetić",
+        "Slavoljub Penkala",
+        "Faust Vrančić"
+      ],
+      "funFact": "Radio je u argentinskoj policiji.",
+      "level": 3
+    },
+    {
+      "id": "hq-077",
+      "prompt": "Koji je Šibenčanin nacrtao padobran oko 1615.?",
+      "image": null,
+      "answer": "Faust Vrančić",
+      "accepted": null,
+      "options": [
+        "Marin Držić",
+        "Juraj Dalmatinac",
+        "Faust Vrančić",
+        "Ruđer Bošković"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-078",
+      "prompt": "Koji je pas prvi obišao Zemlju u svemirskom brodu?",
+      "image": null,
+      "answer": "Lajka",
+      "accepted": null,
+      "options": [
+        "Strelka",
+        "Belka",
+        "Bobika",
+        "Lajka"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-079",
+      "prompt": "Koji je vladar po legendi htio konja postaviti za konzula?",
+      "image": null,
+      "answer": "Kaligula",
+      "accepted": null,
+      "options": [
+        "Kaligula",
+        "Neron",
+        "Cezar",
+        "Klaudije"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-080",
+      "prompt": "Koji je kamen omogućio čitanje hijeroglifa?",
+      "image": null,
+      "answer": "Kamen iz Rosette",
+      "accepted": null,
+      "options": [
+        "Stonehenge",
+        "Kamen iz Rosette",
+        "Kamen mudraca",
+        "Kaaba"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-081",
+      "prompt": "U kojoj je današnjoj državi Černobil?",
+      "image": null,
+      "answer": "Ukrajina",
+      "accepted": null,
+      "options": [
+        "Bjelorusija",
+        "Litva",
+        "Ukrajina",
+        "Rusija"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-082",
+      "prompt": "Što je brod Carpathia učinio 1912.?",
+      "image": null,
+      "answer": "Spasio preživjele s Titanica",
+      "accepted": null,
+      "options": [
+        "Otkrio Južni pol",
+        "Preplovio Panamski kanal",
+        "Potopio podmornicu",
+        "Spasio preživjele s Titanica"
+      ],
+      "funFact": null,
+      "level": 3
     }
   ]
 }

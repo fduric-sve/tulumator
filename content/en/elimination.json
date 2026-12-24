@@ -702,6 +702,171 @@
       ],
       "funFact": null,
       "level": 2
+    },
+    {
+      "id": "el-052",
+      "prompt": "In which country is Transylvania?",
+      "image": null,
+      "answer": "Romania",
+      "accepted": null,
+      "options": [
+        "Romania",
+        "Hungary",
+        "Bulgaria",
+        "Slovakia"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-053",
+      "prompt": "Which animal is on the Lacoste logo?",
+      "image": null,
+      "answer": "Crocodile",
+      "accepted": null,
+      "options": [
+        "Flamingo",
+        "Crocodile",
+        "Lizard",
+        "Horse"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-054",
+      "prompt": "Which country has the largest population?",
+      "image": null,
+      "answer": "India",
+      "accepted": null,
+      "options": [
+        "USA",
+        "Indonesia",
+        "India",
+        "China"
+      ],
+      "funFact": "It overtook China in 2023.",
+      "level": 2
+    },
+    {
+      "id": "el-055",
+      "prompt": "Who is Shrek's talkative friend?",
+      "image": null,
+      "answer": "Donkey",
+      "accepted": null,
+      "options": [
+        "Puss in Boots",
+        "Pinocchio",
+        "Gingerbread Man",
+        "Donkey"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-056",
+      "prompt": "Which sport does LeBron James play?",
+      "image": null,
+      "answer": "Basketball",
+      "accepted": null,
+      "options": [
+        "Basketball",
+        "Baseball",
+        "American football",
+        "Ice hockey"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-057",
+      "prompt": "Which country does sumo come from?",
+      "image": null,
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "Korea",
+        "Japan",
+        "China",
+        "Mongolia"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-058",
+      "prompt": "What is Superman's alter ego?",
+      "image": null,
+      "answer": "Clark Kent",
+      "accepted": null,
+      "options": [
+        "Peter Parker",
+        "Tony Stark",
+        "Clark Kent",
+        "Bruce Wayne"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-059",
+      "prompt": "What is sake made from?",
+      "image": null,
+      "answer": "Rice",
+      "accepted": null,
+      "options": [
+        "Barley",
+        "Cherries",
+        "Potatoes",
+        "Rice"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-060",
+      "prompt": "Which city's underground is called the “Tube”?",
+      "image": null,
+      "answer": "London",
+      "accepted": null,
+      "options": [
+        "London",
+        "Paris",
+        "New York",
+        "Berlin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-061",
+      "prompt": "What animal is Pumbaa?",
+      "image": null,
+      "answer": "Warthog",
+      "accepted": null,
+      "options": [
+        "Boar",
+        "Warthog",
+        "Skunk",
+        "Mongoose"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "el-062",
+      "prompt": "How many inhabited continents do the Olympic rings stand for?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "7",
+        "4",
+        "5",
+        "6"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

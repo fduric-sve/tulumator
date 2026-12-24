@@ -732,6 +732,276 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "du-051",
+      "prompt": "What is the longest muscle in the human body?",
+      "image": null,
+      "answer": "Sartorius",
+      "accepted": null,
+      "options": [
+        "Sartorius",
+        "Biceps",
+        "Calf",
+        "Pectoralis major"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-052",
+      "prompt": "Which river carries the most water?",
+      "image": null,
+      "answer": "Amazon",
+      "accepted": null,
+      "options": [
+        "Yangtze",
+        "Amazon",
+        "Nile",
+        "Congo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-053",
+      "prompt": "What is the tallest waterfall in the world?",
+      "image": null,
+      "answer": "Angel Falls",
+      "accepted": null,
+      "options": [
+        "Victoria Falls",
+        "Iguazu Falls",
+        "Angel Falls",
+        "Niagara Falls"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-054",
+      "prompt": "Which country does pizza Margherita come from?",
+      "image": null,
+      "answer": "Italy",
+      "accepted": null,
+      "options": [
+        "USA",
+        "Greece",
+        "France",
+        "Italy"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-055",
+      "prompt": "Who directed “Titanic”?",
+      "image": null,
+      "answer": "James Cameron",
+      "accepted": null,
+      "options": [
+        "James Cameron",
+        "Steven Spielberg",
+        "Ridley Scott",
+        "Martin Scorsese"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-056",
+      "prompt": "Which city is called the “Big Apple”?",
+      "image": null,
+      "answer": "New York",
+      "accepted": null,
+      "options": [
+        "Boston",
+        "New York",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-057",
+      "prompt": "What is the largest land mammal?",
+      "image": null,
+      "answer": "African elephant",
+      "accepted": null,
+      "options": [
+        "Hippopotamus",
+        "Giraffe",
+        "African elephant",
+        "Rhinoceros"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-058",
+      "prompt": "Which Greek god carries a trident?",
+      "image": null,
+      "answer": "Poseidon",
+      "accepted": null,
+      "options": [
+        "Zeus",
+        "Hades",
+        "Ares",
+        "Poseidon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-059",
+      "prompt": "Which language has the most native speakers?",
+      "image": null,
+      "answer": "Mandarin Chinese",
+      "accepted": null,
+      "options": [
+        "Mandarin Chinese",
+        "English",
+        "Spanish",
+        "Hindi"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-060",
+      "prompt": "Who created James Bond?",
+      "image": null,
+      "answer": "Ian Fleming",
+      "accepted": null,
+      "options": [
+        "Graham Greene",
+        "Ian Fleming",
+        "John le Carré",
+        "Tom Clancy"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-061",
+      "prompt": "On which continent is the South Pole?",
+      "image": null,
+      "answer": "Antarctica",
+      "accepted": null,
+      "options": [
+        "Australia",
+        "Africa",
+        "Antarctica",
+        "South America"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-062",
+      "prompt": "Who plays Jack Sparrow in “Pirates of the Caribbean”?",
+      "image": null,
+      "answer": "Johnny Depp",
+      "accepted": null,
+      "options": [
+        "Orlando Bloom",
+        "Brad Pitt",
+        "Tom Cruise",
+        "Johnny Depp"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-063",
+      "prompt": "Which city has the Bridge of Sighs over a canal?",
+      "image": null,
+      "answer": "Venice",
+      "accepted": null,
+      "options": [
+        "Venice",
+        "Amsterdam",
+        "Bruges",
+        "Saint Petersburg"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-064",
+      "prompt": "How many cards are in a deck without jokers?",
+      "image": null,
+      "answer": "52",
+      "accepted": null,
+      "options": [
+        "56",
+        "52",
+        "48",
+        "54"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-065",
+      "prompt": "The main ingredient of kimchi?",
+      "image": null,
+      "answer": "Napa cabbage",
+      "accepted": null,
+      "options": [
+        "Tofu",
+        "Fish",
+        "Napa cabbage",
+        "Rice"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-066",
+      "prompt": "Which fairy tale has the glass slipper?",
+      "image": null,
+      "answer": "Cinderella",
+      "accepted": null,
+      "options": [
+        "Snow White",
+        "Sleeping Beauty",
+        "Rapunzel",
+        "Cinderella"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-067",
+      "prompt": "Which day comes only in leap years?",
+      "image": null,
+      "answer": "29 February",
+      "accepted": null,
+      "options": [
+        "29 February",
+        "31 December",
+        "30 February",
+        "31 June"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "du-068",
+      "prompt": "Who lives in a pineapple under the sea?",
+      "image": null,
+      "answer": "SpongeBob",
+      "accepted": null,
+      "options": [
+        "Ariel",
+        "SpongeBob",
+        "Patrick",
+        "Nemo"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

@@ -44,4 +44,9 @@ samo mali žetoni i slova odgovora. Odabrana pločica ima trostruki prsten tinta
 
 ## Likovi
 
-Svaka igra ima svog lika: obojeni oblik s očima i pokrivalom (`web/src/art.tsx`), u boji igre, sa znakom igre.
+- **Igre su predmeti, bez lica:** svaka igra ima svoj predmet (`OBJECTS` u `web/src/objects.tsx`), npr. boksačke
+  rukavice, olovku ili kovčeg. Nova igra bez predmeta dobiva kocke.
+- **Igrači su gosti s licem:** dvanaest stvari s tuluma (`GUESTS`: pizza, limun, sladoled, balon…) u krugu boje igrača.
+  Lice ima raspoloženje: smije se kad dobije bodove, snuždi se kad ih izgubi.
+- Isti crtež svugdje: ravne boje, debeli obris `#17130f`, bez prijelaza.
+- Vatromet i konfeti (`web/src/confetti.tsx`) su isti kružići s obrisom.

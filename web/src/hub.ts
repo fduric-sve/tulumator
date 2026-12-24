@@ -115,6 +115,26 @@ export function useHub(attach: (conn: HubConnection) => Promise<boolean>) {
   return { conn, snap, online, trouble }
 }
 
+const HOLD_LAST = 1100 // Room.HoldLast: how long the last answers stand before the right one lights up
+
+/**
+ * The suspense at a reveal: how many wrong answers are still standing, or null when everything may be shown.
+ * `skipped` is the holdUntil that somebody did not want to wait for.
+ */
+export function useHold(snap: Snapshot | null, skipped?: number | null): number | null {
+  const until = snap?.holdUntil ?? null
+  const endsAt = useMemo(() => (until == null ? 0 : Date.now() + until - snap!.serverNow), [until])
+  const step = snap?.holdStepMs || 600
+  const left = until === skipped ? 0 : endsAt - Date.now()
+  const [, redraw] = useState(0)
+  useEffect(() => {
+    if (left <= 0) return
+    const id = setTimeout(() => redraw(n => n + 1), (left > HOLD_LAST ? (left - HOLD_LAST) % step || step : left) + 10)
+    return () => clearTimeout(id)
+  })
+  return left <= 0 ? null : Math.max(0, Math.ceil((left - HOLD_LAST) / step))
+}
+
 /** Milliseconds left in the current timed step, or null. The server keeps the time; this only draws it. */
 export const useRemaining = (snap: Snapshot) => useUntil(snap, snap.deadline)
 /** Milliseconds until the game moves on by itself, or null when it waits for somebody. */

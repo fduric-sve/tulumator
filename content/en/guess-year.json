@@ -1815,6 +1815,116 @@
       "funFact": null,
       "min": 1950,
       "max": 2030
+    },
+    {
+      "id": "gy-056",
+      "prompt": "In which year did the Pelješac Bridge open?",
+      "image": null,
+      "answer": "2022",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-057",
+      "prompt": "In which year was the song “Last Christmas” released?",
+      "image": null,
+      "answer": "1984",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-058",
+      "prompt": "In which year was the Rubik's Cube invented?",
+      "image": null,
+      "answer": "1974",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-059",
+      "prompt": "In which year did the first episode of “Friends” air?",
+      "image": null,
+      "answer": "1994",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-060",
+      "prompt": "In which year did the first episode of “Game of Thrones” air?",
+      "image": null,
+      "answer": "2011",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-061",
+      "prompt": "In which year was WhatsApp launched?",
+      "image": null,
+      "answer": "2009",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1950,
+      "max": 2030
+    },
+    {
+      "id": "gy-062",
+      "prompt": "In which year did the Swedish ship Vasa sink?",
+      "image": null,
+      "answer": "1628",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1400,
+      "max": 1900
+    },
+    {
+      "id": "gy-063",
+      "prompt": "In which year was the Great Fire of London?",
+      "image": null,
+      "answer": "1666",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1400,
+      "max": 2030
+    },
+    {
+      "id": "gy-064",
+      "prompt": "In which year did the Channel Tunnel open?",
+      "image": null,
+      "answer": "1994",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1900,
+      "max": 2030
+    },
+    {
+      "id": "gy-065",
+      "prompt": "In which year was LEGO founded?",
+      "image": null,
+      "answer": "1932",
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "min": 1850,
+      "max": 2030
     }
   ]
 }

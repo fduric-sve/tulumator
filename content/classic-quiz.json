@@ -746,6 +746,876 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "cq-054",
+      "prompt": "U kojem je gradu muzej Prado?",
+      "image": null,
+      "answer": "Madrid",
+      "accepted": null,
+      "options": [
+        "Madrid",
+        "Barcelona",
+        "Lisabon",
+        "Sevilla"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-055",
+      "prompt": "Koliko zvjezdica ima zastava Europske unije?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "10",
+        "12",
+        "15",
+        "27"
+      ],
+      "funFact": "Broj nema veze s brojem članica: dvanaest je simbol cjelovitosti.",
+      "level": 3
+    },
+    {
+      "id": "cq-056",
+      "prompt": "Koja je životinja na logotipu Ferrarija?",
+      "image": null,
+      "answer": "Konj",
+      "accepted": null,
+      "options": [
+        "Lav",
+        "Jaguar",
+        "Konj",
+        "Bik"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-057",
+      "prompt": "Koji grad leži na dva kontinenta?",
+      "image": null,
+      "answer": "Istanbul",
+      "accepted": null,
+      "options": [
+        "Kairo",
+        "Atena",
+        "Tbilisi",
+        "Istanbul"
+      ],
+      "funFact": "Bospor ga dijeli na europsku i azijsku stranu.",
+      "level": 3
+    },
+    {
+      "id": "cq-058",
+      "prompt": "Tko je autor lika Sherlocka Holmesa?",
+      "image": null,
+      "answer": "Arthur Conan Doyle",
+      "accepted": null,
+      "options": [
+        "Arthur Conan Doyle",
+        "Agatha Christie",
+        "Edgar Allan Poe",
+        "Ian Fleming"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-059",
+      "prompt": "Koliko igrača sjedi za stolom u klasičnom bridžu?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "6",
+        "4",
+        "2",
+        "3"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cq-060",
+      "prompt": "U kojoj je državi izumljen papir?",
+      "image": null,
+      "answer": "Kina",
+      "accepted": null,
+      "options": [
+        "Indija",
+        "Grčka",
+        "Kina",
+        "Egipat"
+      ],
+      "funFact": "Pripisuje se dvorskom službeniku Cai Lunu, oko 105. godine.",
+      "level": 2
+    },
+    {
+      "id": "cq-061",
+      "prompt": "U kojoj je državi nastala IKEA?",
+      "image": null,
+      "answer": "Švedska",
+      "accepted": null,
+      "options": [
+        "Danska",
+        "Norveška",
+        "Finska",
+        "Švedska"
+      ],
+      "funFact": "Ime čine inicijali osnivača te imanje i selo gdje je odrastao.",
+      "level": 2
+    },
+    {
+      "id": "cq-062",
+      "prompt": "Koliko država graniči s Hrvatskom?",
+      "image": null,
+      "answer": "5",
+      "accepted": null,
+      "options": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "funFact": "Slovenija, Mađarska, Srbija, Bosna i Hercegovina i Crna Gora.",
+      "level": 3
+    },
+    {
+      "id": "cq-063",
+      "prompt": "Koji je najgušće naseljeni kontinent?",
+      "image": null,
+      "answer": "Azija",
+      "accepted": null,
+      "options": [
+        "Sjeverna Amerika",
+        "Azija",
+        "Europa",
+        "Afrika"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-064",
+      "prompt": "Koji sir ide u klasičnu tiramisu kremu?",
+      "image": null,
+      "answer": "Mascarpone",
+      "accepted": null,
+      "options": [
+        "Mozzarella",
+        "Feta",
+        "Mascarpone",
+        "Ricotta"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-065",
+      "prompt": "Kako se zove strah od pauka?",
+      "image": null,
+      "answer": "Arahnofobija",
+      "accepted": null,
+      "options": [
+        "Klaustrofobija",
+        "Akrofobija",
+        "Ofidiofobija",
+        "Arahnofobija"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-066",
+      "prompt": "Koja je tvrtka napravila prvi iPhone?",
+      "image": null,
+      "answer": "Apple",
+      "accepted": null,
+      "options": [
+        "Apple",
+        "Nokia",
+        "Samsung",
+        "BlackBerry"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-067",
+      "prompt": "Koji je glavni sastojak japanskog misa?",
+      "image": null,
+      "answer": "Soja",
+      "accepted": null,
+      "options": [
+        "Riba",
+        "Soja",
+        "Riža",
+        "Alge"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-068",
+      "prompt": "Koja rijeka teče kroz Beč, Budimpeštu i Beograd?",
+      "image": null,
+      "answer": "Dunav",
+      "accepted": null,
+      "options": [
+        "Rajna",
+        "Drava",
+        "Dunav",
+        "Sava"
+      ],
+      "funFact": "Prolazi kroz deset država, više od bilo koje druge rijeke.",
+      "level": 2
+    },
+    {
+      "id": "cq-069",
+      "prompt": "Tko je naslikao „Krik”?",
+      "image": null,
+      "answer": "Edvard Munch",
+      "accepted": null,
+      "options": [
+        "Gustav Klimt",
+        "Vincent van Gogh",
+        "Egon Schiele",
+        "Edvard Munch"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-070",
+      "prompt": "Koliko je punih dana trajao prvi put oko svijeta balonom bez slijetanja 1999.?",
+      "image": null,
+      "answer": "19",
+      "accepted": null,
+      "options": [
+        "19",
+        "80",
+        "7",
+        "45"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-071",
+      "prompt": "Koju boju dobiješ miješanjem plave i žute tempere?",
+      "image": null,
+      "answer": "Zelenu",
+      "accepted": null,
+      "options": [
+        "Smeđu",
+        "Zelenu",
+        "Ljubičastu",
+        "Narančastu"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "cq-072",
+      "prompt": "Koja je država SAD-u poklonila Kip slobode?",
+      "image": null,
+      "answer": "Francuska",
+      "accepted": null,
+      "options": [
+        "Italija",
+        "Španjolska",
+        "Francuska",
+        "Ujedinjeno Kraljevstvo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-073",
+      "prompt": "Koji je film dobio Oscara za najbolji film 2026.?",
+      "image": null,
+      "answer": "Jedna bitka za drugom",
+      "accepted": null,
+      "options": [
+        "Grešnici",
+        "Hamnet",
+        "Marty Supreme",
+        "Jedna bitka za drugom"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-074",
+      "prompt": "Tko je 2026. dobio Oscara za najboljeg glumca?",
+      "image": null,
+      "answer": "Michael B. Jordan",
+      "accepted": null,
+      "options": [
+        "Michael B. Jordan",
+        "Timothée Chalamet",
+        "Leonardo DiCaprio",
+        "Ethan Hawke"
+      ],
+      "funFact": "U „Grešnicima” glumi blizance.",
+      "level": 3
+    },
+    {
+      "id": "cq-075",
+      "prompt": "Koji je film prvi po svjetskoj zaradi u 2026.?",
+      "image": null,
+      "answer": "Spider-Man: Brand New Day",
+      "accepted": null,
+      "options": [
+        "Michael",
+        "Spider-Man: Brand New Day",
+        "The Odyssey",
+        "Toy Story 5"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-076",
+      "prompt": "Koliko je astronauta 2026. obletjelo Mjesec u misiji Artemis II?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "3",
+        "7",
+        "4",
+        "2"
+      ],
+      "funFact": "Otišli su dalje od Zemlje nego itko prije njih.",
+      "level": 2
+    },
+    {
+      "id": "cq-077",
+      "prompt": "Tko je 2026. dobio Nobelovu nagradu za mir?",
+      "image": null,
+      "answer": "Navi Pillay",
+      "accepted": null,
+      "options": [
+        "Malala Yousafzai",
+        "Greta Thunberg",
+        "Barack Obama",
+        "Navi Pillay"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-078",
+      "prompt": "Što Španjolci pojedu u ponoć na Staru godinu?",
+      "image": null,
+      "answer": "12 zrna grožđa",
+      "accepted": null,
+      "options": [
+        "12 zrna grožđa",
+        "12 maslina",
+        "Komad torte",
+        "Žlicu leće"
+      ],
+      "funFact": "Po jedno zrno na svaki otkucaj sata.",
+      "level": 2
+    },
+    {
+      "id": "cq-079",
+      "prompt": "Kako Škoti zovu doček Nove godine?",
+      "image": null,
+      "answer": "Hogmanay",
+      "accepted": null,
+      "options": [
+        "Beltane",
+        "Hogmanay",
+        "Samhain",
+        "Burns Night"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-080",
+      "prompt": "Koliko mjeseci ima etiopski kalendar?",
+      "image": null,
+      "answer": "13",
+      "accepted": null,
+      "options": [
+        "10",
+        "14",
+        "13",
+        "12"
+      ],
+      "funFact": "Dvanaest ih ima po 30 dana, a trinaesti samo pet ili šest.",
+      "level": 3
+    },
+    {
+      "id": "cq-081",
+      "prompt": "Koja država prva dočeka Novu godinu?",
+      "image": null,
+      "answer": "Kiribati",
+      "accepted": null,
+      "options": [
+        "Novi Zeland",
+        "Japan",
+        "Australija",
+        "Kiribati"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-082",
+      "prompt": "Po kome je Stara godina u Hrvatskoj dobila ime Silvestrovo?",
+      "image": null,
+      "answer": "Po papi",
+      "accepted": null,
+      "options": [
+        "Po papi",
+        "Po caru",
+        "Po pjesniku",
+        "Po vinaru"
+      ],
+      "funFact": "Papa Silvestar I. umro je 31. prosinca 335.",
+      "level": 2
+    },
+    {
+      "id": "cq-083",
+      "prompt": "Čija je kineska godina koja počinje u veljači 2027.?",
+      "image": null,
+      "answer": "Koze",
+      "accepted": null,
+      "options": [
+        "Zmaja",
+        "Koze",
+        "Konja",
+        "Majmuna"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-084",
+      "prompt": "Kojeg datuma stiže Nova godina po julijanskom kalendaru?",
+      "image": null,
+      "answer": "14. siječnja",
+      "accepted": null,
+      "options": [
+        "1. veljače",
+        "25. prosinca",
+        "14. siječnja",
+        "6. siječnja"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-085",
+      "prompt": "Koliko puta u Japanu zvone hramska zvona za Novu godinu?",
+      "image": null,
+      "answer": "108",
+      "accepted": null,
+      "options": [
+        "12",
+        "100",
+        "365",
+        "108"
+      ],
+      "funFact": "Jednom za svaku ljudsku želju prema budističkom vjerovanju.",
+      "level": 3
+    },
+    {
+      "id": "cq-086",
+      "prompt": "Što Grci sakriju u novogodišnji kolač vasilopitu?",
+      "image": null,
+      "answer": "Novčić",
+      "accepted": null,
+      "options": [
+        "Novčić",
+        "Prsten",
+        "Badem",
+        "Papirić"
+      ],
+      "funFact": "Tko ga nađe, ima sreće cijelu godinu.",
+      "level": 3
+    },
+    {
+      "id": "cq-087",
+      "prompt": "Koji alkohol ide u mojito?",
+      "image": null,
+      "answer": "Rum",
+      "accepted": null,
+      "options": [
+        "Tekila",
+        "Rum",
+        "Votka",
+        "Džin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-088",
+      "prompt": "Što daje okus džinu?",
+      "image": null,
+      "answer": "Borovica",
+      "accepted": null,
+      "options": [
+        "Anis",
+        "Hmelj",
+        "Borovica",
+        "Mažuran"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-089",
+      "prompt": "Koji je sok u koktelu Bloody Mary?",
+      "image": null,
+      "answer": "Od rajčice",
+      "accepted": null,
+      "options": [
+        "Od brusnice",
+        "Od cikle",
+        "Od naranče",
+        "Od rajčice"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-090",
+      "prompt": "Koji orah je u Nutelli?",
+      "image": null,
+      "answer": "Lješnjak",
+      "accepted": null,
+      "options": [
+        "Lješnjak",
+        "Badem",
+        "Orah",
+        "Kikiriki"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-091",
+      "prompt": "Koja biljka daje vaniliju?",
+      "image": null,
+      "answer": "Orhideja",
+      "accepted": null,
+      "options": [
+        "Trava",
+        "Orhideja",
+        "Palma",
+        "Kaktus"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-092",
+      "prompt": "Ikra koje ribe je pravi crni kavijar?",
+      "image": null,
+      "answer": "Jesetre",
+      "accepted": null,
+      "options": [
+        "Tune",
+        "Šarana",
+        "Jesetre",
+        "Lososa"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-093",
+      "prompt": "Kako se zove kafić u „Prijateljima”?",
+      "image": null,
+      "answer": "Central Perk",
+      "accepted": null,
+      "options": [
+        "Monk's Café",
+        "MacLaren's",
+        "Moe's",
+        "Central Perk"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-094",
+      "prompt": "U kojem gradu žive Simpsoni?",
+      "image": null,
+      "answer": "Springfield",
+      "accepted": null,
+      "options": [
+        "Springfield",
+        "Quahog",
+        "South Park",
+        "Shelbyville"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-095",
+      "prompt": "U kojem se gradu odvija radnja „Breaking Bad”?",
+      "image": null,
+      "answer": "Albuquerque",
+      "accepted": null,
+      "options": [
+        "Las Vegas",
+        "Albuquerque",
+        "Phoenix",
+        "El Paso"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-096",
+      "prompt": "Iz koje države dolazi serija „Squid Game”?",
+      "image": null,
+      "answer": "Južna Koreja",
+      "accepted": null,
+      "options": [
+        "Kina",
+        "Tajland",
+        "Južna Koreja",
+        "Japan"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-097",
+      "prompt": "Koji je auto vremeplov u „Povratku u budućnost”?",
+      "image": null,
+      "answer": "DeLorean",
+      "accepted": null,
+      "options": [
+        "Ford Mustang",
+        "Cadillac",
+        "Corvette",
+        "DeLorean"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-098",
+      "prompt": "Koja je riba Nemo?",
+      "image": null,
+      "answer": "Klaun",
+      "accepted": null,
+      "options": [
+        "Klaun",
+        "Zlatna ribica",
+        "Kirurg",
+        "Piranha"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-099",
+      "prompt": "Kamo obitelj odlazi za Božić bez Kevina u „Sam u kući”?",
+      "image": null,
+      "answer": "U Pariz",
+      "accepted": null,
+      "options": [
+        "U Rim",
+        "U Pariz",
+        "U London",
+        "Na Floridu"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-100",
+      "prompt": "Tko je režirao film „Barbie” iz 2023.?",
+      "image": null,
+      "answer": "Greta Gerwig",
+      "accepted": null,
+      "options": [
+        "Chloé Zhao",
+        "Patty Jenkins",
+        "Greta Gerwig",
+        "Sofia Coppola"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-101",
+      "prompt": "Tko glumi Mr. Beana?",
+      "image": null,
+      "answer": "Rowan Atkinson",
+      "accepted": null,
+      "options": [
+        "John Cleese",
+        "Hugh Laurie",
+        "Stephen Fry",
+        "Rowan Atkinson"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-102",
+      "prompt": "U kojem je dijelu Londona stan braće Trotter iz „Mućki”?",
+      "image": null,
+      "answer": "Peckham",
+      "accepted": null,
+      "options": [
+        "Peckham",
+        "Brixton",
+        "Camden",
+        "Soho"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-103",
+      "prompt": "Koji je prvi film na stranom jeziku koji je dobio Oscara za najbolji film?",
+      "image": null,
+      "answer": "Parazit",
+      "accepted": null,
+      "options": [
+        "Život je lijep",
+        "Parazit",
+        "Roma",
+        "Tigar i zmaj"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-104",
+      "prompt": "Iz koje je zemlje izumitelj Rubikove kocke?",
+      "image": null,
+      "answer": "Mađarska",
+      "accepted": null,
+      "options": [
+        "Češka",
+        "Rumunjska",
+        "Mađarska",
+        "Poljska"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-105",
+      "prompt": "Tko je izmislio Tetris?",
+      "image": null,
+      "answer": "Aleksej Pažitnov",
+      "accepted": null,
+      "options": [
+        "Shigeru Miyamoto",
+        "Garri Kasparov",
+        "Hideo Kojima",
+        "Aleksej Pažitnov"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-106",
+      "prompt": "Koja je životinja na prvom videu na YouTubeu, „Me at the zoo”?",
+      "image": null,
+      "answer": "Slon",
+      "accepted": null,
+      "options": [
+        "Slon",
+        "Žirafa",
+        "Majmun",
+        "Lav"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-107",
+      "prompt": "U kojoj su državi nastali emojiji kakve danas znamo?",
+      "image": null,
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "Finska",
+        "Japan",
+        "SAD",
+        "Južna Koreja"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-108",
+      "prompt": "U kojem se gradu trči Alka?",
+      "image": null,
+      "answer": "Sinj",
+      "accepted": null,
+      "options": [
+        "Imotski",
+        "Trilj",
+        "Sinj",
+        "Knin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-109",
+      "prompt": "Koji se istarski gradić zove najmanjim gradom na svijetu?",
+      "image": null,
+      "answer": "Hum",
+      "accepted": null,
+      "options": [
+        "Grožnjan",
+        "Motovun",
+        "Roč",
+        "Hum"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "cq-110",
+      "prompt": "U kojoj špilji kraj Visa more svijetli plavo?",
+      "image": null,
+      "answer": "U Modroj špilji",
+      "accepted": null,
+      "options": [
+        "U Modroj špilji",
+        "U Baraćevoj špilji",
+        "U Postojnskoj jami",
+        "U Cerovačkoj špilji"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "cq-111",
+      "prompt": "Koji grad glumi Kraljev grudobran u „Igri prijestolja”?",
+      "image": null,
+      "answer": "Dubrovnik",
+      "accepted": null,
+      "options": [
+        "Zadar",
+        "Dubrovnik",
+        "Split",
+        "Šibenik"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

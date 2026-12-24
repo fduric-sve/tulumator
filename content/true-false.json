@@ -1883,6 +1883,305 @@
       ],
       "funFact": "Glasina je bila toliko raširena da ju je središnja banka morala demantirati.",
       "level": 3
+    },
+    {
+      "id": "tf-054",
+      "prompt": "Dan na Veneri traje dulje od njezine godine.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Oko osi se okrene za 243 zemaljska dana, a oko Sunca za 225.",
+      "level": 2
+    },
+    {
+      "id": "tf-055",
+      "prompt": "Kip slobode izvorno je bio crvenkastosmeđe boje bakra.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-056",
+      "prompt": "Bikove razjaruje crvena boja.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Razjaruje ih pokret plašta; crvenu ne razlikuju dobro.",
+      "level": 2
+    },
+    {
+      "id": "tf-057",
+      "prompt": "Vombati imaju izmet u obliku kocke.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-058",
+      "prompt": "Olimpijske igre nekad su dodjeljivale medalje za umjetnost.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-059",
+      "prompt": "Ledeni medvjed ispod bijelog krzna ima crnu kožu.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-060",
+      "prompt": "Eiffelov toranj ljeti je nešto viši nego zimi.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-061",
+      "prompt": "Najkraći rat u povijesti trajao je manje od sat vremena.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Rat Ujedinjenog Kraljevstva i Zanzibara 1896. trajao je oko 38 minuta.",
+      "level": 3
+    },
+    {
+      "id": "tf-062",
+      "prompt": "Vinova loza se na Hvaru uzgaja još od doba starih Grka.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-063",
+      "prompt": "Na Islandu sve do 2025. nije bilo komaraca.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "tf-064",
+      "prompt": "Finale SP-a 2026. prvo je u povijesti imalo glazbeni nastup u poluvremenu.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-065",
+      "prompt": "Misija Artemis II 2026. spustila je ljude na Mjesec.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Samo su ga obletjeli; spuštanje tek slijedi.",
+      "level": 2
+    },
+    {
+      "id": "tf-066",
+      "prompt": "Posada misije Artemis II oborila je rekord udaljenosti od Zemlje koji je držao Apollo 13.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "tf-067",
+      "prompt": "Na Times Squareu se kugla za Novu godinu prvi put spustila 1907.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-068",
+      "prompt": "U Rusiji se darovi tradicionalno otvaraju za Novu godinu, a ne na zapadni Božić.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-069",
+      "prompt": "Stari Rimljani Novu su godinu nekad slavili u ožujku.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "tf-070",
+      "prompt": "Sunce je po sastavu uglavnom vodik i helij.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-071",
+      "prompt": "Vikinzi su nosili šljemove s rogovima.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-072",
+      "prompt": "Krokodil ne može isplaziti jezik.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-073",
+      "prompt": "Mačke ne osjećaju slatko.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "tf-074",
+      "prompt": "Einstein je kao dijete pao iz matematike.",
+      "image": null,
+      "answer": "Netočno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "tf-075",
+      "prompt": "U Zagrebu je jedna od najkraćih uspinjača na svijetu.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": "Duga je samo 66 metara.",
+      "level": 2
+    },
+    {
+      "id": "tf-076",
+      "prompt": "Dalmatinci se rađaju bez točkica.",
+      "image": null,
+      "answer": "Točno",
+      "accepted": null,
+      "options": [
+        "Točno",
+        "Netočno"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }

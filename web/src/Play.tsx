@@ -1,7 +1,8 @@
 import type { HubConnection } from '@microsoft/signalr'
 import { Fragment, useEffect, useState, type FormEvent, type ReactNode } from 'react'
-import { AVATARS, Face, Mark, tint } from './art'
-import { store, useAutoLeft, useHub, useRemaining } from './hub'
+import { Face, Mark, tint } from './art'
+import { GUESTS } from './objects'
+import { store, useAutoLeft, useHold, useHub, useRemaining } from './hub'
 import { bodovi } from './i18n'
 import { inputs } from './inputs'
 import { SensorButton, sensorsWork } from './mini'
@@ -69,9 +70,11 @@ function Room({ code }: { code: string }) {
   const volume = snap?.volume
   useEffect(() => setVolume((volume ?? 100) / 100), [volume])
 
+  const hold = useHold(snap)
+  const held = hold != null
   // A sound and a buzz when the answer is revealed: for those who scored or got it wrong, not for a spectator or
   // somebody who had nothing to answer. (The first touch is what lets the browser play audio: see sound.ts.)
-  const revealed = snap?.phase === 'Reveal'
+  const revealed = snap?.phase === 'Reveal' && !held
   useEffect(() => {
     if (!revealed || !snap || snap.role === 'audience') return
     const gain = snap.players.find(p => p.id === snap.meId)?.gain ?? 0
@@ -214,12 +217,12 @@ function Room({ code }: { code: string }) {
       <header>
         <Face avatar={me.avatar} color={me.color} photo={me.photo} />
         <span>{me.name}</span>
-        {snap.showPoints && snap.phase !== 'Lobby' && <b>{me.score}</b>}
+        {snap.showPoints && snap.phase !== 'Lobby' && <b>{held ? me.score - (me.gain ?? 0) : me.score}</b>}
       </header>
       <div className="body">
         {snap.phase === 'Lobby' && <PhoneMenu snap={snap} send={send} />}
         {/* No TV in the room: the question, and what the TV would show for it, are on the phone. */}
-        {snap.noTv && snap.question && <PocketTv key={`${snap.round?.index}-${snap.round?.questionIndex}`} snap={snap} conn={conn} folded={!roomy} />}
+        {snap.noTv && snap.question && <PocketTv key={`${snap.round?.index}-${snap.round?.questionIndex}`} snap={snap} conn={conn} folded={!roomy} standing={hold} />}
         {screen(
           snap,
           rank,
@@ -228,6 +231,7 @@ function Room({ code }: { code: string }) {
           send,
           photo,
           (value, done) => void conn!.send('Progress', value, done).catch(console.error),
+          held,
         )}
         {snap.shop && Object.keys(snap.shop).length > 0 && (
           <div className="shop">
@@ -241,7 +245,7 @@ function Room({ code }: { code: string }) {
           </div>
         )}
         {snap.phase !== 'Lobby' && (!snap.input || me.answered) && <ReactBar send={send} />}
-        {snap.next && (
+        {snap.next && !held && (
           <NextButton
             key={`${snap.phase}-${snap.round?.index}-${snap.round?.questionIndex}`}
             label={snap.next}
@@ -274,6 +278,7 @@ function screen(
   send: (method: string, ...args: unknown[]) => void,
   photo: (jpeg: Blob) => Promise<SubmitResult>,
   progress: (value: number, done: boolean) => void,
+  held: boolean,
 ): ReactNode {
   const { round, reveal, input, twist, goal } = snap
   const twisted = twist && <p className="hint">Preokret: {twist.title}</p>
@@ -324,6 +329,7 @@ function screen(
       )
     }
     case 'Reveal': {
+      if (held) return <Status title="Točan odgovor je…" />
       const points = !snap.showPoints || !gain ? null : (gain > 0 ? '+' : '') + bodovi(gain)
       // Each part is a text of its own, so each is translated by itself.
       const parts = [reveal?.text, points, me.streak >= 3 && `niz ${me.streak}`].filter(Boolean) as string[]
@@ -382,7 +388,7 @@ function screen(
  * still hidden, a map, a drawing, the answers at the reveal) the TV's own view of it in a small 16:9 frame.
  * A tap opens the frame over the whole screen, turned on its side; another tap closes it.
  */
-function PocketTv({ snap, conn, folded }: { snap: Snapshot; conn: HubConnection | null; folded: boolean }) {
+function PocketTv({ snap, conn, folded, standing }: { snap: Snapshot; conn: HubConnection | null; folded: boolean; standing: number | null }) {
   const q = snap.question!
   const [full, setFull] = useState(false)
   const rich = !!(q.map || q.strokes || q.gallery || q.flash || q.grid || q.race || q.answers || q.answer || q.funFact || (q.image && (q.effect || q.cover)) || (snap.phase === 'Reveal' && q.options))
@@ -399,7 +405,7 @@ function PocketTv({ snap, conn, folded }: { snap: Snapshot; conn: HubConnection 
         ) : (
           <div className={full ? 'pocket full' : 'pocket'} role="button" aria-label="Prikaži ekran" onClick={() => setFull(!full)}>
             <main>
-              <QuestionView q={q} snap={snap} conn={conn} act={() => {}} />
+              <QuestionView q={q} snap={snap} conn={conn} standing={standing} act={() => {}} />
             </main>
           </div>
         ))}
@@ -434,8 +440,8 @@ function PhoneMenu({ snap, send }: { snap: Snapshot; send: (method: string, ...a
     <div className="pmenu">
       <div className="label">Tvoj lik</div>
       <div className="faces" role="radiogroup" aria-label="Tvoj lik">
-        {Array.from({ length: AVATARS }, (_, i) => (
-          <button key={i} role="radio" aria-checked={!me.photo && me.avatar === i} aria-label={`lik ${i + 1}`} className={!me.photo && me.avatar === i ? 'on' : ''} onClick={() => send('SetAvatar', i)}>
+        {GUESTS.map((_, i) => (
+          <button key={i} role="radio" aria-checked={!me.photo && me.avatar === i} aria-label={GUESTS[i][0]} className={!me.photo && me.avatar === i ? 'on' : ''} onClick={() => send('SetAvatar', i)}>
             <Face avatar={i} color={me.color} />
           </button>
         ))}

@@ -731,6 +731,366 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "sq-060",
+      "prompt": "Koji vitamin tijelo stvara na suncu?",
+      "image": null,
+      "answer": "D",
+      "accepted": null,
+      "options": [
+        "D",
+        "A",
+        "C",
+        "K"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-061",
+      "prompt": "Koji je kemijski element s oznakom K?",
+      "image": null,
+      "answer": "Kalij",
+      "accepted": null,
+      "options": [
+        "Kalcij",
+        "Kalij",
+        "Kripton",
+        "Kobalt"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-062",
+      "prompt": "Kako se zove proces kojim biljke iz svjetla stvaraju hranu?",
+      "image": null,
+      "answer": "Fotosinteza",
+      "accepted": null,
+      "options": [
+        "Fermentacija",
+        "Respiracija",
+        "Fotosinteza",
+        "Osmoza"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-063",
+      "prompt": "Koji element ima najviše talište od svih metala?",
+      "image": null,
+      "answer": "Volfram",
+      "accepted": null,
+      "options": [
+        "Željezo",
+        "Titanij",
+        "Platina",
+        "Volfram"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-064",
+      "prompt": "Koji je najveći mjesec u Sunčevu sustavu?",
+      "image": null,
+      "answer": "Ganimed",
+      "accepted": null,
+      "options": [
+        "Ganimed",
+        "Titan",
+        "Kalisto",
+        "Io"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-065",
+      "prompt": "Koji je plin u balonima koji lebde?",
+      "image": null,
+      "answer": "Helij",
+      "accepted": null,
+      "options": [
+        "Kisik",
+        "Helij",
+        "Neon",
+        "Argon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-066",
+      "prompt": "Koja je najveća živuća vrsta guštera?",
+      "image": null,
+      "answer": "Komodski varan",
+      "accepted": null,
+      "options": [
+        "Kameleon",
+        "Gekon",
+        "Komodski varan",
+        "Zelena iguana"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-067",
+      "prompt": "Što je astronomska jedinica?",
+      "image": null,
+      "answer": "Udaljenost Zemlje od Sunca",
+      "accepted": null,
+      "options": [
+        "Udaljenost Zemlje od Mjeseca",
+        "Put svjetlosti u godini",
+        "Promjer Sunca",
+        "Udaljenost Zemlje od Sunca"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-068",
+      "prompt": "Kako Englezi zovu mladunče klokana?",
+      "image": null,
+      "answer": "Joey",
+      "accepted": null,
+      "options": [
+        "Joey",
+        "Cub",
+        "Calf",
+        "Pup"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-069",
+      "prompt": "Koji je najlakši metal?",
+      "image": null,
+      "answer": "Litij",
+      "accepted": null,
+      "options": [
+        "Titanij",
+        "Litij",
+        "Aluminij",
+        "Magnezij"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-070",
+      "prompt": "Kod koje životinje mužjak rađa mlade?",
+      "image": null,
+      "answer": "Morski konjić",
+      "accepted": null,
+      "options": [
+        "Hobotnica",
+        "Klokan",
+        "Morski konjić",
+        "Pingvin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-071",
+      "prompt": "Zašto su plamenci ružičasti?",
+      "image": null,
+      "answer": "Zbog hrane",
+      "accepted": null,
+      "options": [
+        "Zbog sunca",
+        "Zbog slane vode",
+        "Zbog perja majke",
+        "Zbog hrane"
+      ],
+      "funFact": "Boju daju karotenoidi iz račića i algi.",
+      "level": 2
+    },
+    {
+      "id": "sq-072",
+      "prompt": "Što je zapravo kljova narvala?",
+      "image": null,
+      "answer": "Zub",
+      "accepted": null,
+      "options": [
+        "Zub",
+        "Rog",
+        "Kost nosa",
+        "Peraja"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-073",
+      "prompt": "Kako se zvala prva klonirana ovca?",
+      "image": null,
+      "answer": "Dolly",
+      "accepted": null,
+      "options": [
+        "Shaun",
+        "Dolly",
+        "Molly",
+        "Polly"
+      ],
+      "funFact": "Ime je dobila po pjevačici Dolly Parton.",
+      "level": 2
+    },
+    {
+      "id": "sq-074",
+      "prompt": "Koje je godine Pluton prestao biti planet?",
+      "image": null,
+      "answer": "2006.",
+      "accepted": null,
+      "options": [
+        "2012.",
+        "1986.",
+        "2006.",
+        "1999."
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-075",
+      "prompt": "Koja je životinja prva preživjela boravak u otvorenom svemiru?",
+      "image": null,
+      "answer": "Dugoživac",
+      "accepted": null,
+      "options": [
+        "Žohar",
+        "Štakor",
+        "Mrav",
+        "Dugoživac"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-076",
+      "prompt": "Kraj kojeg je grada CERN?",
+      "image": null,
+      "answer": "Ženeva",
+      "accepted": null,
+      "options": [
+        "Ženeva",
+        "Zürich",
+        "Bruxelles",
+        "München"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-077",
+      "prompt": "Tko je izumio World Wide Web?",
+      "image": null,
+      "answer": "Tim Berners-Lee",
+      "accepted": null,
+      "options": [
+        "Alan Turing",
+        "Tim Berners-Lee",
+        "Bill Gates",
+        "Steve Jobs"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-078",
+      "prompt": "Po kome je Bluetooth dobio ime?",
+      "image": null,
+      "answer": "Po danskom kralju",
+      "accepted": null,
+      "options": [
+        "Po gusaru",
+        "Po stomatologu",
+        "Po danskom kralju",
+        "Po psu izumitelja"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-079",
+      "prompt": "Tko se smatra prvom programerkom?",
+      "image": null,
+      "answer": "Ada Lovelace",
+      "accepted": null,
+      "options": [
+        "Marie Curie",
+        "Grace Hopper",
+        "Hedy Lamarr",
+        "Ada Lovelace"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-080",
+      "prompt": "Na koliko se Fahrenheita ledi voda?",
+      "image": null,
+      "answer": "32",
+      "accepted": null,
+      "options": [
+        "32",
+        "0",
+        "100",
+        "12"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-081",
+      "prompt": "Kako se zove granica između Zemljine kore i plašta?",
+      "image": null,
+      "answer": "Mohorovičićev diskontinuitet",
+      "accepted": null,
+      "options": [
+        "Vrančićev sloj",
+        "Mohorovičićev diskontinuitet",
+        "Boškovićeva ploha",
+        "Teslina zona"
+      ],
+      "funFact": "Otkrio ju je Andrija Mohorovičić iz Voloskog.",
+      "level": 3
+    },
+    {
+      "id": "sq-082",
+      "prompt": "Od čega je rog nosoroga?",
+      "image": null,
+      "answer": "Keratina",
+      "accepted": null,
+      "options": [
+        "Slonovače",
+        "Hrskavice",
+        "Keratina",
+        "Kosti"
+      ],
+      "funFact": "Od istog su materijala i naši nokti.",
+      "level": 2
+    },
+    {
+      "id": "sq-083",
+      "prompt": "Kojim se jedinicama mjeri glasnoća zvuka?",
+      "image": null,
+      "answer": "Decibelima",
+      "accepted": null,
+      "options": [
+        "Hercima",
+        "Lumenima",
+        "Paskalima",
+        "Decibelima"
+      ],
+      "funFact": null,
+      "level": 2
     }
   ]
 }
