@@ -42,6 +42,8 @@ public class Player
     public int PhotoVersion { get; set; }
     /// <summary>Questions in a row this player has scored on.</summary>
     public int Streak { get; set; }
+    /// <summary>Whether this phone has said its motion sensors work (asked again after every restart).</summary>
+    public bool Sensors { get; set; }
 }
 
 /// <summary>Somebody watching when the room is full: cheers for a player on each question and sends reactions.</summary>
@@ -86,7 +88,7 @@ public record GameConfig(List<PlaylistItem>? Playlist, bool Jokers = true, bool 
     public bool Teams { get; init; }
     /// <summary>Every other "next game" is voted on by everybody instead of picked by last place.</summary>
     public bool VoteNext { get; init; } = true;
-    /// <summary>A reflex mini-game on the phones while the table is on the TV.</summary>
+    /// <summary>In a party, a mini-game of skill is played after every table.</summary>
     public bool Mini { get; init; } = true;
     /// <summary>The host's own challenges for last place; empty = the built-in ones.</summary>
     public List<string>? Challenges { get; init; }
@@ -149,7 +151,6 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     static readonly Dictionary<string, int> Prices = new() { [Fifty] = 300, [Double] = 500, [Steal] = 400 };
     /// <summary>A bet on another player: betting on a wrong answer pays more than betting on a right one.</summary>
     const int BetStake = 200, BetLow = 100, BetHigh = 400;
-    const int MiniBonus = 100;
 
     /// <summary>What a player did over the party, for the awards on the final screen.</summary>
     sealed class Tally
@@ -164,10 +165,11 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     readonly Dictionary<string, int> pickVotes = [];
     bool voting;
     int picks;
-    // The reflex mini-game during the table: when the button opens, who was first, who jumped the gun.
-    DateTimeOffset? miniAt;
-    Player? miniWinner;
-    readonly HashSet<string> miniOut = [];
+    // The mini-game played between two games of a party: whether one is on, and which kinds this party has had.
+    bool interlude;
+    readonly HashSet<string> interludeKinds = [];
+    readonly Dictionary<string, DateTimeOffset> progressAt = []; // player id → when their phone last reported a number
+    const int ProgressEveryMs = 80;
 
     bool TeamParty => Config.Teams && !single;
 
@@ -196,6 +198,8 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         public int Target { get; init; }
         public int Reached { get; set; }
         public bool Done { get; set; }
+        /// <summary>A mini-game between two games: not one of the evening's games.</summary>
+        public bool Interlude { get; init; }
     }
 
     /// <summary>The cards drawn between the games of a party. Each changes one rule of the next game.</summary>
@@ -276,7 +280,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     DateTimeOffset? graceAt;
     /// <summary>What "Još vremena" has added to the current step so far.</summary>
     TimeSpan added;
-    const int AutoIntroExtra = 4, AutoAfterMini = 4, GraceSeconds = 5, MoreSeconds = 15, MostMoreSeconds = 60;
+    const int AutoIntroExtra = 4, GraceSeconds = 5, MoreSeconds = 15, MostMoreSeconds = 60;
 
     /// <summary>When <see cref="Tick"/> next has something to do.</summary>
     public DateTimeOffset? NextWake =>
@@ -456,7 +460,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         var left = Phase == Phases.Lobby ? resume
             : single || Phase == Phases.FinalResults ? null
             : Phase == Phases.Scoreboard ? [.. categories]
-            : rounds.Skip(roundIndex).Where(r => !tiebreak).Select(r => r.Def.Id).Concat(categories).Distinct().ToList();
+            : rounds.Skip(roundIndex).Where(r => !tiebreak && !r.Interlude).Select(r => r.Def.Id).Concat(categories).Distinct().ToList();
         return new RoomCheckpoint(
             Code, HostToken,
             [.. Players.Where(p => !p.IsBot).Select(p => new PlayerCheckpoint(p.Id, p.Token, p.Name, p.Color, p.Score, p.Team, p.Avatar, p.Streak, [.. p.Jokers.Order()]))],
@@ -490,16 +494,29 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         return Begin(playlist, false, now, resumeEach, keepPoints: true);
     }
 
-    /// <summary>The reflex mini-game: the first tap after the button opens wins; a tap before it is out.</summary>
-    public bool Tap(Player player, DateTimeOffset now)
+    /// <summary>Whether the mini-game being played keeps its numbers from the screens until Reveal.</summary>
+    public bool HidesProgress => ctx != null && Current.Type is MiniRound && MiniRound.Hides(ctx);
+
+    /// <summary>A phone says whether its motion sensors work. Returns whether that is news.</summary>
+    public bool SetSensors(Player player, bool available)
     {
-        if (Phase != Phases.Scoreboard || miniAt is not { } at || miniWinner != null || miniOut.Contains(player.Id)) return false;
-        if (now < at) miniOut.Add(player.Id);
-        else
-        {
-            miniWinner = player;
-            player.Score += MiniBonus;
-        }
+        if (player.Sensors == available) return false;
+        player.Sensors = available;
+        return true;
+    }
+
+    /// <summary>
+    /// A number from a phone playing a mini-game. Kept as the player's latest; with "done" it is their answer, which ends
+    /// the step once everybody has one. Returns whether it was taken (not too soon after the last one, and in time).
+    /// </summary>
+    public bool Progress(Player player, double value, bool done, DateTimeOffset now)
+    {
+        if (!InModuleStep || Current.Type is not MiniRound || Deadline is not { } deadline || Paused || now >= deadline) return false;
+        if (InputFor(player) is not { Passive: false } || Answered(player)) return false;
+        if (done) return Submit(player, JsonSerializer.SerializeToElement(value), now) == null; // the last word is never dropped
+        if (progressAt.TryGetValue(player.Id, out var last) && (now - last).TotalMilliseconds < ProgressEveryMs) return false;
+        if (!MiniRound.Report(ctx!, player, value)) return false;
+        progressAt[player.Id] = now;
         return true;
     }
 
@@ -573,7 +590,8 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         tallies.Clear();
         highlights.Clear();
         picks = 0;
-        miniAt = null;
+        interlude = false;
+        interludeKinds.Clear();
         playing = playlist;
         single = oneGame;
         resume = null;
@@ -607,8 +625,12 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     public bool PlayerAddTime(Player player, DateTimeOffset now) => HasControls(player) && AddTime(now);
 
     /// <summary>More time for the step that is running: a quarter of a minute per press, up to a minute per step.</summary>
+    /// <summary>A mini-game runs on the phones' own clocks: stopping or stretching the server's would put them out of step.</summary>
+    bool ExactClock => InModuleStep && steps[stepIndex].Fixed;
+
     public bool AddTime(DateTimeOffset now)
     {
+        if (ExactClock) return false;
         if (Deadline is not { } deadline || Paused || now >= deadline || added.TotalSeconds + MoreSeconds > MostMoreSeconds) return false;
         var more = TimeSpan.FromSeconds(MoreSeconds);
         added += more;
@@ -632,8 +654,11 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         if (def.Questions.All(q => usedQuestions.Contains(Key(q)))) usedQuestions.ExceptWith(def.Questions.Select(Key));
         // Not asked yet first; among those the host's own questions, then the level the host asked for (the finale takes any).
         bool Preferred(QuestionDef q) => def.IsFinale || Config.Difficulty switch { 1 => (q.Level ?? 2) <= 2, 2 => (q.Level ?? 2) >= 2, _ => true };
+        // A mini-game that needs motion sensors is passed over while somebody's phone has none.
+        var sensors = MiniRound.EverybodyHasSensors(Players);
         var picked = def.Questions
-            .OrderBy(q => usedQuestions.Contains(Key(q)))
+            .OrderBy(q => def.RoundType == "mini" && !sensors && MiniRound.NeedsSensors(q))
+            .ThenBy(q => usedQuestions.Contains(Key(q)))
             .ThenBy(q => !q.Own)
             .ThenBy(q => !Preferred(q))
             .ThenBy(_ => rng.Next())
@@ -665,7 +690,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
                 AfterQuestion(now);
                 break;
             case Phases.Scoreboard:
-                Advance(now);
+                if (!BeginInterlude(now)) Advance(now);
                 break;
             case Phases.FinalResults: // new game, same room and players
                 Reset();
@@ -705,6 +730,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         steals.Clear();
         gains = null;
         ctx = null;
+        interlude = false;
         Phase = Phases.Lobby;
     }
 
@@ -723,7 +749,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
 
     public bool TogglePause(DateTimeOffset now)
     {
-        if (Deadline == null && autoAt == null) return false;
+        if (Deadline == null && autoAt == null || ExactClock) return false;
         if (pausedAt is { } at)
         {
             var pausedFor = now - at;
@@ -852,7 +878,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     /// <summary>Plays a superpower on this question. "Krađa" takes a fixed amount from the chosen player (the leader when none is named).</summary>
     public bool UseJoker(Player player, string kind, string? targetId = null, DateTimeOffset? now = null)
     {
-        if (!Config.Jokers || tiebreak || !InModuleStep || Deadline == null || Paused || !player.Jokers.Contains(kind)) return false;
+        if (!Config.Jokers || NoJokers || !InModuleStep || Deadline == null || Paused || !player.Jokers.Contains(kind)) return false;
         if (!JokerOpen(player, now ?? Deadline.Value - stepDuration)) return false;
         if (Current.Type.Input(ctx!, player) is not { Passive: false } || Answered(player)) return false;
         if (kind == Fifty && Current.Type.WrongOptions(ctx!) == null) return false;
@@ -877,6 +903,9 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         && (!steps[stepIndex].Multi || (deadline - (pausedAt ?? now)) * 2 >= stepDuration);
 
     /// <summary>Bets need a question somebody can get wrong; in games where everybody scores something they would be free points.</summary>
+    /// <summary>Superpowers have no place where there is nothing to answer cleverly: the tie-break and the mini-games.</summary>
+    bool NoJokers => tiebreak || (rounds.Count > 0 && Current.Type is MiniRound);
+
     bool BetsOpen => Config.Jokers && !tiebreak && InModuleStep && Deadline != null && Current.Type.Bets;
 
     /// <summary>A bet that another player gets this question right, or wrong. One per question, placed while the clock runs.</summary>
@@ -1001,7 +1030,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     double BoostNow()
     {
         var lastPick = playing.Count(item => !Game(item.Id).Def.IsFinale) - 2; // games played before the last pick
-        var share = lastPick <= 1 ? 0 : Math.Clamp((rounds.Count - 1) / (double)(lastPick - 1), 0, 1);
+        var share = lastPick <= 1 ? 0 : Math.Clamp((rounds.Count(r => !r.Interlude) - 1) / (double)(lastPick - 1), 0, 1);
         return Math.Round(BoostLow + (BoostHigh - BoostLow) * share, 1);
     }
 
@@ -1047,7 +1076,12 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             Count();
             Current.Reached += goalNow;
         }
-        if (IsLastQuestion && !Config.Scores) ToMenu(); // played for fun: straight back to the menu
+        if (interlude) // the mini-game between two games is over: on to where the table was heading
+        {
+            interlude = false;
+            Advance(now);
+        }
+        else if (IsLastQuestion && !Config.Scores) ToMenu(); // played for fun: straight back to the menu
         else if (IsLastQuestion && !single && BeginTiebreak(now)) { }
         else if (IsLastQuestion && !single)
         {
@@ -1064,10 +1098,6 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             var last = Players.Where(p => p.Connected).OrderBy(p => p.Score).ThenByDescending(Players.IndexOf).FirstOrDefault();
             IReadOnlyList<string> dares = Config.Challenges is { Count: > 0 } own ? own : Challenges;
             challenge = !single && last != null && Players.Count > 1 ? (last, dares[rng.Next(dares.Count)]) : null;
-            // While the table is up, a reflex mini-game on the phones: the button opens after a few seconds.
-            miniAt = Config.Mini && !single && Players.Count > 1 ? now + TimeSpan.FromSeconds(4 + Random.Shared.NextDouble() * 5) : null;
-            miniWinner = null;
-            miniOut.Clear();
             if (Config.Twists && !single) DrawTwist();
             ArmAuto(now);
         }
@@ -1104,6 +1134,29 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         return true;
     }
 
+    /// <summary>
+    /// In a party, a mini-game is played after every table (Config.Mini): one question of the library's mini game, drawn at
+    /// random, straight into its "Ready" step. A kind does not come back until all that can be played have been.
+    /// </summary>
+    bool BeginInterlude(DateTimeOffset now)
+    {
+        if (single || !Config.Mini || Players.Count < 2 || library.FirstOrDefault(g => g.Type is MiniRound) is not { } game) return false;
+        var sensors = MiniRound.EverybodyHasSensors(Players);
+        var allowed = game.Def.Questions.Where(q => sensors || !MiniRound.NeedsSensors(q)).ToList();
+        if (allowed.Count == 0) allowed = game.Def.Questions; // only sensor games in the file: they are played as tapping
+        if (allowed.All(q => interludeKinds.Contains(q.Text("kind")!))) interludeKinds.Clear();
+        var fresh = allowed.Where(q => !interludeKinds.Contains(q.Text("kind")!)).ToList();
+        var question = fresh[rng.Next(fresh.Count)];
+        interludeKinds.Add(question.Text("kind")!);
+
+        interlude = true;
+        rounds.Add(new ActiveRound(game, game.Def with { Questions = [question] }, 1) { Interlude = true });
+        roundIndex = rounds.Count - 1;
+        questionIndex = 0;
+        BeginQuestion(now);
+        return true;
+    }
+
     /// <summary>Draws the card for the next game, shown with the table. Robin Hood acts at once, and only when there is somebody to take from and give to.</summary>
     void DrawTwist()
     {
@@ -1132,8 +1185,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         {
             Phases.Reveal => Config.AutoNext,
             Phases.RoundIntro => Config.AutoNext + AutoIntroExtra,
-            // The table stays up long enough for the reflex mini-game to open and be won.
-            Phases.Scoreboard => Math.Max(2 * Config.AutoNext, miniAt is { } opens ? (opens - now).TotalSeconds + AutoAfterMini : 0),
+            Phases.Scoreboard => 2 * Config.AutoNext,
             _ => null,
         };
         autoAt = seconds is { } wait ? now + TimeSpan.FromSeconds(wait) : null;
@@ -1207,6 +1259,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         bets.Clear();
         steals.Clear();
         firstTurn.Clear();
+        progressAt.Clear();
         cheered.Clear();
         Audience.ForEach(s => s.Pick = null);
         steps = round.Type.Steps(ctx);
@@ -1226,8 +1279,8 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         stepIndex = index;
         Phase = ctx!.Step = steps[index].Key;
         foreach (var player in Players.Where(p => InputFor(p) is { Passive: false })) firstTurn.TryAdd(player.Id, index);
-        var seconds = steps[index].Seconds * SpeedFactor[Config.Speed];
-        if (Current.Twist == Twist.Fast) seconds = Math.Max(FastMinSeconds, seconds * FastFactor);
+        var seconds = steps[index].Seconds * (steps[index].Fixed ? 1 : SpeedFactor[Config.Speed]);
+        if (Current.Twist == Twist.Fast && !steps[index].Fixed) seconds = Math.Max(FastMinSeconds, seconds * FastFactor);
         if (steps[index].Seconds > 0) StartTimer(TimeSpan.FromSeconds(seconds), now);
         else StopTimer();
     }
@@ -1251,7 +1304,6 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     void Advance(DateTimeOffset now)
     {
         StopTimer();
-        miniAt = null;
         gains = null;
         ctx = null;
         if (questionIndex + 1 < Current.Def.Questions.Count)
@@ -1284,6 +1336,8 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             // Somewhere in the step, but never more than a few seconds in, so testing long steps stays quick.
             var share = rng.NextDouble();
             var delay = TimeSpan.FromSeconds(Math.Min(duration.TotalSeconds * (0.1 + 0.7 * share), 2 + 6 * share));
+            // A mini-game is played to the end: a bot hands in its number just before time is up.
+            if (InModuleStep && Current.Type is MiniRound) delay = duration - TimeSpan.FromSeconds(1 + share / 2);
             botPlan.Add((now + delay, bot));
         }
     }
@@ -1516,6 +1570,8 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
                     // The rules in a few short lines, for the intro.
                     Current.Def.HowTo,
                     Tiebreak = tiebreak,
+                    // A mini-game between two games, not one of the evening's games.
+                    Interlude = interlude,
                 }
                 : null,
             // Without a TV in the room every phone shows what the TV would.
@@ -1547,10 +1603,6 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             Audience = Audience.Count(s => s.ConnectionId != null),
             Single = single,
             Config.Music,
-            // The reflex mini-game during the table. OpenAt is on the server's clock, like Deadline.
-            Mini = Phase == Phases.Scoreboard && miniAt is { } opens
-                ? new { OpenAt = serverNow + (long)(opens - now).TotalMilliseconds, Winner = miniWinner?.Name, Out = me != null && miniOut.Contains(me.Id), Bonus = MiniBonus }
-                : null,
             Awards = Phase == Phases.FinalResults ? Awards() : null,
             Highlights = me == null && Phase == Phases.FinalResults ? highlights.OrderByDescending(h => h.Votes).Take(4).ToList() : null,
             // A party in teams: the team table, best first.
@@ -1570,7 +1622,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
                     activeJokers.GetValueOrDefault(me.Id)?.Contains(kind) == true ? "active"
                     : !me.Jokers.Contains(kind) ? "used"
                     : kind == Fifty && (!InModuleStep || Current.Type.WrongOptions(ctx!) == null) ? "unavailable"
-                    : tiebreak || (InModuleStep && !JokerOpen(me, now)) ? "unavailable"
+                    : NoJokers || (InModuleStep && !JokerOpen(me, now)) ? "unavailable"
                     : "ready")
                 : null,
             // Superpowers this player has used up and may buy back right now, with their prices.

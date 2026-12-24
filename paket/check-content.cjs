@@ -3,7 +3,7 @@
 // never content/maknuto/. Facts are not checked here.
 const fs = require('fs');
 const errors = [], warnings = [];
-const SMALL_ON_PURPOSE = ['memory', 'path']; // the server builds these puzzles itself, the file only sets sizes
+const SMALL_ON_PURPOSE = ['memory', 'path', 'mini']; // the server builds these puzzles itself, the file only sets sizes
 const YEAR = new Date().getFullYear();
 
 const load = dir => fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(f => {
@@ -48,6 +48,11 @@ function checkLanguage(dir, games) {
       const where = `${at} ${q.id}`;
       if (ids.has(q.id) && ids.get(q.id) !== file) errors.push(`${where}: id is also used in ${ids.get(q.id)}`);
       ids.set(q.id, file);
+      if (def.roundType === 'mini') {
+        if (!['tap', 'catch', 'timing', 'reaction', 'shake', 'still', 'tilt'].includes(q.kind)) errors.push(`${where}: unknown "kind" ${q.kind}`);
+        if (!(typeof q.seconds === 'number' && q.seconds >= 5 && q.seconds <= 30)) errors.push(`${where}: "seconds" must be 5 to 30`);
+        if ('target' in q && !(typeof q.target === 'number' && q.target > 0)) errors.push(`${where}: "target" must be a positive number`);
+      }
       if ('level' in q && ![1, 2, 3].includes(q.level)) errors.push(`${where}: "level" must be 1, 2 or 3`);
 
       if (Array.isArray(q.options)) {
@@ -105,7 +110,7 @@ for (const { file, def } of en) {
     const o = byId.get(q.id), where = `content/en/${file} ${q.id}`;
     if (!o) { errors.push(`${where}: not in the original`); continue; }
     if (number(o.answer) !== null && number(o.answer) !== number(q.answer)) errors.push(`${where}: answer ${q.answer}, the original says ${o.answer}`);
-    for (const k of ['min', 'max', 'aValue', 'bValue', 'lat', 'lng', 'level']) if (o[k] !== q[k]) errors.push(`${where}: "${k}" is ${q[k]}, the original says ${o[k]}`);
+    for (const k of ['min', 'max', 'aValue', 'bValue', 'lat', 'lng', 'level', 'kind', 'seconds', 'target']) if (o[k] !== q[k]) errors.push(`${where}: "${k}" is ${q[k]}, the original says ${o[k]}`);
     if (Array.isArray(o.options) !== Array.isArray(q.options) || (o.options && o.options.length !== q.options.length)) errors.push(`${where}: a different number of options`);
     else if (o.options && typeof o.answer === 'string' && o.options.indexOf(o.answer) !== q.options.indexOf(q.answer)) errors.push(`${where}: the right answer is at another position than in the original`);
   }

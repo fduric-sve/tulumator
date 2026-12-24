@@ -115,6 +115,7 @@ public static class RoundTypes
         new WordsRound(),
         new MemoryRound(),
         new PhotoRound(),
+        new MiniRound(),
     ];
 }
 
@@ -124,8 +125,8 @@ public record Highlight(string Title, string Player, string? Text, object? Strok
 /// <summary>A game loaded from a content file, with its mechanic.</summary>
 public record Round(RoundDef Def, IRoundType Type);
 
-/// <summary>One step of a question. Seconds = 0 means the host moves on. Multi = players may submit repeatedly.</summary>
-public record Step(string Key, int Seconds = 0, bool Multi = false);
+/// <summary>One step of a question. Seconds = 0 means the host moves on. Multi = players may submit repeatedly. Fixed = the clock is exact: no speed setting or card stretches or shortens it.</summary>
+public record Step(string Key, int Seconds = 0, bool Multi = false, bool Fixed = false);
 
 public record Submission(JsonElement Value, double RemainingFraction);
 
@@ -144,6 +145,11 @@ public record InputSpec(string Type)
     [JsonIgnore(Condition = IfSet)] public string? Text { get; init; }
     /// <summary>What this player has already entered, for inputs that take several answers.</summary>
     [JsonIgnore(Condition = IfSet)] public IReadOnlyList<string>? Entries { get; init; }
+    /// <summary>A mini-game ("mini" input): which one, its target in seconds (timing), the delay in ms before the signal (reaction), and a seed so every phone makes the same targets.</summary>
+    [JsonIgnore(Condition = IfSet)] public string? Kind { get; init; }
+    [JsonIgnore(Condition = IfSet)] public double? Target { get; init; }
+    [JsonIgnore(Condition = IfSet)] public int? Delay { get; init; }
+    [JsonIgnore(Condition = IfSet)] public int? Seed { get; init; }
     /// <summary>A thumbnail url per option, where the options are pictures.</summary>
     [JsonIgnore(Condition = IfSet)] public IReadOnlyList<string>? Images { get; init; }
     [JsonIgnore(Condition = IfSet)] public double? Min { get; init; }
@@ -180,6 +186,8 @@ public class HostQuestion
     public FlashView? Flash { get; set; }
     /// <summary>A path puzzle (see <see cref="PathRound"/>).</summary>
     public PathGrid? Grid { get; set; }
+    /// <summary>A mini-game: everybody's lane (see <see cref="MiniRound"/>).</summary>
+    public RaceView? Race { get; set; }
     /// <summary>Several drawings side by side (the "best drawing" game).</summary>
     public List<GalleryItem>? Gallery { get; set; }
 

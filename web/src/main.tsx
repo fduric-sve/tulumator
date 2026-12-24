@@ -1,6 +1,7 @@
 import { Component, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import Host from './Host'
+import { SensorPage } from './mini'
 import Play from './Play'
 // Only the Latin subsets (latin-ext carries č, ć, š, ž and đ); the packages also hold Cyrillic, Hebrew, Arabic and Korean.
 import '@fontsource/rubik/latin-500.css'
@@ -38,5 +39,6 @@ class Boundary extends Component<{ children: ReactNode }, { failed: boolean }> {
   }
 }
 
-// Two screens, one app: /host is the TV, everything else is the phone controller.
-createRoot(document.getElementById('root')!).render(<Boundary>{location.pathname.startsWith('/host') ? <Host /> : <Play />}</Boundary>)
+// Two screens, one app: /host is the TV, everything else is the phone controller. (/senzori shows what a phone's sensors give.)
+const path = location.pathname
+createRoot(document.getElementById('root')!).render(<Boundary>{path.startsWith('/host') ? <Host /> : path.startsWith('/senzori') ? <SensorPage /> : <Play />}</Boundary>)

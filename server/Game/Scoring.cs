@@ -39,6 +39,8 @@ public class ScoringConfig
     public int StreakStep { get; set; } = 100;
     /// <summary>What every player gets when the whole group reaches a game's goal together.</summary>
     public int TeamGoalBonus { get; set; } = 300;
+    /// <summary>Mini-games: points by place; a place beyond the list gets the last value.</summary>
+    public int[] MiniRanks { get; set; } = [400, 250, 150, 100];
 
     /// <summary>
     /// The values from a configuration section over the defaults. The binder appends to an array that already has
@@ -49,6 +51,7 @@ public class ScoringConfig
         var config = new ScoringConfig();
         section.Bind(config);
         if (section.GetSection(nameof(ProximityRanks)).Get<int[]>() is { Length: > 0 } ranks) config.ProximityRanks = ranks;
+        config.MiniRanks = section.GetSection(nameof(MiniRanks)).Get<int[]>() is { Length: > 0 } mini ? mini : new ScoringConfig().MiniRanks;
         return config;
     }
 }

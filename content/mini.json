@@ -1,0 +1,197 @@
+{
+  "roundType": "mini",
+  "id": "mini",
+  "mode": "solo",
+  "title": "Mini-igre",
+  "intro": "Kratke igre refleksa na mobitelima: najbolji rezultat nosi bodove.",
+  "howTo": [
+    "Prati odbrojavanje na TV-u.",
+    "Igraj na mobitelu: tapkaj, pogodi trenutak ili pomiči mobitel.",
+    "Najbolji rezultat nosi najviše bodova."
+  ],
+  "bestMin": 3,
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "mn-001",
+      "prompt": "Tapkaj!",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tap",
+      "seconds": 10
+    },
+    {
+      "id": "mn-002",
+      "prompt": "Brzi prsti",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tap",
+      "seconds": 5
+    },
+    {
+      "id": "mn-003",
+      "prompt": "Hvataljka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "catch",
+      "seconds": 12
+    },
+    {
+      "id": "mn-004",
+      "prompt": "Veliki ulov",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "catch",
+      "seconds": 20
+    },
+    {
+      "id": "mn-005",
+      "prompt": "Unutarnji sat",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "timing",
+      "seconds": 11,
+      "target": 5
+    },
+    {
+      "id": "mn-006",
+      "prompt": "Sretna sedmica",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "timing",
+      "seconds": 13,
+      "target": 7
+    },
+    {
+      "id": "mn-007",
+      "prompt": "Okrugla desetka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "timing",
+      "seconds": 16,
+      "target": 10
+    },
+    {
+      "id": "mn-008",
+      "prompt": "Dvanaest i pol",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "timing",
+      "seconds": 19,
+      "target": 12.5
+    },
+    {
+      "id": "mn-009",
+      "prompt": "Refleksi",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "reaction",
+      "seconds": 10
+    },
+    {
+      "id": "mn-010",
+      "prompt": "Munja",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "reaction",
+      "seconds": 10
+    },
+    {
+      "id": "mn-011",
+      "prompt": "Šejker",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "shake",
+      "seconds": 8
+    },
+    {
+      "id": "mn-012",
+      "prompt": "Potres",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "shake",
+      "seconds": 5
+    },
+    {
+      "id": "mn-013",
+      "prompt": "Kip",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "still",
+      "seconds": 10
+    },
+    {
+      "id": "mn-014",
+      "prompt": "Mirna ruka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "still",
+      "seconds": 15
+    },
+    {
+      "id": "mn-015",
+      "prompt": "Ravnoteža",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tilt",
+      "seconds": 12
+    },
+    {
+      "id": "mn-016",
+      "prompt": "Na rubu",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tilt",
+      "seconds": 20
+    }
+  ]
+}

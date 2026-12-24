@@ -106,24 +106,6 @@ public class MoreTests
     }
 
     [Fact]
-    public void The_first_tap_after_the_button_opens_wins_the_mini_game()
-    {
-        var (room, p) = Party([Game("a"), Game("b")], ["a", "b"]);
-        var t = 0.0;
-        PlayGame(room, [p[0]], ref t);
-        var opens = View(room, t).GetProperty("Mini").GetProperty("OpenAt").GetInt64() - View(room, t).GetProperty("ServerNow").GetInt64();
-        Assert.InRange(opens, 4000, 9000);
-
-        Assert.True(room.Tap(p[1], At(t + 1))); // too early: out
-        Assert.True(View(room, t + 1, p[1]).GetProperty("Mini").GetProperty("Out").GetBoolean());
-        Assert.False(room.Tap(p[1], At(t + 10)));
-        Assert.True(room.Tap(p[2], At(t + 10)));
-        Assert.False(room.Tap(p[0], At(t + 11)));
-        Assert.Equal(100, p[2].Score);
-        Assert.Equal("Mia", View(room, t + 11).GetProperty("Mini").GetProperty("Winner").GetString());
-    }
-
-    [Fact]
     public void The_final_screen_hands_out_awards_and_a_party_in_teams_has_a_team_table()
     {
         var library = new[] { Game("a", 3), Game("b", 1) };

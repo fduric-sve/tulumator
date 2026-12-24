@@ -26,6 +26,8 @@ Boje igara i polica ostaju u `web/src/art.tsx`. Podloga ima blage zrake (`repeat
 
 - **Bagel Fat One** (`--display`): naslovi, pitanje na TV-u, kod sobe. Ima samo jednu debljinu, zato
   `font-synthesis: none`.
+  Font nema č, š, ž i đ, a ć mu je neispravan: ta slova i „ složena su od njegovih oblika u `web/src/fonts/bagel-hr.woff2`
+  (`paket/slova-hr.py`; licenca OFL je uz font).
 - **Rubik** 500/700/900: sve ostalo. Oba fonta dolaze iz npm paketa `@fontsource/*`, pa rade bez interneta.
 
 ## Naljepnica

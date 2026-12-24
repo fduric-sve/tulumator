@@ -115,18 +115,6 @@ export function useHub(attach: (conn: HubConnection) => Promise<boolean>) {
   return { conn, snap, online, trouble }
 }
 
-/** Whether the mini-game's button is open yet. Like the clock, the server's time is translated to this device's. */
-export function useMiniOpen(snap: Snapshot): boolean {
-  const at = useMemo(() => (snap.mini ? Date.now() + snap.mini.openAt - snap.serverNow : null), [snap])
-  const [, redraw] = useState(0)
-  useEffect(() => {
-    if (at == null) return
-    const id = setTimeout(() => redraw(n => n + 1), Math.max(0, at - Date.now()) + 20)
-    return () => clearTimeout(id)
-  }, [at])
-  return at != null && Date.now() >= at
-}
-
 /** Milliseconds left in the current timed step, or null. The server keeps the time; this only draws it. */
 export const useRemaining = (snap: Snapshot) => useUntil(snap, snap.deadline)
 /** Milliseconds until the game moves on by itself, or null when it waits for somebody. */

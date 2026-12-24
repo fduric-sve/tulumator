@@ -2,9 +2,10 @@ import QRCode from 'qrcode'
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import type { HubConnection } from '@microsoft/signalr'
 import { Buddy, Crown, Face, Mark, tint } from './art'
+import { Confetti } from './confetti'
 import { bodovi, igre, language } from './i18n'
 import { OwnQuestions } from './own'
-import { store, useAutoLeft, useHub, useMiniOpen, useRemaining } from './hub'
+import { store, useAutoLeft, useHub, useRemaining } from './hub'
 import { deal, pool, PRESETS, suits, type Preset } from './party'
 import { keepResult } from './picture'
 import { Still } from './draw'
@@ -120,11 +121,18 @@ export default function Host() {
           <header className="bug">
             {round && !BETWEEN_GAMES.includes(phase) ? (
               <>
-                <span>{round.category}</span>
-                <span>
-                  {round.title}
-                  {phase !== 'RoundIntro' && !round.tiebreak && ` ${round.questionIndex + 1}/${round.questionCount}`}
-                </span>
+                {/* A mini-game between two games belongs to neither: no shelf and no question counter. */}
+                {round.interlude ? (
+                  <span>Mini-igra</span>
+                ) : (
+                  <>
+                    <span>{round.category}</span>
+                    <span>
+                      {round.title}
+                      {phase !== 'RoundIntro' && !round.tiebreak && ` ${round.questionIndex + 1}/${round.questionCount}`}
+                    </span>
+                  </>
+                )}
                 {round.multiplier > 1 && <span className="hot">bodovi ×{round.multiplier}</span>}
                 {snap.twist && <span className="hot">{snap.twist.title}</span>}
               </>
@@ -191,7 +199,6 @@ export default function Host() {
                 )}
               </div>
             )}
-            {phase === 'Scoreboard' && snap.mini && <MiniStrip snap={snap} />}
             {(phase === 'Scoreboard' || phase === 'FinalResults') && snap.teams && (
               <p className="teamrow">
                 {snap.teams.map((t, i) => (
@@ -267,7 +274,7 @@ export default function Host() {
                     <Face avatar={p.avatar} color={p.color} photo={p.photo} />
                     {/* The name on a line of its own, so the badges under it never push it out. */}
                     <span>
-                      <i>{p.name}</i>
+                      <i className={p.name.length > 8 ? 'long' : ''}>{p.name}</i>
                       {(p.jokers.length > 0 || p.streak >= 3 || p.fans > 0) && (
                         <small>
                           {p.jokers.map(j => (
@@ -366,6 +373,7 @@ export default function Host() {
         </div>
       )}
 
+      {phase === 'FinalResults' && <Confetti colors={players.map(p => p.color)} />}
       <Reactions conn={conn} />
       <AutoBar snap={snap} />
       {snap.paused && <div className="overlay">Pauza</div>}
@@ -402,21 +410,6 @@ const best = (g: MenuItem) =>
 function wifiCode(name: string, password: string | null | undefined) {
   const safe = (value: string) => value.replace(/([\\;,:"])/g, '\\$1')
   return password ? `WIFI:T:WPA;S:${safe(name)};P:${safe(password)};;` : `WIFI:T:nopass;S:${safe(name)};;`
-}
-
-/** The reflex mini-game while the table is up: the phones get a button that opens after a few seconds. */
-function MiniStrip({ snap }: { snap: Snapshot }) {
-  const open = useMiniOpen(snap)
-  const mini = snap.mini!
-  useEffect(() => {
-    if (open && !mini.winner) sounds.go()
-  }, [open])
-  return (
-    <p className={`dare mini ${open && !mini.winner ? 'go' : ''}`}>
-      <b>Brzi prsti</b>
-      {mini.winner ? `${mini.winner} je bio najbrži: +${mini.bonus}` : open ? 'SAD! Dodirni gumb na mobitelu!' : `Čekaj znak… tko prvi dodirne gumb na mobitelu, dobiva ${mini.bonus}. Tko dirne prerano, ispada.`}
-    </p>
-  )
 }
 
 /** The character over the question card: nervous in the last five seconds, hops at the reveal. */
@@ -778,7 +771,7 @@ function Setup({ lobby, send, conn }: { lobby: LobbyInfo; send: Send; conn: HubC
     ['jokers', 'Supermoći i oklade', '50:50, dvostruki bodovi, krađa i oklade.'],
     ['finalWager', 'Ulog na kraju', 'Prije zadnjeg pitanja ulažeš do pola bodova.'],
     ['voteNext', 'Glasanje za igru', 'Svaki drugi put sljedeću igru biraju svi.'],
-    ['mini', 'Brzi prsti', 'Uz tablicu: tko prvi dodirne gumb, dobiva 100.'],
+    ['mini', 'Mini-igre između igara', 'Nakon svake tablice kratka igra na mobitelima.'],
   ]
   const on = (toggles: Toggle[]) => toggles.filter(([key]) => config[key]).length
   const dares = config.challenges?.length ?? 0

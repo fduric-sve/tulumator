@@ -134,6 +134,8 @@ const MARKS: Record<string, ReactNode> = {
   // Four pads, one lit.
   memory: <><rect x="5" y="5" width="17" height="17" rx="5" fill="currentColor" /><rect x="26" y="5" width="17" height="17" rx="5" fill="none" stroke="currentColor" strokeWidth="4" /><rect x="5" y="26" width="17" height="17" rx="5" fill="none" stroke="currentColor" strokeWidth="4" /><rect x="26" y="26" width="17" height="17" rx="5" fill="none" stroke="currentColor" strokeWidth="4" /></>,
   // A microphone.
+  // A star: the mini-games between the games.
+  mini: <path d="M24 3l6.5 13.5 14.5 2-10.5 10.3L37 43.5l-13-7-13 7 2.5-14.7L3 18.5l14.5-2z" fill="currentColor" />,
   // A camera.
   photo: <><path d="M4 14h9l4-6h14l4 6h9v27H4z" fill="currentColor" /><circle cx="24" cy="27" r="8" fill="var(--c)" /></>,
   'who-sings': <><rect x="16" y="3" width="16" height="25" rx="8" fill="currentColor" /><path d="M9 22a15 15 0 0 0 30 0M24 37v8M15 45h18" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" /></>,
@@ -157,7 +159,7 @@ const GAMES = [
   'would-you-rather', 'never-have-i', 'wavelength', 'codes',
   'draw-best', 'rank-us', 'finale',
   'clues', 'words', 'memory', 'letter', 'path', 'sequence', 'quick-math', 'anagram', 'did-i-win', 'worst-guess', 'order',
-  'photo',
+  'photo', 'mini',
 ]
 const PALETTE = ['#e5322d', '#7a3ff2', '#0a8fd6', '#e8590c', '#00a36c', '#e0218a', '#ffc21a', '#2643e9', '#0e9488', '#8b5a2b', '#ff3d5a', '#3b3350']
 const LIGHT = ['#ffc21a'] // light enough that what sits on it is ink rather than white
@@ -183,7 +185,7 @@ export function art(id: string, group = ''): Look {
 /** Inline style that hands a game's colour (--c) and what goes on it (--on) to a tile, a badge or the character. */
 export const tint = (id: string, group = '') => {
   const { color, ink } = art(id, group)
-  return { '--c': color, '--on': ink ? '#17130f' : '#fff' } as CSSProperties
+  return { '--c': color, '--on': ink ? '#17130f' : '#fff', '--drop': ink ? '#fff8' : undefined } as CSSProperties
 }
 
 export function Mark({ of, group }: { of: string; group?: string }) {

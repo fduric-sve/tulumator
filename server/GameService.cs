@@ -407,6 +407,25 @@ public class GameService(IHubContext<GameHub> hub, IReadOnlyList<Round> rounds, 
         }
     }
 
+    /// <summary>
+    /// A number from a phone in a mini-game. While playing it goes straight to the TV (and without a TV to the other
+    /// phones), without a full state broadcast; the final one is an answer like any other and is broadcast as such.
+    /// </summary>
+    public void Progress(Room room, Player player, double value, bool done)
+    {
+        if (done)
+        {
+            Act(room, (r, now) => r.Progress(player, value, true, now));
+            return;
+        }
+        lock (room)
+        {
+            if (!room.Progress(player, value, false, DateTimeOffset.UtcNow)) return;
+            var screens = room.HostConnections.Concat(room.Config.NoTv ? room.Players.Where(p => p != player).Select(p => p.ConnectionId).OfType<string>() : []).ToList();
+            if (screens.Count > 0) _ = hub.Clients.Clients(screens).SendAsync("progress", new { id = player.Id, value = room.HidesProgress ? (double?)null : value }); // where watching would spoil it, only that they are at it
+        }
+    }
+
     /// <summary>Live drawing: stored by the room and passed straight to the TV, without a full state broadcast.</summary>
     public void Stroke(Room room, Player player, JsonElement stroke)
     {

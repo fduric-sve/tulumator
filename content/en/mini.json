@@ -1,0 +1,197 @@
+{
+  "roundType": "mini",
+  "id": "mini",
+  "mode": "solo",
+  "title": "Mini-games",
+  "intro": "Short reflex games on your phones: the best result takes the points.",
+  "howTo": [
+    "Watch the countdown on the TV.",
+    "Play on your phone: tap, time it or move the phone.",
+    "The best result scores the most."
+  ],
+  "bestMin": 3,
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "mn-001",
+      "prompt": "Tap Frenzy",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tap",
+      "seconds": 10
+    },
+    {
+      "id": "mn-002",
+      "prompt": "Fast Fingers",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tap",
+      "seconds": 5
+    },
+    {
+      "id": "mn-003",
+      "prompt": "Catch It",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "catch",
+      "seconds": 12
+    },
+    {
+      "id": "mn-004",
+      "prompt": "The Big Catch",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "catch",
+      "seconds": 20
+    },
+    {
+      "id": "mn-005",
+      "prompt": "Inner Clock",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "timing",
+      "seconds": 11,
+      "target": 5
+    },
+    {
+      "id": "mn-006",
+      "prompt": "Lucky Seven",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "timing",
+      "seconds": 13,
+      "target": 7
+    },
+    {
+      "id": "mn-007",
+      "prompt": "Perfect Ten",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "timing",
+      "seconds": 16,
+      "target": 10
+    },
+    {
+      "id": "mn-008",
+      "prompt": "Twelve and a Half",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "timing",
+      "seconds": 19,
+      "target": 12.5
+    },
+    {
+      "id": "mn-009",
+      "prompt": "Reflexes",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "reaction",
+      "seconds": 10
+    },
+    {
+      "id": "mn-010",
+      "prompt": "Lightning",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "reaction",
+      "seconds": 10
+    },
+    {
+      "id": "mn-011",
+      "prompt": "Shaker",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "shake",
+      "seconds": 8
+    },
+    {
+      "id": "mn-012",
+      "prompt": "Earthquake",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "shake",
+      "seconds": 5
+    },
+    {
+      "id": "mn-013",
+      "prompt": "Statue",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "still",
+      "seconds": 10
+    },
+    {
+      "id": "mn-014",
+      "prompt": "Steady Hand",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "still",
+      "seconds": 15
+    },
+    {
+      "id": "mn-015",
+      "prompt": "Balance",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tilt",
+      "seconds": 12
+    },
+    {
+      "id": "mn-016",
+      "prompt": "On the Edge",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tilt",
+      "seconds": 20
+    }
+  ]
+}

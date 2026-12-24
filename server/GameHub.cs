@@ -183,10 +183,16 @@ public class GameHub(GameService game) : Hub
         if (Room is { } room && Player is { } player) game.Act(room, (r, _) => r.SetTeam(player, team));
     }
 
-    /// <summary>The reflex mini-game during the table.</summary>
-    public void Tap()
+    /// <summary>A phone playing a mini-game reports its number as it goes, and says when it is done.</summary>
+    public void Progress(double value, bool done)
     {
-        if (Room is { } room && Player is { } player) game.Act(room, (r, now) => r.Tap(player, now));
+        if (Room is { } room && Player is { } player) game.Progress(room, player, value, done);
+    }
+
+    /// <summary>A phone says whether its motion sensors work, so games that need them are only played when everybody's do.</summary>
+    public void Sensors(bool available)
+    {
+        if (Room is { } room && Player is { } player && player.Sensors != available) game.Act(room, (r, _) => r.SetSensors(player, available));
     }
 
     public void Stroke(JsonElement stroke)

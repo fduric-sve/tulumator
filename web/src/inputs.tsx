@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type FC, type FormEvent } from 'react'
+import { MiniInput } from './mini'
 import { jpegUnder, photoCanvas } from './picture'
 import { DrawInput } from './draw'
 import { PathInput } from './path'
@@ -13,6 +14,10 @@ export type InputProps = {
   stroke?: (batch: unknown) => void
   /** Sends a picture (the "photo" input): it goes over HTTP, not through the hub. */
   photo?: (jpeg: Blob) => Promise<SubmitResult>
+  /** A mini-game's running value, and at the end its result (the "mini" input). */
+  progress?: (value: number, done: boolean) => void
+  /** The step's clock as the server sent it, for inputs that keep time themselves. */
+  clock?: { deadline: number | null; serverNow: number; durationMs: number | null }
   /** What the player already sent in this step, so a refreshed page shows it again. */
   sent?: unknown
 }
@@ -336,6 +341,7 @@ function PhotoInput({ photo }: InputProps) {
 
 export const inputs: Record<string, FC<InputProps>> = {
   photo: PhotoInput,
+  mini: MiniInput,
   choice: ChoiceInput,
   vote: ChoiceInput,
   text: TextInput,

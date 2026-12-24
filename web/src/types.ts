@@ -47,6 +47,14 @@ export type InputSpec = {
   passive?: boolean
   /** Pictures that go with the options (a vote between photos). */
   images?: string[]
+  /** The "mini" input: which game (tap | catch | timing | reaction | shake | still | tilt) and what it needs. */
+  kind?: string
+  /** timing: the seconds to stop the watch at. */
+  target?: number
+  /** reaction: milliseconds after the start of the step when the signal comes. */
+  delay?: number
+  /** The same targets and the same wind on every phone. */
+  seed?: number
 }
 
 /** Generic TV payload (HostQuestion on the server): render whichever parts are set. */
@@ -68,6 +76,8 @@ export type HostQuestion = {
   /** A path puzzle; path is the solution, shown at Reveal. */
   grid: { size: number; marks: number[]; path: number[] | null } | null
   /** Several drawings side by side; name and voters come at Reveal. */
+  /** A mini-game as a race: a lane per player with the value their phone reports; places come at Reveal. */
+  race?: { kind: string; lowerWins: boolean; hidden: boolean; lanes: { id: string; name: string; color: string; value: number | null; done: boolean; place: number | null }[] } | null
   gallery: { label: string; strokes?: Stroke[] | null; image?: string | null; name: string | null; players: string[] | null; state: string | null }[] | null
 }
 
@@ -101,7 +111,7 @@ export type GameConfig = {
   teams: boolean
   /** Every other next game is voted on. */
   voteNext: boolean
-  /** The reflex mini-game during the table. */
+  /** A short game on the phones after every table. */
   mini: boolean
   /** The host's own challenges for last place; empty = the built-in ones. */
   challenges: string[] | null
@@ -190,6 +200,8 @@ export type Snapshot = {
     howTo?: string[] | null
     /** An extra question between players level on points. */
     tiebreak?: boolean
+    /** A mini-game played between two games. */
+    interlude?: boolean
   } | null
   question: HostQuestion | null // the TV, and the phones when there is no TV (noTv)
   lobby: LobbyInfo | null // host only
@@ -221,8 +233,6 @@ export type Snapshot = {
   /** One game from the menu: its table is the end and the points stay. */
   single: boolean
   music: boolean
-  /** The reflex mini-game during the table: when the button opens (server clock), who won, whether this phone tapped too early. */
-  mini: { openAt: number; winner: string | null; out: boolean; bonus: number } | null
   /** The titles handed out with the final table. */
   awards: { title: string; player: string; color: string; text: string }[] | null
   /** The final screen's second page: what players wrote and drew that the others liked best (TV only). */

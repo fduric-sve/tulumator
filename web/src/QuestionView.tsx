@@ -2,6 +2,7 @@ import type { HubConnection } from '@microsoft/signalr'
 import { lazy, Suspense, useEffect, useState, type CSSProperties } from 'react'
 import { Sketch, Still } from './draw'
 import { useRemaining } from './hub'
+import { Race, ReadyCount } from './mini'
 import { PathGrid } from './path'
 import { LETTERS, type HostQuestion, type Snapshot } from './types'
 
@@ -46,7 +47,7 @@ export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Sn
 
   return (
     <>
-      {q.prompt && <h1 className={`prompt ${length > 220 ? 'tiny' : length > 100 || visual ? 'small' : ''}`}>{q.prompt}</h1>}
+      {q.prompt && <h1 className={`prompt ${length > 220 ? 'tiny' : length > (q.options ? 70 : 100) || visual ? 'small' : ''}`}>{q.prompt}</h1>}
       {visual && (
         <div className="stage">
           {q.image && <Picture q={q} snap={snap} />}
@@ -67,6 +68,7 @@ export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Sn
         </div>
       )}
       {q.flash && <Flash key={String(q.flash.playing)} flash={q.flash} ms={q.flash.playing ? ((snap.durationMs ?? 8000) * 0.8) / q.flash.items.length : 0} />}
+      {q.race ? <Race race={q.race} snap={snap} conn={conn} /> : snap.phase === 'Ready' && <ReadyCount snap={snap} />}
       {q.gallery && (
         <div className="gallery" style={{ '--n': Math.min(4, q.gallery.length) } as CSSProperties}>
           {q.gallery.map(item => (
@@ -95,7 +97,7 @@ export function QuestionView({ q, snap, act, conn }: { q: HostQuestion; snap: Sn
                 {option.text}
                 {option.note && <small>{option.note}</small>}
               </span>
-              <span className="picks">{chips(option.players)}</span>
+              <span className={(option.players?.length ?? 0) > 4 ? 'picks crowd' : 'picks'}>{chips(option.players)}</span>
             </div>
           ))}
         </div>

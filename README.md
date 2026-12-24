@@ -217,6 +217,10 @@ Sve je u Postavkama i isključeno dok ga ne uključiš.
   broj, samo pitanje, riječ). Otvaraju igru u kojoj jesu i pitaju se prije ostalih. Spremaju se u `data/own/`, odvojeno
   od `content/`, pa ih novi paket ne pregazi; najviše 200 po igri.
 
+**Mini-igre i senzori.** Mini-igre na pokret (`shake`, `still`, `tilt`) trebaju senzore mobitela, a preglednik ih daje samo kad je
+igra otvorena preko HTTPS-a (tunel ili hosting, vidi niže). Bez toga se te mini-igre preskaču. Stranica `/senzori` pokazuje
+rade li senzori na pojedinom mobitelu.
+
 ## Vođenje igre
 
 **Dalje na mobitelu.** Prvi igrač koji uđe u sobu je kapetan i vodi igru (u lobbyju na TV-u ima oznaku K). Na njegovu se
@@ -340,6 +344,7 @@ oblik datoteka (iste oznake u dvije igre, ponovljene odgovore, raspored točnih 
 | `never` | Svatko potajno prizna je li to napravio, pa svi pogađaju koliko ih je. | `prompt` (tvrdnja) |
 | `scale` | Jedan igrač vidi metu na skali između dva pojma i daje trag, ostali klizačem pogađaju gdje je. | `left`, `right` (krajevi skale) |
 | `rank` | Svatko poreda sve igrače; boduje se slaganje s poretkom ekipe. | `prompt` |
+| `mini` | Kratke igre refleksa na mobitelima; najbolji rezultat nosi najviše bodova. | `prompt` (ime mini-igre), `kind`: `tap`, `catch`, `timing`, `reaction`, `shake`, `still` ili `tilt`; `seconds`: trajanje, 5 do 30; `target`: ciljano vrijeme u sekundama, za `timing` |
 | `photo` | Svi mobitelom slikaju zadano, slike idu na TV bez imena, pa se glasa za najbolju tuđu. | `prompt` (što se slika; na TV-u piše „Slikaj: …”) |
 | `gallery` | Svi crtaju isto na mobitelu, pa se glasa za najbolji crtež. | `prompt` (što se crta) |
 | `impostor` | Svi vide tajni pojam osim varalice; svatko kaže jednu riječ, pa se glasa tko blefira. | `prompt` (kategorija pojma), `answer` (tajni pojam), `accepted` |

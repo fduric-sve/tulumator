@@ -1,9 +1,10 @@
 import type { HubConnection } from '@microsoft/signalr'
 import { Fragment, useEffect, useState, type FormEvent, type ReactNode } from 'react'
 import { AVATARS, Face, Mark, tint } from './art'
-import { store, useAutoLeft, useHub, useMiniOpen, useRemaining } from './hub'
+import { store, useAutoLeft, useHub, useRemaining } from './hub'
 import { bodovi } from './i18n'
 import { inputs } from './inputs'
+import { SensorButton, sensorsWork } from './mini'
 import { deal, PRESETS } from './party'
 import { keepResult, photoCanvas } from './picture'
 import { QuestionView } from './QuestionView'
@@ -56,7 +57,11 @@ function Room({ code }: { code: string }) {
   const { conn, snap, online, trouble } = useHub(async c => {
     const token = store.get(storageKey)
     if (!token) return false
-    if (await c.invoke<boolean>('Rejoin', code, token)) return true
+    if (await c.invoke<boolean>('Rejoin', code, token)) {
+      // The server forgets what a phone can do when its connection drops: say again that the motion games work here.
+      if (sensorsWork()) void c.invoke('Sensors', true).catch(() => {})
+      return true
+    }
     store.remove(storageKey) // room is gone (e.g. the server restarted)
     return false
   })
@@ -199,6 +204,7 @@ function Room({ code }: { code: string }) {
   // to three buttons, no with anything taller (then the small TV folds into a button that opens it full screen).
   const asking = !!snap.input && !snap.players.find(p => p.id === snap.meId)?.answered
   const roomy = !asking || ['text', 'number', 'slider', 'word'].includes(snap.input!.type) || (['choice', 'vote'].includes(snap.input!.type) && (snap.input!.options?.length ?? 0) <= 3)
+  const playingMini = snap.input?.type === 'mini' && !snap.input.passive && !snap.players.find(p => p.id === snap.meId)?.answered
   if (snap.role === 'audience') return <Watching snap={snap as unknown as AudienceSnapshot} send={send} online={online} />
   const me = snap.players.find(p => p.id === snap.meId)!
   const rank = 1 + snap.players.filter(p => p.score > me.score).length // equal points share a place
@@ -221,6 +227,7 @@ function Room({ code }: { code: string }) {
           stroke => void conn!.send('Stroke', stroke).catch(console.error),
           send,
           photo,
+          (value, done) => void conn!.send('Progress', value, done).catch(console.error),
         )}
         {snap.shop && Object.keys(snap.shop).length > 0 && (
           <div className="shop">
@@ -243,13 +250,14 @@ function Room({ code }: { code: string }) {
           />
         )}
         {/* A phone that may: stop the clock, or give everybody a little longer. Above the "Pauza" curtain, to end it. */}
-        {snap.controls && (snap.deadline != null || snap.autoAt != null || snap.paused) && (
+        {/* Not while a mini-game is being played: there the whole screen is the game, and a stray thumb would stop it. */}
+        {snap.controls && (snap.deadline != null || snap.autoAt != null || snap.paused) && (!playingMini || snap.paused) && (
           <div className="jokers ctl">
             <button onClick={() => send('PlayerPause')}>{snap.paused ? 'Nastavi' : 'Pauza'}</button>
             {!snap.paused && snap.deadline != null && <button onClick={() => send('PlayerAddTime')}>+15 s</button>}
           </div>
         )}
-        {me.leader && snap.phase !== 'Lobby' && snap.phase !== 'FinalResults' && <AbortButton go={() => send('PlayerReset')} />}
+        {me.leader && snap.phase !== 'Lobby' && snap.phase !== 'FinalResults' && !playingMini && <AbortButton go={() => send('PlayerReset')} />}
       </div>
       {snap.paused && <div className="overlay">Pauza</div>}
       {!online && <div className="toast">Veza je prekinuta, spajam se ponovno…</div>}
@@ -265,6 +273,7 @@ function screen(
   stroke: (batch: unknown) => void,
   send: (method: string, ...args: unknown[]) => void,
   photo: (jpeg: Blob) => Promise<SubmitResult>,
+  progress: (value: number, done: boolean) => void,
 ): ReactNode {
   const { round, reveal, input, twist, goal } = snap
   const twisted = twist && <p className="hint">Preokret: {twist.title}</p>
@@ -281,9 +290,9 @@ function screen(
         <div className="label">{kept ? 'Odgovor zaprimljen. Čekamo ostale…' : (input.label ?? (round?.tiebreak ? 'Razigravanje' : round ? `Pitanje ${round.questionIndex + 1}/${round.questionCount}` : ''))}</div>
         {snap.deadline != null && <TimeBar snap={snap} />}
         {/* Keyed per question and step so local input state never leaks into the next one. */}
-        <Input key={`${round?.index}-${round?.questionIndex}-${snap.phase}`} spec={input} submit={submit} stroke={stroke} photo={photo} sent={snap.sent} />
-        {snap.jokers && !input.passive && !kept && <JokerBar snap={snap} send={send} />}
-        {!input.passive && <Bets snap={snap} send={send} />}
+        <Input key={`${round?.index}-${round?.questionIndex}-${snap.phase}`} spec={input} submit={submit} stroke={stroke} photo={photo} progress={progress} clock={snap} sent={snap.sent} />
+        {snap.jokers && !input.passive && !kept && input.type !== 'mini' && <JokerBar snap={snap} send={send} />}
+        {!input.passive && input.type !== 'mini' && <Bets snap={snap} send={send} />}
       </div>
     )
   }
@@ -349,7 +358,6 @@ function screen(
             </ol>
           )}
           {twisted}
-          {snap.mini && <Tapper snap={snap} send={send} />}
         </>
       )
     case 'FinalResults':
@@ -377,7 +385,7 @@ function screen(
 function PocketTv({ snap, conn, folded }: { snap: Snapshot; conn: HubConnection | null; folded: boolean }) {
   const q = snap.question!
   const [full, setFull] = useState(false)
-  const rich = !!(q.map || q.strokes || q.gallery || q.flash || q.grid || q.answers || q.answer || q.funFact || (q.image && (q.effect || q.cover)) || (snap.phase === 'Reveal' && q.options))
+  const rich = !!(q.map || q.strokes || q.gallery || q.flash || q.grid || q.race || q.answers || q.answer || q.funFact || (q.image && (q.effect || q.cover)) || (snap.phase === 'Reveal' && q.options))
   return (
     <>
       {q.prompt && <p className="asked">{q.prompt}</p>}
@@ -433,6 +441,7 @@ function PhoneMenu({ snap, send }: { snap: Snapshot; send: (method: string, ...a
         ))}
       </div>
       <PhotoButton worn={!!me.photo} send={send} />
+      <SensorButton send={send} />
       <div className="label">Tvoj tim za igre u parovima</div>
       <div className="teams">
         {[...'ABCD'].map((letter, i) => (
@@ -476,19 +485,6 @@ function PhoneMenu({ snap, send }: { snap: Snapshot; send: (method: string, ...a
         <p className="hint">Igru bira kapetan ili netko za laptopom. Gledaj TV.</p>
       )}
     </div>
-  )
-}
-
-/** The reflex mini-game during the table: one big button. A tap before it opens puts you out. */
-function Tapper({ snap, send }: { snap: Snapshot; send: (method: string, ...args: unknown[]) => void }) {
-  const open = useMiniOpen(snap)
-  const mini = snap.mini!
-  if (mini.winner) return <p className="hint">Brzi prsti: {mini.winner} +{mini.bonus}</p>
-  if (mini.out) return <p className="hint">Prerano! Ovaj put si ispao iz brzih prstiju.</p>
-  return (
-    <button className={`big tapper ${open ? 'go' : ''}`} onPointerDown={() => send('Tap')}>
-      {open ? 'SAD!' : 'Brzi prsti: čekaj znak…'}
-    </button>
   )
 }
 

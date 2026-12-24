@@ -15,6 +15,20 @@ Zadnje ažuriranje: 7. 12. 2026. Svih šest faza je implementirano, a nakon njih
 
 `npm test`: 96 od 96. Sadržaj: 50 igara (17 mehanika) u 10 kategorija, 25 testnih slika, 15 zastava i 12 obrisa država.
 
+## Peglanje izgleda pred Novu godinu (24. 12. 2026.)
+
+Na zahtjev vlasnika pregledana je cijela igra; popravljeno je samo ono što je bilo neispravno ili teško čitljivo.
+
+- **Hrvatska slova u naslovima:** naslovni font nema č, š, ž, đ (dolazila su iz drugog fonta), a kod ć je kvačica sjedala na
+  sljedeće slovo („sljedecú”). Sada postoje prava slova u istom stilu (`paket/slova-hr.py`).
+- **Konfete** na konačnoj tablici su prave (`web/src/confetti.tsx`): dva topa, boje igrača, gotovo za oko sedam sekundi.
+- **TV:** veći odgovori; imena uz odgovor se više ne režu i imaju obrub (zeleno ime na zelenom se nije vidjelo); duga imena
+  stanu u popis igrača; lica se vide na trakama tablice; do šest igara u Remixu ima velike pločice.
+
+Provjereno u pregledniku s osam igrača: jedan cijeli party (Klasični kviz, Karta, Zastave, Blef, finale; prije ispravaka) i djelomično Zapamti
+niz, Najbolji crtež, Mini-igre, Poredaj (nakon njih); svih 853 pitanja s ponuđenim odgovorima stane i s osam imena na jednom odgovoru.
+Nije provjereno: pravi TV i mobiteli, engleski, ostale igre. Paket u `dist/` je i dalje star.
+
 ## Ispravci nakon pregleda cijele aplikacije (7. 12. 2026.)
 
 Vlasnik je nakon pregleda tražio „ispravi sve”. Projekt je od sada u gitu; stanje prije ispravaka je commit `aeee9e7`.
@@ -47,6 +61,24 @@ iz starog kviz-rasporeda maknuto je sve što nitko ne koristi (`GamesPerCategory
 `StartGame`, kolo). `Room.Start` i `Config.Playlist` ostaju kao način na koji testovi slažu igre. Mehanike `caption`,
 `words` i `worst` ostaju jer se njihove igre vraćaju premještanjem datoteke iz `content/maknuto`. Testovi 165/165;
 sva tri dodatka provjerena u pregledniku. Paket `dist/Tulumator` je ponovno složen.
+
+## Mini-igre (grana `mini-igre`, 7. 12. 2026.)
+
+Vlasnik je tražio mini-igre u stilu Mario Partyja, po mogućnosti s pokretom mobitela. Radi se na grani `mini-igre`;
+`main` i paket u `dist/` ostaju verzija bez njih.
+
+- Mobitel sam mjeri (dodire, vrijeme, pokret) i javlja broj; poslužitelj samo rangira (`MiniRound`, hub `Progress`).
+- Sedam vrsta: tap, catch, timing, reaction (na dodir) te shake, still, tilt (na pokret). Sadržaj: `content/mini.json`.
+- Igra se kao zasebna igra „Mini-igre” i, uz prekidač u Dodacima, kao kratka igra nakon svake tablice. Stari „Brzi
+  prsti” uz tablicu su maknuti; zamjenjuje ih vrsta reaction.
+- Igre na pokret biraju se samo kad su svi spojeni mobiteli potvrdili senzore (gumb „Uključi igre na pokret” u
+  izborniku na mobitelu); senzori rade samo preko HTTPS-a. Stranica `/senzori` pokazuje što mobitel daje.
+- Pauza i „+15 s” ne rade dok mini-igra traje, jer mobiteli mjere po svom satu.
+
+Provjereno: testovi 191/191; u pregledniku četiri mini-igre na dodir do tablice, odbrojavanje i utrka na TV-u,
+mini-igra između dviju igara u partyju, stranica `/senzori`. Na pravim mobitelima (8. 12. 2026., preko HTTPS tunela):
+senzori rade i na iOS-u i na Androidu. Nije provjereno: same igre na pokret, pa su osjetljivost trešnje, mirovanja i
+brzina kuglice nagađanje.
 
 ## Šest dodataka (7. 12. 2026.)
 
