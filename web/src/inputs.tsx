@@ -3,7 +3,7 @@ import { MiniInput } from './mini'
 import { jpegUnder, photoCanvas } from './picture'
 import { DrawInput } from './draw'
 import { PathInput } from './path'
-import { LETTERS, type InputSpec, type SubmitResult } from './types'
+import type { InputSpec, SubmitResult } from './types'
 
 // Reusable phone inputs, looked up by InputSpec.type. Games pick one; they never bring their own.
 
@@ -20,6 +20,21 @@ export type InputProps = {
   clock?: { deadline: number | null; serverNow: number; durationMs: number | null }
   /** What the player already sent in this step, so a refreshed page shows it again. */
   sent?: unknown
+  /** What the player sent and then took back, to start from it again. */
+  draft?: unknown
+}
+
+/**
+ * The options in this phone's own order, so that nobody can copy a neighbour by position. Two options stay as they are.
+ * Turned, not shuffled: with four options, eight players in a row (seed + 0 to 7) get eight different orders, and any
+ * four of them that share a direction have every option in a different place.
+ */
+function orderOf({ options, seed }: InputSpec): number[] {
+  const n = options!.length
+  const plain = options!.map((_, i) => i)
+  if (seed == null || n < 3) return plain
+  const turned = plain.map(i => (i + seed) % n)
+  return Math.floor(seed / n) % 2 ? turned.reverse() : turned
 }
 
 /** Sends a value once; exposes the server's refusal so the player can try again. */
@@ -37,10 +52,12 @@ function useSend(submit: InputProps['submit']) {
   return { busy, error, send }
 }
 
-/** Big buttons: `choice` for answers (A, B, C…), `vote` for players or other people's answers. */
+/** Big buttons: `choice` for answers (with the colour each has on the TV), `vote` for players or other people's answers. */
 function ChoiceInput({ spec, submit, sent }: InputProps) {
   const [picked, setPicked] = useState<number | null>(typeof sent === 'number' ? sent : null)
   const { error, send } = useSend(submit)
+  const order = orderOf(spec)
+  useEffect(() => void (sent == null && setPicked(null)), [sent]) // taken back
   const pick = async (index: number) => {
     setPicked(index)
     if (!(await send(index))) setPicked(null)
@@ -48,7 +65,7 @@ function ChoiceInput({ spec, submit, sent }: InputProps) {
   const vote = spec.type === 'vote'
   return (
     <div className="choices">
-      {spec.options!.map((option, i) => {
+      {order.map(i => {
         const removed = spec.disabled?.includes(i)
         return (
           <button
@@ -58,9 +75,9 @@ function ChoiceInput({ spec, submit, sent }: InputProps) {
             disabled={picked !== null || removed}
             onClick={() => pick(i)}
           >
-            {!vote && <span className="letter">{LETTERS[i]}</span>}
+            {!vote && <span className="letter" />}
             {spec.images?.[i] && <img className="thumb" src={spec.images[i]} alt="" />}
-            <span>{option}</span>
+            <span>{spec.options![i]}</span>
           </button>
         )
       })}
@@ -70,8 +87,8 @@ function ChoiceInput({ spec, submit, sent }: InputProps) {
 }
 
 /** Free text. When `entries` is present the step takes many answers and lists the accepted ones. */
-function TextInput({ spec, submit }: InputProps) {
-  const [text, setText] = useState('')
+function TextInput({ spec, submit, draft }: InputProps) {
+  const [text, setText] = useState(typeof draft === 'string' ? draft : '')
   const { busy, error, send } = useSend(submit)
   const field = useRef<HTMLInputElement>(null)
   const go = async (e: FormEvent) => {
@@ -98,8 +115,8 @@ function TextInput({ spec, submit }: InputProps) {
   )
 }
 
-function NumberInput({ spec, submit }: InputProps) {
-  const [text, setText] = useState('')
+function NumberInput({ spec, submit, draft }: InputProps) {
+  const [text, setText] = useState(typeof draft === 'number' ? String(draft).replace('.', ',') : '')
   const { busy, error, send } = useSend(submit)
   const value = Number(text.replace(',', '.'))
   return (
@@ -122,12 +139,12 @@ function NumberInput({ spec, submit }: InputProps) {
   )
 }
 
-function SliderInput({ spec, submit }: InputProps) {
+function SliderInput({ spec, submit, draft }: InputProps) {
   const min = spec.min ?? 0
   const max = spec.max ?? 100
   const step = spec.step ?? 1
   // Start in the middle, except for "how much" sliders that start from nothing.
-  const [value, setValue] = useState(min === 0 ? 0 : min + Math.round((max - min) / 2 / step) * step)
+  const [value, setValue] = useState(typeof draft === 'number' ? draft : min === 0 ? 0 : min + Math.round((max - min) / 2 / step) * step)
   const { busy, error, send } = useSend(submit)
   const nudge = (by: number) => setValue(v => Math.min(max, Math.max(min, v + by)))
   return (
@@ -157,9 +174,10 @@ function SliderInput({ spec, submit }: InputProps) {
 }
 
 /** Three statements about yourself, one marked as the lie. */
-function TruthsInput({ submit }: InputProps) {
-  const [statements, setStatements] = useState(['', '', ''])
-  const [lie, setLie] = useState<number | null>(null)
+function TruthsInput({ submit, draft }: InputProps) {
+  const before = draft as { statements: string[]; lie: number } | undefined
+  const [statements, setStatements] = useState(before?.statements ?? ['', '', ''])
+  const [lie, setLie] = useState<number | null>(before?.lie ?? null)
   const { busy, error, send } = useSend(submit)
   return (
     <form
@@ -193,18 +211,19 @@ function TruthsInput({ submit }: InputProps) {
 }
 
 /** Tap the items first to last; tap a numbered one to take it back. */
-function OrderInput({ spec, submit }: InputProps) {
-  const [order, setOrder] = useState<number[]>([])
+function OrderInput({ spec, submit, draft }: InputProps) {
+  const [order, setOrder] = useState<number[]>(Array.isArray(draft) ? draft : [])
+  const shown = orderOf(spec)
   const { busy, error, send } = useSend(submit)
   const toggle = (i: number) => setOrder(o => (o.includes(i) ? o.filter(x => x !== i) : [...o, i]))
   return (
     <div className="choices">
-      {spec.options!.map((option, i) => {
+      {shown.map(i => {
         const place = order.indexOf(i)
         return (
           <button key={i} className={`choice c${i % 6} ${place < 0 ? '' : 'placed'}`} onClick={() => toggle(i)}>
             <span className="letter">{place < 0 ? '' : place + 1}</span>
-            <span>{option}</span>
+            <span>{spec.options![i]}</span>
           </button>
         )
       })}
@@ -235,8 +254,8 @@ function WordInput({ spec, submit }: InputProps) {
 const WorldMap = lazy(() => import('./map'))
 
 /** Tap a place on the map, then confirm. */
-function MapInput({ spec, submit }: InputProps) {
-  const [pick, setPick] = useState<{ lat: number; lng: number } | null>(null)
+function MapInput({ spec, submit, draft }: InputProps) {
+  const [pick, setPick] = useState<{ lat: number; lng: number } | null>((draft as { lat: number; lng: number } | undefined) ?? null)
   // The whole frame is tiny on a phone: tap roughly, zoom in around the tap, tap again exactly.
   const [zoom, setZoom] = useState(1)
   const { busy, error, send } = useSend(submit)

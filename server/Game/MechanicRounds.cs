@@ -204,7 +204,7 @@ public class DuelRound : IRoundType
                 Colors = [.. Duelists(ctx).Select(id => ctx.Player(id)?.Color ?? "#fff")],
                 Label = "Tko pobjeđuje u dvoboju?",
             },
-            ("Q", var i) => new InputSpec("choice") { Options = Questions(ctx)[i].Options, Label = isDuelist ? null : WatcherLabel },
+            ("Q", var i) => new InputSpec("choice") { Options = Questions(ctx)[i].Options, Seed = ctx.SeedFor(player), Label = isDuelist ? null : WatcherLabel },
             _ => null,
         };
     }

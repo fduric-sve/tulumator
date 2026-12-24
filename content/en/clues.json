@@ -1,7 +1,7 @@
 {
   "roundType": "clues",
   "id": "clues",
-  "category": "Logic",
+  "category": "Logic & words",
   "title": "What connects them?",
   "intro": "Clues arrive one at a time. Whoever guesses what connects them earlier scores more points.",
   "howTo": [

@@ -4,7 +4,7 @@ import { Sketch, Still } from './draw'
 import { useRemaining } from './hub'
 import { Race, ReadyCount } from './mini'
 import { PathGrid } from './path'
-import { LETTERS, type HostQuestion, type Snapshot } from './types'
+import type { HostQuestion, Snapshot } from './types'
 
 const WorldMap = lazy(() => import('./map'))
 
@@ -99,8 +99,8 @@ export function QuestionView({ q, snap, act, conn, standing = null }: { q: HostQ
               className={`option c${i % 6} ${held ? (dropped.includes(i) ? 'wrong' : 'held') : (option.state ?? '')}`}
               style={option.color ? ({ '--c': option.color } as CSSProperties) : undefined}
             >
-              {/* An option that carries a player's colour shows that colour as a plain block, without a letter. */}
-              <span className="letter">{option.color ? null : (option.label ?? LETTERS[i])}</span>
+              {/* No letters: every phone has its own order, so "it is B" would mean something else on each. The colours match. */}
+              <span className="letter">{option.label ?? (option.state === 'correct' && !held && !option.color ? '✓' : null)}</span>
               <span className="text">
                 {option.text}
                 {!held && option.note && <small>{option.note}</small>}

@@ -1,7 +1,7 @@
 {
   "roundType": "text-guess",
   "id": "bad-song-descriptions",
-  "category": "Glazba",
+  "category": "Film i glazba",
   "title": "Loše opisana pjesma",
   "intro": "Pogodi pjesmu iz najgoreg mogućeg opisa.",
   "howTo": [

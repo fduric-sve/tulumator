@@ -115,6 +115,12 @@ public class GameHub(GameService game) : Hub
         return new { ok = error == null, error };
     }
 
+    /// <summary>The player takes their answer back to send another one, while there is still time.</summary>
+    public void Withdraw()
+    {
+        if (Room is { } room && Player is { } player) game.Act(room, (r, now) => r.Withdraw(player, now));
+    }
+
     public void UseJoker(string kind, string? targetId = null)
     {
         if (Room is { } room && Player is { } player) game.Act(room, (r, now) => r.UseJoker(player, kind, targetId, now));

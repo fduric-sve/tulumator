@@ -46,7 +46,7 @@ Kad nitko ne igra, TV prikazuje veliki naslov, igrače i četiri izbora; desno s
   i **rundi po igri** (1 do 10, ili „kako igra kaže”); igra koja nema toliko pitanja traje kraće. „Promiješaj” daje
   novi izbor, klik na igru je izbacuje, „Pokreni” kreće. Kapetan (prvi spojeni igrač) može pokrenuti Remix party sa
   šest igara i sa svog mobitela.
-- **Custom party:** sam slažeš party. Igre su na policama (Party igre, U parovima, pa kategorije); klikni koje želiš,
+- **Custom party:** sam slažeš party. Igre su na policama (Party igre, Ekipa, Mini-igre, U parovima, pa kategorije); klikni koje želiš,
   s bilo koje police, pa „Pokreni”.
 - **Single party:** odaberi jednu igru i ona odmah kreće. Završi svojom tablicom i vrati se u izbornik, a bodovi ostaju
   i zbrajaju se sa sljedećom igrom („Bodovi na nulu” ih briše). Kapetan to može i na mobitelu.
@@ -58,8 +58,8 @@ U mixu i customu party kreće od nule i bodovi se zbrajaju kroz sve igre.
 **U parovima:** svatko na mobitelu odabere tim (A do D). Igra kreće kad su svi u timu, postoje barem dva tima i
 nijedan tim nema samo jednog igrača; kod neparnog broja jedan tim ima troje.
 
-Nova igra je obična datoteka u `content/`. Polje `"category"` određuje policu; `"mode": "solo"` stavlja je među
-Party igre, a `"mode": "pairs"` među igre u parovima.
+Nova igra je obična datoteka u `content/`. Polje `"category"` određuje policu; `"mode": "solo"` bez kategorije stavlja je među
+Party igre, a `"mode": "pairs"` među igre u parovima. Igre s `"roundType"` `mini`, `memory` ili `path` uvijek su na polici Mini-igre.
 
 ## Tijek party moda
 
@@ -132,13 +132,12 @@ Sve se uključuje i isključuje u **Postavkama**.
 
 ## Logika i još tri igre
 
-Polica **Logika** (miješa se s kvizom u Remix i Custom partyju kao i sve ostalo):
+Police **Logika i riječi** i **Mini-igre** (Spoji put, Zapamti niz):
 
 - **Spoji put** (`path.json`): mreža s brojevima. Jednom crtom, prstom na mobitelu, spoji brojeve redom od 1 do
   zadnjeg tako da prođeš kroz svako polje. Zagonetku poslužitelj svaki put složi iznova, pa se ne ponavlja; datoteka
   samo kaže koliko je velika (`size` 3 do 7) i koliko brojeva ima (`dots`). Rješenja može biti više i svako vrijedi.
-- **Niz brojeva** (`sequence.json`): koji broj nastavlja niz.
-- **Brza matematika** (`quick-math.json`): računanje napamet na vrijeme.
+- **Brojke** (`quick-math.json`): računanje napamet i nastavljanje niza, na vrijeme.
 - **Anagram** (`anagram.json`): izmiješana slova, upiši riječ.
 - **Što ih povezuje?** (`clues.json`): tragovi dolaze jedan po jedan, svatko upisuje što ih povezuje. Krivi pokušaj se
   odbija pa se može pogađati dalje. Pogodak na prvom tragu nosi 1000, a svaki sljedeći trag 150 manje.
@@ -151,7 +150,7 @@ Nove igre s brojevima i riječima:
 - **Kategorija i slovo** (`letter.json`, Party igre): kategorija i nasumično slovo, svatko upiše riječ. Riječ koju
   nitko drugi nije napisao nosi pune bodove, ista riječ pola. Riječ koja ne vrijedi voditelj poništi klikom na nju
   na laptopu (drugi klik je vraća).
-- **Jesam li najbliže?** (`did-i-win.json`, Opće znanje): procjena broja, pa uz sve odgovore na TV-u svatko kaže
+- **Jesam li najbliže?** (`did-i-win.json`, maknuta 24. 12. 2026.): procjena broja, pa uz sve odgovore na TV-u svatko kaže
   misli li da je baš on najbliže. Točna procjena sebe nosi dodatnih 300.
 
 Maknute i spojene igre (2. 12. 2026.): datoteke maknutih igara su u `content/maknuto/` i ne učitavaju se; igra se
@@ -165,6 +164,10 @@ Spojeno 7. 12. 2026. (iste igre s drugim pitanjima): Više ili niže: geografija
 Procjenu, Google nastavak u Misli kao ekipa (pitanja počinju s „Dovrši pretragu:”), Karta svijeta u Kartu (pitanja o
 Europi nose svoj `bounds`). Stare datoteke su u `content/maknuto/` i `content/maknuto/en/`; ne vraćaj ih dok su im
 pitanja u spojenoj igri, jer bi se id-jevi ponovili (`node paket/check-content.cjs` to javlja).
+
+Spojeno 24. 12. 2026.: Povijesni, Sportski i Znanstveni kviz u Klasični kviz, Tko to pjeva u Glazbeni kviz, Niz brojeva u
+Brojke (prije Brza matematika). Te datoteke ne vraćaj. Maknuti su Dvoboj (`duel.json`) i Jesam li najbliže? (`did-i-win.json`);
+njihova pitanja nisu nigdje drugdje, pa se vraćaju premještanjem iz `content/maknuto/` (i `content/maknuto/en/`) u `content/`.
 
 ## Lik, reakcije i publika
 
@@ -223,8 +226,12 @@ Sve je u Postavkama i isključeno dok ga ne uključiš.
   broj, samo pitanje, riječ). Otvaraju igru u kojoj jesu i pitaju se prije ostalih. Spremaju se u `data/own/`, odvojeno
   od `content/`, pa ih novi paket ne pregazi; najviše 200 po igri.
 
-**Mini-igre i senzori.** Mini-igre na pokret (`shake`, `still`, `tilt`) trebaju senzore mobitela, a preglednik ih daje samo kad je
-igra otvorena preko HTTPS-a (tunel ili hosting, vidi niže). Bez toga se te mini-igre preskaču. Stranica `/senzori` pokazuje
+**Mini-igre** su u tri datoteke: Brzi prsti (`mini.json`), Oštro oko (`mini-eye.json`) i Na pokret (`mini-motion.json`). Vrste (`kind`):
+`tap`, `catch`, `timing`, `reaction`, `arrows`, `numbers`, `odd`, `colors`, `aim`, `shake`, `still`, `tilt`, `lights`, `collect`.
+Prije igre na pokret ima 10 sekundi za čitanje upute, prije ostalih 4 ili 7.
+
+**Senzori.** Igre na pokret (`shake`, `still`, `tilt`, `lights`, `collect`) trebaju senzore mobitela, a preglednik ih daje samo kad je
+igra otvorena preko HTTPS-a (tunel ili hosting, vidi niže). Dok ih svi ne uključe, Na pokret ne može krenuti, a u partyju se te igre preskaču. Stranica `/senzori` pokazuje
 rade li senzori na pojedinom mobitelu.
 
 ## Vođenje igre
@@ -234,7 +241,10 @@ mobitelu pojavljuje gumb **Pokreni igru**, a zatim **Dalje** kad god igra čeka 
 Ako mu se mobitel odspoji, gumb prelazi na sljedećeg igrača. Kontrole na laptopu i dalje rade. Kapetan ima i
 **Prekini igru** (dva dodira): vraća sve u izbornik, kao „Resetiraj igru” na laptopu.
 
-Nakon poslanog odgovora mobitel pokazuje što si poslao („Tvoj odgovor: …”), i nakon osvježavanja stranice.
+Nakon poslanog odgovora mobitel pokazuje što si poslao („Tvoj odgovor: …”), i nakon osvježavanja stranice. **Povuci odgovor**
+ga vraća dok sat teče i dok netko još nije odgovorio; brzina se tada računa po novom odgovoru. Nema ga u mini-igrama i tamo gdje
+igra prima samo točan odgovor (Crtanje, Što ih povezuje?, Spoji put). Ponuđeni odgovori na svakom su mobitelu drugim redom, pa nemaju
+slova; boja kruga ista je kao na TV-u.
 
 Kontrole su na dnu host ekrana:
 

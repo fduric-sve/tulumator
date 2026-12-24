@@ -549,6 +549,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     string? Problem(Round game) =>
         Players.Count < game.Type.MinPlayers ? $"Treba barem {game.Type.MinPlayers} igrača"
         : game.Def.IsPairs ? TeamsProblem()
+        : game.Type is MiniRound && game.Def.Questions.All(MiniRound.NeedsSensors) && !MiniRound.EverybodyHasSensors(Players) ? "Svi na mobitelu trebaju uključiti igre na pokret"
         : null;
 
     /// <summary>How many questions a game gets tonight: what was asked for, stretched by the "length" setting.</summary>
@@ -830,6 +831,20 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         if (Players.Where(p => p.Connected && InputFor(p) is { Passive: false }).All(p => answers.ContainsKey(p.Id)))
             EndStep(now);
         return null;
+    }
+
+    /// <summary>Whether a player may take back what they sent: while the step still runs, and unless the answer is final.</summary>
+    bool CanWithdraw(Player player) => Deadline != null && !Paused && Answered(player) && !(InModuleStep && Current.Type.Final);
+
+    /// <summary>Takes an answer (or a vote, or a wager) back, so the player can send another. The step waits for them again.</summary>
+    public bool Withdraw(Player player, DateTimeOffset now)
+    {
+        if (!CanWithdraw(player) || now >= Deadline) return false;
+        if (Phase == Phases.RoundPick) return pickVotes.Remove(player.Id);
+        if (Phase == Phases.Wager) return wagers.Remove(player.Id);
+        ctx!.Submissions[Phase].Remove(player.Id);
+        if (InputFor(player)?.Type == "photo" && ctx.State.Remove(PhotoRound.PhotoKey(player), out var url)) photos.Remove(((string)url).Split('/')[^1]);
+        return true;
     }
 
     /// <summary>
@@ -1144,18 +1159,19 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     }
 
     /// <summary>
-    /// In a party, a mini-game is played after every table (Config.Mini): one question of the library's mini game, drawn at
+    /// In a party, a mini-game is played after every table (Config.Mini): one question of the library's mini-games, drawn at
     /// random, straight into its "Ready" step. A kind does not come back until all that can be played have been.
     /// </summary>
     bool BeginInterlude(DateTimeOffset now)
     {
-        if (single || !Config.Mini || Players.Count < 2 || library.FirstOrDefault(g => g.Type is MiniRound) is not { } game) return false;
+        if (single || !Config.Mini || Players.Count < 2 || !library.Any(g => g.Type is MiniRound)) return false;
         var sensors = MiniRound.EverybodyHasSensors(Players);
-        var allowed = game.Def.Questions.Where(q => sensors || !MiniRound.NeedsSensors(q)).ToList();
-        if (allowed.Count == 0) allowed = game.Def.Questions; // only sensor games in the file: they are played as tapping
-        if (allowed.All(q => interludeKinds.Contains(q.Text("kind")!))) interludeKinds.Clear();
-        var fresh = allowed.Where(q => !interludeKinds.Contains(q.Text("kind")!)).ToList();
-        var question = fresh[rng.Next(fresh.Count)];
+        var all = library.Where(g => g.Type is MiniRound).SelectMany(g => g.Def.Questions.Select(q => (Game: g, Question: q))).ToList();
+        var allowed = all.Where(m => sensors || !MiniRound.NeedsSensors(m.Question)).ToList();
+        if (allowed.Count == 0) allowed = all; // only sensor games in the library: they are played as tapping
+        if (allowed.All(m => interludeKinds.Contains(m.Question.Text("kind")!))) interludeKinds.Clear();
+        var fresh = allowed.Where(m => !interludeKinds.Contains(m.Question.Text("kind")!)).ToList();
+        var (game, question) = fresh[rng.Next(fresh.Count)];
         interludeKinds.Add(question.Text("kind")!);
 
         interlude = true;
@@ -1620,7 +1636,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             // Problem: why a game that is listed cannot start right now (teams not chosen yet).
             Menu = Phase == Phases.Lobby && (me == null || me == leader)
                 // Every game is its own card. The party shelves come first, then the quiz categories by name.
-                ? library.Where(g => !g.Def.IsFinale && (Players.Count == 0 || Players.Count >= g.Type.MinPlayers)).OrderBy(g => g.Def.IsQuiz).ThenBy(g => g.Def.IsPairs).ThenBy(g => g.Def.IsQuiz ? g.Def.Group : "", StringComparer.CurrentCulture)
+                ? library.Where(g => !g.Def.IsFinale && (Players.Count == 0 || Players.Count >= g.Type.MinPlayers)).OrderBy(g => g.Def.ShelfOrder).ThenBy(g => g.Def.Group, StringComparer.CurrentCulture)
                     .Select(g => new { g.Def.Id, g.Def.Title, g.Def.Intro, Mode = g.Def.Mode ?? Quiz, g.Def.Group, Problem = Players.Count == 0 ? null : Problem(g), Questions = QuestionsIn(g, DefaultQuestions(g)), QuestionSeconds = QuestionSeconds(g), g.Def.BestMin, g.Def.BestMax })
                     .ToList()
                 : null,
@@ -1662,6 +1678,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             MyBet = me != null && bets.TryGetValue(me.Id, out var bet) ? new { bet.Target, bet.Right, bet.Win } : null,
             BetStake = BetStake,
             StealAmount = scoring.StealAmount,
+            CanWithdraw = me != null && CanWithdraw(me),
             // What this player sent in the current step, so the phone can show it back (also after a refresh).
             Sent = me != null && InModuleStep && !steps[stepIndex].Multi && ctx!.For(Phase).TryGetValue(me.Id, out var sent) ? sent.Value : (JsonElement?)null,
         };

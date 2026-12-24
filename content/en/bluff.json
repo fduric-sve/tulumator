@@ -2,7 +2,6 @@
   "roundType": "bluff",
   "id": "bluff",
   "mode": "solo",
-  "category": "General knowledge",
   "title": "Bluff",
   "intro": "Write a fake answer that sounds true, then find the real one among everyone's.",
   "howTo": [

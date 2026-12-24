@@ -12,22 +12,23 @@ public record RaceView(string Kind, bool LowerWins, bool Hidden, List<RaceLane> 
 
 /// <summary>
 /// Mini-games of skill: the phone measures by itself (taps, time, motion) and reports a number, and the server only ranks.
-/// Question: "kind" (tap, catch, timing, reaction, shake, still, tilt), "prompt" (the mini-game's name), "seconds" (play time),
+/// Question: "kind" (one of Kinds), "prompt" (the mini-game's name), "seconds" (play time),
 /// and for timing an optional "target" in seconds. Everybody starts together after a short "Ready" step.
 /// </summary>
 public class MiniRound : IRoundType
 {
     const string Ready = "Ready", Play = "Play";
-    const int ReadySeconds = 4, TimingExtraSeconds = 6, ReactionSeconds = 10, FalseStart = 9999;
+    const int TimingExtraSeconds = 6, ReactionSeconds = 10, FalseStart = 9999;
     const double DefaultTarget = 5;
-    static readonly string[] Kinds = ["tap", "catch", "timing", "reaction", "shake", "still", "tilt"];
-    static readonly string[] SensorKinds = ["shake", "still", "tilt"];
+    static readonly string[] SensorKinds = ["shake", "still", "tilt", "lights", "collect"]; // before Kinds, which is built from it
+    static readonly string[] Kinds = ["tap", "catch", "timing", "reaction", "arrows", "numbers", "odd", "colors", "aim", .. SensorKinds];
     static readonly CultureInfo Croatian = CultureInfo.GetCultureInfo("hr-HR");
 
     public string Id => "mini";
     public int MinPlayers => 2;
     public bool Streaks => false;
     public bool Bets => false;
+    public bool Final => true;
     public int Par => 200;
 
     /// <summary>Whether a question needs the phone's motion sensors.</summary>
@@ -61,6 +62,9 @@ public class MiniRound : IRoundType
     /// <summary>Reaction: how long after the start the signal comes. The same for everybody.</summary>
     static int Delay(QuestionContext ctx) => ctx.Once("delay", () => ctx.Rng(1).Next(2000, 6001));
 
+    /// <summary>Time to read what to do: longest where the phone also has to be picked up and moved.</summary>
+    static int ReadySeconds(string kind) => kind is "tap" or "catch" or "timing" or "reaction" ? 4 : SensorKinds.Contains(kind) ? 10 : 7;
+
     static int PlaySeconds(QuestionContext ctx) => Kind(ctx) switch
     {
         "timing" => (int)Math.Ceiling(Target(ctx)) + TimingExtraSeconds,
@@ -76,11 +80,18 @@ public class MiniRound : IRoundType
         "reaction" => "Dodirni čim ekran pozeleni. Prerano se ne računa.",
         "shake" => "Tresi mobitel što jače možeš!",
         "still" => "Drži mobitel što mirnije.",
+        "arrows" => "Povuci prstom kamo pokazuje strelica. Crvena strelica: povuci suprotno!",
+        "numbers" => "Dodiruj brojeve redom, od 1 nadalje.",
+        "odd" => "Dodirni polje druge boje. Promašaj odnosi bod.",
+        "colors" => "Dodirni boju kojom je riječ obojena, a ne onu koja piše.",
+        "aim" => "Pet puta zaustavi crtu što bliže sredini.",
+        "lights" => "Zeleno: tresi mobitel! Crveno: stani, inače gubiš.",
+        "collect" => "Naginji mobitel i skupljaj novčiće kuglicom.",
         _ => "Naginji mobitel i drži kuglicu u krugu.",
     };
 
     // The clocks are exact: the phones measure against them.
-    public IReadOnlyList<Step> Steps(QuestionContext ctx) => [new(Ready, ReadySeconds, Fixed: true), new(Play, PlaySeconds(ctx), Fixed: true)];
+    public IReadOnlyList<Step> Steps(QuestionContext ctx) => [new(Ready, ReadySeconds(Kind(ctx)), Fixed: true), new(Play, PlaySeconds(ctx), Fixed: true)];
 
     public InputSpec? Input(QuestionContext ctx, Player player) => new InputSpec("mini")
     {
@@ -148,7 +159,10 @@ public class MiniRound : IRoundType
         "catch" => Count((int)value, "pogodak", "pogotka", "pogodaka"),
         "timing" => $"pogreška {(value / 1000).ToString("0.00", Croatian)} s",
         "reaction" => Counts(ctx, value) ? $"{(int)value} ms" : "prerano!",
-        "shake" => $"snaga {(int)value}",
+        "shake" or "lights" => $"snaga {(int)value}",
+        "arrows" or "numbers" or "odd" or "colors" => $"točnih: {(int)value}",
+        "aim" => $"{(int)value} od 500",
+        "collect" => $"novčića: {(int)value}",
         "still" => $"pomak {(int)value}",
         _ => $"{(value / 1000).ToString("0.0", Croatian)} s u krugu",
     };
@@ -170,6 +184,10 @@ public class MiniRound : IRoundType
             "reaction" => rng.Next(8) == 0 ? FalseStart : rng.Next(220, 600),
             "shake" => seconds * rng.Next(40, 120),
             "still" => seconds * rng.Next(2, 30),
+            "arrows" or "numbers" or "odd" or "colors" => rng.Next(seconds / 2, seconds + 1),
+            "aim" => rng.Next(150, 450),
+            "lights" => seconds * rng.Next(15, 60),
+            "collect" => rng.Next(2, seconds / 2 + 2),
             _ => seconds * rng.Next(300, 900),
         });
     }

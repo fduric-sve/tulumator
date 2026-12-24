@@ -1,15 +1,15 @@
 {
   "roundType": "choice",
   "id": "quick-math",
-  "category": "Logika",
-  "title": "Brza matematika",
-  "intro": "Računaj napamet. Brži dobiva više.",
+  "category": "Logika i riječi",
+  "title": "Brojke",
+  "intro": "Izračunaj napamet ili nastavi niz. Brži dobiva više.",
   "howTo": [
     "Pročitaj zadatak na TV-u i izračunaj napamet.",
     "Odaberi rezultat među četiri ponuđena.",
     "Točan odgovor nosi bodove, a brži nosi više."
   ],
-  "timeLimitSeconds": 15,
+  "timeLimitSeconds": 20,
   "defaultQuestions": 6,
   "questions": [
     {
@@ -911,6 +911,666 @@
       ],
       "funFact": null,
       "level": 1
+    },
+    {
+      "id": "nb-001",
+      "prompt": "20, 29, 38, 47, ?",
+      "image": null,
+      "answer": "56",
+      "accepted": null,
+      "options": [
+        "56",
+        "55",
+        "58",
+        "57"
+      ],
+      "funFact": "Svaki je za 9 veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-002",
+      "prompt": "6, 9, 12, 15, ?",
+      "image": null,
+      "answer": "18",
+      "accepted": null,
+      "options": [
+        "18",
+        "20",
+        "17",
+        "19"
+      ],
+      "funFact": "Svaki je za 3 veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-003",
+      "prompt": "9, 20, 31, 42, ?",
+      "image": null,
+      "answer": "53",
+      "accepted": null,
+      "options": [
+        "54",
+        "55",
+        "53",
+        "52"
+      ],
+      "funFact": "Svaki je za 11 veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-004",
+      "prompt": "21, 27, 33, 39, ?",
+      "image": null,
+      "answer": "45",
+      "accepted": null,
+      "options": [
+        "44",
+        "45",
+        "46",
+        "47"
+      ],
+      "funFact": "Svaki je za 6 veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-005",
+      "prompt": "2, 8, 14, 20, ?",
+      "image": null,
+      "answer": "26",
+      "accepted": null,
+      "options": [
+        "26",
+        "27",
+        "25",
+        "28"
+      ],
+      "funFact": "Svaki je za 6 veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-006",
+      "prompt": "16, 25, 34, 43, ?",
+      "image": null,
+      "answer": "52",
+      "accepted": null,
+      "options": [
+        "53",
+        "51",
+        "52",
+        "54"
+      ],
+      "funFact": "Svaki je za 9 veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-007",
+      "prompt": "10, 20, 30, 40, ?",
+      "image": null,
+      "answer": "50",
+      "accepted": null,
+      "options": [
+        "51",
+        "50",
+        "49",
+        "52"
+      ],
+      "funFact": "Svaki je za 10 veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-008",
+      "prompt": "17, 22, 27, 32, ?",
+      "image": null,
+      "answer": "37",
+      "accepted": null,
+      "options": [
+        "39",
+        "38",
+        "36",
+        "37"
+      ],
+      "funFact": "Svaki je za 5 veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-009",
+      "prompt": "83, 75, 67, 59, ?",
+      "image": null,
+      "answer": "51",
+      "accepted": null,
+      "options": [
+        "52",
+        "50",
+        "51",
+        "53"
+      ],
+      "funFact": "Svaki je za 8 manji od prethodnog.",
+      "level": 2
+    },
+    {
+      "id": "nb-010",
+      "prompt": "92, 85, 78, 71, ?",
+      "image": null,
+      "answer": "64",
+      "accepted": null,
+      "options": [
+        "65",
+        "64",
+        "63",
+        "66"
+      ],
+      "funFact": "Svaki je za 7 manji od prethodnog.",
+      "level": 2
+    },
+    {
+      "id": "nb-011",
+      "prompt": "70, 60, 50, 40, ?",
+      "image": null,
+      "answer": "30",
+      "accepted": null,
+      "options": [
+        "32",
+        "30",
+        "29",
+        "31"
+      ],
+      "funFact": "Svaki je za 10 manji od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-012",
+      "prompt": "61, 52, 43, 34, ?",
+      "image": null,
+      "answer": "25",
+      "accepted": null,
+      "options": [
+        "25",
+        "27",
+        "24",
+        "26"
+      ],
+      "funFact": "Svaki je za 9 manji od prethodnog.",
+      "level": 2
+    },
+    {
+      "id": "nb-013",
+      "prompt": "86, 80, 74, 68, ?",
+      "image": null,
+      "answer": "62",
+      "accepted": null,
+      "options": [
+        "64",
+        "61",
+        "63",
+        "62"
+      ],
+      "funFact": "Svaki je za 6 manji od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-014",
+      "prompt": "102, 92, 82, 72, ?",
+      "image": null,
+      "answer": "62",
+      "accepted": null,
+      "options": [
+        "63",
+        "62",
+        "64",
+        "61"
+      ],
+      "funFact": "Svaki je za 10 manji od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-015",
+      "prompt": "3, 6, 12, 24, ?",
+      "image": null,
+      "answer": "48",
+      "accepted": null,
+      "options": [
+        "50",
+        "47",
+        "49",
+        "48"
+      ],
+      "funFact": "Svaki je 2 puta veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-016",
+      "prompt": "2, 6, 18, 54, ?",
+      "image": null,
+      "answer": "162",
+      "accepted": null,
+      "options": [
+        "162",
+        "164",
+        "161",
+        "163"
+      ],
+      "funFact": "Svaki je 3 puta veći od prethodnog.",
+      "level": 2
+    },
+    {
+      "id": "nb-017",
+      "prompt": "1, 2, 4, 8, ?",
+      "image": null,
+      "answer": "16",
+      "accepted": null,
+      "options": [
+        "16",
+        "18",
+        "17",
+        "15"
+      ],
+      "funFact": "Svaki je 2 puta veći od prethodnog.",
+      "level": 1
+    },
+    {
+      "id": "nb-018",
+      "prompt": "4, 6, 10, 16, 24, ?",
+      "image": null,
+      "answer": "34",
+      "accepted": null,
+      "options": [
+        "36",
+        "34",
+        "35",
+        "33"
+      ],
+      "funFact": "Razlika raste: +2, +4, +6…",
+      "level": 2
+    },
+    {
+      "id": "nb-019",
+      "prompt": "4, 5, 7, 10, 14, ?",
+      "image": null,
+      "answer": "19",
+      "accepted": null,
+      "options": [
+        "18",
+        "20",
+        "21",
+        "19"
+      ],
+      "funFact": "Razlika raste: +1, +2, +3…",
+      "level": 2
+    },
+    {
+      "id": "nb-020",
+      "prompt": "3, 6, 12, 21, 33, ?",
+      "image": null,
+      "answer": "48",
+      "accepted": null,
+      "options": [
+        "48",
+        "50",
+        "47",
+        "49"
+      ],
+      "funFact": "Razlika raste: +3, +6, +9…",
+      "level": 2
+    },
+    {
+      "id": "nb-021",
+      "prompt": "7, 10, 16, 25, 37, ?",
+      "image": null,
+      "answer": "52",
+      "accepted": null,
+      "options": [
+        "52",
+        "53",
+        "51",
+        "54"
+      ],
+      "funFact": "Razlika raste: +3, +6, +9…",
+      "level": 2
+    },
+    {
+      "id": "nb-022",
+      "prompt": "8, 10, 14, 20, 28, ?",
+      "image": null,
+      "answer": "38",
+      "accepted": null,
+      "options": [
+        "38",
+        "40",
+        "39",
+        "37"
+      ],
+      "funFact": "Razlika raste: +2, +4, +6…",
+      "level": 2
+    },
+    {
+      "id": "nb-023",
+      "prompt": "6, 9, 15, 24, 36, ?",
+      "image": null,
+      "answer": "51",
+      "accepted": null,
+      "options": [
+        "52",
+        "51",
+        "53",
+        "50"
+      ],
+      "funFact": "Razlika raste: +3, +6, +9…",
+      "level": 2
+    },
+    {
+      "id": "nb-024",
+      "prompt": "5, 10, 15, 25, 40, 65, ?",
+      "image": null,
+      "answer": "105",
+      "accepted": null,
+      "options": [
+        "106",
+        "105",
+        "107",
+        "104"
+      ],
+      "funFact": "Svaki je zbroj prethodna dva.",
+      "level": 3
+    },
+    {
+      "id": "nb-025",
+      "prompt": "3, 7, 10, 17, 27, 44, ?",
+      "image": null,
+      "answer": "71",
+      "accepted": null,
+      "options": [
+        "72",
+        "73",
+        "70",
+        "71"
+      ],
+      "funFact": "Svaki je zbroj prethodna dva.",
+      "level": 3
+    },
+    {
+      "id": "nb-026",
+      "prompt": "6, 7, 13, 20, 33, 53, ?",
+      "image": null,
+      "answer": "86",
+      "accepted": null,
+      "options": [
+        "87",
+        "85",
+        "86",
+        "88"
+      ],
+      "funFact": "Svaki je zbroj prethodna dva.",
+      "level": 3
+    },
+    {
+      "id": "nb-027",
+      "prompt": "6, 8, 14, 22, 36, 58, ?",
+      "image": null,
+      "answer": "94",
+      "accepted": null,
+      "options": [
+        "95",
+        "96",
+        "94",
+        "93"
+      ],
+      "funFact": "Svaki je zbroj prethodna dva.",
+      "level": 3
+    },
+    {
+      "id": "nb-028",
+      "prompt": "1, 2, 3, 5, 8, 13, ?",
+      "image": null,
+      "answer": "21",
+      "accepted": null,
+      "options": [
+        "21",
+        "23",
+        "20",
+        "22"
+      ],
+      "funFact": "Svaki je zbroj prethodna dva.",
+      "level": 1
+    },
+    {
+      "id": "nb-029",
+      "prompt": "9, 16, 25, 36, ?",
+      "image": null,
+      "answer": "49",
+      "accepted": null,
+      "options": [
+        "50",
+        "48",
+        "49",
+        "51"
+      ],
+      "funFact": "To su kvadrati uzastopnih brojeva.",
+      "level": 2
+    },
+    {
+      "id": "nb-030",
+      "prompt": "1, 4, 9, 16, ?",
+      "image": null,
+      "answer": "25",
+      "accepted": null,
+      "options": [
+        "26",
+        "25",
+        "24",
+        "27"
+      ],
+      "funFact": "To su kvadrati uzastopnih brojeva.",
+      "level": 1
+    },
+    {
+      "id": "nb-031",
+      "prompt": "4, 9, 16, 25, ?",
+      "image": null,
+      "answer": "36",
+      "accepted": null,
+      "options": [
+        "37",
+        "35",
+        "36",
+        "38"
+      ],
+      "funFact": "To su kvadrati uzastopnih brojeva.",
+      "level": 2
+    },
+    {
+      "id": "nb-032",
+      "prompt": "3, 9, 7, 13, 11, 17, ?",
+      "image": null,
+      "answer": "15",
+      "accepted": null,
+      "options": [
+        "15",
+        "14",
+        "16",
+        "17"
+      ],
+      "funFact": "Naizmjence +6 pa −2.",
+      "level": 3
+    },
+    {
+      "id": "nb-033",
+      "prompt": "6, 14, 13, 21, 20, 28, ?",
+      "image": null,
+      "answer": "27",
+      "accepted": null,
+      "options": [
+        "26",
+        "29",
+        "28",
+        "27"
+      ],
+      "funFact": "Naizmjence +8 pa −1.",
+      "level": 3
+    },
+    {
+      "id": "nb-034",
+      "prompt": "4, 11, 8, 15, 12, 19, ?",
+      "image": null,
+      "answer": "16",
+      "accepted": null,
+      "options": [
+        "18",
+        "15",
+        "16",
+        "17"
+      ],
+      "funFact": "Naizmjence +7 pa −3.",
+      "level": 3
+    },
+    {
+      "id": "nb-035",
+      "prompt": "7, 15, 13, 21, 19, 27, ?",
+      "image": null,
+      "answer": "25",
+      "accepted": null,
+      "options": [
+        "26",
+        "24",
+        "25",
+        "27"
+      ],
+      "funFact": "Naizmjence +8 pa −2.",
+      "level": 3
+    },
+    {
+      "id": "nb-036",
+      "prompt": "10, 16, 14, 20, 18, 24, ?",
+      "image": null,
+      "answer": "22",
+      "accepted": null,
+      "options": [
+        "23",
+        "24",
+        "21",
+        "22"
+      ],
+      "funFact": "Naizmjence +6 pa −2.",
+      "level": 3
+    },
+    {
+      "id": "nb-037",
+      "prompt": "2, 6, 14, 30, ?",
+      "image": null,
+      "answer": "62",
+      "accepted": null,
+      "options": [
+        "63",
+        "64",
+        "62",
+        "61"
+      ],
+      "funFact": "Svaki je dvostruki prethodni plus 2.",
+      "level": 3
+    },
+    {
+      "id": "nb-038",
+      "prompt": "5, 13, 29, 61, ?",
+      "image": null,
+      "answer": "125",
+      "accepted": null,
+      "options": [
+        "127",
+        "125",
+        "126",
+        "124"
+      ],
+      "funFact": "Svaki je dvostruki prethodni plus 3.",
+      "level": 3
+    },
+    {
+      "id": "nb-039",
+      "prompt": "3, 9, 21, 45, ?",
+      "image": null,
+      "answer": "93",
+      "accepted": null,
+      "options": [
+        "92",
+        "95",
+        "94",
+        "93"
+      ],
+      "funFact": "Svaki je dvostruki prethodni plus 3.",
+      "level": 3
+    },
+    {
+      "id": "nb-040",
+      "prompt": "6, 14, 30, 62, ?",
+      "image": null,
+      "answer": "126",
+      "accepted": null,
+      "options": [
+        "125",
+        "128",
+        "127",
+        "126"
+      ],
+      "funFact": "Svaki je dvostruki prethodni plus 2.",
+      "level": 3
+    },
+    {
+      "id": "nb-041",
+      "prompt": "2, 3, 5, 7, 11, ?",
+      "image": null,
+      "answer": "13",
+      "accepted": null,
+      "options": [
+        "12",
+        "14",
+        "15",
+        "13"
+      ],
+      "funFact": "To su prosti brojevi.",
+      "level": 2
+    },
+    {
+      "id": "nb-042",
+      "prompt": "1, 8, 27, 64, ?",
+      "image": null,
+      "answer": "125",
+      "accepted": null,
+      "options": [
+        "126",
+        "124",
+        "125",
+        "127"
+      ],
+      "funFact": "To su kubovi: 1³, 2³, 3³…",
+      "level": 2
+    },
+    {
+      "id": "nb-043",
+      "prompt": "1, 3, 6, 10, 15, ?",
+      "image": null,
+      "answer": "21",
+      "accepted": null,
+      "options": [
+        "20",
+        "22",
+        "23",
+        "21"
+      ],
+      "funFact": "Trokutasti brojevi: +2, +3, +4…",
+      "level": 2
+    },
+    {
+      "id": "nb-044",
+      "prompt": "31, 28, 31, 30, 31, ?",
+      "image": null,
+      "answer": "30",
+      "accepted": null,
+      "options": [
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "funFact": "Broj dana u mjesecima, od siječnja.",
+      "level": 3
     }
   ]
 }

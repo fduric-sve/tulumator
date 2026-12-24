@@ -182,7 +182,7 @@ public class TwoTruthsRound : GuessEachRound
     });
 
     protected override InputSpec GuessInput(QuestionContext ctx, int index, Player player) =>
-        new InputSpec("choice") { Options = [.. Statements(ctx, index).Select(s => s.Text)], Label = "Što je laž?" };
+        new InputSpec("choice") { Options = [.. Statements(ctx, index).Select(s => s.Text)], Label = "Što je laž?", Seed = ctx.SeedFor(player) };
 
     protected override string? RejectGuess(QuestionContext ctx, int index, Player player, JsonElement value) =>
         value.AsIndex(3) == null ? "Neispravan odgovor." : null;

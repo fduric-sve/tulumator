@@ -215,6 +215,7 @@ public class PathRound : IRoundType
     const string Solve = "Solve";
 
     public string Id => "path";
+    public bool Final => true;
 
     static int Size(QuestionDef q) => (int)(q.Number("size") ?? 5);
     static int Dots(QuestionDef q) => (int)(q.Number("dots") ?? 5);

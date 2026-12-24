@@ -1,7 +1,7 @@
 {
   "roundType": "text-guess",
   "id": "censored-wikipedia",
-  "category": "Internet & words",
+  "category": "Logic & words",
   "title": "Censored Wikipedia",
   "intro": "The intro of an article with blacked-out words. What is the article about?",
   "howTo": [

@@ -354,4 +354,39 @@ public class PlayFeatureTests : IDisposable
         menu.Next(At(31));
         Assert.Equal(Phases.Scoreboard, menu.Phase); // its own table, no tie-break
     }
+
+    [Fact]
+    public void An_answer_can_be_taken_back_until_everybody_has_one()
+    {
+        var (room, p) = Play(new QuizRound("choice", requireOptions: true), [Q(new { id = "a", prompt = "?", answer = "B", options = new[] { "A", "B", "C" } })]);
+        Assert.False(room.Withdraw(p[0], At(1))); // nothing sent yet
+        Assert.Null(room.Submit(p[0], J(0), At(1)));
+        Assert.True(View(room, 1, p[0]).GetProperty("CanWithdraw").GetBoolean());
+        Assert.Null(room.Submit(p[1], J(1), At(1)));
+        Assert.True(room.Withdraw(p[0], At(2)));
+        Assert.False(View(room, 2, p[0]).GetProperty("CanWithdraw").GetBoolean());
+        Assert.Null(room.Submit(p[2], J(1), At(3)));
+        Assert.Equal("Question", room.Phase); // Ana is being waited for again
+        Assert.Null(room.Submit(p[0], J(1), At(4)));
+        Assert.Equal(Phases.Reveal, room.Phase);
+        Assert.True(p[0].Score > 0 && p[0].Score < p[1].Score); // right now, but paid by the time of the new answer
+        Assert.False(room.Withdraw(p[0], At(5)));
+
+        // Every phone shuffles the options in its own way; the seed stays the same for as long as the question does.
+        var (other, q) = Play(new QuizRound("choice", requireOptions: true), [Q(new { id = "a", prompt = "?", answer = "B", options = new[] { "A", "B", "C" } })]);
+        int Seed(Player x) => View(other, 1, x).GetProperty("Input").GetProperty("Seed").GetInt32();
+        Assert.Equal(3, q.Select(Seed).Distinct().Count());
+        Assert.Equal(Seed(q[0]), Seed(q[0]));
+
+        var (photo, r) = Play(new PhotoRound(), [Q(new { id = "a", prompt = "Slikaj nešto" })]);
+        foreach (var x in r) Assert.Null(photo.SubmitPhoto(x, PhotoRound.Placeholder, At(1)));
+        var hung = View(photo, 2).GetProperty("Question").GetRawText();
+        Assert.Null(photo.Submit(r[0], J(0), At(2)));
+        Assert.True(photo.Withdraw(r[0], At(2)));
+        Assert.Equal(hung, View(photo, 2).GetProperty("Question").GetRawText()); // the vote is taken back, not the picture
+
+        var (draw, d) = Play(new DrawRound(), [Q(new { id = "a", answer = "mačka" })]);
+        var guesser = d.First(x => draw.Submit(x, J("mačka"), At(1)) == null);
+        Assert.False(draw.Withdraw(guesser, At(2))); // only the right word is ever taken there
+    }
 }

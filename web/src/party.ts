@@ -12,7 +12,7 @@ export const PRESETS: Record<Preset, { name: string; games: number; rounds: numb
 }
 
 const DRAWING = ['draw', 'draw-best']
-const kind = (g: MenuItem) => (g.mode === 'pairs' ? 'pairs' : g.mode === 'solo' ? 'social' : 'quiz')
+const kind = (g: MenuItem) => (g.group === 'Mini-igre' ? 'mini' : g.mode === 'pairs' ? 'pairs' : g.mode === 'solo' ? 'social' : 'quiz')
 const seconds = (g: MenuItem, rounds = g.questions) => Math.min(rounds, g.questions) * g.questionSeconds
 /** Whether a game is at its best with this many players. A game that says nothing suits everybody. */
 export const suits = (g: MenuItem, players: number) => players === 0 || ((g.bestMin == null || players >= g.bestMin) && (g.bestMax == null || players <= g.bestMax))
@@ -28,7 +28,7 @@ export function pool(menu: MenuItem[], preset: Preset): MenuItem[] {
 
 /**
  * Deals a party of `count` games: the ones in `keep` stay, the rest are drawn at random with a sense of rhythm.
- * Not more than half of it quiz when there is anything else, at most one drawing game and one game in pairs per four
+ * Not more than half of it quiz when there is anything else, at most one drawing game, one game in pairs and one of the mini-games per four
  * games, a short party (four games or fewer) gets at most one long game, and games that suit the number of players
  * come first. Each rule gives way, the softest first, when there are not enough games to keep it.
  */
@@ -47,7 +47,7 @@ export function deal(menu: MenuItem[], count: number, players: number, preset: P
   const have = (test: (g: MenuItem) => boolean) => party.filter(test).length
 
   const rhythm = (g: MenuItem) => (!mixed || kind(g) !== 'quiz' || have(x => kind(x) === 'quiz') < Math.ceil(count / 2)) && (count > 4 || !long(g) || have(long) < 1)
-  const limits = (g: MenuItem) => (!DRAWING.includes(g.id) || have(x => DRAWING.includes(x.id)) < few) && (kind(g) !== 'pairs' || have(x => kind(x) === 'pairs') < few)
+  const limits = (g: MenuItem) => (!DRAWING.includes(g.id) || have(x => DRAWING.includes(x.id)) < few) && (kind(g) !== 'pairs' || have(x => kind(x) === 'pairs') < few) && (kind(g) !== 'mini' || have(x => kind(x) === 'mini') < few)
   const passes: ((g: MenuItem) => boolean)[] = [
     g => suits(g, players) && rhythm(g) && limits(g),
     g => rhythm(g) && limits(g),

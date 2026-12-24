@@ -802,13 +802,23 @@ body::before {
 .mini-pad:active:not(:disabled, .idle) { background: var(--accent); }
 .mini-pad small { font-family: 'Rubik', system-ui, sans-serif; font-size: 1.6rem; font-weight: 900; }
 .mini-pad.idle { font-size: 2.6rem; }
-.mini-pad.count { font-size: 9rem; }
+.mini-pad.count { gap: 28px; padding: 20px; font-size: 5.5rem; }
+.mini-pad.count small { font-size: 1.9rem; line-height: 1.2; text-wrap: balance; }
+.mini-pad.word { background: var(--ink); font-size: 3.6rem; }
+.mini-arrow { width: 62cqw; max-width: 46cqh; stroke: var(--ink); stroke-width: 4; stroke-linejoin: round; animation: rise 0.15s var(--spring) backwards; }
+.mini-aim { position: relative; justify-self: stretch; margin-inline: 14px; height: 26cqh; border-radius: 18px; background: linear-gradient(90deg, var(--bad), var(--accent) 35%, var(--good) 47% 53%, var(--accent) 65%, var(--bad)); box-shadow: 0 0 0 3px var(--ink); }
+.mini-aim i { position: absolute; inset-block: -8px; width: 8px; margin-left: -4px; border-radius: 4px; background: var(--ink); }
+.mini-board { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(var(--n), 1fr); grid-auto-rows: 1fr; gap: 8px; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.mini-board button { min-width: 0; min-height: 0; border-radius: 14px; background: var(--card); box-shadow: inset 0 0 0 3px var(--ink); color: var(--ink); font-size: 1.9rem; font-weight: 900; touch-action: none; }
+.mini-board button:disabled { opacity: 0.25; }
 .mini-pad.stop { background: var(--bad); color: var(--card); }
 .mini-pad.go { background: var(--good); }
 .mini-field { position: relative; overflow: hidden; }
 .mini-field b { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-synthesis: none; font-size: 7rem; color: #17130f2e; pointer-events: none; }
 .mini-field button { position: absolute; width: 24%; aspect-ratio: 1; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--ink), 4px 4px 0 3px var(--ink); touch-action: none; animation: rise 0.15s var(--spring) backwards; }
 .mini-table { flex: none; width: 100%; width: min(100cqw, 100cqh); height: auto; aspect-ratio: 1; }
+/* Before a mini-game: what to do, readable from the sofa. */
+.race-count ~ .note { font-size: 5.4cqh; font-weight: 900; line-height: 1.15; }
 /* The sensor page: a plain list of what the phone reports. */
 .sensors p { display: flex; justify-content: space-between; gap: 12px; font-weight: 500; }
 .sensors b { font-weight: 900; font-variant-numeric: tabular-nums; white-space: pre; }

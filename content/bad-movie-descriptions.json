@@ -1,7 +1,7 @@
 {
   "roundType": "text-guess",
   "id": "bad-movie-descriptions",
-  "category": "Film i serije",
+  "category": "Film i glazba",
   "title": "Loše opisan film",
   "intro": "Pogodi film iz najgoreg mogućeg opisa.",
   "howTo": [

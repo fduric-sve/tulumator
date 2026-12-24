@@ -3,7 +3,7 @@
   "id": "classic-quiz",
   "category": "Opće znanje",
   "title": "Klasični kviz",
-  "intro": "Četiri odgovora, jedan točan. Brži odgovor nosi više bodova.",
+  "intro": "Povijest, sport, znanost i sve ostalo. Četiri odgovora, brži nosi više bodova.",
   "howTo": [
     "Pročitaj pitanje na TV-u.",
     "Odaberi jedan od četiri odgovora na mobitelu.",
@@ -1613,6 +1613,3621 @@
         "Dubrovnik",
         "Split",
         "Šibenik"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-001",
+      "prompt": "Tko je bio prvi rimski car?",
+      "image": null,
+      "answer": "August",
+      "accepted": null,
+      "options": [
+        "August",
+        "Neron",
+        "Julije Cezar",
+        "Trajan"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-003",
+      "prompt": "Kako se zvao brod kojim je putovao Charles Darwin?",
+      "image": null,
+      "answer": "Beagle",
+      "accepted": null,
+      "options": [
+        "Beagle",
+        "Endeavour",
+        "Santa María",
+        "Victoria"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-004",
+      "prompt": "Koja je civilizacija izgradila Machu Picchu?",
+      "image": null,
+      "answer": "Inke",
+      "accepted": null,
+      "options": [
+        "Maje",
+        "Inke",
+        "Asteci",
+        "Olmeci"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-005",
+      "prompt": "Koji je rat trajao od 1618. do 1648.?",
+      "image": null,
+      "answer": "Tridesetogodišnji rat",
+      "accepted": null,
+      "options": [
+        "Tridesetogodišnji rat",
+        "Sedmogodišnji rat",
+        "Stogodišnji rat",
+        "Rat ruža"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-006",
+      "prompt": "Tko je vodio SSSR za vrijeme Kubanske raketne krize?",
+      "image": null,
+      "answer": "Nikita Hruščov",
+      "accepted": null,
+      "options": [
+        "Josif Staljin",
+        "Nikita Hruščov",
+        "Leonid Brežnjev",
+        "Mihail Gorbačov"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-007",
+      "prompt": "Koji je faraon vladao oko 66 godina?",
+      "image": null,
+      "answer": "Ramzes II.",
+      "accepted": null,
+      "options": [
+        "Ramzes II.",
+        "Tutankamon",
+        "Keops",
+        "Ehnaton"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-008",
+      "prompt": "Kako se zvao prvi umjetni satelit?",
+      "image": null,
+      "answer": "Sputnik 1",
+      "accepted": null,
+      "options": [
+        "Explorer 1",
+        "Sputnik 1",
+        "Apollo 1",
+        "Vostok 1"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-009",
+      "prompt": "Koje je godine Hrvatska ušla u Europsku uniju?",
+      "image": null,
+      "answer": "2013.",
+      "accepted": null,
+      "options": [
+        "2004.",
+        "2013.",
+        "2007.",
+        "2015."
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-010",
+      "prompt": "Koji je američki predsjednik potpisao Proklamaciju o emancipaciji?",
+      "image": null,
+      "answer": "Abraham Lincoln",
+      "accepted": null,
+      "options": [
+        "Ulysses S. Grant",
+        "George Washington",
+        "Thomas Jefferson",
+        "Abraham Lincoln"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-011",
+      "prompt": "Koji je ban 1848. proglasio ukidanje kmetstva u Hrvatskoj?",
+      "image": null,
+      "answer": "Josip Jelačić",
+      "accepted": null,
+      "options": [
+        "Ivan Mažuranić",
+        "Josip Jelačić",
+        "Petar Zrinski",
+        "Károly Khuen-Héderváry"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-012",
+      "prompt": "Koga nazivamo „ocem domovine”?",
+      "image": null,
+      "answer": "Antu Starčevića",
+      "accepted": null,
+      "options": [
+        "Antu Starčevića",
+        "Ljudevita Gaja",
+        "Stjepana Radića",
+        "Josipa Jurja Strossmayera"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-013",
+      "prompt": "Tko je bio vođa Huna poznat kao „Bič Božji”?",
+      "image": null,
+      "answer": "Atila",
+      "accepted": null,
+      "options": [
+        "Alarik",
+        "Hanibal",
+        "Džingis-kan",
+        "Atila"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-014",
+      "prompt": "Koji je rimski car sagradio palaču u današnjem Splitu?",
+      "image": null,
+      "answer": "Dioklecijan",
+      "accepted": null,
+      "options": [
+        "Konstantin",
+        "Trajan",
+        "Dioklecijan",
+        "Hadrijan"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-015",
+      "prompt": "Čija je ekspedicija prva oplovila svijet?",
+      "image": null,
+      "answer": "Magellanova",
+      "accepted": null,
+      "options": [
+        "Kolumbova",
+        "Drakeova",
+        "Da Gamina",
+        "Magellanova"
+      ],
+      "funFact": "Magellan je poginuo na Filipinima, a put je dovršio Elcano.",
+      "level": 1
+    },
+    {
+      "id": "hq-016",
+      "prompt": "U kojoj je bitki 1815. Napoleon konačno poražen?",
+      "image": null,
+      "answer": "Kod Waterlooa",
+      "accepted": null,
+      "options": [
+        "Kod Austerlitza",
+        "Kod Leipziga",
+        "Kod Trafalgara",
+        "Kod Waterlooa"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-017",
+      "prompt": "Tko je bio britanski premijer veći dio Drugog svjetskog rata?",
+      "image": null,
+      "answer": "Winston Churchill",
+      "accepted": null,
+      "options": [
+        "Neville Chamberlain",
+        "Clement Attlee",
+        "Winston Churchill",
+        "Anthony Eden"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-018",
+      "prompt": "Kako se zvala atomska bomba bačena na Hirošimu?",
+      "image": null,
+      "answer": "Little Boy",
+      "accepted": null,
+      "options": [
+        "Fat Man",
+        "Enola Gay",
+        "Trinity",
+        "Little Boy"
+      ],
+      "funFact": "Enola Gay bio je zrakoplov koji ju je bacio.",
+      "level": 2
+    },
+    {
+      "id": "hq-019",
+      "prompt": "Kojim je carstvom vladao Sulejman Veličanstveni?",
+      "image": null,
+      "answer": "Osmanskim",
+      "accepted": null,
+      "options": [
+        "Perzijskim",
+        "Mogulskim",
+        "Bizantskim",
+        "Osmanskim"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-020",
+      "prompt": "Koja je dinastija vladala Rusijom do 1917.?",
+      "image": null,
+      "answer": "Romanovi",
+      "accepted": null,
+      "options": [
+        "Romanovi",
+        "Rjurikoviči",
+        "Hohenzollerni",
+        "Habsburgovci"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-021",
+      "prompt": "Kojem je hrvatskom kralju papa Grgur VII. poslao krunu 1075.?",
+      "image": null,
+      "answer": "Dmitru Zvonimiru",
+      "accepted": null,
+      "options": [
+        "Tomislavu",
+        "Dmitru Zvonimiru",
+        "Petru Krešimiru IV.",
+        "Stjepanu Držislavu"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-022",
+      "prompt": "Tko je 1671. pogubljen zajedno s Petrom Zrinskim?",
+      "image": null,
+      "answer": "Fran Krsto Frankopan",
+      "accepted": null,
+      "options": [
+        "Nikola Šubić Zrinski",
+        "Fran Krsto Frankopan",
+        "Nikola Jurišić",
+        "Matija Gubec"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-023",
+      "prompt": "Koji je narod stvorio klinasto pismo?",
+      "image": null,
+      "answer": "Sumerani",
+      "accepted": null,
+      "options": [
+        "Sumerani",
+        "Feničani",
+        "Egipćani",
+        "Hetiti"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-024",
+      "prompt": "Kako se zove najstarije slavensko pismo?",
+      "image": null,
+      "answer": "Glagoljica",
+      "accepted": null,
+      "options": [
+        "Ćirilica",
+        "Glagoljica",
+        "Latinica",
+        "Bosančica"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-025",
+      "prompt": "Kojim su brodom engleski doseljenici 1620. stigli u Ameriku?",
+      "image": null,
+      "answer": "Mayflower",
+      "accepted": null,
+      "options": [
+        "Mayflower",
+        "Endeavour",
+        "Bounty",
+        "Discovery"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-026",
+      "prompt": "Tko je bio prvi predsjednik SAD-a?",
+      "image": null,
+      "answer": "George Washington",
+      "accepted": null,
+      "options": [
+        "George Washington",
+        "John Adams",
+        "Thomas Jefferson",
+        "Benjamin Franklin"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-027",
+      "prompt": "Koji je grad zatrpala erupcija Vezuva 79. godine?",
+      "image": null,
+      "answer": "Pompeje",
+      "accepted": null,
+      "options": [
+        "Kartagu",
+        "Sirakuzu",
+        "Pompeje",
+        "Ostiju"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-028",
+      "prompt": "Tko je bio prvi predsjednik Republike Hrvatske?",
+      "image": null,
+      "answer": "Franjo Tuđman",
+      "accepted": null,
+      "options": [
+        "Stjepan Mesić",
+        "Ivica Račan",
+        "Josip Manolić",
+        "Franjo Tuđman"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-029",
+      "prompt": "Tko je pobijedio u bitki kod Hastingsa 1066.?",
+      "image": null,
+      "answer": "Vilim Osvajač",
+      "accepted": null,
+      "options": [
+        "Harold Godwinson",
+        "Rikard Lavljeg Srca",
+        "Vilim Osvajač",
+        "Knut Veliki"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-030",
+      "prompt": "Koja je kraljica vladala Engleskom kad je 1588. poražena španjolska Armada?",
+      "image": null,
+      "answer": "Elizabeta I.",
+      "accepted": null,
+      "options": [
+        "Marija I. Tudor",
+        "Viktorija",
+        "Elizabeta I.",
+        "Marija Stuart"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-031",
+      "prompt": "U kojoj je palači 1919. potpisan mirovni ugovor s Njemačkom?",
+      "image": null,
+      "answer": "Versailles",
+      "accepted": null,
+      "options": [
+        "Versailles",
+        "Schönbrunn",
+        "Sanssouci",
+        "Fontainebleau"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-032",
+      "prompt": "Koji je kartaški vojskovođa sa slonovima prešao Alpe?",
+      "image": null,
+      "answer": "Hanibal",
+      "accepted": null,
+      "options": [
+        "Hamilkar",
+        "Scipion",
+        "Pir",
+        "Hanibal"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-033",
+      "prompt": "Koga predaja smatra prvim hrvatskim kraljem?",
+      "image": null,
+      "answer": "Tomislava",
+      "accepted": null,
+      "options": [
+        "Tomislava",
+        "Branimira",
+        "Trpimira",
+        "Domagoja"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-034",
+      "prompt": "Koja se država, u čijem je sastavu bila i Hrvatska, raspala 1918.?",
+      "image": null,
+      "answer": "Austro-Ugarska",
+      "accepted": null,
+      "options": [
+        "Osmansko Carstvo",
+        "Austro-Ugarska",
+        "Njemačko Carstvo",
+        "Rusko Carstvo"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-035",
+      "prompt": "Tko je s Friedrichom Engelsom napisao „Komunistički manifest”?",
+      "image": null,
+      "answer": "Karl Marx",
+      "accepted": null,
+      "options": [
+        "Lav Trocki",
+        "Vladimir Lenjin",
+        "Karl Marx",
+        "Mihail Bakunjin"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-036",
+      "prompt": "Kako se zvao američki plan pomoći Europi nakon Drugog svjetskog rata?",
+      "image": null,
+      "answer": "Marshallov plan",
+      "accepted": null,
+      "options": [
+        "Trumanova doktrina",
+        "New Deal",
+        "Marshallov plan",
+        "Monroeova doktrina"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-037",
+      "prompt": "Kojeg su francuskog kralja zvali „Kralj Sunce”?",
+      "image": null,
+      "answer": "Luja XIV.",
+      "accepted": null,
+      "options": [
+        "Luja XVI.",
+        "Luja XIII.",
+        "Luja XIV.",
+        "Franju I."
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-038",
+      "prompt": "Koji je grad bio prijestolnica Bizantskog Carstva?",
+      "image": null,
+      "answer": "Carigrad",
+      "accepted": null,
+      "options": [
+        "Carigrad",
+        "Atena",
+        "Solun",
+        "Antiohija"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-039",
+      "prompt": "Tko je sredinom 15. stoljeća u Europi uveo tisak pomičnim slovima?",
+      "image": null,
+      "answer": "Johannes Gutenberg",
+      "accepted": null,
+      "options": [
+        "Aldo Manuzio",
+        "Martin Luther",
+        "Johannes Gutenberg",
+        "William Caxton"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-040",
+      "prompt": "Tko je 1429. predvodio Francuze u oslobađanju Orléansa?",
+      "image": null,
+      "answer": "Ivana Orleanska",
+      "accepted": null,
+      "options": [
+        "Katarina Medici",
+        "Eleonora Akvitanska",
+        "Marija Antoaneta",
+        "Ivana Orleanska"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-041",
+      "prompt": "Tko je 1566. poginuo braneći Siget od Osmanlija?",
+      "image": null,
+      "answer": "Nikola Šubić Zrinski",
+      "accepted": null,
+      "options": [
+        "Petar Zrinski",
+        "Krsto Frankopan",
+        "Nikola Šubić Zrinski",
+        "Toma Erdődy"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-042",
+      "prompt": "Tko je prvi čovjek koji je stao na Mjesec?",
+      "image": null,
+      "answer": "Neil Armstrong",
+      "accepted": null,
+      "options": [
+        "Buzz Aldrin",
+        "Michael Collins",
+        "Neil Armstrong",
+        "Jurij Gagarin"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-043",
+      "prompt": "Koji je državnik proveo 27 godina u zatvoru pa postao predsjednik Južnoafričke Republike?",
+      "image": null,
+      "answer": "Nelson Mandela",
+      "accepted": null,
+      "options": [
+        "Desmond Tutu",
+        "Nelson Mandela",
+        "Kofi Annan",
+        "Robert Mugabe"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-044",
+      "prompt": "Tko je 1914. u Sarajevu ubio nadvojvodu Franju Ferdinanda?",
+      "image": null,
+      "answer": "Gavrilo Princip",
+      "accepted": null,
+      "options": [
+        "Nedeljko Čabrinović",
+        "Dragutin Dimitrijević Apis",
+        "Puniša Račić",
+        "Gavrilo Princip"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-045",
+      "prompt": "Kojim je mirom 1699. Osmansko Carstvo izgubilo veći dio Ugarske i Slavonije?",
+      "image": null,
+      "answer": "Mirom u Srijemskim Karlovcima",
+      "accepted": null,
+      "options": [
+        "Mirom u Srijemskim Karlovcima",
+        "Svištovskim mirom",
+        "Požarevačkim mirom",
+        "Mirom na ušću Žitve"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-046",
+      "prompt": "Tko je 1835. pokrenuo „Novine horvatske” i prilog „Danicu”?",
+      "image": null,
+      "answer": "Ljudevit Gaj",
+      "accepted": null,
+      "options": [
+        "Janko Drašković",
+        "Ljudevit Gaj",
+        "Ivan Mažuranić",
+        "Petar Preradović"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-047",
+      "prompt": "Kako se zvao glavni grad Astečkog Carstva?",
+      "image": null,
+      "answer": "Tenochtitlán",
+      "accepted": null,
+      "options": [
+        "Tikal",
+        "Cuzco",
+        "Teotihuacán",
+        "Tenochtitlán"
+      ],
+      "funFact": "Na njegovim je ruševinama izgrađen današnji Ciudad de México.",
+      "level": 3
+    },
+    {
+      "id": "hq-048",
+      "prompt": "Tko je ujedinio mongolska plemena i osnovao Mongolsko Carstvo?",
+      "image": null,
+      "answer": "Džingis-kan",
+      "accepted": null,
+      "options": [
+        "Kublaj-kan",
+        "Džingis-kan",
+        "Batu-kan",
+        "Timur"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-049",
+      "prompt": "Kojim je sporazumom 1995. okončan rat u Bosni i Hercegovini?",
+      "image": null,
+      "answer": "Daytonskim",
+      "accepted": null,
+      "options": [
+        "Erdutskim",
+        "Washingtonskim",
+        "Daytonskim",
+        "Vance-Owenovim planom"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-050",
+      "prompt": "Tko je bio prvi kancelar ujedinjene Njemačke 1871.?",
+      "image": null,
+      "answer": "Otto von Bismarck",
+      "accepted": null,
+      "options": [
+        "Paul von Hindenburg",
+        "Klemens von Metternich",
+        "Helmuth von Moltke",
+        "Otto von Bismarck"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-051",
+      "prompt": "Koji je grad 79. godine uništila erupcija Vezuva?",
+      "image": null,
+      "answer": "Pompeji",
+      "accepted": null,
+      "options": [
+        "Pompeji",
+        "Kartaga",
+        "Efez",
+        "Siracusa"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-052",
+      "prompt": "Tko je vodio normansko osvajanje Engleske 1066.?",
+      "image": null,
+      "answer": "Vilim Osvajač",
+      "accepted": null,
+      "options": [
+        "Harald Hardrada",
+        "Vilim Osvajač",
+        "Rikard Lavljeg Srca",
+        "Henrik VIII."
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-053",
+      "prompt": "Koliko je žena imao engleski kralj Henrik VIII.?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "8",
+        "3",
+        "6",
+        "4"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-054",
+      "prompt": "Koja je bolest u 14. stoljeću pobila velik dio Europe?",
+      "image": null,
+      "answer": "Kuga",
+      "accepted": null,
+      "options": [
+        "Kolera",
+        "Velike boginje",
+        "Tifus",
+        "Kuga"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-055",
+      "prompt": "Koji je francuski kralj pogubljen giljotinom 1793.?",
+      "image": null,
+      "answer": "Luj XVI.",
+      "accepted": null,
+      "options": [
+        "Luj XVI.",
+        "Luj XIV.",
+        "Karlo X.",
+        "Napoleon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-056",
+      "prompt": "Na kojem je otoku umro Napoleon?",
+      "image": null,
+      "answer": "Sveta Helena",
+      "accepted": null,
+      "options": [
+        "Malta",
+        "Sveta Helena",
+        "Elba",
+        "Korzika"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-057",
+      "prompt": "Koji je car dao sagraditi Taj Mahal?",
+      "image": null,
+      "answer": "Šah Džahan",
+      "accepted": null,
+      "options": [
+        "Babur",
+        "Aurangzeb",
+        "Šah Džahan",
+        "Akbar"
+      ],
+      "funFact": "Sagradio ga je kao grobnicu svojoj ženi Mumtaz Mahal.",
+      "level": 3
+    },
+    {
+      "id": "hq-058",
+      "prompt": "Koji je brod potonuo nakon sudara s ledenim brijegom 1912.?",
+      "image": null,
+      "answer": "Titanic",
+      "accepted": null,
+      "options": [
+        "Lusitania",
+        "Britannic",
+        "Bismarck",
+        "Titanic"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-059",
+      "prompt": "Tko je bila posljednja aktivna vladarica ptolemejskog Egipta?",
+      "image": null,
+      "answer": "Kleopatra",
+      "accepted": null,
+      "options": [
+        "Kleopatra",
+        "Nefertiti",
+        "Hatšepsut",
+        "Berenika"
+      ],
+      "funFact": "Bila je makedonsko-grčkog podrijetla.",
+      "level": 2
+    },
+    {
+      "id": "hq-060",
+      "prompt": "Koji je zid pao 1989.?",
+      "image": null,
+      "answer": "Berlinski",
+      "accepted": null,
+      "options": [
+        "Zapadni",
+        "Berlinski",
+        "Kineski",
+        "Hadrijanov"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "hq-061",
+      "prompt": "Koliko je trajao Stogodišnji rat?",
+      "image": null,
+      "answer": "116 godina",
+      "accepted": null,
+      "options": [
+        "99 godina",
+        "87 godina",
+        "116 godina",
+        "100 godina"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-062",
+      "prompt": "U kojem su gradu europske sile 1884. i 1885. dogovarale podjelu Afrike?",
+      "image": null,
+      "answer": "Berlin",
+      "accepted": null,
+      "options": [
+        "Pariz",
+        "London",
+        "Bruxelles",
+        "Berlin"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-063",
+      "prompt": "Tko je ubijen u Sarajevu 28. lipnja 1914.?",
+      "image": null,
+      "answer": "Franjo Ferdinand",
+      "accepted": null,
+      "options": [
+        "Franjo Ferdinand",
+        "Franjo Josip I.",
+        "Karlo I.",
+        "Rudolf"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-064",
+      "prompt": "Koja je tajna služba djelovala u Istočnoj Njemačkoj?",
+      "image": null,
+      "answer": "Stasi",
+      "accepted": null,
+      "options": [
+        "Securitate",
+        "Stasi",
+        "KGB",
+        "Gestapo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-065",
+      "prompt": "Čiju je grobnicu 1922. otkrio Howard Carter?",
+      "image": null,
+      "answer": "Tutankamonovu",
+      "accepted": null,
+      "options": [
+        "Keopsovu",
+        "Kleopatrinu",
+        "Tutankamonovu",
+        "Ramzesovu"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-066",
+      "prompt": "Koji je dan u povijesti poznat kao „Dan D”?",
+      "image": null,
+      "answer": "6. lipnja 1944.",
+      "accepted": null,
+      "options": [
+        "8. svibnja 1945.",
+        "1. rujna 1939.",
+        "7. prosinca 1941.",
+        "6. lipnja 1944."
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-067",
+      "prompt": "Koji je vođa indijskog pokreta za neovisnost zagovarao nenasilje?",
+      "image": null,
+      "answer": "Mahatma Gandhi",
+      "accepted": null,
+      "options": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Indira Gandhi",
+        "Subhas Chandra Bose"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-068",
+      "prompt": "Gdje je 1871. proglašeno Njemačko Carstvo?",
+      "image": null,
+      "answer": "Versailles",
+      "accepted": null,
+      "options": [
+        "München",
+        "Versailles",
+        "Beč",
+        "Berlin"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-069",
+      "prompt": "Gdje je 1666. počeo veliki požar u Londonu?",
+      "image": null,
+      "answer": "U pekarnici",
+      "accepted": null,
+      "options": [
+        "U pivnici",
+        "U kovačnici",
+        "U pekarnici",
+        "U crkvi"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-070",
+      "prompt": "Cijena kojeg je cvijeća u 17. stoljeću u Nizozemskoj narasla pa pukla kao balon?",
+      "image": null,
+      "answer": "Tulipana",
+      "accepted": null,
+      "options": [
+        "Ruža",
+        "Orhideja",
+        "Ljiljana",
+        "Tulipana"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-071",
+      "prompt": "U kojem je gradu brod Vasa potonuo na prvoj plovidbi 1628.?",
+      "image": null,
+      "answer": "Stockholm",
+      "accepted": null,
+      "options": [
+        "Stockholm",
+        "Oslo",
+        "Kopenhagen",
+        "Amsterdam"
+      ],
+      "funFact": "Prešao je jedva 1300 metara.",
+      "level": 2
+    },
+    {
+      "id": "hq-072",
+      "prompt": "Koji je Viking stigao do Amerike oko 500 godina prije Kolumba?",
+      "image": null,
+      "answer": "Leif Eriksson",
+      "accepted": null,
+      "options": [
+        "Harald Plavozubi",
+        "Leif Eriksson",
+        "Erik Crveni",
+        "Ragnar Lodbrok"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-073",
+      "prompt": "Koji se cepelin zapalio pri slijetanju 1937.?",
+      "image": null,
+      "answer": "Hindenburg",
+      "accepted": null,
+      "options": [
+        "Italia",
+        "Norge",
+        "Hindenburg",
+        "Graf Zeppelin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-074",
+      "prompt": "Što su kolonisti 1773. bacili u more u Bostonu?",
+      "image": null,
+      "answer": "Čaj",
+      "accepted": null,
+      "options": [
+        "Kavu",
+        "Rum",
+        "Duhan",
+        "Čaj"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-075",
+      "prompt": "Koji je hrvatski grad bio glavni grad do požara 1776.?",
+      "image": null,
+      "answer": "Varaždin",
+      "accepted": null,
+      "options": [
+        "Varaždin",
+        "Sisak",
+        "Karlovac",
+        "Križevci"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-076",
+      "prompt": "Koji je Hrvat uveo prepoznavanje ljudi po otiscima prstiju?",
+      "image": null,
+      "answer": "Ivan Vučetić",
+      "accepted": null,
+      "options": [
+        "Andrija Mohorovičić",
+        "Ivan Vučetić",
+        "Slavoljub Penkala",
+        "Faust Vrančić"
+      ],
+      "funFact": "Radio je u argentinskoj policiji.",
+      "level": 3
+    },
+    {
+      "id": "hq-077",
+      "prompt": "Koji je Šibenčanin nacrtao padobran oko 1615.?",
+      "image": null,
+      "answer": "Faust Vrančić",
+      "accepted": null,
+      "options": [
+        "Marin Držić",
+        "Juraj Dalmatinac",
+        "Faust Vrančić",
+        "Ruđer Bošković"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-078",
+      "prompt": "Koji je pas prvi obišao Zemlju u svemirskom brodu?",
+      "image": null,
+      "answer": "Lajka",
+      "accepted": null,
+      "options": [
+        "Strelka",
+        "Belka",
+        "Bobika",
+        "Lajka"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-079",
+      "prompt": "Koji je vladar po legendi htio konja postaviti za konzula?",
+      "image": null,
+      "answer": "Kaligula",
+      "accepted": null,
+      "options": [
+        "Kaligula",
+        "Neron",
+        "Cezar",
+        "Klaudije"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-080",
+      "prompt": "Koji je kamen omogućio čitanje hijeroglifa?",
+      "image": null,
+      "answer": "Kamen iz Rosette",
+      "accepted": null,
+      "options": [
+        "Stonehenge",
+        "Kamen iz Rosette",
+        "Kamen mudraca",
+        "Kaaba"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "hq-081",
+      "prompt": "U kojoj je današnjoj državi Černobil?",
+      "image": null,
+      "answer": "Ukrajina",
+      "accepted": null,
+      "options": [
+        "Bjelorusija",
+        "Litva",
+        "Ukrajina",
+        "Rusija"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "hq-082",
+      "prompt": "Što je brod Carpathia učinio 1912.?",
+      "image": null,
+      "answer": "Spasio preživjele s Titanica",
+      "accepted": null,
+      "options": [
+        "Otkrio Južni pol",
+        "Preplovio Panamski kanal",
+        "Potopio podmornicu",
+        "Spasio preživjele s Titanica"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-001",
+      "prompt": "Koliko igrača jedne momčadi je na terenu u odbojci?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-003",
+      "prompt": "Koje je godine Goran Ivanišević osvojio Wimbledon?",
+      "image": null,
+      "answer": "2001.",
+      "accepted": null,
+      "options": [
+        "1998.",
+        "2003.",
+        "2000.",
+        "2001."
+      ],
+      "funFact": "Na turnir je ušao s pozivnicom, kao 125. igrač svijeta.",
+      "level": 1
+    },
+    {
+      "id": "sp-004",
+      "prompt": "Koliko je dug maraton?",
+      "image": null,
+      "answer": "42,195 km",
+      "accepted": null,
+      "options": [
+        "40 km",
+        "41,5 km",
+        "42,195 km",
+        "43,2 km"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-005",
+      "prompt": "Koliko bodova vrijedi crna kugla u snookeru?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-006",
+      "prompt": "Na kojoj je visini obruč koša?",
+      "image": null,
+      "answer": "3,05 m",
+      "accepted": null,
+      "options": [
+        "3,05 m",
+        "2,95 m",
+        "3,15 m",
+        "3,25 m"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-007",
+      "prompt": "U kojoj je disciplini Sandra Perković osvojila dva olimpijska zlata?",
+      "image": null,
+      "answer": "Bacanje diska",
+      "accepted": null,
+      "options": [
+        "Bacanje koplja",
+        "Bacanje kladiva",
+        "Bacanje kugle",
+        "Bacanje diska"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-008",
+      "prompt": "U kojem su gradu hrvatski rukometaši 2004. osvojili olimpijsko zlato?",
+      "image": null,
+      "answer": "Atena",
+      "accepted": null,
+      "options": [
+        "Atena",
+        "Atlanta",
+        "Sydney",
+        "Peking"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-009",
+      "prompt": "Koliko rundi najviše traje profesionalni boksački meč za naslov prvaka?",
+      "image": null,
+      "answer": "12",
+      "accepted": null,
+      "options": [
+        "15",
+        "10",
+        "12",
+        "9"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-010",
+      "prompt": "U kojem se sportu osvaja Stanleyjev kup?",
+      "image": null,
+      "answer": "Hokej na ledu",
+      "accepted": null,
+      "options": [
+        "Američki nogomet",
+        "Bejzbol",
+        "Hokej na ledu",
+        "Golf"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-011",
+      "prompt": "Koliko igrača jedne momčadi, s vratarom, istodobno igra u vaterpolu?",
+      "image": null,
+      "answer": "7",
+      "accepted": null,
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-012",
+      "prompt": "Koliko minuta traje rukometna utakmica bez produžetaka?",
+      "image": null,
+      "answer": "60",
+      "accepted": null,
+      "options": [
+        "40",
+        "60",
+        "50",
+        "70"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-013",
+      "prompt": "Na kojoj se podlozi igra Roland Garros?",
+      "image": null,
+      "answer": "Zemlja",
+      "accepted": null,
+      "options": [
+        "Trava",
+        "Beton",
+        "Tepih",
+        "Zemlja"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-014",
+      "prompt": "U kojem je gradu rođen Luka Modrić?",
+      "image": null,
+      "answer": "Zadar",
+      "accepted": null,
+      "options": [
+        "Zadar",
+        "Šibenik",
+        "Split",
+        "Zagreb"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-015",
+      "prompt": "Tko je bio izbornik hrvatske nogometne reprezentacije na Svjetskom prvenstvu 1998.?",
+      "image": null,
+      "answer": "Miroslav Blažević",
+      "accepted": null,
+      "options": [
+        "Otto Barić",
+        "Zlatko Kranjčar",
+        "Tomislav Ivić",
+        "Miroslav Blažević"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-016",
+      "prompt": "Tko je bio najbolji strijelac Svjetskog nogometnog prvenstva 1998.?",
+      "image": null,
+      "answer": "Davor Šuker",
+      "accepted": null,
+      "options": [
+        "Davor Šuker",
+        "Gabriel Batistuta",
+        "Zinédine Zidane",
+        "Ronaldo"
+      ],
+      "funFact": "Šuker je zabio šest golova i osvojio Zlatnu kopačku.",
+      "level": 1
+    },
+    {
+      "id": "sp-017",
+      "prompt": "Koliko je olimpijskih zlata u karijeri osvojila Janica Kostelić?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "funFact": "Tri u Salt Lake Cityju 2002. i jedno u Torinu 2006.",
+      "level": 2
+    },
+    {
+      "id": "sp-018",
+      "prompt": "Koji sport igra reprezentacija poznata kao All Blacks?",
+      "image": null,
+      "answer": "Ragbi",
+      "accepted": null,
+      "options": [
+        "Kriket",
+        "Ragbi",
+        "Košarka",
+        "Hokej na travi"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-019",
+      "prompt": "Koliko rupa ima standardno igralište za golf?",
+      "image": null,
+      "answer": "18",
+      "accepted": null,
+      "options": [
+        "18",
+        "12",
+        "9",
+        "21"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-020",
+      "prompt": "Koji je najveći zbroj koji se u pikadu može postići s tri strelice?",
+      "image": null,
+      "answer": "180",
+      "accepted": null,
+      "options": [
+        "150",
+        "180",
+        "160",
+        "200"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-021",
+      "prompt": "Koje je boje majica vodećeg u ukupnom poretku Tour de Francea?",
+      "image": null,
+      "answer": "Žuta",
+      "accepted": null,
+      "options": [
+        "Zelena",
+        "Ružičasta",
+        "Žuta",
+        "Crvena"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-022",
+      "prompt": "Koliko je dugačak olimpijski bazen?",
+      "image": null,
+      "answer": "50 m",
+      "accepted": null,
+      "options": [
+        "25 m",
+        "100 m",
+        "75 m",
+        "50 m"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-023",
+      "prompt": "Iz koje države potječe judo?",
+      "image": null,
+      "answer": "Japan",
+      "accepted": null,
+      "options": [
+        "Kina",
+        "Južna Koreja",
+        "Tajland",
+        "Japan"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-024",
+      "prompt": "Koje su godine održane prve moderne Olimpijske igre?",
+      "image": null,
+      "answer": "1896.",
+      "accepted": null,
+      "options": [
+        "1888.",
+        "1896.",
+        "1900.",
+        "1912."
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-025",
+      "prompt": "U kojoj je disciplini Blanka Vlašić bila svjetska prvakinja?",
+      "image": null,
+      "answer": "Skok u vis",
+      "accepted": null,
+      "options": [
+        "Skok u dalj",
+        "Skok u vis",
+        "Skok s motkom",
+        "Troskok"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-026",
+      "prompt": "Protiv koje su reprezentacije hrvatski košarkaši igrali olimpijsko finale 1992.?",
+      "image": null,
+      "answer": "SAD",
+      "accepted": null,
+      "options": [
+        "Litva",
+        "Australija",
+        "Španjolska",
+        "SAD"
+      ],
+      "funFact": "Bio je to prvi američki „Dream Team” s Jordanom, Birdom i Magicom Johnsonom.",
+      "level": 1
+    },
+    {
+      "id": "sp-027",
+      "prompt": "Koje je mjesto Hrvatska osvojila na Svjetskom nogometnom prvenstvu 2022.?",
+      "image": null,
+      "answer": "Treće",
+      "accepted": null,
+      "options": [
+        "Drugo",
+        "Treće",
+        "Četvrto",
+        "Ispala je u četvrtfinalu"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-028",
+      "prompt": "Koji se Grand Slam turnir igra na travi?",
+      "image": null,
+      "answer": "Wimbledon",
+      "accepted": null,
+      "options": [
+        "US Open",
+        "Wimbledon",
+        "Australian Open",
+        "Roland Garros"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-029",
+      "prompt": "Koji je broj Dražen Petrović nosio u New Jersey Netsima?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "10",
+        "4",
+        "3",
+        "44"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-030",
+      "prompt": "U kojem je sportu Mate Parlov bio olimpijski, europski i svjetski prvak?",
+      "image": null,
+      "answer": "Boks",
+      "accepted": null,
+      "options": [
+        "Hrvanje",
+        "Judo",
+        "Boks",
+        "Dizanje utega"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-031",
+      "prompt": "Koliko je metara bijela točka za jedanaesterac udaljena od gola?",
+      "image": null,
+      "answer": "11",
+      "accepted": null,
+      "options": [
+        "9",
+        "12",
+        "11",
+        "16"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-032",
+      "prompt": "Koliko setova treba osvojiti za pobjedu u muškom meču na Grand Slam turniru?",
+      "image": null,
+      "answer": "3",
+      "accepted": null,
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-033",
+      "prompt": "Kako se u golfu zove rezultat jedan udarac ispod para?",
+      "image": null,
+      "answer": "Birdie",
+      "accepted": null,
+      "options": [
+        "Birdie",
+        "Bogey",
+        "Eagle",
+        "Albatros"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-034",
+      "prompt": "Na kojem stadionu domaće utakmice igra Liverpool?",
+      "image": null,
+      "answer": "Anfield",
+      "accepted": null,
+      "options": [
+        "Stamford Bridge",
+        "Old Trafford",
+        "Anfield",
+        "Goodison Park"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-035",
+      "prompt": "Koliko je dug jedan krug atletske staze na otvorenom stadionu?",
+      "image": null,
+      "answer": "400 m",
+      "accepted": null,
+      "options": [
+        "200 m",
+        "300 m",
+        "500 m",
+        "400 m"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-036",
+      "prompt": "Koji je hrvatski skijaš osvojio četiri olimpijska srebra?",
+      "image": null,
+      "answer": "Ivica Kostelić",
+      "accepted": null,
+      "options": [
+        "Filip Zubčić",
+        "Samuel Kolega",
+        "Natko Zrnčić-Dim",
+        "Ivica Kostelić"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-037",
+      "prompt": "U kojem su sportu braća Sinković olimpijski pobjednici?",
+      "image": null,
+      "answer": "Veslanje",
+      "accepted": null,
+      "options": [
+        "Veslanje",
+        "Kajak",
+        "Jedrenje",
+        "Plivanje"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-038",
+      "prompt": "Koji je hrvatski rukometni klub 1992. i 1993. bio prvak Europe?",
+      "image": null,
+      "answer": "RK Zagreb",
+      "accepted": null,
+      "options": [
+        "RK Zagreb",
+        "RK Metković",
+        "RK Medveščak",
+        "RK Nexe"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-039",
+      "prompt": "Koji je košarkaš poznat pod nadimkom „košarkaški Mozart”?",
+      "image": null,
+      "answer": "Dražen Petrović",
+      "accepted": null,
+      "options": [
+        "Toni Kukoč",
+        "Dino Rađa",
+        "Krešimir Ćosić",
+        "Dražen Petrović"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-040",
+      "prompt": "S kojim je NBA klubom Toni Kukoč osvojio tri naslova prvaka?",
+      "image": null,
+      "answer": "Chicago Bulls",
+      "accepted": null,
+      "options": [
+        "Los Angeles Lakers",
+        "Boston Celtics",
+        "Chicago Bulls",
+        "Detroit Pistons"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-041",
+      "prompt": "Koliko bodova u američkom nogometu vrijedi touchdown, bez dodatnog udarca?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-042",
+      "prompt": "U kojem je gradu sjedište Međunarodnog olimpijskog odbora?",
+      "image": null,
+      "answer": "Lausanne",
+      "accepted": null,
+      "options": [
+        "Ženeva",
+        "Zürich",
+        "Lausanne",
+        "Pariz"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-043",
+      "prompt": "Koja je jedina reprezentacija nastupila na svim Svjetskim nogometnim prvenstvima do 2022.?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Njemačka",
+        "Brazil",
+        "Italija",
+        "Argentina"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-045",
+      "prompt": "Koliko igrača jedne momčadi, s vratarom, istodobno igra u hokeju na ledu?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-047",
+      "prompt": "Koji je sportaš do 2024. osvojio najviše olimpijskih zlata u povijesti?",
+      "image": null,
+      "answer": "Michael Phelps",
+      "accepted": null,
+      "options": [
+        "Usain Bolt",
+        "Mark Spitz",
+        "Carl Lewis",
+        "Michael Phelps"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-048",
+      "prompt": "U kojem se sportu proslavio Dragutin Šurbek?",
+      "image": null,
+      "answer": "Stolni tenis",
+      "accepted": null,
+      "options": [
+        "Stolni tenis",
+        "Rukomet",
+        "Boks",
+        "Tenis"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-049",
+      "prompt": "U kojem se hrvatskom gradu od 1990. igra ATP turnir Croatia Open?",
+      "image": null,
+      "answer": "Umag",
+      "accepted": null,
+      "options": [
+        "Poreč",
+        "Split",
+        "Umag",
+        "Zadar"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-050",
+      "prompt": "U kojem se francuskom gradu vozi čuvena utrka „24 sata”?",
+      "image": null,
+      "answer": "Le Mans",
+      "accepted": null,
+      "options": [
+        "Reims",
+        "Nica",
+        "Le Mans",
+        "Lyon"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-051",
+      "prompt": "Koliko minuta traje jedna trećina u hokeju na ledu?",
+      "image": null,
+      "answer": "20",
+      "accepted": null,
+      "options": [
+        "20",
+        "25",
+        "15",
+        "30"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-052",
+      "prompt": "Tko je prvi istrčao milju za manje od četiri minute?",
+      "image": null,
+      "answer": "Roger Bannister",
+      "accepted": null,
+      "options": [
+        "Emil Zátopek",
+        "Jesse Owens",
+        "Sebastian Coe",
+        "Roger Bannister"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-053",
+      "prompt": "Tko je bio izbornik hrvatske nogometne reprezentacije na Svjetskom prvenstvu 2018.?",
+      "image": null,
+      "answer": "Zlatko Dalić",
+      "accepted": null,
+      "options": [
+        "Zlatko Dalić",
+        "Slaven Bilić",
+        "Niko Kovač",
+        "Ante Čačić"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-054",
+      "prompt": "U kojoj je disciplini Sergej Bubka rušio svjetske rekorde?",
+      "image": null,
+      "answer": "Skok s motkom",
+      "accepted": null,
+      "options": [
+        "Skok u vis",
+        "Troskok",
+        "Skok s motkom",
+        "Bacanje koplja"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-055",
+      "prompt": "Koji je tenisač zbog 14 naslova na Roland Garrosu prozvan „kraljem zemlje”?",
+      "image": null,
+      "answer": "Rafael Nadal",
+      "accepted": null,
+      "options": [
+        "Björn Borg",
+        "Rafael Nadal",
+        "Novak Đoković",
+        "Roger Federer"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sp-056",
+      "prompt": "Koliko minuta traje jedna četvrtina vaterpolske utakmice?",
+      "image": null,
+      "answer": "8",
+      "accepted": null,
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-057",
+      "prompt": "Na kojoj biciklističkoj utrci vodeći u ukupnom poretku nosi ružičastu majicu?",
+      "image": null,
+      "answer": "Giro d'Italia",
+      "accepted": null,
+      "options": [
+        "Vuelta a España",
+        "Tour de France",
+        "Tour de Suisse",
+        "Giro d'Italia"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-058",
+      "prompt": "Koji je hrvatski gimnastičar 2008. u Pekingu osvojio olimpijsko srebro na konju s hvataljkama?",
+      "image": null,
+      "answer": "Filip Ude",
+      "accepted": null,
+      "options": [
+        "Tin Srbić",
+        "Filip Ude",
+        "Robert Seligman",
+        "Marijo Možnik"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-059",
+      "prompt": "Tko drži svjetski rekord na 100 metara, 9,58 sekundi?",
+      "image": null,
+      "answer": "Usain Bolt",
+      "accepted": null,
+      "options": [
+        "Usain Bolt",
+        "Carl Lewis",
+        "Tyson Gay",
+        "Yohan Blake"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-060",
+      "prompt": "U kojem gradu igra klub Boca Juniors?",
+      "image": null,
+      "answer": "Buenos Aires",
+      "accepted": null,
+      "options": [
+        "Santiago",
+        "Buenos Aires",
+        "Rio de Janeiro",
+        "Montevideo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-061",
+      "prompt": "Koja je država osvojila najviše svjetskih nogometnih prvenstava?",
+      "image": null,
+      "answer": "Brazil",
+      "accepted": null,
+      "options": [
+        "Italija",
+        "Argentina",
+        "Brazil",
+        "Njemačka"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-062",
+      "prompt": "Iz koje države dolazi tenisač Rafael Nadal?",
+      "image": null,
+      "answer": "Španjolska",
+      "accepted": null,
+      "options": [
+        "Argentina",
+        "Portugal",
+        "Italija",
+        "Španjolska"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-063",
+      "prompt": "Koliko je Grand Slam turnira pojedinačno osvojio Roger Federer?",
+      "image": null,
+      "answer": "20",
+      "accepted": null,
+      "options": [
+        "20",
+        "18",
+        "22",
+        "17"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-064",
+      "prompt": "A koje je boje majica vodećeg na Giru d'Italia?",
+      "image": null,
+      "answer": "Ružičasta",
+      "accepted": null,
+      "options": [
+        "Plava",
+        "Ružičasta",
+        "Žuta",
+        "Zelena"
+      ],
+      "funFact": "Boja dolazi od papira novina La Gazzetta dello Sport, koje su pokrenule utrku.",
+      "level": 3
+    },
+    {
+      "id": "sp-065",
+      "prompt": "U kojem gradu su održane Olimpijske igre 2012.?",
+      "image": null,
+      "answer": "London",
+      "accepted": null,
+      "options": [
+        "Atena",
+        "Pariz",
+        "London",
+        "Peking"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-066",
+      "prompt": "Što se u curlingu gura po ledu?",
+      "image": null,
+      "answer": "Kamen",
+      "accepted": null,
+      "options": [
+        "Pak",
+        "Lopta",
+        "Disk",
+        "Kamen"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-067",
+      "prompt": "U kojem se sportu natjecao Muhammad Ali?",
+      "image": null,
+      "answer": "Boks",
+      "accepted": null,
+      "options": [
+        "Boks",
+        "Hrvanje",
+        "Atletika",
+        "Judo"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-068",
+      "prompt": "Tko je najbolji strijelac hrvatske nogometne reprezentacije?",
+      "image": null,
+      "answer": "Davor Šuker",
+      "accepted": null,
+      "options": [
+        "Andrej Kramarić",
+        "Davor Šuker",
+        "Mario Mandžukić",
+        "Ivan Perišić"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-069",
+      "prompt": "Koliko je olimpijskih medalja osvojila Janica Kostelić?",
+      "image": null,
+      "answer": "6",
+      "accepted": null,
+      "options": [
+        "5",
+        "3",
+        "6",
+        "4"
+      ],
+      "funFact": "Četiri su zlatne.",
+      "level": 3
+    },
+    {
+      "id": "sp-070",
+      "prompt": "Kako se zove rezultat 40:40 u tenisu?",
+      "image": null,
+      "answer": "Izjednačenje (deuce)",
+      "accepted": null,
+      "options": [
+        "Tie-break",
+        "Set lopta",
+        "Ljubav (love)",
+        "Izjednačenje (deuce)"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-071",
+      "prompt": "Tko je zabio jedini gol u finalu SP-a 2026.?",
+      "image": null,
+      "answer": "Ferran Torres",
+      "accepted": null,
+      "options": [
+        "Ferran Torres",
+        "Lamine Yamal",
+        "Mikel Oyarzabal",
+        "Nico Williams"
+      ],
+      "funFact": "Španjolska je u produžetku svladala Argentinu 1:0.",
+      "level": 2
+    },
+    {
+      "id": "sp-072",
+      "prompt": "Tko je bio najbolji strijelac SP-a 2026.?",
+      "image": null,
+      "answer": "Kylian Mbappé",
+      "accepted": null,
+      "options": [
+        "Erling Haaland",
+        "Kylian Mbappé",
+        "Harry Kane",
+        "Lionel Messi"
+      ],
+      "funFact": "Zabio je deset golova.",
+      "level": 2
+    },
+    {
+      "id": "sp-073",
+      "prompt": "Tko je proglašen najboljim igračem SP-a 2026.?",
+      "image": null,
+      "answer": "Rodri",
+      "accepted": null,
+      "options": [
+        "Kylian Mbappé",
+        "Lionel Messi",
+        "Rodri",
+        "Lamine Yamal"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-074",
+      "prompt": "Koliko je reprezentacija igralo na SP-u 2026.?",
+      "image": null,
+      "answer": "48",
+      "accepted": null,
+      "options": [
+        "32",
+        "40",
+        "64",
+        "48"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-075",
+      "prompt": "U kojoj je fazi Hrvatska ispala na SP-u 2026.?",
+      "image": null,
+      "answer": "U šesnaestini finala",
+      "accepted": null,
+      "options": [
+        "U šesnaestini finala",
+        "U skupini",
+        "U osmini finala",
+        "U četvrtfinalu"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-076",
+      "prompt": "Koju su medalju hrvatski rukometaši osvojili na EP-u 2026.?",
+      "image": null,
+      "answer": "Broncu",
+      "accepted": null,
+      "options": [
+        "Nijednu",
+        "Broncu",
+        "Zlato",
+        "Srebro"
+      ],
+      "funFact": "U borbi za broncu svladali su Island.",
+      "level": 2
+    },
+    {
+      "id": "sp-077",
+      "prompt": "Tko je europski rukometni prvak 2026.?",
+      "image": null,
+      "answer": "Danska",
+      "accepted": null,
+      "options": [
+        "Francuska",
+        "Švedska",
+        "Danska",
+        "Njemačka"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-078",
+      "prompt": "Tko je 2026. osvojio nogometnu Ligu prvaka?",
+      "image": null,
+      "answer": "Paris Saint-Germain",
+      "accepted": null,
+      "options": [
+        "Arsenal",
+        "Real Madrid",
+        "Bayern München",
+        "Paris Saint-Germain"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-079",
+      "prompt": "Tko je 2026. dobio Zlatnu loptu?",
+      "image": null,
+      "answer": "Harry Kane",
+      "accepted": null,
+      "options": [
+        "Harry Kane",
+        "Kylian Mbappé",
+        "Lamine Yamal",
+        "Ousmane Dembélé"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-080",
+      "prompt": "Tko je 2026. osvojio Wimbledon u muškoj konkurenciji?",
+      "image": null,
+      "answer": "Jannik Sinner",
+      "accepted": null,
+      "options": [
+        "Novak Đoković",
+        "Jannik Sinner",
+        "Carlos Alcaraz",
+        "Alexander Zverev"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-081",
+      "prompt": "Tko je 2026. peti put osvojio Tour de France?",
+      "image": null,
+      "answer": "Tadej Pogačar",
+      "accepted": null,
+      "options": [
+        "Remco Evenepoel",
+        "Primož Roglič",
+        "Tadej Pogačar",
+        "Jonas Vingegaard"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-082",
+      "prompt": "Tko je svjetski prvak Formule 1 za 2026.?",
+      "image": null,
+      "answer": "Kimi Antonelli",
+      "accepted": null,
+      "options": [
+        "Max Verstappen",
+        "Lando Norris",
+        "George Russell",
+        "Kimi Antonelli"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-083",
+      "prompt": "Koja je država osvojila najviše medalja na Zimskim olimpijskim igrama 2026.?",
+      "image": null,
+      "answer": "Norveška",
+      "accepted": null,
+      "options": [
+        "Norveška",
+        "SAD",
+        "Italija",
+        "Njemačka"
+      ],
+      "funFact": "Rekordnih 41, od toga 18 zlatnih.",
+      "level": 2
+    },
+    {
+      "id": "sp-084",
+      "prompt": "Koji je sport prvi put bio na Zimskim olimpijskim igrama 2026.?",
+      "image": null,
+      "answer": "Turno skijanje",
+      "accepted": null,
+      "options": [
+        "Skijaški skokovi",
+        "Turno skijanje",
+        "Curling",
+        "Skeleton"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-085",
+      "prompt": "Tko je nastupio u poluvremenu Super Bowla 2026.?",
+      "image": null,
+      "answer": "Bad Bunny",
+      "accepted": null,
+      "options": [
+        "Kendrick Lamar",
+        "Drake",
+        "Bad Bunny",
+        "Taylor Swift"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-086",
+      "prompt": "Kojim se plesom Novozelanđani zagrijavaju prije utakmice ragbija?",
+      "image": null,
+      "answer": "Haka",
+      "accepted": null,
+      "options": [
+        "Samba",
+        "Hula",
+        "Capoeira",
+        "Haka"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-087",
+      "prompt": "Koji je najbolji mogući rezultat u kuglanju s deset čunjeva?",
+      "image": null,
+      "answer": "300",
+      "accepted": null,
+      "options": [
+        "300",
+        "200",
+        "100",
+        "250"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-088",
+      "prompt": "Koja dva sporta čine biatlon?",
+      "image": null,
+      "answer": "Skijaško trčanje i streljaštvo",
+      "accepted": null,
+      "options": [
+        "Biciklizam i veslanje",
+        "Skijaško trčanje i streljaštvo",
+        "Plivanje i trčanje",
+        "Skijaški skokovi i trčanje"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-089",
+      "prompt": "U kojoj je disciplini Dick Fosbury 1968. promijenio tehniku?",
+      "image": null,
+      "answer": "Skok u vis",
+      "accepted": null,
+      "options": [
+        "Skok s motkom",
+        "Bacanje koplja",
+        "Skok u vis",
+        "Skok u dalj"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-090",
+      "prompt": "Gdje su održane prve Zimske olimpijske igre 1924.?",
+      "image": null,
+      "answer": "Chamonix",
+      "accepted": null,
+      "options": [
+        "St. Moritz",
+        "Innsbruck",
+        "Lake Placid",
+        "Chamonix"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-091",
+      "prompt": "Iz koje je države šahist Magnus Carlsen?",
+      "image": null,
+      "answer": "Norveška",
+      "accepted": null,
+      "options": [
+        "Norveška",
+        "Švedska",
+        "Danska",
+        "Island"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sp-092",
+      "prompt": "Kako su novinari zvali Dražena Petrovića?",
+      "image": null,
+      "answer": "Mozart košarke",
+      "accepted": null,
+      "options": [
+        "Bijeli Jordan",
+        "Mozart košarke",
+        "Leteći Šibenčanin",
+        "Kralj trice"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sp-093",
+      "prompt": "Tko je prvi istrčao maraton ispod dva sata, u Beču 2019.?",
+      "image": null,
+      "answer": "Eliud Kipchoge",
+      "accepted": null,
+      "options": [
+        "Haile Gebrselassie",
+        "Kenenisa Bekele",
+        "Eliud Kipchoge",
+        "Mo Farah"
+      ],
+      "funFact": "Zbog posebnih uvjeta nije se računalo kao rekord.",
+      "level": 3
+    },
+    {
+      "id": "sq-001",
+      "prompt": "Koji organ proizvodi inzulin?",
+      "image": null,
+      "answer": "Gušterača",
+      "accepted": null,
+      "options": [
+        "Jetra",
+        "Slezena",
+        "Bubreg",
+        "Gušterača"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-003",
+      "prompt": "Tko je formulirao tri zakona gibanja planeta?",
+      "image": null,
+      "answer": "Johannes Kepler",
+      "accepted": null,
+      "options": [
+        "Nikola Kopernik",
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Isaac Newton"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-004",
+      "prompt": "Koja životinja ima najdulju trudnoću, oko 22 mjeseca?",
+      "image": null,
+      "answer": "Slon",
+      "accepted": null,
+      "options": [
+        "Plavetni kit",
+        "Slon",
+        "Žirafa",
+        "Nosorog"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-005",
+      "prompt": "Koliko kromosoma ima čovjek?",
+      "image": null,
+      "answer": "46",
+      "accepted": null,
+      "options": [
+        "44",
+        "23",
+        "46",
+        "48"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-006",
+      "prompt": "Koja je zvijezda, nakon Sunca, najbliža Zemlji?",
+      "image": null,
+      "answer": "Proxima Centauri",
+      "accepted": null,
+      "options": [
+        "Sirius",
+        "Proxima Centauri",
+        "Betelgeuse",
+        "Vega"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-007",
+      "prompt": "Kako se zove izravan prijelaz iz krutog u plinovito stanje?",
+      "image": null,
+      "answer": "Sublimacija",
+      "accepted": null,
+      "options": [
+        "Kondenzacija",
+        "Sublimacija",
+        "Isparavanje",
+        "Taljenje"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-010",
+      "prompt": "Koji je najveći organ ljudskog tijela?",
+      "image": null,
+      "answer": "Koža",
+      "accepted": null,
+      "options": [
+        "Jetra",
+        "Pluća",
+        "Koža",
+        "Crijeva"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-011",
+      "prompt": "Koji plin biljke uzimaju iz zraka za fotosintezu?",
+      "image": null,
+      "answer": "Ugljikov dioksid",
+      "accepted": null,
+      "options": [
+        "Ugljikov dioksid",
+        "Dušik",
+        "Kisik",
+        "Vodik"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-014",
+      "prompt": "Tko je otkrio penicilin?",
+      "image": null,
+      "answer": "Alexander Fleming",
+      "accepted": null,
+      "options": [
+        "Alexander Fleming",
+        "Robert Koch",
+        "Louis Pasteur",
+        "Marie Curie"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-015",
+      "prompt": "Koja je krvna grupa poznata kao univerzalni davatelj?",
+      "image": null,
+      "answer": "0 negativna",
+      "accepted": null,
+      "options": [
+        "AB pozitivna",
+        "0 negativna",
+        "A pozitivna",
+        "B negativna"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-017",
+      "prompt": "Koji je znanstvenik rođen u Sarajevu, a gimnaziju je završio u Zagrebu, dobio Nobelovu nagradu za kemiju 1975.?",
+      "image": null,
+      "answer": "Vladimir Prelog",
+      "accepted": null,
+      "options": [
+        "Lavoslav Ružička",
+        "Ruđer Bošković",
+        "Andrija Mohorovičić",
+        "Vladimir Prelog"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-018",
+      "prompt": "Što je otkrio Andrija Mohorovičić?",
+      "image": null,
+      "answer": "Granicu između Zemljine kore i plašta",
+      "accepted": null,
+      "options": [
+        "Granicu između Zemljine kore i plašta",
+        "Zemljino magnetsko polje",
+        "Pomicanje kontinenata",
+        "Ozonski omotač"
+      ],
+      "funFact": "Ta se granica po njemu zove Mohorovičićev diskontinuitet ili kraće Moho.",
+      "level": 2
+    },
+    {
+      "id": "sq-019",
+      "prompt": "Koja je najtvrđa prirodna tvar?",
+      "image": null,
+      "answer": "Dijamant",
+      "accepted": null,
+      "options": [
+        "Kvarc",
+        "Granit",
+        "Rubin",
+        "Dijamant"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-020",
+      "prompt": "Koji je planet Sunčeva sustava najtopliji?",
+      "image": null,
+      "answer": "Venera",
+      "accepted": null,
+      "options": [
+        "Merkur",
+        "Venera",
+        "Mars",
+        "Jupiter"
+      ],
+      "funFact": "Gusta atmosfera od ugljikova dioksida grije Veneru na više od 460 °C.",
+      "level": 2
+    },
+    {
+      "id": "sq-021",
+      "prompt": "Koja čestica atoma ima negativan naboj?",
+      "image": null,
+      "answer": "Elektron",
+      "accepted": null,
+      "options": [
+        "Proton",
+        "Elektron",
+        "Neutron",
+        "Foton"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-022",
+      "prompt": "Koji vitamin koža stvara pod utjecajem sunca?",
+      "image": null,
+      "answer": "Vitamin D",
+      "accepted": null,
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin K",
+        "Vitamin D"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-024",
+      "prompt": "Što se mjeri Richterovom ljestvicom?",
+      "image": null,
+      "answer": "Jačina potresa",
+      "accepted": null,
+      "options": [
+        "Brzina vjetra",
+        "Tvrdoća minerala",
+        "Jačina potresa",
+        "Kiselost otopine"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-025",
+      "prompt": "Koji od ovih sisavaca nese jaja?",
+      "image": null,
+      "answer": "Čudnovati kljunaš",
+      "accepted": null,
+      "options": [
+        "Klokan",
+        "Šišmiš",
+        "Čudnovati kljunaš",
+        "Dupin"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-026",
+      "prompt": "Koja je kemijska formula kuhinjske soli?",
+      "image": null,
+      "answer": "NaCl",
+      "accepted": null,
+      "options": [
+        "NaOH",
+        "KCl",
+        "NaCl",
+        "CaCO₃"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-027",
+      "prompt": "Koji je element najzastupljeniji u svemiru?",
+      "image": null,
+      "answer": "Vodik",
+      "accepted": null,
+      "options": [
+        "Vodik",
+        "Kisik",
+        "Ugljik",
+        "Helij"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-029",
+      "prompt": "Koji se dio stanice naziva njezinom „elektranom”?",
+      "image": null,
+      "answer": "Mitohondrij",
+      "accepted": null,
+      "options": [
+        "Jezgra",
+        "Ribosom",
+        "Stanična membrana",
+        "Mitohondrij"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-030",
+      "prompt": "Što je izumio Slavoljub Penkala?",
+      "image": null,
+      "answer": "Mehaničku olovku",
+      "accepted": null,
+      "options": [
+        "Padobran",
+        "Torpedo",
+        "Mehaničku olovku",
+        "Daktiloskopiju"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-032",
+      "prompt": "Koji planet Sunčeva sustava ima najkraći dan?",
+      "image": null,
+      "answer": "Jupiter",
+      "accepted": null,
+      "options": [
+        "Merkur",
+        "Zemlja",
+        "Jupiter",
+        "Mars"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-033",
+      "prompt": "Kako se zove galaktika u kojoj se nalazi Sunčev sustav?",
+      "image": null,
+      "answer": "Mliječna staza",
+      "accepted": null,
+      "options": [
+        "Mliječna staza",
+        "Andromeda",
+        "Veliki Magellanov oblak",
+        "Trokut"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-034",
+      "prompt": "Koja je kemijska formula metana?",
+      "image": null,
+      "answer": "CH₄",
+      "accepted": null,
+      "options": [
+        "CH₄",
+        "NH₃",
+        "C₂H₆",
+        "CO₂"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-035",
+      "prompt": "Koji je plemeniti plin najlakši?",
+      "image": null,
+      "answer": "Helij",
+      "accepted": null,
+      "options": [
+        "Neon",
+        "Argon",
+        "Helij",
+        "Vodik"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-036",
+      "prompt": "Koliko šupljina (klijetki i pretklijetki) ima ljudsko srce?",
+      "image": null,
+      "answer": "4",
+      "accepted": null,
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-038",
+      "prompt": "Koji dio oka određuje boju očiju?",
+      "image": null,
+      "answer": "Šarenica",
+      "accepted": null,
+      "options": [
+        "Šarenica",
+        "Mrežnica",
+        "Zjenica",
+        "Rožnica"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-039",
+      "prompt": "Koje krvne stanice prenose kisik?",
+      "image": null,
+      "answer": "Eritrociti",
+      "accepted": null,
+      "options": [
+        "Leukociti",
+        "Eritrociti",
+        "Trombociti",
+        "Limfociti"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-040",
+      "prompt": "Tko je 1896. otkrio radioaktivnost?",
+      "image": null,
+      "answer": "Henri Becquerel",
+      "accepted": null,
+      "options": [
+        "Marie Curie",
+        "Henri Becquerel",
+        "Wilhelm Röntgen",
+        "Ernest Rutherford"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-041",
+      "prompt": "Tko je sastavio prvi periodni sustav elemenata?",
+      "image": null,
+      "answer": "Dmitrij Mendeljejev",
+      "accepted": null,
+      "options": [
+        "John Dalton",
+        "Antoine Lavoisier",
+        "Niels Bohr",
+        "Dmitrij Mendeljejev"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-042",
+      "prompt": "Tko je 1610. teleskopom otkrio četiri najveća Jupiterova mjeseca?",
+      "image": null,
+      "answer": "Galileo Galilei",
+      "accepted": null,
+      "options": [
+        "Galileo Galilei",
+        "Nikola Kopernik",
+        "Isaac Newton",
+        "Johannes Kepler"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-043",
+      "prompt": "Koja je mjerna jedinica frekvencije?",
+      "image": null,
+      "answer": "Herc",
+      "accepted": null,
+      "options": [
+        "Vat",
+        "Džul",
+        "Paskal",
+        "Herc"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-044",
+      "prompt": "Što se mjeri jedinicom tesla?",
+      "image": null,
+      "answer": "Magnetska indukcija",
+      "accepted": null,
+      "options": [
+        "Električni napon",
+        "Snaga",
+        "Frekvencija",
+        "Magnetska indukcija"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-045",
+      "prompt": "Koji je znanstvenik rođen u Vukovaru dobio Nobelovu nagradu za kemiju 1939.?",
+      "image": null,
+      "answer": "Lavoslav Ružička",
+      "accepted": null,
+      "options": [
+        "Milutin Milanković",
+        "Vladimir Prelog",
+        "Andrija Mohorovičić",
+        "Lavoslav Ružička"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-048",
+      "prompt": "Koja je najveća mačka na svijetu?",
+      "image": null,
+      "answer": "Tigar",
+      "accepted": null,
+      "options": [
+        "Lav",
+        "Jaguar",
+        "Tigar",
+        "Leopard"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-050",
+      "prompt": "Koji pigment daje biljkama zelenu boju?",
+      "image": null,
+      "answer": "Klorofil",
+      "accepted": null,
+      "options": [
+        "Klorofil",
+        "Karoten",
+        "Hemoglobin",
+        "Melanin"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-051",
+      "prompt": "Kolika je temperatura apsolutne nule?",
+      "image": null,
+      "answer": "−273,15 °C",
+      "accepted": null,
+      "options": [
+        "−273,15 °C",
+        "−100 °C",
+        "−196 °C",
+        "−373,15 °C"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-052",
+      "prompt": "Koji je metal tekuć na sobnoj temperaturi?",
+      "image": null,
+      "answer": "Živa",
+      "accepted": null,
+      "options": [
+        "Olovo",
+        "Kositar",
+        "Živa",
+        "Cink"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-053",
+      "prompt": "Što mjeri barometar?",
+      "image": null,
+      "answer": "Tlak zraka",
+      "accepted": null,
+      "options": [
+        "Količinu oborina",
+        "Vlažnost zraka",
+        "Brzinu vjetra",
+        "Tlak zraka"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-054",
+      "prompt": "Koja je zarazna bolest prva u povijesti iskorijenjena cijepljenjem?",
+      "image": null,
+      "answer": "Velike boginje",
+      "accepted": null,
+      "options": [
+        "Dječja paraliza",
+        "Ospice",
+        "Kuga",
+        "Velike boginje"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-055",
+      "prompt": "Koji dio mozga upravlja ravnotežom i koordinacijom pokreta?",
+      "image": null,
+      "answer": "Mali mozak",
+      "accepted": null,
+      "options": [
+        "Veliki mozak",
+        "Mali mozak",
+        "Produžena moždina",
+        "Hipofiza"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-056",
+      "prompt": "Tko su 1953. opisali dvostruku uzvojnicu DNK?",
+      "image": null,
+      "answer": "Watson i Crick",
+      "accepted": null,
+      "options": [
+        "Pasteur i Koch",
+        "Watson i Crick",
+        "Hahn i Meitner",
+        "Banting i Best"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-057",
+      "prompt": "Koja je životinja 1957. prva obišla Zemlju u svemirskoj letjelici?",
+      "image": null,
+      "answer": "Pas Lajka",
+      "accepted": null,
+      "options": [
+        "Čimpanza Ham",
+        "Mačka Félicette",
+        "Majmun Albert",
+        "Pas Lajka"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-058",
+      "prompt": "Od kojeg je kemijskog elementa građen dijamant?",
+      "image": null,
+      "answer": "Ugljik",
+      "accepted": null,
+      "options": [
+        "Ugljik",
+        "Silicij",
+        "Kalcij",
+        "Bor"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-059",
+      "prompt": "Manjak kojeg vitamina uzrokuje skorbut?",
+      "image": null,
+      "answer": "Vitamin C",
+      "accepted": null,
+      "options": [
+        "Vitamin C",
+        "Vitamin B12",
+        "Vitamin K",
+        "Vitamin A"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-060",
+      "prompt": "Koji vitamin tijelo stvara na suncu?",
+      "image": null,
+      "answer": "D",
+      "accepted": null,
+      "options": [
+        "D",
+        "A",
+        "C",
+        "K"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-061",
+      "prompt": "Koji je kemijski element s oznakom K?",
+      "image": null,
+      "answer": "Kalij",
+      "accepted": null,
+      "options": [
+        "Kalcij",
+        "Kalij",
+        "Kripton",
+        "Kobalt"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-062",
+      "prompt": "Kako se zove proces kojim biljke iz svjetla stvaraju hranu?",
+      "image": null,
+      "answer": "Fotosinteza",
+      "accepted": null,
+      "options": [
+        "Fermentacija",
+        "Respiracija",
+        "Fotosinteza",
+        "Osmoza"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-063",
+      "prompt": "Koji element ima najviše talište od svih metala?",
+      "image": null,
+      "answer": "Volfram",
+      "accepted": null,
+      "options": [
+        "Željezo",
+        "Titanij",
+        "Platina",
+        "Volfram"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-064",
+      "prompt": "Koji je najveći mjesec u Sunčevu sustavu?",
+      "image": null,
+      "answer": "Ganimed",
+      "accepted": null,
+      "options": [
+        "Ganimed",
+        "Titan",
+        "Kalisto",
+        "Io"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-065",
+      "prompt": "Koji je plin u balonima koji lebde?",
+      "image": null,
+      "answer": "Helij",
+      "accepted": null,
+      "options": [
+        "Kisik",
+        "Helij",
+        "Neon",
+        "Argon"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-066",
+      "prompt": "Koja je najveća živuća vrsta guštera?",
+      "image": null,
+      "answer": "Komodski varan",
+      "accepted": null,
+      "options": [
+        "Kameleon",
+        "Gekon",
+        "Komodski varan",
+        "Zelena iguana"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-067",
+      "prompt": "Što je astronomska jedinica?",
+      "image": null,
+      "answer": "Udaljenost Zemlje od Sunca",
+      "accepted": null,
+      "options": [
+        "Udaljenost Zemlje od Mjeseca",
+        "Put svjetlosti u godini",
+        "Promjer Sunca",
+        "Udaljenost Zemlje od Sunca"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-068",
+      "prompt": "Kako Englezi zovu mladunče klokana?",
+      "image": null,
+      "answer": "Joey",
+      "accepted": null,
+      "options": [
+        "Joey",
+        "Cub",
+        "Calf",
+        "Pup"
+      ],
+      "funFact": null,
+      "level": 1
+    },
+    {
+      "id": "sq-069",
+      "prompt": "Koji je najlakši metal?",
+      "image": null,
+      "answer": "Litij",
+      "accepted": null,
+      "options": [
+        "Titanij",
+        "Litij",
+        "Aluminij",
+        "Magnezij"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-070",
+      "prompt": "Kod koje životinje mužjak rađa mlade?",
+      "image": null,
+      "answer": "Morski konjić",
+      "accepted": null,
+      "options": [
+        "Hobotnica",
+        "Klokan",
+        "Morski konjić",
+        "Pingvin"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-071",
+      "prompt": "Zašto su plamenci ružičasti?",
+      "image": null,
+      "answer": "Zbog hrane",
+      "accepted": null,
+      "options": [
+        "Zbog sunca",
+        "Zbog slane vode",
+        "Zbog perja majke",
+        "Zbog hrane"
+      ],
+      "funFact": "Boju daju karotenoidi iz račića i algi.",
+      "level": 2
+    },
+    {
+      "id": "sq-072",
+      "prompt": "Što je zapravo kljova narvala?",
+      "image": null,
+      "answer": "Zub",
+      "accepted": null,
+      "options": [
+        "Zub",
+        "Rog",
+        "Kost nosa",
+        "Peraja"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-073",
+      "prompt": "Kako se zvala prva klonirana ovca?",
+      "image": null,
+      "answer": "Dolly",
+      "accepted": null,
+      "options": [
+        "Shaun",
+        "Dolly",
+        "Molly",
+        "Polly"
+      ],
+      "funFact": "Ime je dobila po pjevačici Dolly Parton.",
+      "level": 2
+    },
+    {
+      "id": "sq-074",
+      "prompt": "Koje je godine Pluton prestao biti planet?",
+      "image": null,
+      "answer": "2006.",
+      "accepted": null,
+      "options": [
+        "2012.",
+        "1986.",
+        "2006.",
+        "1999."
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-075",
+      "prompt": "Koja je životinja prva preživjela boravak u otvorenom svemiru?",
+      "image": null,
+      "answer": "Dugoživac",
+      "accepted": null,
+      "options": [
+        "Žohar",
+        "Štakor",
+        "Mrav",
+        "Dugoživac"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-076",
+      "prompt": "Kraj kojeg je grada CERN?",
+      "image": null,
+      "answer": "Ženeva",
+      "accepted": null,
+      "options": [
+        "Ženeva",
+        "Zürich",
+        "Bruxelles",
+        "München"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-077",
+      "prompt": "Tko je izumio World Wide Web?",
+      "image": null,
+      "answer": "Tim Berners-Lee",
+      "accepted": null,
+      "options": [
+        "Alan Turing",
+        "Tim Berners-Lee",
+        "Bill Gates",
+        "Steve Jobs"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-078",
+      "prompt": "Po kome je Bluetooth dobio ime?",
+      "image": null,
+      "answer": "Po danskom kralju",
+      "accepted": null,
+      "options": [
+        "Po gusaru",
+        "Po stomatologu",
+        "Po danskom kralju",
+        "Po psu izumitelja"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-079",
+      "prompt": "Tko se smatra prvom programerkom?",
+      "image": null,
+      "answer": "Ada Lovelace",
+      "accepted": null,
+      "options": [
+        "Marie Curie",
+        "Grace Hopper",
+        "Hedy Lamarr",
+        "Ada Lovelace"
+      ],
+      "funFact": null,
+      "level": 3
+    },
+    {
+      "id": "sq-080",
+      "prompt": "Na koliko se Fahrenheita ledi voda?",
+      "image": null,
+      "answer": "32",
+      "accepted": null,
+      "options": [
+        "32",
+        "0",
+        "100",
+        "12"
+      ],
+      "funFact": null,
+      "level": 2
+    },
+    {
+      "id": "sq-081",
+      "prompt": "Kako se zove granica između Zemljine kore i plašta?",
+      "image": null,
+      "answer": "Mohorovičićev diskontinuitet",
+      "accepted": null,
+      "options": [
+        "Vrančićev sloj",
+        "Mohorovičićev diskontinuitet",
+        "Boškovićeva ploha",
+        "Teslina zona"
+      ],
+      "funFact": "Otkrio ju je Andrija Mohorovičić iz Voloskog.",
+      "level": 3
+    },
+    {
+      "id": "sq-082",
+      "prompt": "Od čega je rog nosoroga?",
+      "image": null,
+      "answer": "Keratina",
+      "accepted": null,
+      "options": [
+        "Slonovače",
+        "Hrskavice",
+        "Keratina",
+        "Kosti"
+      ],
+      "funFact": "Od istog su materijala i naši nokti.",
+      "level": 2
+    },
+    {
+      "id": "sq-083",
+      "prompt": "Kojim se jedinicama mjeri glasnoća zvuka?",
+      "image": null,
+      "answer": "Decibelima",
+      "accepted": null,
+      "options": [
+        "Hercima",
+        "Lumenima",
+        "Paskalima",
+        "Decibelima"
       ],
       "funFact": null,
       "level": 2

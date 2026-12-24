@@ -13,6 +13,7 @@ public class CluesRound : IRoundType
     const int First = 1000, Drop = 150, Least = 300;
 
     public string Id => "clues";
+    public bool Final => true;
 
     static List<string> Clues(QuestionDef q) =>
         q.Raw("clues") is { ValueKind: JsonValueKind.Array } list ? [.. list.EnumerateArray().Select(c => c.AsText()).OfType<string>()] : [];

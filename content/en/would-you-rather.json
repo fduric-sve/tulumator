@@ -2,6 +2,7 @@
   "roundType": "majority",
   "id": "would-you-rather",
   "mode": "solo",
+  "category": "The gang",
   "title": "Would you rather",
   "intro": "Two options, neither good. You score if you pick what the majority picks.",
   "howTo": [

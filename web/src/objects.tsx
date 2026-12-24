@@ -70,8 +70,6 @@ export const OBJECTS: Record<string, ReactNode> = {
   herd: <><path d="M96 30c-16-18-46-10-48 12-22 2-32 26-20 42-16 16-10 42 10 48 2 26 34 38 58 22zM104 30c16-18 46-10 48 12 22 2 32 26 20 42 16 16 10 42-10 48-2 26-34 38-58 22z" fill={PINK} /><path d="M74 58q-20 0-18 20M52 104q22-4 26 16M126 58q20 0 18 20M148 104q-22-4-26 16" strokeWidth="7" /><path d="M88 160h24v26H88z" fill={PINK} /></>,
   // Up and down.
   'higher-lower': <><path d="M60 16l48 58H82v86H38V74H12z" fill={GREEN} /><path d="M140 188l-48-58h26V44h44v86h26z" fill={RED} /></>,
-  // A temple.
-  'history-quiz': <><path d="M100 16l86 48v18H14V64z" fill={CREAM} /><circle cx="100" cy="56" r="9" fill={ORANGE} strokeWidth="6" /><path d="M32 82h26v74H32zM87 82h26v74H87zM142 82h26v74h-26z" fill="#fff" /><path d="M20 156h160v14h12v18H8v-18h12z" fill={CREAM} /></>,
   // A spy's hat and glasses.
   impostor: <><path d="M46 94l12-62q6-18 26-10 16 8 32 0 20-8 26 10l12 62z" fill={WOOD} /><path d="M50 78h100l4 20H46z" fill={RED} /><path d="M10 104q0-14 18-14h144q18 0 18 14 0 16-90 16t-90-16z" fill={WOOD} /><circle cx="60" cy="156" r="27" fill="#fff" /><circle cx="140" cy="156" r="27" fill="#fff" /><path d="M86 150q14-10 28 0" /><path d="M46 156q2-12 12-14M126 156q2-12 12-14" stroke={BLUE} strokeWidth="7" /></>,
   // A toy block.
@@ -86,6 +84,10 @@ export const OBJECTS: Record<string, ReactNode> = {
   mime: <>{[8, 0].map(w => <path key={w} d="M62 98L46 38M88 90l-4-68M114 92l10-64M136 106l26-48M62 128L30 104" stroke={w ? INK : '#fff'} strokeWidth={w ? 40 : 24} />)}<path d="M50 104q46-26 98 0-2 32-22 50H74q-20-18-24-50z" fill="#fff" stroke="none" /><path d="M46 122q8 22 28 34M150 112q-6 28-24 44" /><rect x="62" y="154" width="76" height="32" rx="12" fill={RED} /><path d="M84 112v18M100 110v20M116 112v18" strokeWidth="6" /></>,
   // A joystick.
   mini: <><path d="M100 122V70" strokeWidth="28" /><path d="M100 122V70" stroke={STEEL} strokeWidth="12" /><circle cx="100" cy="46" r="34" fill={BLUE} /><path d="M84 38q4-12 16-12" stroke="#fff" strokeWidth="8" /><path d="M34 118h132l22 68H12z" fill={YELLOW} /><path d="M76 118q24 14 48 0" /><circle cx="60" cy="156" r="13" fill={GREEN} strokeWidth="6" /><circle cx="140" cy="156" r="13" fill={PINK} strokeWidth="6" /></>,
+  // An eye.
+  'mini-eye': <><path d="M8 100q92-108 184 0-92 108-184 0z" fill="#fff" /><circle cx="100" cy="100" r="44" fill={GREEN} /><circle cx="100" cy="100" r="21" fill={INK} /><circle cx="114" cy="84" r="9" fill="#fff" stroke="none" /></>,
+  // A phone being shaken.
+  'mini-motion': <><g transform="rotate(16 100 100)"><rect x="58" y="18" width="84" height="164" rx="16" fill={DARK} /><rect x="68" y="38" width="64" height="112" rx="6" fill={BLUE} /><circle cx="100" cy="166" r="7" fill={CREAM} strokeWidth="5" /></g><path d="M34 62q-20 34-8 74M14 78q-8 22-2 42M166 138q20-34 8-74M186 122q8-22 2-42" strokeWidth="9" /></>,
   // A microphone.
   'music-quiz': <g transform="rotate(16 100 100)"><path d="M76 104h48l-10 88H86z" fill={DARK} /><circle cx="100" cy="62" r="54" fill={STEEL} /><path d="M56 40q44 30 88 0M52 80q48-30 96 0M100 10v98M74 18q-14 44 0 84M126 18q14 44 0 84" stroke="#7f8aa3" strokeWidth="4" /><circle cx="100" cy="62" r="54" /><path d="M60 102h80v20H60z" fill={YELLOW} /><circle cx="100" cy="146" r="7" fill={RED} stroke="none" /></g>,
   // A glass of beer.
@@ -104,12 +106,6 @@ export const OBJECTS: Record<string, ReactNode> = {
   'quick-math': <><rect x="34" y="12" width="132" height="176" rx="20" fill={BLUE} /><rect x="52" y="30" width="96" height="42" rx="8" fill="#d9f2c4" /><T x={122} y={63} size={34}>42</T><g strokeWidth="6">{[0, 1, 2].flatMap(c => [0, 1, 2].map(r => <rect key={`${c}${r}`} x={52 + c * 35} y={86 + r * 30} width="26" height="21" rx="6" fill={c === 2 ? ORANGE : '#fff'} />))}</g></>,
   // A podium.
   'rank-us': <><path d="M100 6l9 18 20 3-14 14 3 20-18-9-18 9 3-20-14-14 20-3z" fill={YELLOW} strokeWidth="6" /><path d="M10 112h60v74H10z" fill={STEEL} /><path d="M130 130h60v56h-60z" fill={ORANGE} /><path d="M70 76h60v110H70z" fill={YELLOW} /><T x={100} y={138} size={50}>1</T><T x={40} y={164} size={40}>2</T><T x={160} y={172} size={36}>3</T></>,
-  // A flask.
-  'science-quiz': <><path d="M78 20v54L24 158q-14 28 18 28h116q32 0 18-28l-54-84V20z" fill="#e6f6fb" /><path d="M55 116h90l28 44q8 20-14 20H41q-22 0-14-20z" fill={GREEN} stroke="none" /><path d="M78 20v54L24 158q-14 28 18 28h116q32 0 18-28l-54-84V20" /><path d="M66 18h68" strokeWidth="18" /><g fill="#d6f7c8" strokeWidth="5"><circle cx="82" cy="146" r="11" /><circle cx="118" cy="160" r="8" /><circle cx="112" cy="128" r="7" /></g></>,
-  // An abacus.
-  sequence: <><rect x="16" y="20" width="168" height="160" rx="16" fill={WOOD} /><rect x="34" y="38" width="132" height="124" rx="6" fill={CREAM} /><path d="M34 64h132M34 100h132M34 136h132" strokeWidth="6" /><g strokeWidth="6"><circle cx="54" cy="64" r="14" fill={RED} />{[54, 84].map(x => <circle key={x} cx={x} cy="100" r="14" fill={BLUE} />)}{[54, 84, 114, 144].map(x => <circle key={x} cx={x} cy="136" r="14" fill={GREEN} />)}</g></>,
-  // A football.
-  'sport-quiz': <><circle cx="100" cy="100" r="86" fill="#fff" /><path d="M100 64l36 26-14 42H78L64 90z" fill={INK} /><path d="M100 64V32M136 90l32-10M122 132l20 28M78 132l-20 28M64 90L32 80" /><path d="M76 18l24 15 24-15M176 60l-8 21 16 22M158 160l-19-2-10 24M42 160l19-2 10 24M24 60l8 21-16 22" fill={INK} /></>,
   // Yes and no.
   'true-false': <><path d="M62 104v82M138 118v68" strokeWidth="20" /><path d="M62 104v82M138 118v68" stroke={WOOD} strokeWidth="6" /><circle cx="138" cy="104" r="50" fill={RED} /><path d="M120 86l36 36M156 86l-36 36" strokeWidth="14" stroke="#fff" /><circle cx="62" cy="66" r="52" fill={GREEN} /><path d="M40 68l16 17 28-34" strokeWidth="14" stroke="#fff" /></>,
   // Three cups and a ball.
@@ -120,8 +116,6 @@ export const OBJECTS: Record<string, ReactNode> = {
   'who-of-us': <><path d="M50 188l-12-52V26q0-18 19-18t19 18v66q4-14 20-14 15 0 18 14 5-12 19-12 14 0 17 14 5-9 17-9 15 0 15 18v35q0 32-22 50z" fill={YELLOW} /><path d="M76 92v22M114 92v22M150 94v20" strokeWidth="7" /><path d="M38 128q30-10 58 8 20 14 2 26-16 6-34-8" fill={YELLOW} /></>,
   // A quotation.
   'who-said-it': <><path d="M34 22h132q22 0 22 22v78q0 22-22 22H98l-44 42v-42H34q-22 0-22-22V44q0-22 22-22z" fill="#fff" /><g fill={ORANGE} strokeWidth="6"><path d="M88 58v34q0 24-28 28v-16q10-4 10-14H50V58zM150 58v34q0 24-28 28v-16q10-4 10-14h-20V58z" /></g></>,
-  // A record coming out of its sleeve.
-  'who-sings': <><circle cx="116" cy="100" r="76" fill={INK} /><circle cx="116" cy="100" r="58" stroke="#6b6272" strokeWidth="4" /><circle cx="116" cy="100" r="44" stroke="#6b6272" strokeWidth="4" /><circle cx="116" cy="100" r="28" fill={RED} /><circle cx="116" cy="100" r="6" fill="#fff" stroke="none" /><path d="M12 24h84q-24 76 0 152H12z" fill={YELLOW} /><path d="M56 62v58" strokeWidth="9" /><circle cx="46" cy="122" r="13" fill={INK} strokeWidth="4" /><path d="M56 62q20 6 18 26" strokeWidth="9" /></>,
   // A letter without a sender.
   'whose-answer': <><path d="M44 14h112v110H44z" fill="#fff" /><T x={100} y={84} size={76} fill={RED}>?</T><path d="M14 78l86 60 86-60v108H14z" fill={CREAM} /><path d="M14 186l64-62M186 186l-64-62" /></>,
   // A signpost.

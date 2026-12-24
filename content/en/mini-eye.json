@@ -1,0 +1,105 @@
+{
+  "roundType": "mini",
+  "id": "mini-eye",
+  "mode": "solo",
+  "title": "Sharp eyes",
+  "intro": "Numbers, colours and aiming: look first, then hurry.",
+  "howTo": [
+    "Read on your phone what to do.",
+    "Watch the countdown, everybody starts together.",
+    "The best result scores the most."
+  ],
+  "bestMin": 3,
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "mn-019",
+      "prompt": "In Order, Please",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "numbers",
+      "seconds": 15
+    },
+    {
+      "id": "mn-020",
+      "prompt": "Speed Counting",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "numbers",
+      "seconds": 20
+    },
+    {
+      "id": "mn-021",
+      "prompt": "Odd One Out",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "odd",
+      "seconds": 15
+    },
+    {
+      "id": "mn-022",
+      "prompt": "Black Sheep",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "odd",
+      "seconds": 20
+    },
+    {
+      "id": "mn-023",
+      "prompt": "Lying Colours",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "colors",
+      "seconds": 15
+    },
+    {
+      "id": "mn-024",
+      "prompt": "Do Not Trust Words",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "colors",
+      "seconds": 20
+    },
+    {
+      "id": "mn-025",
+      "prompt": "Bullseye",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "aim",
+      "seconds": 15
+    },
+    {
+      "id": "mn-026",
+      "prompt": "Golden Middle",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "aim",
+      "seconds": 20
+    }
+  ]
+}

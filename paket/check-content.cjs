@@ -3,7 +3,7 @@
 // never content/maknuto/. Facts are not checked here.
 const fs = require('fs');
 const errors = [], warnings = [];
-const SMALL_ON_PURPOSE = ['memory', 'path', 'mini']; // the server builds these puzzles itself, the file only sets sizes
+const SMALL_ON_PURPOSE = ['memory', 'path', 'mini', 'mini-eye', 'mini-motion']; // the server builds these puzzles itself, the file only sets sizes
 const YEAR = new Date().getFullYear();
 
 const load = dir => fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(f => {
@@ -49,7 +49,7 @@ function checkLanguage(dir, games) {
       if (ids.has(q.id) && ids.get(q.id) !== file) errors.push(`${where}: id is also used in ${ids.get(q.id)}`);
       ids.set(q.id, file);
       if (def.roundType === 'mini') {
-        if (!['tap', 'catch', 'timing', 'reaction', 'shake', 'still', 'tilt'].includes(q.kind)) errors.push(`${where}: unknown "kind" ${q.kind}`);
+        if (!['tap', 'catch', 'timing', 'reaction', 'arrows', 'numbers', 'odd', 'colors', 'aim', 'shake', 'still', 'tilt', 'lights', 'collect'].includes(q.kind)) errors.push(`${where}: unknown "kind" ${q.kind}`);
         if (!(typeof q.seconds === 'number' && q.seconds >= 5 && q.seconds <= 30)) errors.push(`${where}: "seconds" must be 5 to 30`);
         if ('target' in q && !(typeof q.target === 'number' && q.target > 0)) errors.push(`${where}: "target" must be a positive number`);
       }

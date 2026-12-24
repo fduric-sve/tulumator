@@ -2,11 +2,11 @@
   "roundType": "mini",
   "id": "mini",
   "mode": "solo",
-  "title": "Mini-games",
-  "intro": "Short reflex games on your phones: the best result takes the points.",
+  "title": "Fast fingers",
+  "intro": "Who taps, catches and reacts the fastest? The best result takes the points.",
   "howTo": [
-    "Watch the countdown on the TV.",
-    "Play on your phone: tap, time it or move the phone.",
+    "Read on your phone what to do.",
+    "Watch the countdown, everybody starts together.",
     "The best result scores the most."
   ],
   "bestMin": 3,
@@ -128,69 +128,25 @@
       "seconds": 10
     },
     {
-      "id": "mn-011",
-      "prompt": "Shaker",
+      "id": "mn-017",
+      "prompt": "Arrows",
       "image": null,
       "answer": null,
       "accepted": null,
       "options": null,
       "funFact": null,
-      "kind": "shake",
-      "seconds": 8
-    },
-    {
-      "id": "mn-012",
-      "prompt": "Earthquake",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "kind": "shake",
-      "seconds": 5
-    },
-    {
-      "id": "mn-013",
-      "prompt": "Statue",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "kind": "still",
-      "seconds": 10
-    },
-    {
-      "id": "mn-014",
-      "prompt": "Steady Hand",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "kind": "still",
+      "kind": "arrows",
       "seconds": 15
     },
     {
-      "id": "mn-015",
-      "prompt": "Balance",
+      "id": "mn-018",
+      "prompt": "Wrong Way!",
       "image": null,
       "answer": null,
       "accepted": null,
       "options": null,
       "funFact": null,
-      "kind": "tilt",
-      "seconds": 12
-    },
-    {
-      "id": "mn-016",
-      "prompt": "On the Edge",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "kind": "tilt",
+      "kind": "arrows",
       "seconds": 20
     }
   ]

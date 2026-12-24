@@ -1,0 +1,127 @@
+{
+  "roundType": "mini",
+  "id": "mini-motion",
+  "mode": "solo",
+  "title": "On the move",
+  "intro": "Shake, tilt and freeze: you play with the whole phone.",
+  "howTo": [
+    "Everybody turns on the motion games on their phone.",
+    "Hold the phone tight and read what to do.",
+    "The best result scores the most."
+  ],
+  "bestMin": 3,
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "mn-011",
+      "prompt": "Shaker",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "shake",
+      "seconds": 8
+    },
+    {
+      "id": "mn-012",
+      "prompt": "Earthquake",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "shake",
+      "seconds": 5
+    },
+    {
+      "id": "mn-013",
+      "prompt": "Statue",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "still",
+      "seconds": 10
+    },
+    {
+      "id": "mn-014",
+      "prompt": "Steady Hand",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "still",
+      "seconds": 15
+    },
+    {
+      "id": "mn-015",
+      "prompt": "Balance",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tilt",
+      "seconds": 12
+    },
+    {
+      "id": "mn-016",
+      "prompt": "On the Edge",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tilt",
+      "seconds": 20
+    },
+    {
+      "id": "mn-027",
+      "prompt": "Traffic Light",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "lights",
+      "seconds": 15
+    },
+    {
+      "id": "mn-028",
+      "prompt": "Green Wave",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "lights",
+      "seconds": 20
+    },
+    {
+      "id": "mn-029",
+      "prompt": "Coin Hunt",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "collect",
+      "seconds": 15
+    },
+    {
+      "id": "mn-030",
+      "prompt": "Scrooge",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "collect",
+      "seconds": 25
+    }
+  ]
+}

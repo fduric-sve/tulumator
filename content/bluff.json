@@ -2,7 +2,6 @@
   "roundType": "bluff",
   "id": "bluff",
   "mode": "solo",
-  "category": "Opće znanje",
   "title": "Blef",
   "intro": "Napiši lažan odgovor koji zvuči istinito, pa među svima pronađi pravi.",
   "howTo": [

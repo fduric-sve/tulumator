@@ -1,5 +1,5 @@
 import type { HubConnection } from '@microsoft/signalr'
-import { Fragment, useEffect, useState, type FormEvent, type ReactNode } from 'react'
+import { Fragment, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { Face, Mark, tint } from './art'
 import { GUESTS } from './objects'
 import { store, useAutoLeft, useHold, useHub, useRemaining } from './hub'
@@ -131,6 +131,7 @@ function Room({ code }: { code: string }) {
   const step = `${snap?.round?.index}-${snap?.round?.questionIndex}-${snap?.phase}`
   const asked = !!snap?.input && !snap.input.passive && !!snap.players.find(p => p.id === snap.meId)?.waiting
   const [flash, setFlash] = useState(0)
+  const drafted = useRef<{ step: string; value: unknown } | null>(null)
   useEffect(() => {
     if (!asked || !snap?.players.some(p => p.id !== snap.meId && p.connected && !p.waiting)) return
     navigator.vibrate?.([120, 60, 120])
@@ -191,6 +192,10 @@ function Room({ code }: { code: string }) {
     )
   }
 
+  // The last thing sent in this step: an answer that is taken back is there to be corrected, not written again.
+  const now = `${snap.round?.index}-${snap.round?.questionIndex}-${snap.phase}`
+  if (snap.sent != null) drafted.current = { step: now, value: snap.sent }
+  const draft = drafted.current?.step === now ? drafted.current.value : undefined
   const send = (method: string, ...args: unknown[]) => void conn!.invoke(method, ...args).catch(console.error)
   // A photo is too big for the hub: it goes up over HTTP, with the player's token to say whose it is.
   const photo = async (jpeg: Blob): Promise<SubmitResult> => {
@@ -232,6 +237,7 @@ function Room({ code }: { code: string }) {
           photo,
           (value, done) => void conn!.send('Progress', value, done).catch(console.error),
           held,
+          draft,
         )}
         {snap.shop && Object.keys(snap.shop).length > 0 && (
           <div className="shop">
@@ -279,6 +285,7 @@ function screen(
   photo: (jpeg: Blob) => Promise<SubmitResult>,
   progress: (value: number, done: boolean) => void,
   held: boolean,
+  draft: unknown,
 ): ReactNode {
   const { round, reveal, input, twist, goal } = snap
   const twisted = twist && <p className="hint">Preokret: {twist.title}</p>
@@ -288,14 +295,20 @@ function screen(
   // Something to do: show the input and nothing else.
   const Input = input && inputs[input.type]
   // After a tap on big buttons the choice stays on screen, lit, instead of being replaced by a message.
+  const withdraw = snap.canWithdraw && (
+    <button className="big quiet" onClick={() => send('Withdraw')}>
+      Povuci odgovor
+    </button>
+  )
   const kept = me.answered && (input?.type === 'choice' || input?.type === 'vote')
   if (input && Input && (!me.answered || kept)) {
     return (
       <div className={`asking ${kept ? 'kept' : ''}`}>
-        <div className="label">{kept ? 'Odgovor zaprimljen. Čekamo ostale…' : (input.label ?? (round?.tiebreak ? 'Razigravanje' : round ? `Pitanje ${round.questionIndex + 1}/${round.questionCount}` : ''))}</div>
+        <div className="label">{kept ? 'Odgovor zaprimljen. Čekamo ostale…' : input.type === 'mini' && input.passive ? 'Pripremi se' : (input.label ?? (round?.tiebreak ? 'Razigravanje' : round ? `Pitanje ${round.questionIndex + 1}/${round.questionCount}` : ''))}</div>
         {snap.deadline != null && <TimeBar snap={snap} />}
         {/* Keyed per question and step so local input state never leaks into the next one. */}
-        <Input key={`${round?.index}-${round?.questionIndex}-${snap.phase}`} spec={input} submit={submit} stroke={stroke} photo={photo} progress={progress} clock={snap} sent={snap.sent} />
+        <Input key={`${round?.index}-${round?.questionIndex}-${snap.phase}`} spec={input} submit={submit} stroke={stroke} photo={photo} progress={progress} clock={snap} sent={snap.sent} draft={draft} />
+        {kept && withdraw}
         {snap.jokers && !input.passive && !kept && input.type !== 'mini' && <JokerBar snap={snap} send={send} />}
         {!input.passive && input.type !== 'mini' && <Bets snap={snap} send={send} />}
       </div>
@@ -378,7 +391,12 @@ function screen(
   }
   if (me.answered) {
     const own = typeof snap.sent === 'string' || typeof snap.sent === 'number' ? `Tvoj odgovor: ${snap.sent}` : 'Čekamo ostale…'
-    return <Status title="Odgovor zaprimljen" text={own} />
+    return (
+      <>
+        <Status title="Odgovor zaprimljen" text={own} />
+        {withdraw}
+      </>
+    )
   }
   return <Status title={round?.tiebreak ? 'Razigravanje: gledaj TV' : 'Gledaj TV'} />
 }

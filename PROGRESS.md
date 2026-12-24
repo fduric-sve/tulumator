@@ -38,6 +38,14 @@ Nije provjereno: pravi TV i mobiteli, engleski, ostale igre. Paket u `dist/` je 
 - **Ispravak:** ako je u Najboljem crtežu nekome ispao mobitel, crtanje bi svima završilo nakon pet sekundi. Sad traje do kraja.
 - **Bilo koja mreža:** `Tulumator.exe` sam otvori internetsku adresu preko `cloudflared` (`server/Tunnel.cs`), a bez interneta
   ostaje na Wi-Fi-ju.
+
+## Nakon prve probe (24. 12. 2026.)
+
+- **Manje igara, manje polica:** 51 → 46 igara u izborniku i 11 → 8 polica (popis spojenih i maknutih je u README-u).
+- **Mini-igre** imaju svoju policu i sedam novih vrsta: strelice, brojevi redom, uljez, lažljive boje, nišan, semafor i novčići.
+- **Više vremena za čitanje:** 10 s prije igara na pokret, 7 s prije novih; uputa je velika na mobitelu i TV-u.
+- **Povuci odgovor** i **drugačiji redoslijed odgovora** na svakom mobitelu. QR kod je proziran.
+- Nije isprobano na pravim mobitelima: osjetljivost semafora i novčića je procijenjena, potez prstom provjeren samo mišem.
 - **Pitanja:** 485 novih, na hrvatskom i engleskom, među njima cijela 2026. (SP, Eurovizija, Oscari, Artemis II) i novogodišnji
   običaji. Izvori i postupak: `provjera/nova-pitanja.md`.
 

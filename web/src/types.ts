@@ -220,6 +220,8 @@ export type Snapshot = {
   input: InputSpec | null
   /** What this player sent in the current step (phone only). */
   sent?: unknown
+  /** Whether that answer can still be taken back (phone only). */
+  canWithdraw?: boolean
   reveal: { title: string; text: string | null; tone: string | null } | null
   jokers: Record<string, 'ready' | 'active' | 'used' | 'unavailable'> | null
   /** Used-up superpowers this player may buy back right now, with their prices (phone only). */
@@ -269,4 +271,3 @@ export const REACTIONS = ['😂', '👏', '😱', '🔥', '💩', '❤️']
 
 export type SubmitResult = { ok: boolean; error?: string | null }
 
-export const LETTERS = 'ABCDEFGHIJ' // a bluff with eight players has nine entries

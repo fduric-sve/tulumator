@@ -32,7 +32,7 @@ public class QuizRound(string id, bool requireOptions = false) : IRoundType
     public virtual IReadOnlyList<Step> Steps(QuestionContext ctx) => [new Step(Question, ctx.Round.TimeLimitSeconds)];
 
     public InputSpec Input(QuestionContext ctx, Player player) =>
-        ctx.Question.Options is { } options ? new InputSpec("choice") { Options = options } : new InputSpec("text");
+        ctx.Question.Options is { } options ? new InputSpec("choice") { Options = options, Seed = ctx.SeedFor(player) } : new InputSpec("text");
 
     public string? Reject(QuestionContext ctx, Player player, JsonElement value)
     {

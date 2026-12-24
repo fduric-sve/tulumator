@@ -197,6 +197,7 @@ public class DrawRound : IRoundType
     const string Drawing = "Drawing";
 
     public string Id => "draw";
+    public bool Final => true;
     public string? OwnForm => "word";
     public int MinPlayers => 2;
 
@@ -323,7 +324,7 @@ public class OrderRound : IRoundType
     public InputSpec? Input(QuestionContext ctx, Player player)
     {
         var items = Items(ctx.Question);
-        return new InputSpec("order") { Options = [.. Shuffled(ctx).Select(i => items[i])], Label = "Dodiruj redom, od prvog do zadnjeg" };
+        return new InputSpec("order") { Options = [.. Shuffled(ctx).Select(i => items[i])], Label = "Dodiruj redom, od prvog do zadnjeg", Seed = ctx.SeedFor(player) };
     }
 
     public string? Reject(QuestionContext ctx, Player player, JsonElement value) =>

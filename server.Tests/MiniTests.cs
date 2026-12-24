@@ -124,7 +124,7 @@ public class MiniTests
     [Fact]
     public void Games_that_need_motion_sensors_wait_for_every_phone_to_have_them()
     {
-        var (without, p) = Play(Mini, [M("shake", seconds: 8)]);
+        var (without, p) = Play(Mini, [M("shake", seconds: 8), M("tap")]);
         Assert.Equal("tap", Input(without, p[0], 1).GetProperty("Kind").GetString()); // played as tapping instead, for the same time
         without.Tick(At(4));
         Assert.Equal(At(12), without.Deadline);
@@ -144,8 +144,12 @@ public class MiniTests
             Assert.True(all.SetSensors(player, true));
             Assert.False(all.SetSensors(player, true)); // not news
         }
+        all.SetSensors(all.Players[1], false);
+        Assert.False(all.Start(At(0))); // nothing but motion games, and one phone cannot play them
+        all.SetSensors(all.Players[1], true);
         Assert.True(all.Start(At(0)) && all.Next(At(0)));
         Assert.Equal("shake", Input(all, all.Players[0], 1).GetProperty("Kind").GetString());
+        Assert.Equal(At(10), all.Deadline); // longer to read what to do, with the phone still to be picked up
     }
 
     [Fact]

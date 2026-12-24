@@ -1,0 +1,105 @@
+{
+  "roundType": "mini",
+  "id": "mini-eye",
+  "mode": "solo",
+  "title": "Oštro oko",
+  "intro": "Brojevi, boje i nišanjenje: treba gledati, a ne samo žuriti.",
+  "howTo": [
+    "Pročitaj na mobitelu što treba raditi.",
+    "Prati odbrojavanje, svi kreću zajedno.",
+    "Najbolji rezultat nosi najviše bodova."
+  ],
+  "bestMin": 3,
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "mn-019",
+      "prompt": "Redom, molim",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "numbers",
+      "seconds": 15
+    },
+    {
+      "id": "mn-020",
+      "prompt": "Brojanje na brzinu",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "numbers",
+      "seconds": 20
+    },
+    {
+      "id": "mn-021",
+      "prompt": "Uljez",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "odd",
+      "seconds": 15
+    },
+    {
+      "id": "mn-022",
+      "prompt": "Crna ovca",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "odd",
+      "seconds": 20
+    },
+    {
+      "id": "mn-023",
+      "prompt": "Lažljive boje",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "colors",
+      "seconds": 15
+    },
+    {
+      "id": "mn-024",
+      "prompt": "Ne vjeruj riječima",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "colors",
+      "seconds": 20
+    },
+    {
+      "id": "mn-025",
+      "prompt": "Nišan",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "aim",
+      "seconds": 15
+    },
+    {
+      "id": "mn-026",
+      "prompt": "Zlatna sredina",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "aim",
+      "seconds": 20
+    }
+  ]
+}

@@ -74,6 +74,9 @@ public interface IRoundType
     /// </summary>
     string? OwnForm => null;
 
+    /// <summary>Whether an accepted answer stands: it is known to be right, or it was measured. Otherwise a player may take it back while the step runs.</summary>
+    bool Final => false;
+
     /// <summary>What a typical good answer pays per player and question, for the team goal.</summary>
     int Par => 400;
 }
@@ -145,7 +148,7 @@ public record InputSpec(string Type)
     [JsonIgnore(Condition = IfSet)] public string? Text { get; init; }
     /// <summary>What this player has already entered, for inputs that take several answers.</summary>
     [JsonIgnore(Condition = IfSet)] public IReadOnlyList<string>? Entries { get; init; }
-    /// <summary>A mini-game ("mini" input): which one, its target in seconds (timing), the delay in ms before the signal (reaction), and a seed so every phone makes the same targets.</summary>
+    /// <summary>A mini-game ("mini" input): which one, its target in seconds (timing), the delay in ms before the signal (reaction), and a seed so every phone makes the same targets. With Options, Seed is the player's own and says in which order they stand on the phone (answers still go by index).</summary>
     [JsonIgnore(Condition = IfSet)] public string? Kind { get; init; }
     [JsonIgnore(Condition = IfSet)] public double? Target { get; init; }
     [JsonIgnore(Condition = IfSet)] public int? Delay { get; init; }
@@ -242,6 +245,8 @@ public class QuestionContext
     public Player? Player(string id) => Players.FirstOrDefault(p => p.Id == id);
     public string Name(string id) => Player(id)?.Name ?? "?";
     public Random Rng(int salt = 0) => new(Seed + salt);
+    /// <summary>Which order of the answers this player's phone shows. Neighbouring numbers are different orders (see useOrder on the phone), so players do not share one.</summary>
+    public int SeedFor(Player player) => (Seed & 0xffff) + Players.TakeWhile(p => p != player).Count();
     public List<T> Shuffle<T>(IEnumerable<T> items, int salt = 0)
     {
         var rng = Rng(salt);

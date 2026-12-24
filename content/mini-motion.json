@@ -1,0 +1,127 @@
+{
+  "roundType": "mini",
+  "id": "mini-motion",
+  "mode": "solo",
+  "title": "Na pokret",
+  "intro": "Tresi, naginji i miruj: igra se cijelim mobitelom.",
+  "howTo": [
+    "Svi na mobitelu uključe igre na pokret.",
+    "Čvrsto drži mobitel i pročitaj što treba raditi.",
+    "Najbolji rezultat nosi najviše bodova."
+  ],
+  "bestMin": 3,
+  "timeLimitSeconds": 15,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "mn-011",
+      "prompt": "Šejker",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "shake",
+      "seconds": 8
+    },
+    {
+      "id": "mn-012",
+      "prompt": "Potres",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "shake",
+      "seconds": 5
+    },
+    {
+      "id": "mn-013",
+      "prompt": "Kip",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "still",
+      "seconds": 10
+    },
+    {
+      "id": "mn-014",
+      "prompt": "Mirna ruka",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "still",
+      "seconds": 15
+    },
+    {
+      "id": "mn-015",
+      "prompt": "Ravnoteža",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tilt",
+      "seconds": 12
+    },
+    {
+      "id": "mn-016",
+      "prompt": "Na rubu",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "tilt",
+      "seconds": 20
+    },
+    {
+      "id": "mn-027",
+      "prompt": "Semafor",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "lights",
+      "seconds": 15
+    },
+    {
+      "id": "mn-028",
+      "prompt": "Zeleni val",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "lights",
+      "seconds": 20
+    },
+    {
+      "id": "mn-029",
+      "prompt": "Lov na novčiće",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "collect",
+      "seconds": 15
+    },
+    {
+      "id": "mn-030",
+      "prompt": "Škrtac",
+      "image": null,
+      "answer": null,
+      "accepted": null,
+      "options": null,
+      "funFact": null,
+      "kind": "collect",
+      "seconds": 25
+    }
+  ]
+}

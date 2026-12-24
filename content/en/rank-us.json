@@ -2,6 +2,7 @@
   "roundType": "rank",
   "id": "rank-us",
   "mode": "solo",
+  "category": "The gang",
   "title": "Rank the Gang",
   "intro": "Everyone ranks the gang. You score points for every place where you agree with the majority.",
   "howTo": [

@@ -47,7 +47,7 @@ public class BluffRound : IRoundType
     public InputSpec? Input(QuestionContext ctx, Player player) => ctx.Step switch
     {
         Collect => new InputSpec("text") { Label = "Napiši uvjerljivu laž" },
-        Vote => new InputSpec("vote") { Options = [.. BallotFor(ctx, player.Id).Select(e => e.Text)], Label = "Što je istina?" },
+        Vote => new InputSpec("vote") { Options = [.. BallotFor(ctx, player.Id).Select(e => e.Text)], Label = "Što je istina?", Seed = ctx.SeedFor(player) },
         _ => null,
     };
 
@@ -267,7 +267,7 @@ public class CaptionRound : IRoundType
     {
         if (ctx.Step == Collect) return new InputSpec("text") { Label = "Napiši natpis" };
         if (ctx.Step != Vote || ChoicesFor(ctx, player.Id) is not { Count: > 0 } choices) return null;
-        return new InputSpec("vote") { Options = [.. choices.Select(a => Text(ctx, a))], Label = "Koji je najbolji?" };
+        return new InputSpec("vote") { Options = [.. choices.Select(a => Text(ctx, a))], Label = "Koji je najbolji?", Seed = ctx.SeedFor(player) };
     }
 
     public string? Reject(QuestionContext ctx, Player player, JsonElement value)

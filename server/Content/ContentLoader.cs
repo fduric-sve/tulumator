@@ -25,8 +25,12 @@ public record RoundDef(
     [JsonIgnore] public bool IsPairs => Mode == "pairs";
     /// <summary>The quick-fire game that closes every party; it is not in the menu.</summary>
     [JsonIgnore] public bool IsFinale => Mode == "finale";
-    /// <summary>The shelf of the main menu this game sits on: its quiz category, or one of the two party shelves.</summary>
-    [JsonIgnore] public string Group => IsFinale ? "Finale" : IsPairs ? "U parovima" : !IsQuiz ? "Party igre" : CategoryName;
+    /// <summary>Games of skill played on the phone share a shelf, whichever mechanic they use.</summary>
+    [JsonIgnore] public bool IsMini => RoundType is "mini" or "memory" or "path";
+    /// <summary>The shelf of the main menu this game sits on: its category, or "Party igre" for a party game without one.</summary>
+    [JsonIgnore] public string Group => IsFinale ? "Finale" : IsPairs ? "U parovima" : IsMini ? "Mini-igre" : IsQuiz ? CategoryName : Category ?? "Party igre";
+    /// <summary>Where that shelf stands: party games, games about the company, mini-games, pairs, then the quiz categories.</summary>
+    [JsonIgnore] public int ShelfOrder => IsPairs ? 3 : IsMini ? 2 : IsQuiz ? 4 : Category == null ? 0 : 1;
 
     /// <summary>The rules in one to four short lines, shown with the intro.</summary>
     public List<string>? HowTo { get; init; }

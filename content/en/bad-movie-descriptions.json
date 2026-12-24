@@ -1,7 +1,7 @@
 {
   "roundType": "text-guess",
   "id": "bad-movie-descriptions",
-  "category": "Film & TV",
+  "category": "Film & music",
   "title": "Badly Described Film",
   "intro": "Guess the film from the worst possible description.",
   "howTo": [

@@ -25,31 +25,26 @@ const ART: Record<string, [color: string, mark: ReactNode]> = {
   'mode-options': ['#3b3350', <>{[0, 45, 90, 135, 180, 225, 270, 315].map(a => <rect key={a} x="19.5" y="2" width="9" height="11" rx="2.5" fill="currentColor" transform={`rotate(${a} 24 24)`} />)}<circle cx="24" cy="24" r="11.5" fill="none" stroke="currentColor" strokeWidth="8" /></>],
   mime: ['#2643e9', <path d="M24 3l5 14 15-3-10 11 10 11-15-3-5 14-5-14-15 3 10-11L4 14l15 3z" fill="currentColor" />],
 
-  // The two party shelves, for the rail of shelves in the menu.
+  // The shelves, for the rail in the menu.
   'Party igre': ['#e0218a', <path d="M24 3l5 14 15-3-10 11 10 11-15-3-5 14-5-14-15 3 10-11L4 14l15 3z" fill="currentColor" />],
   'U parovima': ['#0a8fd6', <><circle cx="15" cy="15" r="9" fill="currentColor" /><circle cx="33" cy="15" r="9" fill="currentColor" /><path d="M2 44c0-22 26-22 26 0zM20 44c0-22 26-22 26 0z" fill="currentColor" /></>],
+  Ekipa: ['#0e9488', <><circle cx="24" cy="12" r="9" fill="currentColor" /><circle cx="11" cy="34" r="9" fill="currentColor" /><circle cx="37" cy="34" r="9" fill="currentColor" /></>],
+  // A bolt.
+  'Mini-igre': ['#7a3ff2', <path d="M28 3L8 28h13l-3 17 22-27H27z" fill="currentColor" />],
   'Opće znanje': ['#e5322d', <><path d="M16 17c0-11 16-11 16 0 0 7-8 6-8 14" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" /><circle cx="24" cy="41" r="4" fill="currentColor" /></>],
   Geografija: ['#1f9d5f', <><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" strokeWidth="5" /><path d="M5 24h38M24 5c-9 10-9 28 0 38M24 5c9 10 9 28 0 38" fill="none" stroke="currentColor" strokeWidth="4" /></>],
-  Povijest: ['#ffc21a', <path d="M10 5h28M10 43h28M13 5c0 12 9 13 11 19-2 6-11 7-11 19M35 5c0 12-9 13-11 19 2 6 11 7 11 19" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />],
-  'Film i serije': ['#e8590c', <><path d="M5 20h38v22H5z" fill="currentColor" /><path d="M5 15L41 5l2 8L7 23z" fill="currentColor" /></>],
-  Glazba: ['#e0218a', <><path d="M18 36V8l22-4v28" fill="none" stroke="currentColor" strokeWidth="5" strokeLinejoin="round" /><circle cx="12" cy="36" r="7" fill="currentColor" /><circle cx="34" cy="32" r="7" fill="currentColor" /></>],
-  'Znanost i priroda': ['#0e9488', <><path d="M19 5h10M21 5v13L8 40c-1 2 0 4 3 4h26c3 0 4-2 3-4L27 18V5" fill="none" stroke="currentColor" strokeWidth="5" strokeLinejoin="round" /><path d="M13 34h22l4 8H9z" fill="currentColor" /></>],
-  Sport: ['#0a8fd6', <><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" strokeWidth="5" /><path d="M24 14l10 7-4 12H18l-4-12z" fill="currentColor" /></>],
+  'Film i glazba': ['#e8590c', <><path d="M5 20h38v22H5z" fill="currentColor" /><path d="M5 15L41 5l2 8L7 23z" fill="currentColor" /></>],
   Slike: ['#7a3ff2', <><rect x="5" y="8" width="38" height="32" rx="3" fill="none" stroke="currentColor" strokeWidth="5" /><path d="M9 36l11-13 8 9 5-5 7 9z" fill="currentColor" /><circle cx="33" cy="17" r="4" fill="currentColor" /></>],
   // A light bulb.
-  Logika: ['#00a36c', <><path d="M24 4a14 14 0 0 0-8 25v6h16v-6a14 14 0 0 0-8-25z" fill="currentColor" /><path d="M17 41h14" stroke="currentColor" strokeWidth="5" strokeLinecap="round" /></>],
-  'Internet i riječi': ['#2643e9', <path d="M9 5l28 20-13 2 8 15-6 3-8-15-9 9z" fill="currentColor" />],
+  'Logika i riječi': ['#00a36c', <><path d="M24 4a14 14 0 0 0-8 25v6h16v-6a14 14 0 0 0-8-25z" fill="currentColor" /><path d="M17 41h14" stroke="currentColor" strokeWidth="5" strokeLinecap="round" /></>],
 }
 
 // The quiz games' own marks, so that no two tiles in the menu carry the same one. A game that is not listed here
 // (one added later) carries the mark of its category.
 const MARKS: Record<string, ReactNode> = {
   'classic-quiz': ART['Opće znanje'][1],
-  'history-quiz': ART['Povijest'][1],
-  'bad-movie-descriptions': ART['Film i serije'][1],
-  'music-quiz': ART['Glazba'][1],
-  'science-quiz': ART['Znanost i priroda'][1],
-  'sport-quiz': ART['Sport'][1],
+  'bad-movie-descriptions': ART['Film i glazba'][1],
+  'music-quiz': <><path d="M18 36V8l22-4v28" fill="none" stroke="currentColor" strokeWidth="5" strokeLinejoin="round" /><circle cx="12" cy="36" r="7" fill="currentColor" /><circle cx="34" cy="32" r="7" fill="currentColor" /></>,
   'reveal-image': ART['Slike'][1],
   'map-world': ART['Geografija'][1],
   flags: <><path d="M9 4v42" stroke="currentColor" strokeWidth="5" strokeLinecap="round" /><path d="M11 7h30l-8 10 8 10H11z" fill="currentColor" /></>,
@@ -118,8 +113,6 @@ const MARKS: Record<string, ReactNode> = {
   letter: <><rect x="6" y="5" width="36" height="38" rx="6" fill="none" stroke="currentColor" strokeWidth="5" /><path d="M16 35l8-22 8 22M19 28h10" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /></>,
   // One line through the dots.
   path: <><path d="M9 9h30v15H9v15h30" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" /><circle cx="9" cy="9" r="6" fill="currentColor" /><circle cx="39" cy="39" r="6" fill="currentColor" /></>,
-  // Steps that grow.
-  sequence: <><circle cx="8" cy="36" r="4" fill="currentColor" /><circle cx="19" cy="30" r="5" fill="currentColor" /><circle cx="32" cy="21" r="7" fill="currentColor" /><path d="M41 4v10M36 9h10" stroke="currentColor" strokeWidth="4" strokeLinecap="round" /></>,
   // Plus, minus, times, equals.
   'quick-math': <path d="M5 13h14M12 6v14M29 13h14M7 29l10 10M17 29L7 39M29 30h14M29 38h14" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />,
   // Letters swapping places.
@@ -139,7 +132,6 @@ const MARKS: Record<string, ReactNode> = {
   mini: <path d="M24 3l6.5 13.5 14.5 2-10.5 10.3L37 43.5l-13-7-13 7 2.5-14.7L3 18.5l14.5-2z" fill="currentColor" />,
   // A camera.
   photo: <><path d="M4 14h9l4-6h14l4 6h9v27H4z" fill="currentColor" /><circle cx="24" cy="27" r="8" fill="var(--c)" /></>,
-  'who-sings': <><rect x="16" y="3" width="16" height="25" rx="8" fill="currentColor" /><path d="M9 22a15 15 0 0 0 30 0M24 37v8M15 45h18" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" /></>,
 }
 
 /** Which mark a game carries: its own, or its category's. */
@@ -160,14 +152,13 @@ const GAMES = [
   'would-you-rather', 'never-have-i', 'wavelength', 'codes',
   'draw-best', 'rank-us', 'finale',
   'clues', 'words', 'memory', 'letter', 'path', 'sequence', 'quick-math', 'anagram', 'did-i-win', 'worst-guess', 'order',
-  'photo', 'mini',
+  'photo', 'mini', 'mini-eye', 'mini-motion',
 ]
 const PALETTE = ['#e5322d', '#7a3ff2', '#0a8fd6', '#e8590c', '#00a36c', '#e0218a', '#ffc21a', '#2643e9', '#0e9488', '#8b5a2b', '#ff3d5a', '#3b3350']
 const LIGHT = ['#ffc21a'] // light enough that what sits on it is ink rather than white
 
 const SHELVES: Record<string, string> = {
-  'General knowledge': 'Opće znanje', Geography: 'Geografija', History: 'Povijest', 'Film & TV': 'Film i serije', Music: 'Glazba',
-  'Science & nature': 'Znanost i priroda', Pictures: 'Slike', Logic: 'Logika', 'Internet & words': 'Internet i riječi',
+  'General knowledge': 'Opće znanje', Geography: 'Geografija', 'Film & music': 'Film i glazba', 'Logic & words': 'Logika i riječi', 'The gang': 'Ekipa',
 }
 
 /** A game's colour, whether ink goes on it, and its mark. */

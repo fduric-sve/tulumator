@@ -1031,7 +1031,7 @@ function Reactions({ conn }: { conn: HubConnection | null }) {
 function Qr({ url, alt }: { url: string; alt?: string }) {
   const [src, setSrc] = useState('')
   useEffect(() => {
-    QRCode.toDataURL(url, { margin: 1, width: 720 }).then(setSrc)
+    QRCode.toDataURL(url, { margin: 1, width: 720, color: { light: '#0000' } }).then(setSrc)
   }, [url])
   return src ? <img className="qr" src={src} alt={alt ?? `QR kod za ${url}`} /> : <div className="qr" />
 }

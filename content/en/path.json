@@ -1,7 +1,6 @@
 {
   "roundType": "path",
   "id": "path",
-  "category": "Logic",
   "title": "Connect the Path",
   "intro": "Connect the numbers in order, from 1 to the last, with a single line that passes through every square.",
   "howTo": [

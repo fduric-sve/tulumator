@@ -1,7 +1,7 @@
 {
   "roundType": "text-guess",
   "id": "censored-wikipedia",
-  "category": "Internet i riječi",
+  "category": "Logika i riječi",
   "title": "Cenzurirana Wikipedia",
   "intro": "Uvod članka sa zacrnjenim riječima. O čemu je članak?",
   "howTo": [

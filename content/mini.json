@@ -2,11 +2,11 @@
   "roundType": "mini",
   "id": "mini",
   "mode": "solo",
-  "title": "Mini-igre",
-  "intro": "Kratke igre refleksa na mobitelima: najbolji rezultat nosi bodove.",
+  "title": "Brzi prsti",
+  "intro": "Tko brže dodiruje, hvata i reagira? Najbolji rezultat nosi bodove.",
   "howTo": [
-    "Prati odbrojavanje na TV-u.",
-    "Igraj na mobitelu: tapkaj, pogodi trenutak ili pomiči mobitel.",
+    "Pročitaj na mobitelu što treba raditi.",
+    "Prati odbrojavanje, svi kreću zajedno.",
     "Najbolji rezultat nosi najviše bodova."
   ],
   "bestMin": 3,
@@ -128,69 +128,25 @@
       "seconds": 10
     },
     {
-      "id": "mn-011",
-      "prompt": "Šejker",
+      "id": "mn-017",
+      "prompt": "Strelice",
       "image": null,
       "answer": null,
       "accepted": null,
       "options": null,
       "funFact": null,
-      "kind": "shake",
-      "seconds": 8
-    },
-    {
-      "id": "mn-012",
-      "prompt": "Potres",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "kind": "shake",
-      "seconds": 5
-    },
-    {
-      "id": "mn-013",
-      "prompt": "Kip",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "kind": "still",
-      "seconds": 10
-    },
-    {
-      "id": "mn-014",
-      "prompt": "Mirna ruka",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "kind": "still",
+      "kind": "arrows",
       "seconds": 15
     },
     {
-      "id": "mn-015",
-      "prompt": "Ravnoteža",
+      "id": "mn-018",
+      "prompt": "Smjer, kvragu!",
       "image": null,
       "answer": null,
       "accepted": null,
       "options": null,
       "funFact": null,
-      "kind": "tilt",
-      "seconds": 12
-    },
-    {
-      "id": "mn-016",
-      "prompt": "Na rubu",
-      "image": null,
-      "answer": null,
-      "accepted": null,
-      "options": null,
-      "funFact": null,
-      "kind": "tilt",
+      "kind": "arrows",
       "seconds": 20
     }
   ]

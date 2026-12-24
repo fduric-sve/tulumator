@@ -1,7 +1,7 @@
 {
   "roundType": "text-guess",
   "id": "anagram",
-  "category": "Logic",
+  "category": "Logic & words",
   "title": "Anagram",
   "intro": "The letters are jumbled. What is the word?",
   "howTo": [

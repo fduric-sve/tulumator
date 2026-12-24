@@ -144,6 +144,12 @@ function random(seed: number) {
   }
 }
 
+/** 0 to n - 1, shuffled the same way every time for the same seed. */
+function mixed(n: number, seed: number) {
+  const next = random(seed)
+  return Array.from({ length: n }, (_, i) => [next(), i]).sort((a, b) => a[0] - b[0]).map(([, i]) => i)
+}
+
 const seconds = (ms: number, digits: number) => `${(ms / 1000).toFixed(digits).replace('.', ',')} s`
 
 /** Tap as fast as you can: every finger that comes down counts. */
@@ -238,6 +244,176 @@ function Reaction({ spec, starts, report }: Game) {
   )
 }
 
+/** One task after another for as long as the time runs: a right answer is a point, a wrong one takes a point away. */
+function useTasks(report: Report) {
+  const [now, setNow] = useState({ at: 0, score: 0 })
+  return {
+    ...now,
+    /** `stay`: after a mistake the same task waits for the right answer. */
+    answer(right: boolean, stay = false) {
+      const score = Math.max(0, now.score + (right ? 1 : -1))
+      report.set(score)
+      setNow({ at: now.at + (right || !stay ? 1 : 0), score })
+    },
+  }
+}
+
+/** Swipe where the arrow points; a red one means the opposite way. */
+function Arrows({ spec, report }: Game) {
+  const { at, score, answer } = useTasks(report)
+  const down = useRef<[number, number] | null>(null)
+  const next = random((spec.seed ?? 1) + at)
+  const [way, red] = [Math.floor(next() * 4), next() < 0.35] // 0 right, 1 down, 2 left, 3 up
+  return (
+    <div
+      className="mini-pad"
+      onPointerDown={e => (down.current = [e.clientX, e.clientY])}
+      onPointerUp={e => {
+        if (!down.current) return
+        const [dx, dy] = [e.clientX - down.current[0], e.clientY - down.current[1]]
+        down.current = null
+        if (Math.hypot(dx, dy) < 30) return // a tap, not a swipe
+        const swiped = Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 0 : 2) : dy > 0 ? 1 : 3
+        answer(swiped === (red ? (way + 2) % 4 : way))
+      }}
+    >
+      <svg key={at} className="mini-arrow" viewBox="0 0 100 100" aria-hidden>
+        <path d="M10 36h42V14l40 36-40 36V64H10z" transform={`rotate(${way * 90} 50 50)`} fill={red ? '#e5322d' : '#ffd23f'} />
+      </svg>
+      <small>{score}</small>
+    </div>
+  )
+}
+
+const BOARD = 16
+/** Sixteen numbers all over the board: tap them in order, then comes the next board. */
+function Numbers({ spec, report }: Game) {
+  const { at, answer } = useTasks(report)
+  const board = Math.floor(at / BOARD)
+  const tiles = useMemo(() => mixed(BOARD, (spec.seed ?? 1) + board), [spec.seed, board])
+  return (
+    <div className="mini-board" style={{ '--n': 4 } as CSSProperties}>
+      {tiles.map(tile => (
+        <button key={tile} disabled={tile < at % BOARD} onPointerDown={() => answer(tile === at % BOARD, true)}>
+          {tile + 1}
+        </button>
+      ))}
+    </div>
+  )
+}
+
+/** One tile is of a slightly different shade. The board grows and the shades come closer. */
+function Odd({ spec, report }: Game) {
+  const { at, answer } = useTasks(report)
+  const next = random((spec.seed ?? 1) + at)
+  const side = Math.min(6, 2 + Math.floor(at / 3))
+  const hue = Math.floor(next() * 360)
+  const odd = Math.floor(next() * side * side)
+  return (
+    <div className="mini-board" style={{ '--n': side } as CSSProperties}>
+      {Array.from({ length: side * side }, (_, i) => (
+        <button key={i} aria-label={`polje ${i + 1}`} style={{ background: `hsl(${hue} 65% ${i === odd ? 45 + Math.max(8, 24 - at) : 45}%)` }} onPointerDown={() => answer(i === odd, true)} />
+      ))}
+    </div>
+  )
+}
+
+const INKS = [['CRVENA', '#ff5a4f'], ['PLAVA', '#4aa8ff'], ['ZELENA', '#4fd06a'], ['ŽUTA', '#ffd23f']]
+/** The name of one colour written in another: tap the one it is written in. */
+function Colors({ spec, report }: Game) {
+  const { at, answer } = useTasks(report)
+  const next = random((spec.seed ?? 1) + at)
+  const ink = Math.floor(next() * 4)
+  const word = (ink + 1 + Math.floor(next() * 3)) % 4
+  return (
+    <>
+      <div key={at} className="mini-pad idle word" style={{ color: INKS[ink][1] }}>
+        {INKS[word][0]}
+      </div>
+      <div className="mini-board inks" style={{ '--n': 2 } as CSSProperties}>
+        {INKS.map(([name, color], i) => (
+          <button key={name} aria-label={name} style={{ background: color }} onPointerDown={() => answer(i === ink)} />
+        ))}
+      </div>
+    </>
+  )
+}
+
+const SHOTS = 5
+/** A line swings from side to side, faster every time: five taps, up to a hundred for each, the most in the middle. */
+function Aim({ report }: Game) {
+  const [shots, setShots] = useState<number[]>([])
+  const line = useRef<HTMLElement>(null)
+  const at = useRef(1)
+  useEffect(() => {
+    if (shots.length >= SHOTS) return
+    const began = performance.now()
+    let frame = 0
+    const step = (now: number) => {
+      at.current = Math.cos(((now - began) / 1000) * (2.2 + shots.length * 0.7))
+      if (line.current) line.current.style.left = `${50 + at.current * 48}%`
+      frame = requestAnimationFrame(step)
+    }
+    frame = requestAnimationFrame(step)
+    return () => cancelAnimationFrame(frame)
+  }, [shots.length])
+  return (
+    <button
+      className="mini-pad"
+      disabled={shots.length >= SHOTS}
+      onPointerDown={() => {
+        const all = [...shots, Math.round(100 * (1 - Math.abs(at.current)))]
+        const total = all.reduce((sum, shot) => sum + shot, 0)
+        setShots(all)
+        report.set(total)
+        if (all.length === SHOTS) report.finish(total)
+      }}
+    >
+      <span className="mini-aim">
+        <i ref={line} />
+      </span>
+      {shots.at(-1) ?? 'STOP'}
+      <small>{`${shots.length} / ${SHOTS}`}</small>
+    </button>
+  )
+}
+
+/** Shake on green, freeze on red: shaking on red costs twice what it brings on green. */
+function Lights({ spec, starts, report }: Game) {
+  const total = useRef(0)
+  useTick(50)
+  // When the light changes, in ms from the start: green first, then by turns. The same for everybody.
+  const changes = useMemo(() => {
+    const next = random(spec.seed ?? 1)
+    const times = [0]
+    while (times.at(-1)! < 40_000) times.push(times.at(-1)! + 1500 + next() * 2000)
+    return times
+  }, [spec.seed])
+  const light = () => {
+    const since = Date.now() - starts
+    const turn = Math.max(0, changes.filter(time => time <= since).length - 1)
+    return { green: turn % 2 === 0, since: since - changes[turn] }
+  }
+  useEffect(
+    () =>
+      meter(change => {
+        const { green, since } = light()
+        if (green) total.current += change
+        // Half a second to stop, and a hand is never perfectly still.
+        else if (since > 500 && change > 1.5) total.current = Math.max(0, total.current - 2 * change)
+        report.set(total.current)
+      }),
+    [],
+  )
+  const { green } = light()
+  return (
+    <div className={`mini-pad idle ${green ? 'go' : 'stop'}`}>
+      {green ? 'TRESI!' : 'STOJ!'}
+      <small>{Math.round(total.current)}</small>
+    </div>
+  )
+}
+
 /** Shake the phone (the number climbs), or keep it still (nothing to watch, so nobody can tune themselves). */
 function Motion({ spec, report }: Game) {
   const still = spec.kind === 'still'
@@ -255,12 +431,19 @@ function Motion({ spec, report }: Game) {
   return <div className="mini-pad idle">{still ? 'Ne miči se' : Math.round(total.current)}</div>
 }
 
-/** A ball steered by tilting the phone, pushed about by a wind that is the same for everybody: keep it in the circle. */
+/**
+ * A ball steered by tilting the phone. "tilt": a wind, the same for everybody, pushes it about; keep it in the circle.
+ * "collect": no wind, but coins to roll over, one at a time.
+ */
 function Tilt({ spec, starts, ends, report }: Game) {
   const canvas = useRef<HTMLCanvasElement>(null)
   useEffect(() => {
     const next = random(spec.seed ?? 1)
+    const collect = spec.kind === 'collect'
     const wind = Array.from({ length: 4 }, () => [0.5 + next() * 1.5, next() * 6.28])
+    const place = () => ({ x: next() * 1.6 - 0.8, y: next() * 1.6 - 0.8 })
+    let coin = collect ? place() : { x: 0, y: 0 }
+    let coins = 0
     const lean = { x: 0, y: 0 }
     const turn = (e: DeviceOrientationEvent) => {
       lean.x = Math.sin(((e.gamma ?? 0) * Math.PI) / 180)
@@ -268,7 +451,7 @@ function Tilt({ spec, starts, ends, report }: Game) {
     }
     addEventListener('deviceorientation', turn)
     const ball = { x: 0.5, y: -0.5, vx: 0, vy: 0 }
-    const radius = 0.3
+    const radius = collect ? 0.16 : 0.3
     let inside = 0
     let last = performance.now()
     let frame = 0
@@ -277,16 +460,19 @@ function Tilt({ spec, starts, ends, report }: Game) {
       last = now
       const t = (Date.now() - starts) / 1000 // the wind keeps the game's time, so it blows the same on every phone
       // The wind: two slow waves on each axis.
-      const wx = 0.5 * Math.sin(t * wind[0][0] + wind[0][1]) + 0.3 * Math.sin(t * wind[1][0] * 2 + wind[1][1])
-      const wy = 0.5 * Math.sin(t * wind[2][0] + wind[2][1]) + 0.3 * Math.sin(t * wind[3][0] * 2 + wind[3][1])
+      const wx = collect ? 0 : 0.5 * Math.sin(t * wind[0][0] + wind[0][1]) + 0.3 * Math.sin(t * wind[1][0] * 2 + wind[1][1])
+      const wy = collect ? 0 : 0.5 * Math.sin(t * wind[2][0] + wind[2][1]) + 0.3 * Math.sin(t * wind[3][0] * 2 + wind[3][1])
       ball.vx = (ball.vx + (lean.x * 6 + wx) * dt) * 0.98
       ball.vy = (ball.vy + (lean.y * 6 + wy) * dt) * 0.98
       ball.x = Math.max(-1, Math.min(1, ball.x + ball.vx * dt))
       ball.y = Math.max(-1, Math.min(1, ball.y + ball.vy * dt))
       if (Math.abs(ball.x) === 1) ball.vx = 0
       if (Math.abs(ball.y) === 1) ball.vy = 0
-      const home = Math.hypot(ball.x, ball.y) < radius
-      if (home && Date.now() < ends - 400) report.set((inside += dt * 1000))
+      const home = Math.hypot(ball.x - coin.x, ball.y - coin.y) < radius + (collect ? 0.09 : 0) // a coin is taken by a touch
+      if (home && Date.now() < ends - 400) {
+        if (collect) coin = place()
+        report.set(collect ? ++coins : (inside += dt * 1000))
+      }
       const c = canvas.current?.getContext('2d')
       if (c) {
         const size = c.canvas.width
@@ -294,12 +480,18 @@ function Tilt({ spec, starts, ends, report }: Game) {
         c.clearRect(0, 0, size, size)
         c.lineWidth = size / 60
         c.strokeStyle = '#17130f'
-        c.fillStyle = home ? '#4fd08a' : '#f8e2ae'
+        if (collect) {
+          c.fillStyle = '#17130f2e'
+          c.font = `900 ${size / 3}px Rubik, sans-serif`
+          c.textAlign = 'center'
+          c.fillText(String(coins), size / 2, size * 0.62)
+        }
+        c.fillStyle = collect ? '#ffd23f' : home ? '#4fd08a' : '#f8e2ae'
         c.beginPath()
-        c.arc(size / 2, size / 2, (radius * size) / 2, 0, 6.3)
+        c.arc(px(coin.x), px(coin.y), (radius * size) / 2, 0, 6.3)
         c.fill()
         c.stroke()
-        c.fillStyle = '#f7b500'
+        c.fillStyle = collect ? '#3aa7e8' : '#f7b500'
         c.beginPath()
         c.arc(px(ball.x), px(ball.y), size / 22, 0, 6.3)
         c.fill()
@@ -325,6 +517,13 @@ const KINDS: Record<string, [game: (props: Game) => React.ReactNode, live: boole
   catch: [Catch, true, false],
   timing: [Timing, false, false],
   reaction: [Reaction, false, false],
+  arrows: [Arrows, true, false],
+  numbers: [Numbers, true, false],
+  odd: [Odd, true, false],
+  colors: [Colors, true, false],
+  aim: [Aim, true, false],
+  lights: [Lights, true, true],
+  collect: [Tilt, true, true],
   shake: [Motion, true, true],
   still: [Motion, true, true],
   tilt: [Tilt, true, true],
@@ -339,7 +538,14 @@ export function MiniInput({ spec, clock, progress }: InputProps) {
   const [Play, live, sensors] = KINDS[spec.kind ?? ''] ?? KINDS.tap
   const report = useReport(progress, ends, live && !spec.passive && !(sensors && !working))
   useTick(spec.passive ? 100 : 1000)
-  if (spec.passive) return <div className="mini-pad idle count">{Math.max(1, Math.ceil((ends - Date.now()) / 1000))}</div>
+  // What to do is the big thing here; the count under it only says how long there is to read it.
+  if (spec.passive)
+    return (
+      <div className="mini-pad idle count">
+        <small>{spec.label}</small>
+        {Math.max(1, Math.ceil((ends - Date.now()) / 1000))}
+      </div>
+    )
   // Without working sensors there is no result at all: a silent zero would look like a very still (or very lazy) player.
   if (sensors && !working) return <div className="mini-pad idle">Nema senzora</div>
   return <Play spec={spec} starts={ends - (clock?.durationMs ?? 0)} ends={ends} report={report} />

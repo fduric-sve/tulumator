@@ -1,7 +1,7 @@
 {
   "roundType": "text-guess",
   "id": "anagram",
-  "category": "Logika",
+  "category": "Logika i riječi",
   "title": "Anagram",
   "intro": "Slova su izmiješana. Koja je to riječ?",
   "howTo": [

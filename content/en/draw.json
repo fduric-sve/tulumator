@@ -2,7 +2,6 @@
   "roundType": "draw",
   "id": "draw",
   "mode": "solo",
-  "category": "Pictures",
   "title": "Drawing",
   "intro": "One player draws on their phone, everyone else guesses. Drawers take turns.",
   "howTo": [
