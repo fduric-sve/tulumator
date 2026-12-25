@@ -114,6 +114,7 @@ const NOTES: Partial<Record<Tune, { ms: number; type: OscillatorType; level: num
 }
 let tune: Tune | null = null
 let loop: ReturnType<typeof setInterval> | undefined
+let low = 1 // the music steps back while the commentator speaks
 let playing: { name: Tune; source: AudioBufferSourceNode; gain: GainNode } | null = null
 
 /** Keeps the right music file playing (or none): called when the tune, the volume, the lock or the files change. */
@@ -126,7 +127,7 @@ function sync() {
     playing = null
   }
   if (!wanted) return
-  const level = LEVEL[wanted] * volume
+  const level = LEVEL[wanted] * volume * low
   if (playing) return void playing.gain.gain.setTargetAtTime(level, audio.currentTime, 0.1)
   const source = audio.createBufferSource()
   const gain = audio.createGain()
@@ -136,6 +137,12 @@ function sync() {
   source.connect(gain).connect(audio.destination)
   source.start()
   playing = { name: wanted, source, gain }
+}
+
+/** Turns the music down while somebody speaks, and up again. */
+export function duck(on: boolean) {
+  low = on ? 0.3 : 1
+  sync()
 }
 
 /** Starts a tune, or stops the music with null. */

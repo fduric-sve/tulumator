@@ -1,6 +1,7 @@
 {
   "roundType": "scale",
   "id": "wavelength",
+  "category": "Koliko se znamo",
   "mode": "solo",
   "title": "Na istoj valnoj duljini",
   "intro": "Jedan igrač vidi metu na skali između dva pojma i daje trag. Ostali klizačem pogađaju gdje je meta.",

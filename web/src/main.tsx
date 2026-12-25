@@ -3,15 +3,9 @@ import { createRoot } from 'react-dom/client'
 import Host from './Host'
 import { SensorPage } from './mini'
 import Play from './Play'
-// Only the Latin subsets (latin-ext carries č, ć, š, ž and đ); the packages also hold Cyrillic, Hebrew, Arabic and Korean.
-import '@fontsource/rubik/latin-500.css'
-import '@fontsource/rubik/latin-ext-500.css'
-import '@fontsource/rubik/latin-700.css'
-import '@fontsource/rubik/latin-ext-700.css'
-import '@fontsource/rubik/latin-900.css'
-import '@fontsource/rubik/latin-ext-900.css'
-import '@fontsource/bagel-fat-one/latin-400.css'
-import '@fontsource/bagel-fat-one/latin-ext-400.css'
+import '@fontsource-variable/bricolage-grotesque/wght.css'
+import '@fontsource-variable/onest/wght.css'
+import '@fontsource/rubik/latin-900.css' // the digits and letters inside the drawings (objects.tsx)
 import './styles.css'
 import { startI18n } from './i18n'
 

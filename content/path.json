@@ -1,6 +1,7 @@
 {
   "roundType": "path",
   "id": "path",
+  "category": "Logika i riječi",
   "title": "Spoji put",
   "intro": "Jednom crtom spoji brojeve redom, od 1 do zadnjeg, tako da prođeš kroz svako polje.",
   "howTo": [

@@ -16,7 +16,7 @@ public class CategoryTests
     static Round[] ThreeCategories(int questions = 2) =>
     [
         GameOf(Choice, "a", Questions("a", questions)).In("Geografija"),
-        GameOf(Choice, "b", Questions("b", questions)).In("Film"),
+        GameOf(Choice, "b", Questions("b", questions)).In("Film i glazba"),
         GameOf(Choice, "c", Questions("c", questions)).In("Sport"),
     ];
 
@@ -104,7 +104,7 @@ public class CategoryTests
         var room = NewRoom(ThreeCategories());
         Joined(room, "Ana");
         var menu = View(room, 0).GetProperty("Menu").EnumerateArray().Select(g => (g.GetProperty("Id").GetString(), g.GetProperty("Group").GetString())).ToList();
-        Assert.Equal([("b", "Film"), ("a", "Geografija"), ("c", "Sport")], menu);
+        Assert.Equal([("b", "Film i glazba"), ("a", "Geografija"), ("c", "Sport")], menu);
 
         // One game from the menu ends at its table and goes back to the menu; the points stay for the next game.
         var ana = room.Players[0];

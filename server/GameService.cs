@@ -268,7 +268,7 @@ public class GameService(IHubContext<GameHub> hub, IReadOnlyList<Round> rounds, 
     /// <summary>Every game of the language that takes own questions, with the ones it has.</summary>
     public object OwnQuestions(string? language) => new
     {
-        games = Library(language).Where(g => Form(g) != null).Select(g => new
+        games = Library(language).Where(g => Form(g) != null).OrderBy(g => g.Def.ShelfOrder).Select(g => new
         {
             id = g.Def.Id,
             title = g.Def.Title,

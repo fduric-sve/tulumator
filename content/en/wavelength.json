@@ -1,6 +1,7 @@
 {
   "roundType": "scale",
   "id": "wavelength",
+  "category": "The gang",
   "mode": "solo",
   "title": "On the Same Wavelength",
   "intro": "One player sees a target on a scale between two concepts and gives a clue. Everyone else uses the slider to guess where the target is.",

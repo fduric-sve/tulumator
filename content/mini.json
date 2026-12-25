@@ -1,6 +1,7 @@
 {
   "roundType": "mini",
   "id": "mini",
+  "category": "Mini-igre",
   "mode": "solo",
   "title": "Brzi prsti",
   "intro": "Tko brže dodiruje, hvata i reagira? Najbolji rezultat nosi bodove.",

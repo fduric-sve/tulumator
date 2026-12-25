@@ -1,9 +1,10 @@
 import QRCode from 'qrcode'
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import type { HubConnection } from '@microsoft/signalr'
-import { Buddy, Crown, Face, Mark, tint } from './art'
+import { Buddy, Crown, Face, Mark, useRoom, wall } from './art'
 import { Confetti } from './confetti'
 import { bodovi, igre, language } from './i18n'
+import { savedVoice, saveVoice, Says, speak, useNarrator, useVoices } from './narrator'
 import { OwnQuestions } from './own'
 import { store, useAutoLeft, useHold, useHub, useRemaining } from './hub'
 import { Midnight } from './midnight'
@@ -14,7 +15,7 @@ import { QuestionView } from './QuestionView'
 import { music, ownSounds, setVolume, sounds, useAudioLocked } from './sound'
 import type { GameConfig, LobbyInfo, MenuItem, PlayerInfo, Snapshot } from './types'
 
-const MAX_PARTY = 12 // as many tiles as the menu shows at once
+const MAX_PARTY = 12
 const MAX_ROUNDS = 10
 
 const TEAMS = 'ABCD'
@@ -70,6 +71,12 @@ export default function Host() {
   const [skipped, setSkipped] = useState<number | null>(null)
   const standing = useHold(snap, skipped)
   const held = standing != null
+  const narrator = useNarrator(snap, held, silent)
+  // The category that is open in the menu; its colour is the colour of the screen.
+  const [chosen, setShelf] = useState('')
+  const shelf = snap?.menu?.some(g => g.group === chosen) ? chosen : (snap?.menu?.[0]?.group ?? '')
+  useRoom(!snap || snap.phase === 'FinalResults' ? null : snap.phase === 'Lobby' ? shelf : snap.round?.category)
+  const resting = useResting()
   const [rehearsal, setRehearsal] = useState<number | null>(null)
   const next = () => (held ? setSkipped(snap!.holdUntil!) : void conn?.invoke('NextStep').catch(console.error))
 
@@ -130,53 +137,75 @@ export default function Host() {
   const { phase, players, round, question } = snap
   const timed = snap.deadline != null
   const inStep = !CORE_PHASES.includes(phase)
+  // In a race and in the tables everybody has a row already.
+  const lineup = phase !== 'Scoreboard' && phase !== 'FinalResults' && !question?.race
   // What the lineup shows: until the answer is out, the points from before it.
   const points = (p: PlayerInfo) => (held ? p.score - (p.gain ?? 0) : p.score)
   const top = Math.max(...players.map(points))
 
+  const title = phase === 'FinalResults' ? (recap ? 'Hitovi večeri' : 'Konačna tablica') : phase === 'Scoreboard' && round ? `Tablica nakon igre ${round.title}` : null
+  const inGame = round && !BETWEEN_GAMES.includes(phase)
+
   return (
     <div className="host">
       {phase === 'Lobby' ? (
-        <Lobby snap={snap} info={info} send={send} conn={conn} rehearse={() => setRehearsal(Date.now() + 15_000)} />
+        <Lobby snap={snap} info={info} send={send} conn={conn} rehearse={() => setRehearsal(Date.now() + 15_000)} shelf={shelf} setShelf={setShelf} says={narrator.on && <Says {...narrator} />} />
       ) : (
         <>
-          {/* Score bug: where the evening is, what is being asked for, and the clock. */}
+          {/* What is on, how far it is, what is special about it, and the clock. */}
           <header className="bug">
-            {round && !BETWEEN_GAMES.includes(phase) ? (
-              <>
-                {/* A mini-game between two games belongs to neither: no shelf and no question counter. */}
-                {round.interlude ? (
-                  <span>Mini-igra</span>
-                ) : (
-                  <>
-                    <span>{round.category}</span>
-                    <span>
-                      {round.title}
-                      {phase !== 'RoundIntro' && !round.tiebreak && ` ${round.questionIndex + 1}/${round.questionCount}`}
-                    </span>
-                  </>
-                )}
-                {round.multiplier > 1 && <span className="hot">bodovi ×{round.multiplier}</span>}
-                {snap.twist && <span className="hot">{snap.twist.title}</span>}
-              </>
-            ) : (
-              <span>Tulumator</span>
+            {inGame && phase !== 'RoundIntro' && (
+              <div className="tile" style={{ '--c': wall(round.category) } as CSSProperties}>
+                <OnAir snap={snap} of={round.id} held={held} />
+              </div>
             )}
-            {question?.title && <span>{question.title}</span>}
+            <h1>{title ?? (!inGame || phase === 'RoundIntro' ? 'Tulumator' : round.interlude ? 'Mini-igra' : round.title)}</h1>
+            {/* A mini-game between two games belongs to neither: no question counter. */}
+            {inGame && phase !== 'RoundIntro' && !round.tiebreak && !round.interlude && (
+              <span className="of">
+                {round.questionIndex + 1}/{round.questionCount}
+              </span>
+            )}
+            {question?.title && <span className="of">{question.title}</span>}
+            {inGame && round.multiplier > 1 && <span className="chip hot">bodovi ×{round.multiplier}</span>}
+            {inGame && snap.twist && <span className="chip hot">{snap.twist.title}</span>}
+            {/* What everybody is playing for together in this game: a bar that fills. */}
+            {snap.goal && phase !== 'Scoreboard' && phase !== 'RoundIntro' && (
+              <span className={snap.goal.done ? 'chip goal done' : 'chip goal'}>
+                <i style={{ width: `${Math.min(100, (100 * snap.goal.reached) / (snap.goal.target || 1))}%` }} />
+                <b>{snap.goal.done ? `Cilj ispunjen! +${snap.goal.bonus} svima` : `Cilj: ${snap.goal.reached} / ${snap.goal.target}`}</b>
+              </span>
+            )}
+            <span className="gap" />
             {timed && <Clock snap={snap} />}
+            {/* The way back in for a phone that dropped out: the same address, the same name. */}
+            <div className="rejoin">
+              <span>
+                Soba <b>{snap.code}</b>
+                {snap.audience > 0 && `publika ${snap.audience}`}
+              </span>
+              <Qr url={joinUrl(info, snap.code)} />
+            </div>
           </header>
 
           <main>
             {phase === 'RoundIntro' && round && (
-              <div className="intro">
-                <Buddy of={round.id} />
+              <div className="hero intro">
+                {/* The drawing that was in the menu flies over here. */}
+                <div className="huge" style={{ viewTransitionName: `game-${round.id}` }}>
+                  <Buddy of={round.id} />
+                </div>
                 <div>
-                  <h1>{round.title}</h1>
+                  <h1 className={size(round.title)}>{round.title}</h1>
                   {round.tiebreak ? (
                     <p className="meta">Razigravanje</p>
                   ) : (
                     <p className="meta">
-                      Igra {round.gameIndex + 1}/{round.gameCount}
+                      {round.gameCount > 1 && (
+                        <>
+                          Igra {round.gameIndex + 1}/{round.gameCount}
+                        </>
+                      )}
                       {round.multiplier > 1 && ` · bodovi ×${round.multiplier}`}
                       {round.booster && ` · ${round.booster} je birao i igra za bodove ×${round.boost.toLocaleString('hr')}`}
                     </p>
@@ -200,9 +229,7 @@ export default function Host() {
                 </div>
               </div>
             )}
-            {question?.prompt && round && phase !== 'RoundPick' && <OnAir snap={snap} of={round.id} held={held} />}
             {question && <QuestionView key={`${round?.index}-${round?.questionIndex}`} q={question} snap={snap} conn={conn} standing={standing} act={action => send('HostAction', action)} />}
-            {inStep && phase !== 'Ready' && question && !onScreen(question) && <Crowd snap={snap} />}
             {snap.challenge && (
               <p className="dare">
                 <b>Izazov za: {snap.challenge.player}</b> {snap.challenge.text}
@@ -235,10 +262,9 @@ export default function Host() {
                 ))}
               </p>
             )}
-            {phase === 'Scoreboard' && <Board players={players} title={`Tablica nakon igre ${round?.title ?? ''}`} />}
+            {phase === 'Scoreboard' && <Board players={players} />}
             {phase === 'FinalResults' && recap && (
-              <div className="board hits">
-                <h1>Hitovi večeri</h1>
+              <div className="hits">
                 <div className="gallery" style={{ '--n': snap.highlights!.length } as CSSProperties}>
                   {snap.highlights!.map((hit, i) => (
                     <figure key={i}>
@@ -252,7 +278,12 @@ export default function Host() {
                 </div>
               </div>
             )}
-            {phase === 'FinalResults' && !recap && <Board players={players} title="Konačna tablica" final />}
+            {phase === 'FinalResults' && !recap && (
+              <div className="finale">
+                {top > 0 && <Champion players={players} />}
+                <Board players={players} final />
+              </div>
+            )}
             {phase === 'FinalResults' && !recap && !!snap.awards?.length && (
               <div className="awards">
                 {snap.awards.map(a => (
@@ -264,87 +295,58 @@ export default function Host() {
                 ))}
               </div>
             )}
-
           </main>
 
-          {/* The players stay on air with their points; the dot fills when the answer is in, and the leader is lit. */}
-          {phase !== 'Scoreboard' && phase !== 'FinalResults' && (
-            <aside className="lineup" style={{ '--n': players.length } as CSSProperties}>
-              <p>
-                Igrači{snap.audience > 0 && ` · publika ${snap.audience}`} <span>{snap.showPoints ? 'bodovi' : `soba ${snap.code}`}</span>
-              </p>
-              {/* What everybody is playing for together in this game: a bar that fills. */}
-              {snap.goal && (
-                <>
-                  <p className={snap.goal.done ? 'goal done' : 'goal'}>
-                    {snap.goal.done ? `Cilj ispunjen! +${snap.goal.bonus} svima` : 'Zajednički cilj'}
-                    {!snap.goal.done && (
-                      <strong>
-                        {snap.goal.reached} / {snap.goal.target}
-                      </strong>
-                    )}
-                  </p>
-                  <i className="goalbar">
-                    <i style={{ width: `${Math.min(100, (100 * snap.goal.reached) / (snap.goal.target || 1))}%` }} />
-                  </i>
-                </>
+          {/* The commentator, and everybody with their points. The tables and the races show the players themselves. */}
+          {(narrator.on || lineup) && (
+            <aside className="booth">
+              {narrator.on && <Says {...narrator} />}
+              {lineup && (
+                <div className="lead" style={{ '--n': players.length } as CSSProperties}>
+                  {players.map(p => {
+                    const reveal = phase === 'Reveal' && !held
+                    const lit = reveal ? (p.gain ?? 0) > 0 : p.answered
+                    const marked = reveal || p.answered || p.waiting
+                    return (
+                      <div key={p.id} className={`${p.connected ? '' : 'offline'} ${marked ? (lit ? 'in' : 'out') : ''} ${snap.showPoints && points(p) > 0 && points(p) === top ? 'top' : ''}`}>
+                        <span className="who">
+                          <Face avatar={p.avatar} color={p.color} photo={p.photo} mood={!reveal || !p.gain ? undefined : p.gain > 0 ? 'win' : 'low'} />
+                          {marked && lit && <b role="img" aria-label={reveal ? 'osvojio bodove' : 'odgovor je stigao'}>✓</b>}
+                        </span>
+                        {snap.showPoints && (
+                          <span className="pts">
+                            {reveal && !!p.gain && <strong className={p.gain < 0 ? 'loss' : ''}>{p.gain > 0 ? `+${p.gain}` : p.gain}</strong>}
+                            <u>
+                              <CountUp value={points(p)} />
+                            </u>
+                          </span>
+                        )}
+                        <i>{p.name}</i>
+                        {(p.jokers.length > 0 || p.streak >= 3 || p.fans > 0) && (
+                          <small>
+                            {!held && p.streak >= 3 && <em className="hot">niz {p.streak}</em>}
+                            {p.fans > 0 && <em className="fans">navija {p.fans}</em>}
+                            {p.jokers.map(j => (
+                              <em key={j}>{JOKER_BADGES[j]}</em>
+                            ))}
+                          </small>
+                        )}
+                      </div>
+                    )
+                  })}
+                </div>
               )}
-              {players.map(p => {
-                const reveal = phase === 'Reveal' && !held
-                const lit = reveal ? (p.gain ?? 0) > 0 : p.answered
-                const marked = reveal || p.answered || p.waiting
-                return (
-                  <div key={p.id} className={`${p.connected ? '' : 'offline'} ${marked ? (lit ? 'in' : 'out') : ''} ${snap.showPoints && points(p) > 0 && points(p) === top ? 'lead' : ''}`}>
-                    <Face avatar={p.avatar} color={p.color} photo={p.photo} mood={!reveal || !p.gain ? undefined : p.gain > 0 ? 'win' : 'low'} />
-                    {/* The name on a line of its own, so the badges under it never push it out. */}
-                    <span>
-                      <i className={p.name.length > 8 ? 'long' : ''}>{p.name}</i>
-                      {(p.jokers.length > 0 || p.streak >= 3 || p.fans > 0) && (
-                        <small>
-                          {p.jokers.map(j => (
-                            <em key={j}>{JOKER_BADGES[j]}</em>
-                          ))}
-                          {!held && p.streak >= 3 && <em className="hot">niz {p.streak}</em>}
-                          {p.fans > 0 && <em className="fans">navija {p.fans}</em>}
-                        </small>
-                      )}
-                    </span>
-                    {snap.showPoints && (
-                      <u>
-                        {reveal && !!p.gain && <small className={p.gain < 0 ? 'loss' : ''}>{p.gain > 0 ? `+${p.gain}` : p.gain}</small>}
-                        <CountUp value={points(p)} />
-                      </u>
-                    )}
-                    {marked && <b aria-label={reveal ? (lit ? 'osvojio bodove' : 'bez bodova') : lit ? 'odgovor je stigao' : 'čekamo odgovor'} />}
-                  </div>
-                )
-              })}
             </aside>
           )}
         </>
       )}
 
-      {/* The way back in for a phone that dropped out: the same address, the same name. */}
       {phase !== 'Lobby' && (
-        <div className="rejoin">
-          <Qr url={joinUrl(info, snap.code)} />
-          <span>
-            Soba <b>{snap.code}</b>
-          </span>
-        </div>
-      )}
-
-      <nav className="controls" aria-label="Kontrole voditelja">
-        {phase === 'Lobby' ? (
-          <>
-            {players.some(p => p.score !== 0) && <button onClick={() => send('ClearScores')}>Bodovi na nulu</button>}
-          </>
-        ) : (
+        <nav className={resting ? 'controls resting' : 'controls'} aria-label="Kontrole voditelja">
           <button className="primary" title="Razmak ili Enter" disabled={snap.paused} onClick={next}>
             {timed ? 'Završi korak' : phase === 'FinalResults' || (phase === 'Scoreboard' && snap.single) ? 'Natrag u izbornik' : 'Dalje'}
             <AutoLeft snap={snap} />
           </button>
-        )}
         {phase === 'FinalResults' && <button onClick={() => send('Again')}>Još jednom, iste igre</button>}
         {phase === 'FinalResults' && !!snap.highlights?.length && <button onClick={() => setRecap(!recap)}>{recap ? 'Konačna tablica' : 'Hitovi večeri'}</button>}
         {/* Whenever something is running, a clock or the wait before the game moves on by itself, it can be stopped. */}
@@ -360,8 +362,8 @@ export default function Host() {
         )}
         {phase === 'FinalResults' && <button onClick={() => void keepResult(snap, false)}>Spremi sliku</button>}
         {(inStep || phase === 'Wager') && <button onClick={() => send('Skip')}>Preskoči pitanje</button>}
-        {phase !== 'Lobby' && <button onClick={() => setPanel(panel === 'adjust' ? null : 'adjust')}>Bodovi ±</button>}
-        {phase !== 'Lobby' && phase !== 'FinalResults' && (
+        <button onClick={() => setPanel(panel === 'adjust' ? null : 'adjust')}>Bodovi ±</button>
+        {phase !== 'FinalResults' && (
           <button
             className={armed ? 'danger' : ''}
             onClick={() => {
@@ -373,13 +375,9 @@ export default function Host() {
           </button>
         )}
         {/* Hides the browser around the game; Esc brings it back. */}
-        <button onClick={() => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen())}>Cijeli zaslon</button>
-        {info.devMode && (
-          <button disabled={players.length >= MAX_PLAYERS} onClick={() => send('AddBot')}>
-            + Bot
-          </button>
-        )}
-      </nav>
+        <button onClick={fullscreen}>Cijeli zaslon</button>
+        </nav>
+      )}
 
       {panel === 'adjust' && phase !== 'Lobby' && (
         <div className="panel adjust" role="dialog" aria-label="Ručna korekcija bodova">
@@ -407,6 +405,29 @@ export default function Host() {
       {silent && snap.volume > 0 && <div className="mute">Klikni za zvuk</div>}
     </div>
   )
+}
+
+const fullscreen = () => void (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen())
+
+/** Whether the mouse has been still for a while: the controls then leave the TV to the game, like in a video player. */
+function useResting() {
+  const [resting, setResting] = useState(false)
+  useEffect(() => {
+    let id = setTimeout(() => setResting(true), 5000)
+    const moved = () => {
+      setResting(false)
+      clearTimeout(id)
+      id = setTimeout(() => setResting(true), 5000)
+    }
+    window.addEventListener('pointermove', moved)
+    window.addEventListener('pointerdown', moved)
+    return () => {
+      clearTimeout(id)
+      window.removeEventListener('pointermove', moved)
+      window.removeEventListener('pointerdown', moved)
+    }
+  }, [])
+  return resting
 }
 
 /** Seconds until the game moves on by itself, after the label of the button that would do it. */
@@ -437,28 +458,6 @@ function wifiCode(name: string, password: string | null | undefined) {
   return password ? `WIFI:T:WPA;S:${safe(name)};P:${safe(password)};;` : `WIFI:T:nopass;S:${safe(name)};;`
 }
 
-/** Whether a step has something of its own to look at under the question. */
-const onScreen = (q: NonNullable<Snapshot['question']>) => !!(q.options || q.answers?.length || q.image || q.map || q.strokes || q.grid || q.gallery || q.race || q.flash)
-
-/** While everybody writes or draws on the phone: who is still at it (and sweating in the last seconds) and who is done. */
-function Crowd({ snap }: { snap: Snapshot }) {
-  const remaining = useRemaining(snap)
-  const low = remaining != null && remaining <= 5000
-  const busy = snap.players.filter(p => p.answered || p.waiting)
-  return (
-    <div className="crowd" aria-hidden>
-      {/* Nobody hands in a drawing, it just runs until time is up: then everybody is at it. */}
-      {(busy.length ? busy : snap.players).map(p => (
-          <span key={p.id} className={p.answered ? 'done' : ''}>
-            <Face avatar={p.avatar} color={p.color} photo={p.photo} mood={p.answered ? 'win' : low ? 'low' : undefined} />
-            <i>{p.answered ? '✓' : '…'}</i>
-            <b>{p.name}</b>
-          </span>
-        ))}
-    </div>
-  )
-}
-
 /** Points that run up (or down) to their new value. */
 function CountUp({ value }: { value: number }) {
   const [shown, setShown] = useState(value)
@@ -482,7 +481,7 @@ function CountUp({ value }: { value: number }) {
   return <>{shown}</>
 }
 
-/** The game's object over the question card: nervous in the last five seconds, hops at the reveal. */
+/** The game's object in the header: nervous in the last five seconds, hops at the reveal. */
 function OnAir({ snap, of, held }: { snap: Snapshot; of: string; held: boolean }) {
   const remaining = useRemaining(snap)
   const low = remaining != null && remaining <= 5000 && !snap.paused
@@ -498,278 +497,244 @@ function joinOrigin(info: HostInfo) {
 // The link says which language the room speaks, so a phone shows the right one before it has joined.
 const joinUrl = (info: HostInfo, code: string) => `${joinOrigin(info)}/play?room=${code}${language() === 'en' ? '&lang=en' : ''}`
 
-const MODES = [
-  ['mix', 'Remix party', 'Nasumične igre. Ti biraš koliko igara i koliko rundi.'],
-  ['custom', 'Custom party', 'Sam složi koje će se igre igrati.'],
-  ['single', 'Single party', 'Odaberi jednu igru i odmah je igraj.'],
-  ['options', 'Postavke', 'Sat, duljina igara, bodovi, supermoći i zvuk.'],
-] as const
-type View = 'home' | 'mix' | 'custom' | 'single' | 'options'
+/** Long titles are set smaller. */
+const size = (title: string) => (title.length > 16 ? 'longer' : title.length > 9 ? 'long' : '')
 
-/** The main menu: four choices under the title, and behind three of them the games to pick from. */
-function Lobby({ snap, info, send, conn, rehearse }: { snap: Snapshot; info: HostInfo; send: Send; conn: HubConnection | null; rehearse: () => void }) {
-  const [view, setView] = useState<View>('home')
-  // The games of the party being put together, in order (mix and custom).
+/**
+ * The menu: the chosen game fills the screen with the colour of its category, and the rest of the category stands in a
+ * row under it. A game is played at once or put into tonight's party, which can also be drawn at random (party.ts).
+ */
+function Lobby({ snap, info, send, conn, rehearse, shelf, setShelf, says }: { snap: Snapshot; info: HostInfo; send: Send; conn: HubConnection | null; rehearse: () => void; shelf: string; setShelf: (group: string) => void; says: ReactNode }) {
+  const [settings, setSettings] = useState(false)
+  // The games of the party being put together, in order.
   const [picked, setPicked] = useState<string[]>([])
-  // The game under the pointer is explained in the strip below the tiles.
-  const [hover, setHover] = useState<string | null>(null)
-  const [tab, setTab] = useState('')
-  // Remix party: questions in every game; 0 leaves each game its own length.
+  // The game that fills the screen.
+  const [focus, setFocus] = useState('')
+  // Questions in every game; 0 leaves each game its own length.
   const [rounds, setRounds] = useState(0)
-  const origin = joinOrigin(info)
-  const url = joinUrl(info, snap.code)
-  const leader = snap.players.find(p => p.leader)
-  const wifi = snap.lobby?.config.wifiName
+  // What the last draw was made from (see party.ts); null once games were picked by hand.
+  const [preset, setPreset] = useState<Preset | null>(null)
   const menu = snap.menu ?? []
-  const partyProblem = snap.lobby?.partyProblem
-  const shown = menu.find(g => g.id === hover)
-  // One tab per shelf: the two party shelves, then the quiz categories.
   const groups = [...new Set(menu.map(g => g.group))]
-  const group = groups.includes(tab) ? tab : (groups[0] ?? '')
-  const title = (id: string) => menu.find(g => g.id === id)?.title
+  const row = menu.filter(g => g.group === shelf)
+  const hero = row.find(g => g.id === focus) ?? row[0]
+  const partyProblem = snap.lobby?.partyProblem
+  // Nobody in the room yet: the games are there to look at, not to start.
+  const empty = snap.players.length === 0
+  // A game that can no longer start (somebody left) drops out by itself.
+  const tonight = picked.filter(id => menu.some(g => g.id === id && !g.problem))
+  const blocked = tonight.length > 1 && !!partyProblem
 
-  // Remix party: what the games are drawn from (see party.ts).
-  const [preset, setPreset] = useState<Preset>('mix')
-  const mostGames = Math.min(MAX_PARTY, pool(menu, preset).length)
-  /** Deals a party of that many games: the ones kept stay, the rest are drawn at random. */
-  const dealt = (count: number, keep: string[] = [], from = preset) => setPicked(deal(menu, Math.min(count, MAX_PARTY), snap.players.length, from, keep))
-  const shuffle = () => dealt(picked.length || PRESETS[preset].games)
-  /** A preset sets what is dealt and where the two dials stand; they can be turned afterwards. */
+  const show = (id: string) => {
+    setFocus(id)
+    setShelf(menu.find(g => g.id === id)!.group)
+  }
+  /** Puts together a party of that many games: the ones kept stay, the rest are drawn at random. */
+  const dealt = (count: number, keep: string[], from: Preset) => {
+    const games = deal(menu, Math.min(count, MAX_PARTY), snap.players.length, from, keep)
+    setPicked(games)
+    return games
+  }
+  /** A preset draws a whole new party. */
   const choose = (next: Preset) => {
     setPreset(next)
     setRounds(PRESETS[next].rounds)
-    dealt(PRESETS[next].games, [], next)
+    const games = dealt(PRESETS[next].games, [], next)
+    if (games.length) show(games[0])
+    sounds.pick()
   }
-  const open = (mode: (typeof MODES)[number][0]) => {
-    if (mode === 'mix') dealt(PRESETS[preset].games)
-    else setPicked([])
-    setTab('') // every choice opens on the first shelf
-    setView(mode)
+  const toggle = (id: string) => {
+    setPreset(null)
+    setPicked(tonight.includes(id) ? tonight.filter(x => x !== id) : [...tonight, id].slice(0, MAX_PARTY))
+    sounds.pop()
   }
-  const start = (ids: string[]) => {
-    send('Play', ids, view === 'mix' ? rounds : 0)
-    setView('home')
-    setPicked([])
-  }
-  // Nobody in the room yet: the games are there to look at, not to start.
-  const empty = snap.players.length === 0
-  const click = (id: string) => {
-    if (view === 'single') empty || start([id])
-    else setPicked(picked.includes(id) ? picked.filter(x => x !== id) : [...picked, id])
-  }
-  // Roughly how long the party being put together takes: every question with its reveal, plus the intro and the table
-  // of each game, plus the finale.
+  // Roughly how long tonight's party takes: every question with its reveal, plus the intro and the table of each game,
+  // plus the finale.
   const minutes = Math.max(
     1,
     Math.round(
-      picked.reduce((sum, id) => {
-        const game = menu.find(g => g.id === id)
-        return game ? sum + (view === 'mix' && rounds > 0 ? rounds : game.questions) * game.questionSeconds + 45 : sum
-      }, picked.length > 1 && snap.lobby?.config.finale ? 150 : 0) / 60,
+      tonight.reduce((sum, id) => {
+        const game = menu.find(g => g.id === id)!
+        return sum + (rounds > 0 ? rounds : game.questions) * game.questionSeconds + 45
+      }, tonight.length > 1 && snap.lobby?.config.finale ? 150 : 0) / 60,
     ),
   )
-  const tiles = view === 'mix' ? picked.map(id => menu.find(g => g.id === id)).filter(g => g != null) : menu.filter(g => g.group === group)
 
   return (
     <main className="lobby">
-      <section className="menu">
-        {view === 'home' ? (
-          <>
-            <div className="hero">
-              <h1>Tulumator</h1>
-              <Crew snap={snap} send={send} />
-            </div>
-            <div className="modes">
-              {/* A party the server was restarted in the middle of: one click picks it up where it stopped. */}
-              {snap.lobby?.resume && (
-                <button className="mode resume" onClick={() => send('Resume')}>
-                  <Mark of="mode-single" />
-                  <b>Nastavi party</b>
-                  <span>{`još ${igre(snap.lobby.resume.games)}`}</span>
-                </button>
-              )}
-              {MODES.map(([mode, name, about]) => (
-                <button key={mode} className="mode" style={tint(`mode-${mode}`)} onClick={() => open(mode)}>
-                  <Mark of={`mode-${mode}`} />
-                  <b>{name}</b>
-                  <span>{about}</span>
-                </button>
-              ))}
-            </div>
-          </>
-        ) : view === 'options' ? (
-          <>
-            <div className="subhead">
-              <button onClick={() => setView('home')}>Natrag</button>
-              <h1>Postavke</h1>
-            </div>
-            {snap.lobby && <Setup lobby={snap.lobby} send={send} conn={conn} rehearse={rehearse} />}
-          </>
-        ) : (
-          <>
-            <div className="subhead">
-              <button onClick={() => setView('home')}>Natrag</button>
-              <h1>{MODES.find(m => m[0] === view)![1]}</h1>
-              {view === 'mix' && <button onClick={shuffle}>Promiješaj</button>}
-              {view !== 'single' && picked.length > 0 && <span className="eta">oko {minutes} min</span>}
-              {view !== 'single' && (
-                <button className="go" disabled={picked.length === 0 || !!partyProblem || empty} onClick={() => start(picked)}>
-                  Pokreni ({picked.length})
-                </button>
-              )}
-            </div>
-            {view === 'mix' && (
-              <div className="dials">
-                <span className="presets" role="group">
-                  {(Object.keys(PRESETS) as Preset[]).map(key => (
-                    <button key={key} className={key === preset ? 'on' : ''} aria-pressed={key === preset} onClick={() => choose(key)}>
-                      {PRESETS[key].name}
-                    </button>
-                  ))}
-                </span>
-                <Dial label="Broj igara" value={picked.length} min={1} max={mostGames} set={n => dealt(n, picked)} />
-                <Dial label="Rundi po igri" value={rounds} min={0} max={MAX_ROUNDS} zero="kako igra kaže" set={setRounds} />
+      <header>
+        <h1>Tulumator</h1>
+        <nav className="shelves" aria-label="Kategorije">
+          {settings ? (
+            <button className="on" onClick={() => setSettings(false)}>
+              Natrag
+            </button>
+          ) : (
+            groups.map(name => (
+              <button key={name} className={name === shelf ? 'on' : ''} aria-pressed={name === shelf} onClick={() => setShelf(name)}>
+                {name}
+              </button>
+            ))
+          )}
+        </nav>
+        {!settings && (
+          <button className="round" aria-label="Postavke" title="Postavke" onClick={() => setSettings(true)}>
+            <Mark of="mode-options" />
+          </button>
+        )}
+        <button className="round" aria-label="Cijeli zaslon" title="Cijeli zaslon" onClick={fullscreen}>
+          <svg className="mark" viewBox="0 0 48 48" aria-hidden>
+            <path d="M6 18V6h12M30 6h12v12M42 30v12H30M18 42H6V30" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
+      </header>
+      {settings
+        ? snap.lobby && <Setup lobby={snap.lobby} send={send} conn={conn} rehearse={rehearse} />
+        : hero && (
+            <>
+              {says}
+              <div key={hero.id} className="huge" style={{ viewTransitionName: `game-${hero.id}` }}>
+                <Buddy of={hero.id} />
               </div>
-            )}
-            {/* Picking games: the shelves down the left, each with the mark of its category, and its games beside. */}
-            <div className={view === 'mix' ? 'deck' : 'deck picker'}>
-            {view !== 'mix' && (
-              <div className="shelves" role="tablist">
-                {groups.map(name => {
-                  const count = picked.filter(id => menu.find(g => g.id === id)?.group === name).length
-                  return (
-                    <button key={name} role="tab" aria-selected={name === group} className={name === group ? 'on' : ''} style={tint(name, name)} onClick={() => setTab(name)}>
-                      <span className="chip">
-                        <Mark of={name} group={name} />
-                      </span>
-                      <span>{name}</span>
-                      {count > 0 && <i>{count}</i>}
-                    </button>
-                  )
-                })}
-              </div>
-            )}
-            <div className="tiles">
-              {tiles.map(g => {
-                const place = view === 'single' ? -1 : picked.indexOf(g.id)
-                return (
-                  <button
-                    key={g.id}
-                    className={`tile ${place >= 0 ? 'on' : ''}`}
-                    style={tint(g.id, g.group)}
-                    disabled={!!g.problem}
-                    onClick={() => click(g.id)}
-                    onMouseEnter={() => setHover(g.id)}
-                    onMouseLeave={() => setHover(null)}
-                    onFocus={() => setHover(g.id)}
-                    onBlur={() => setHover(null)}
-                  >
-                    <Buddy of={g.id} />
-                    {place >= 0 && <i>{place + 1}</i>}
-                    {g.problem ? (
-                      <small>{g.problem}</small>
-                    ) : (
-                      <span className="tags">
-                        {/* Where the game says how many it is best with: a warning when tonight's company is not that. */}
-                        {view !== 'mix' && best(g) && (
-                          <u className={suits(g, snap.players.length) ? '' : 'warn'} title="Najbolje za toliko igrača">
-                            {best(g)}
-                          </u>
-                        )}
-                        {g.mode === 'pairs' && <em>u parovima</em>}
-                      </span>
-                    )}
-                    <b>{g.title}</b>
-                  </button>
-                )
-              })}
-            </div>
-            </div>
-            <div className="sheet info">
-              {shown ? (
-                <>
-                  <h2>{shown.title}</h2>
-                  <p>{shown.intro}</p>
-                </>
-              ) : empty ? (
-                <>
-                  <h2>Još nema igrača</h2>
-                  <p>Igre možeš razgledati. Pokrenuti se mogu čim se netko spoji mobitelom.</p>
-                </>
-              ) : view === 'single' ? (
-                <>
-                  <h2>Jedna igra</h2>
-                  <p>Klikni igru i ona odmah kreće{leader ? `. ${leader.name} kao kapetan to može i na mobitelu` : ''}. Bodovi ostaju za sljedeću igru.</p>
-                </>
-              ) : view === 'custom' && picked.length > 0 && !partyProblem ? (
-                <>
-                  {/* The party so far, in playing order; a click throws a game out. */}
-                  <h2>Redom</h2>
-                  <ol className="order">
-                    {picked.map((id, i) => (
-                      <li key={id}>
-                        <button style={tint(id, menu.find(g => g.id === id)?.group)} title="Izbaci iz partyja" onClick={() => click(id)}>
-                          <i>{i + 1}</i>
-                          <span>{title(id)}</span>
+              <section key={`about-${hero.id}`} className="hero">
+                <h2 className={size(hero.title)}>{hero.title}</h2>
+                <p>
+                  {hero.intro}
+                  {hero.problem || empty ? <small>{empty ? 'Igra može krenuti čim netko uđe mobitelom.' : hero.problem}</small> : !suits(hero, snap.players.length) && <small>{`Najbolje za ${best(hero)} igrača`}</small>}
+                </p>
+                <button className={tonight.length ? 'pill' : 'pill main'} disabled={!!hero.problem || empty} onClick={() => send('Play', [hero.id], 0)}>
+                  Igraj
+                </button>
+                <button className="pill" aria-pressed={tonight.includes(hero.id)} disabled={!!hero.problem} onClick={() => toggle(hero.id)}>
+                  {tonight.includes(hero.id) ? 'Makni iz večeri' : 'Dodaj u večer'}
+                </button>
+              </section>
+              <section className="evening" aria-label="Večeras">
+                {tonight.length > 0 ? (
+                  <>
+                    <div className="list">
+                      {tonight.map(id => (
+                        <button key={id} title={menu.find(g => g.id === id)!.title} aria-label={menu.find(g => g.id === id)!.title} onClick={() => show(id)}>
+                          <Buddy of={id} />
                         </button>
-                      </li>
+                      ))}
+                    </div>
+                    <span>{`${igre(tonight.length)}, oko ${minutes} min`}</span>
+                    <Dial label="Igara" value={tonight.length} min={1} max={Math.max(tonight.length, Math.min(MAX_PARTY, pool(menu, preset ?? 'mix').length))} set={n => dealt(n, tonight, preset ?? 'mix')} />
+                    <Dial label="Rundi" value={rounds} min={0} max={MAX_ROUNDS} zero="auto" set={setRounds} />
+                    {blocked ? (
+                      <span className="why">{`Još ne može krenuti: ${partyProblem}. Timovi se biraju na mobitelu.`}</span>
+                    ) : (
+                      <button className="pill main" disabled={empty} onClick={() => (send('Play', tonight, rounds), setPicked([]))}>
+                        Pokreni večer
+                      </button>
+                    )}
+                    <button className="round" aria-label="Isprazni večer" title="Isprazni večer" onClick={() => (setPicked([]), setPreset(null))}>
+                      ×
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    {/* A party the server was restarted in the middle of: one click picks it up where it stopped. */}
+                    {snap.lobby?.resume && (
+                      <button className="pill main" onClick={() => send('Resume')}>
+                        {`Nastavi party (još ${igre(snap.lobby.resume.games)})`}
+                      </button>
+                    )}
+                    <span>Složi mi večer</span>
+                    {(Object.keys(PRESETS) as Preset[]).map(key => (
+                      <button key={key} className="pill" onClick={() => choose(key)}>
+                        {PRESETS[key].name}
+                      </button>
                     ))}
-                  </ol>
-                </>
-              ) : (
-                <>
-                  <h2>Party</h2>
-                  <p>
-                    {partyProblem
-                      ? `Timski party još ne može krenuti: ${partyProblem}. Timovi se biraju na mobitelu.`
-                      : picked.length
-                      ? `Prva je ${title(picked[0])}, a svaku sljedeću bira tko je zadnji. Bodovi kreću od nule i zbrajaju se.`
-                      : 'Klikni igre koje želiš, s bilo koje police, pa „Pokreni”.'}
-                    {view === 'mix' && picked.length > 0 && ' Klik na igru je izbacuje.'}
-                    {view === 'mix' && rounds > 0 && ' Igra koja nema toliko pitanja traje kraće.'}
-                  </p>
-                </>
-              )}
-            </div>
-          </>
-        )}
-      </section>
-      <aside className={wifi ? 'sheet door wifi' : 'sheet door'}>
-        {/* With the home network set up, the door has two steps: onto the Wi-Fi, then into the game. */}
-        {wifi && (
-          <div className="net">
-            <Qr url={wifiCode(wifi, snap.lobby?.config.wifiPassword)} alt="QR kod za Wi-Fi" />
-            <p>
-              <b>1. Spoji se na Wi-Fi</b>
-              <span>{wifi}</span>
-            </p>
-          </div>
-        )}
-        {wifi && (
-          <p>
-            <b>2. Uđi u igru</b>
-          </p>
-        )}
-        <Qr url={url} />
-        {!wifi && <p>Skeniraj ili otvori</p>}
-        <p className={info.publicAddress ? 'url long' : 'url'}>{origin.replace(/^https?:\/\//, '')}/play</p>
-        {!wifi && <p>Kod sobe</p>}
-        <p className="code">{snap.code}</p>
-        {/* An empty room shows how to get in instead of who won last time: there is room for one of the two. */}
-        {!wifi && !empty && snap.lobby?.hall?.last && (
-          <p className="hall">
-            Zadnji party: <b>{snap.lobby.hall.last.winner}</b>
-            {snap.lobby.hall.wins[0] && ` · najviše pobjeda: ${snap.lobby.hall.wins.map(w => `${w.name} ${w.wins}`).join(', ')}`}
-          </p>
-        )}
-        {!wifi && info.publicAddress && <p className="help">Radi s bilo koje mreže, i s mobilnim podacima.</p>}
-        {!wifi && empty && !info.publicAddress && <p className="help">Stranica se ne otvara? Mobitel mora biti na istom Wi-Fi-ju, a Windows vatrozid mora dopustiti igru na privatnim mrežama.</p>}
-        <p className="plan">
-          Igrača: {snap.players.length}/{MAX_PLAYERS}
-          {snap.audience > 0 && ` · publika: ${snap.audience}`}
-        </p>
-      </aside>
+                  </>
+                )}
+              </section>
+              <section className="shelf-row" aria-label={shelf}>
+                {row.map(g => (
+                  <button key={g.id} className={`${g === hero ? 'on' : ''} ${g.problem ? 'off' : ''}`} aria-pressed={g === hero} onClick={() => setFocus(g.id)}>
+                    <span style={g === hero ? undefined : { viewTransitionName: `game-${g.id}` }}>
+                      <Buddy of={g.id} />
+                    </span>
+                    <b className={g.title.length > 15 ? 'long' : ''}>{g.title}</b>
+                    {tonight.includes(g.id) && <i>{tonight.indexOf(g.id) + 1}</i>}
+                    {!suits(g, snap.players.length) && <u title="Najbolje za toliko igrača">{best(g)}</u>}
+                  </button>
+                ))}
+              </section>
+              <Join snap={snap} info={info} send={send} />
+            </>
+          )}
     </main>
+  )
+}
+
+/** The way in: everybody who is here, the code to scan and the code to type. */
+function Join({ snap, info, send }: { snap: Snapshot; info: HostInfo; send: Send }) {
+  const [open, setOpen] = useState(false)
+  const config = snap.lobby?.config
+  const wifi = config?.wifiName
+  const last = snap.lobby?.hall?.last
+  return (
+    <aside className="join">
+      {snap.players.length > 0 && (
+        <button className="crowd" aria-expanded={open} aria-label="Igrači" title="Igrači" onClick={() => setOpen(!open)}>
+          {snap.players.map(p => (
+            <Face key={p.id} avatar={p.avatar} color={p.color} photo={p.photo} />
+          ))}
+        </button>
+      )}
+      {open && snap.players.length > 0 && <People snap={snap} send={send} close={() => setOpen(false)} />}
+      <div className={wifi ? 'codes two' : 'codes'}>
+        {/* With the home network set up there are two steps: onto the Wi-Fi, then into the game. */}
+        {wifi && (
+          <figure>
+            <Qr url={wifiCode(wifi, config?.wifiPassword)} alt="QR kod za Wi-Fi" />
+            <figcaption>
+              <b>1. Wi-Fi</b>
+              <span>{wifi}</span>
+            </figcaption>
+          </figure>
+        )}
+        <figure>
+          <Qr url={joinUrl(info, snap.code)} />
+          {wifi && (
+            <figcaption>
+              <b>2. Uđi u igru</b>
+            </figcaption>
+          )}
+        </figure>
+        <p className="how">
+          {!wifi && 'Skeniraj i uđi'}
+          <b className="code" title="Kod sobe">
+            {snap.code}
+          </b>
+          <span className="url">{joinOrigin(info).replace(/^https?:\/\//, '')}/play</span>
+        </p>
+      </div>
+      {/* An empty room shows how to get in instead of who won last time. */}
+      {snap.players.length === 0 ? (
+        <p className="help">
+          {info.publicAddress ? 'Radi s bilo koje mreže, i s mobilnim podacima.' : 'Stranica se ne otvara? Mobitel mora biti na istom Wi-Fi-ju, a Windows vatrozid mora dopustiti igru na privatnim mrežama.'}
+        </p>
+      ) : (
+        (last || snap.audience > 0) && (
+          <p className="help">
+            {last && (
+              <>
+                Zadnji party: <b>{last.winner}</b>
+              </>
+            )}
+            {snap.audience > 0 && ` · publika: ${snap.audience}`}
+          </p>
+        )
+      )}
+      {info.devMode && snap.players.length < MAX_PLAYERS && (
+        <button className="help" onClick={() => send('AddBot')}>
+          + Bot
+        </button>
+      )}
+    </aside>
   )
 }
 
@@ -789,35 +754,87 @@ function Dial({ label, value, min, max, zero, set }: { label: string; value: num
   )
 }
 
-/** Who is in the room, with their faces, teams and points. Everybody carries a small button that takes them out again. */
-function Crew({ snap, send }: { snap: Snapshot; send: Send }) {
+/** Everybody in the room, with what can be done about them. */
+function People({ snap, send, close }: { snap: Snapshot; send: Send; close: () => void }) {
   return (
-    <div className="crew">
-      {snap.players.map(p => (
-        <span key={p.id} className={p.connected ? '' : 'offline'}>
-          <Face avatar={p.avatar} color={p.color} photo={p.photo} />
-          {p.name}
-          {p.score !== 0 && <b>{p.score}</b>}
-          {p.leader && <em>kapetan</em>}
-          {p.team != null && <em>Tim {TEAMS[p.team]}</em>}
-          {!p.leader && !p.isBot && (
-            <button className="cap" aria-label={`Kapetan: ${p.name}`} title="Postavi za kapetana" onClick={() => send('SetLeader', p.id)}>
-              K
+    <div className="people" role="dialog" aria-label="Igrači">
+      <ol>
+        {snap.players.map(p => (
+          <li key={p.id} className={p.connected ? '' : 'offline'}>
+            <Face avatar={p.avatar} color={p.color} photo={p.photo} />
+            <span>{p.name}</span>
+            {p.leader && <em>kapetan</em>}
+            {p.team != null && <em title={`Tim ${TEAMS[p.team]}`}>{TEAMS[p.team]}</em>}
+            {p.score !== 0 && <b>{p.score}</b>}
+            {!p.leader && !p.isBot && (
+              <button title="Postavi za kapetana" onClick={() => send('SetLeader', p.id)}>
+                Kapetan
+              </button>
+            )}
+            <button aria-label={`Makni ${p.name}`} title="Makni iz sobe" onClick={() => send('RemovePlayer', p.id)}>
+              ×
             </button>
-          )}
-          <button aria-label={`Makni ${p.name}`} title="Makni iz sobe" onClick={() => send('RemovePlayer', p.id)}>
-            ×
+          </li>
+        ))}
+      </ol>
+      <div>
+        {snap.players.some(p => p.score !== 0) && (
+          <button className="pill" onClick={() => send('ClearScores')}>
+            Bodovi na nulu
           </button>
+        )}
+        <button className="pill" onClick={close}>
+          Zatvori
+        </button>
+      </div>
+    </div>
+  )
+}
+
+/** Which voice the commentator has: what the browser on this computer offers for the language of the room. */
+function Voices({ volume }: { volume: number }) {
+  const voices = useVoices()
+  const [name, setName] = useState(savedVoice)
+  const chosen = voices.find(v => v.name === name) ?? voices[0]
+  const hear = (voice: SpeechSynthesisVoice) => speak([language() === 'en' ? 'Good evening, and welcome to the show.' : 'Dobra večer i dobro došli. Počinjemo!'], voice, volume / 100, () => {})
+  if (!chosen)
+    return (
+      <div className="row">
+        <span>
+          <b>Glas</b>
+          <small>Ovaj preglednik nema glas za jezik igre, pa komentator samo piše. Otvori TV ekran u Microsoft Edgeu ili dodaj hrvatski govor u postavkama Windowsa.</small>
         </span>
-      ))}
-      {snap.players.length === 0 && <span className="wait">Čekamo prve igrače…</span>}
+      </div>
+    )
+  return (
+    <div className="row">
+      <span>
+        <b>Glas</b>
+        <small>Glas s oznakom Online zvuči prirodnije, ali tekst šalje Microsoftu ili Googleu.</small>
+      </span>
+      <select
+        aria-label="Glas"
+        value={chosen.name}
+        onChange={e => {
+          saveVoice(e.target.value)
+          setName(e.target.value)
+          hear(voices.find(v => v.name === e.target.value)!)
+        }}
+      >
+        {voices.map(v => (
+          <option key={v.name}>{v.name}</option>
+        ))}
+      </select>
+      <button className="try" onClick={() => hear(chosen)}>
+        Poslušaj
+      </button>
     </div>
   )
 }
 
 /**
- * Settings, as a page of the menu: the topics down the left as big bars, each saying how things stand, and the topic
- * that is open on the right.
+ * Settings, as a page of the menu: the topics down the left, each saying how things stand, and the topic that is open
+ * on the right.
  */
 function Setup({ lobby, send, conn, rehearse }: { lobby: LobbyInfo; send: Send; conn: HubConnection | null; rehearse: () => void }) {
   const { config } = lobby
@@ -850,17 +867,17 @@ function Setup({ lobby, send, conn, rehearse }: { lobby: LobbyInfo; send: Send; 
   const on = (toggles: Toggle[]) => toggles.filter(([key]) => config[key]).length
   const dares = config.challenges?.length ?? 0
   const english = config.language === 'en'
-  // Every topic: its colour, its name, and how things stand there right now.
-  const topics: [string, string, string, ReactNode][] = [
-    ['pace', '#e0218a', 'Tempo', <>Sat: {SPEED[config.speed]}, igre: {LENGTH[config.length]}</>],
-    ['points', '#0a8fd6', 'Bodovi', config.scores ? 'Igra se na bodove' : 'Samo zabava'],
-    ['flow', '#087f55', 'Tijek partyja', <>{config.finale ? 'S finalom' : 'Bez finala'}{config.teams && ', u timovima'}</>],
-    ['extras', '#c2255c', 'Dodaci', on(extras) ? <>{on(extras)} od 4 uključeno</> : 'Sve isključeno'],
-    ['sound', '#3b3350', 'Zvuk', <>{config.volume ? `${config.volume} %` : 'isključen'}{config.music ? ', s glazbom' : ', bez glazbe'}</>],
-    ['dares', '#e8590c', 'Izazovi', dares ? <>{dares} vlastitih</> : 'Ugrađeni izazovi'],
-    ['own', '#2643e9', 'Moja pitanja', 'Dolaze prva na red'],
-    ['wifi', '#0e9488', 'Wi-Fi', config.wifiName || 'Nije upisan'],
-    ['lang', '#7a3ff2', 'Jezik', english ? 'English' : 'Hrvatski'],
+  // Every topic: its name, and how things stand there right now.
+  const topics: [string, string, ReactNode][] = [
+    ['pace', 'Tempo', <>Sat: {SPEED[config.speed]}, igre: {LENGTH[config.length]}</>],
+    ['points', 'Bodovi', config.scores ? 'Igra se na bodove' : 'Samo zabava'],
+    ['flow', 'Tijek partyja', <>{config.finale ? 'S finalom' : 'Bez finala'}{config.teams && ', u timovima'}</>],
+    ['extras', 'Dodaci', on(extras) ? <>{on(extras)} od 4 uključeno</> : 'Sve isključeno'],
+    ['sound', 'Zvuk', <>{config.volume ? `${config.volume} %` : 'isključen'}{config.narrator ? ', komentator čita' : ', bez komentatora'}</>],
+    ['dares', 'Izazovi', dares ? <>{dares} vlastitih</> : 'Ugrađeni izazovi'],
+    ['own', 'Moja pitanja', 'Dolaze prva na red'],
+    ['wifi', 'Wi-Fi', config.wifiName || 'Nije upisan'],
+    ['lang', 'Jezik', english ? 'English' : 'Hrvatski'],
   ]
   /** A line of text that is saved when it is left, or with Enter. */
   const field = (key: 'wifiName' | 'wifiPassword', label: string, hint: string) => (
@@ -910,15 +927,15 @@ function Setup({ lobby, send, conn, rehearse }: { lobby: LobbyInfo; send: Send; 
   return (
     <div className="settings">
       <nav role="tablist">
-        {topics.map(([id, color, name, state]) => (
-          <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? 'on' : ''} style={{ '--c': color } as CSSProperties} onClick={() => setTab(id)}>
+        {topics.map(([id, name, state]) => (
+          <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? 'on' : ''} onClick={() => setTab(id)}>
             <b>{name}</b>
             <small>{state}</small>
           </button>
         ))}
       </nav>
       <section key={tab} className="sheet" role="tabpanel">
-        <h2>{topics.find(topic => topic[0] === tab)![2]}</h2>
+        <h2>{topics.find(topic => topic[0] === tab)![1]}</h2>
         {tab === 'pace' && (
           <>
             {pick('speed', 'Sat', 'Koliko vremena ima svako pitanje.', SPEED)}
@@ -953,6 +970,8 @@ function Setup({ lobby, send, conn, rehearse }: { lobby: LobbyInfo; send: Send; 
               <em>{config.volume ? `${config.volume} %` : 'isključen'}</em>
             </label>
             {toggle(['music', 'Glazba', 'U izborniku, dok sat teče i na konačnoj tablici.'])}
+            {toggle(['narrator', 'Komentator', 'Čita pitanja naglas i komentira igru.'])}
+            {config.narrator && <Voices volume={config.volume} />}
           </>
         )}
         {tab === 'own' && <OwnQuestions conn={conn} />}
@@ -1050,7 +1069,26 @@ function Clock({ snap }: { snap: Snapshot }) {
   )
 }
 
-function Board({ players, title, final }: { players: PlayerInfo[]; title: string; final?: boolean }) {
+/** The winner of the evening, or the winners: the face as big as it gets, under the crown. */
+function Champion({ players }: { players: PlayerInfo[] }) {
+  const best = Math.max(...players.map(p => p.score))
+  const winners = players.filter(p => p.score === best).slice(0, 3)
+  const names = winners.map(p => p.name).join(' i ')
+  return (
+    <div className="champion" style={{ '--n': winners.length, '--len': Math.max(8, names.length) } as CSSProperties}>
+      <div className="faces">
+        <Crown />
+        {winners.map(p => (
+          <Face key={p.id} avatar={p.avatar} color={p.color} photo={p.photo} mood="win" />
+        ))}
+      </div>
+      <h2>{names}</h2>
+      <p>{bodovi(best)}</p>
+    </div>
+  )
+}
+
+function Board({ players, final }: { players: PlayerInfo[]; final?: boolean }) {
   // Start from the standings before this question, then let the rows slide to where they are now.
   const [settled, setSettled] = useState(false)
   useEffect(() => {
@@ -1064,7 +1102,6 @@ function Board({ players, title, final }: { players: PlayerInfo[]; title: string
   const top = Math.max(1, ...players.map(shown))
   return (
     <div className="board">
-      <h1>{title}</h1>
       <ol style={{ '--n': players.length, height: `calc(var(--row) * ${players.length})` } as CSSProperties}>
         {players.map(p => {
           const place = order.indexOf(p)
@@ -1073,7 +1110,6 @@ function Board({ players, title, final }: { players: PlayerInfo[]; title: string
               <span className="rank">{rank(p)}.</span>
               <span className="lane">
                 <span className="bar" style={{ background: p.color, width: `${25 + (75 * Math.max(0, shown(p))) / top}%` }}>
-                  {final && rank(p) === 1 && settled && <Crown />}
                   <Face avatar={p.avatar} color={p.color} photo={p.photo} mood={final && settled && rank(p) === 1 ? 'win' : undefined} />
                   {p.name}
                 </span>

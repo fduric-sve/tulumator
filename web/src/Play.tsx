@@ -1,6 +1,6 @@
 import type { HubConnection } from '@microsoft/signalr'
-import { Fragment, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
-import { Face, Mark, tint } from './art'
+import { Fragment, useEffect, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react'
+import { Buddy, Face, useRoom, wall } from './art'
 import { GUESTS } from './objects'
 import { store, useAutoLeft, useHold, useHub, useRemaining } from './hub'
 import { bodovi } from './i18n'
@@ -67,6 +67,7 @@ function Room({ code }: { code: string }) {
     return false
   })
   useWakeLock()
+  useRoom(snap && snap.phase !== 'Lobby' && snap.phase !== 'FinalResults' ? snap.round?.category : null)
   const volume = snap?.volume
   useEffect(() => setVolume((volume ?? 100) / 100), [volume])
 
@@ -350,12 +351,14 @@ function screen(
       return (
         <>
           <Status
+            face={<Face avatar={me.avatar} color={me.color} photo={me.photo} mood={gain > 0 ? 'win' : gain < 0 ? 'low' : undefined} />}
             tone={tone ?? undefined}
             title={reveal?.title ?? (gain > 0 ? 'Bravo!' : 'Ovaj put ništa')}
             text={parts.length ? parts.flatMap((part, i) => (i ? [' · ', part] : [part])) : undefined}
           />
           {/* What the whole company is playing for together in this game. */}
           {goal && <p className="hint">{goal.done ? `Cilj ispunjen! +${goal.bonus} svima` : `Cilj: ${goal.reached} / ${goal.target}`}</p>}
+          {!snap.noTv && <Top snap={snap} />}
         </>
       )
     }
@@ -363,19 +366,7 @@ function screen(
       return (
         <>
           {snap.challenge?.mine ? <Status title="Izazov za tebe" text={snap.challenge.text} /> : <Status title={`${rank}. mjesto`} text={bodovi(me.score)} />}
-          {/* Without a TV there is no table to look at: the top three, here. */}
-          {snap.noTv && (
-            <ol className="top3">
-              {[...snap.players]
-                .sort((a, b) => b.score - a.score)
-                .slice(0, 3)
-                .map(p => (
-                  <li key={p.id}>
-                    {p.name} <b>{bodovi(p.score)}</b>
-                  </li>
-                ))}
-            </ol>
-          )}
+          <Top snap={snap} />
           {twisted}
         </>
       )
@@ -486,18 +477,21 @@ function PhoneMenu({ snap, send }: { snap: Snapshot; send: (method: string, ...a
           <div className="games">
             <button
               className="mix"
-              style={tint('mode-mix')}
               onClick={() => setAsk({ title: 'Remix party', ids: deal(snap.menu!, PRESETS.mix.games, snap.players.length) })}
             >
-              <Mark of="mode-mix" />
+              <span className="pic">
+                <Buddy of="" />
+              </span>
               <b>Remix party</b>
               <span>Šest nasumičnih igara, bodovi se zbrajaju</span>
             </button>
             {snap.menu.map((g, i) => (
               <Fragment key={g.id}>
-                {g.group !== snap.menu![i - 1]?.group && <h2>{g.group}</h2>}
-                <button disabled={!!g.problem} style={tint(g.id, g.group)} onClick={() => setAsk({ title: g.title, ids: [g.id] })}>
-                  <Mark of={g.id} group={g.group} />
+                {g.group !== snap.menu![i - 1]?.group && <h2 style={{ '--c': wall(g.group) } as CSSProperties}>{g.group}</h2>}
+                <button disabled={!!g.problem} onClick={() => setAsk({ title: g.title, ids: [g.id] })}>
+                  <span className="pic">
+                    <Buddy of={g.id} />
+                  </span>
                   <b>{g.title}</b>
                   {g.problem && <span>{g.problem}</span>}
                 </button>
@@ -669,9 +663,28 @@ function Watching({ snap, send, online }: { snap: AudienceSnapshot; send: (metho
   )
 }
 
-function Status({ title, text, tone }: { title: string; text?: ReactNode; tone?: 'good' | 'bad' }) {
+/** The top three of the table, and the owner of this phone when they are further down. */
+function Top({ snap }: { snap: Snapshot }) {
+  if (!snap.showPoints || snap.players.length < 2) return null
+  const order = [...snap.players].sort((a, b) => b.score - a.score)
+  return (
+    <ol className="top3">
+      {order
+        .filter((p, i) => i < 3 || p.id === snap.meId)
+        .map(p => (
+          <li key={p.id} className={p.id === snap.meId ? 'me' : ''}>
+            <Face avatar={p.avatar} color={p.color} photo={p.photo} />
+            {p.name} <b>{p.score}</b>
+          </li>
+        ))}
+    </ol>
+  )
+}
+
+function Status({ title, text, tone, face }: { title: string; text?: ReactNode; tone?: 'good' | 'bad'; face?: ReactNode }) {
   return (
     <div className={`status ${tone ?? ''}`}>
+      {face}
       <h1>{title}</h1>
       {text && <p>{text}</p>}
     </div>

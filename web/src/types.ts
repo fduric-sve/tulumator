@@ -105,6 +105,8 @@ export type GameConfig = {
   phonePoints: boolean
   volume: number
   music: boolean
+  /** The commentator reads the questions out loud and comments. */
+  narrator?: boolean
   /** The QR code leads over the internet when the game has an address there. */
   internet?: boolean
   /** Count down to midnight on New Year's Eve. */
@@ -135,7 +137,7 @@ export type GameConfig = {
   /** The whole company plays for a bonus together. */
   teamGoal?: boolean
 }
-/** A card in the main menu. mode: quiz | solo | pairs. group: the shelf it sits on. problem: why it cannot start right now. */
+/** A card in the main menu. mode: quiz | solo | pairs | mini. group: its category. problem: why it cannot start right now. */
 export type MenuItem = {
   id: string
   title: string
@@ -239,6 +241,7 @@ export type Snapshot = {
   /** One game from the menu: its table is the end and the points stay. */
   single: boolean
   music: boolean
+  narrator?: boolean
   midnight?: boolean
   /** The suspense at a reveal: until then (server time) only the wrong answers drop, one every holdStepMs. */
   holdUntil?: number | null

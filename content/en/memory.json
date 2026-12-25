@@ -1,6 +1,7 @@
 {
   "roundType": "memory",
   "id": "memory",
+  "category": "Mini-games",
   "title": "Remember the Sequence",
   "intro": "The tiles light up one after another. Memorise the order and repeat it on your phone. Each sequence gets longer.",
   "howTo": [

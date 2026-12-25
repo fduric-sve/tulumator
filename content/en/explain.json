@@ -1,6 +1,7 @@
 {
   "roundType": "explain",
   "id": "explain",
+  "category": "In teams",
   "mode": "pairs",
   "title": "Explain the word",
   "intro": "One teammate explains the word from their phone, their partner types it in. You may not say the word or its root. As many words as you can before the clock runs out!",

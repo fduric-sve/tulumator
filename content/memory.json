@@ -1,6 +1,7 @@
 {
   "roundType": "memory",
   "id": "memory",
+  "category": "Mini-igre",
   "title": "Zapamti niz",
   "intro": "Polja zasvijetle jedno za drugim. Zapamti redoslijed i ponovi ga na mobitelu. Svaki je niz dulji.",
   "howTo": [

@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from 'react'
+import { useEffect, type CSSProperties, type ReactNode } from 'react'
 import { DICE, GUESTS, OBJECTS, type Mood } from './objects'
 
 // Marks are drawn in a 48 x 48 box with currentColor. Keys are game ids (with the game's own colour) and quiz category names.
@@ -26,9 +26,9 @@ const ART: Record<string, [color: string, mark: ReactNode]> = {
   mime: ['#2643e9', <path d="M24 3l5 14 15-3-10 11 10 11-15-3-5 14-5-14-15 3 10-11L4 14l15 3z" fill="currentColor" />],
 
   // The shelves, for the rail in the menu.
-  'Party igre': ['#e0218a', <path d="M24 3l5 14 15-3-10 11 10 11-15-3-5 14-5-14-15 3 10-11L4 14l15 3z" fill="currentColor" />],
-  'U parovima': ['#0a8fd6', <><circle cx="15" cy="15" r="9" fill="currentColor" /><circle cx="33" cy="15" r="9" fill="currentColor" /><path d="M2 44c0-22 26-22 26 0zM20 44c0-22 26-22 26 0z" fill="currentColor" /></>],
-  Ekipa: ['#0e9488', <><circle cx="24" cy="12" r="9" fill="currentColor" /><circle cx="11" cy="34" r="9" fill="currentColor" /><circle cx="37" cy="34" r="9" fill="currentColor" /></>],
+  'Blef i mašta': ['#e0218a', <path d="M24 3l5 14 15-3-10 11 10 11-15-3-5 14-5-14-15 3 10-11L4 14l15 3z" fill="currentColor" />],
+  'U timovima': ['#0a8fd6', <><circle cx="15" cy="15" r="9" fill="currentColor" /><circle cx="33" cy="15" r="9" fill="currentColor" /><path d="M2 44c0-22 26-22 26 0zM20 44c0-22 26-22 26 0z" fill="currentColor" /></>],
+  'Koliko se znamo': ['#0e9488', <><circle cx="24" cy="12" r="9" fill="currentColor" /><circle cx="11" cy="34" r="9" fill="currentColor" /><circle cx="37" cy="34" r="9" fill="currentColor" /></>],
   // A bolt.
   'Mini-igre': ['#7a3ff2', <path d="M28 3L8 28h13l-3 17 22-27H27z" fill="currentColor" />],
   'Opće znanje': ['#e5322d', <><path d="M16 17c0-11 16-11 16 0 0 7-8 6-8 14" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" /><circle cx="24" cy="41" r="4" fill="currentColor" /></>],
@@ -158,7 +158,8 @@ const PALETTE = ['#e5322d', '#7a3ff2', '#0a8fd6', '#e8590c', '#00a36c', '#e0218a
 const LIGHT = ['#ffc21a'] // light enough that what sits on it is ink rather than white
 
 const SHELVES: Record<string, string> = {
-  'General knowledge': 'Opće znanje', Geography: 'Geografija', 'Film & music': 'Film i glazba', 'Logic & words': 'Logika i riječi', 'The gang': 'Ekipa',
+  'General knowledge': 'Opće znanje', Geography: 'Geografija', 'Film & music': 'Film i glazba', 'Logic & words': 'Logika i riječi', 'The gang': 'Koliko se znamo',
+  'Bluff & imagination': 'Blef i mašta', 'Mini-games': 'Mini-igre', 'In teams': 'U timovima',
 }
 
 /** A game's colour, whether ink goes on it, and its mark. */
@@ -169,6 +170,21 @@ export function art(id: string, group = ''): { color: string; ink: boolean; mark
   const i = listed >= 0 ? listed : [...id].reduce((sum, ch) => sum * 31 + ch.charCodeAt(0), 7) % 997
   const color = ART[id]?.[0] ?? PALETTE[i % PALETTE.length]
   return { color, ink: LIGHT.includes(color), mark: markOf(id, group) }
+}
+
+// The colour of every category: the screen takes it in the menu and while its games are played.
+const WALLS: Record<string, string> = {
+  'Koliko se znamo': '#ff6a3d', 'Blef i mašta': '#8b5cff', 'Mini-igre': '#1fbf75', 'Opće znanje': '#ec3b63',
+  'Film i glazba': '#e846b0', Geografija: '#12a8a0', 'Logika i riječi': '#e0a100', 'U timovima': '#3d7bff',
+}
+export const wall = (group: string | null | undefined) => WALLS[SHELVES[group ?? ''] ?? group ?? ''] ?? '#6a45c9'
+/** Gives the page the colour of a category (styles.css makes the light out of it), or its own violet without one. */
+export function useRoom(group: string | null | undefined) {
+  const color = wall(group)
+  useEffect(() => {
+    document.body.style.setProperty('--room', color)
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', `color-mix(in oklab, ${color}, #15101f 52%)`)
+  }, [color])
 }
 
 /** Inline style that hands a game's colour (--c) and what goes on it (--on) to a tile or a badge. */
