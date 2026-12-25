@@ -650,7 +650,7 @@ function Lobby({ snap, info, send, conn, rehearse, shelf, setShelf, says }: { sn
                   </>
                 )}
               </section>
-              <section className="shelf-row" aria-label={shelf}>
+              <section className={`shelf-row ${row.length > 9 ? 'full' : ''}`} aria-label={shelf}>
                 {row.map(g => (
                   <button key={g.id} className={`${g === hero ? 'on' : ''} ${g.problem ? 'off' : ''}`} aria-pressed={g === hero} onClick={() => setFocus(g.id)}>
                     <span style={g === hero ? undefined : { viewTransitionName: `game-${g.id}` }}>

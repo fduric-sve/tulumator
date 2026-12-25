@@ -1,0 +1,901 @@
+{
+  "roundType": "explain",
+  "id": "taboo",
+  "category": "In teams",
+  "mode": "pairs",
+  "title": "Forbidden Words",
+  "intro": "Explain a word to your partner without the four most obvious words. The other teams see them and watch out!",
+  "howTo": [
+    "One teammate sees a word and four they may not say.",
+    "The partner types what they think it is.",
+    "The others see the forbidden words. If one slips out, skip."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "tb-001",
+      "answer": "Sea",
+      "accepted": [],
+      "banned": [
+        "beach",
+        "water",
+        "summer",
+        "swim"
+      ]
+    },
+    {
+      "id": "tb-002",
+      "answer": "Coffee",
+      "accepted": [],
+      "banned": [
+        "drink",
+        "cup",
+        "morning",
+        "black"
+      ]
+    },
+    {
+      "id": "tb-003",
+      "answer": "Dog",
+      "accepted": [],
+      "banned": [
+        "bark",
+        "animal",
+        "cat",
+        "pet"
+      ]
+    },
+    {
+      "id": "tb-004",
+      "answer": "Snow",
+      "accepted": [],
+      "banned": [
+        "winter",
+        "white",
+        "cold",
+        "fall"
+      ]
+    },
+    {
+      "id": "tb-005",
+      "answer": "Pizza",
+      "accepted": [],
+      "banned": [
+        "Italy",
+        "cheese",
+        "round",
+        "dough"
+      ]
+    },
+    {
+      "id": "tb-006",
+      "answer": "Mobile phone",
+      "accepted": [
+        "phone",
+        "mobile",
+        "cell phone"
+      ],
+      "banned": [
+        "call",
+        "screen",
+        "message",
+        "apple"
+      ]
+    },
+    {
+      "id": "tb-007",
+      "answer": "Dentist",
+      "accepted": [],
+      "banned": [
+        "tooth",
+        "pain",
+        "drill",
+        "doctor"
+      ]
+    },
+    {
+      "id": "tb-008",
+      "answer": "Plane",
+      "accepted": [
+        "airplane",
+        "aeroplane"
+      ],
+      "banned": [
+        "fly",
+        "sky",
+        "pilot",
+        "airport"
+      ]
+    },
+    {
+      "id": "tb-009",
+      "answer": "Alarm clock",
+      "accepted": [],
+      "banned": [
+        "morning",
+        "ring",
+        "time",
+        "wake"
+      ]
+    },
+    {
+      "id": "tb-010",
+      "answer": "School",
+      "accepted": [],
+      "banned": [
+        "learn",
+        "teacher",
+        "children",
+        "class"
+      ]
+    },
+    {
+      "id": "tb-011",
+      "answer": "Football",
+      "accepted": [
+        "soccer"
+      ],
+      "banned": [
+        "ball",
+        "goal",
+        "players",
+        "match"
+      ]
+    },
+    {
+      "id": "tb-012",
+      "answer": "Santa Claus",
+      "accepted": [
+        "santa"
+      ],
+      "banned": [
+        "Christmas",
+        "presents",
+        "beard",
+        "red"
+      ]
+    },
+    {
+      "id": "tb-013",
+      "answer": "Umbrella",
+      "accepted": [],
+      "banned": [
+        "rain",
+        "wet",
+        "open",
+        "carry"
+      ]
+    },
+    {
+      "id": "tb-014",
+      "answer": "Ice cream",
+      "accepted": [],
+      "banned": [
+        "cold",
+        "summer",
+        "cone",
+        "lick"
+      ]
+    },
+    {
+      "id": "tb-015",
+      "answer": "Book",
+      "accepted": [],
+      "banned": [
+        "read",
+        "page",
+        "writer",
+        "library"
+      ]
+    },
+    {
+      "id": "tb-016",
+      "answer": "Wedding",
+      "accepted": [],
+      "banned": [
+        "bride",
+        "ring",
+        "church",
+        "marry"
+      ]
+    },
+    {
+      "id": "tb-017",
+      "answer": "Firefighter",
+      "accepted": [],
+      "banned": [
+        "fire",
+        "water",
+        "truck",
+        "hose"
+      ]
+    },
+    {
+      "id": "tb-018",
+      "answer": "Fridge",
+      "accepted": [
+        "refrigerator"
+      ],
+      "banned": [
+        "food",
+        "cold",
+        "kitchen",
+        "door"
+      ]
+    },
+    {
+      "id": "tb-019",
+      "answer": "Bicycle",
+      "accepted": [
+        "bike"
+      ],
+      "banned": [
+        "wheel",
+        "ride",
+        "pedal",
+        "two"
+      ]
+    },
+    {
+      "id": "tb-020",
+      "answer": "Vampire",
+      "accepted": [],
+      "banned": [
+        "blood",
+        "teeth",
+        "night",
+        "Dracula"
+      ]
+    },
+    {
+      "id": "tb-021",
+      "answer": "Sun",
+      "accepted": [],
+      "banned": [
+        "shine",
+        "sky",
+        "warm",
+        "day"
+      ]
+    },
+    {
+      "id": "tb-022",
+      "answer": "Cake",
+      "accepted": [],
+      "banned": [
+        "birthday",
+        "sweet",
+        "candle",
+        "bake"
+      ]
+    },
+    {
+      "id": "tb-023",
+      "answer": "Lift",
+      "accepted": [
+        "elevator"
+      ],
+      "banned": [
+        "floor",
+        "button",
+        "up",
+        "building"
+      ]
+    },
+    {
+      "id": "tb-024",
+      "answer": "Police officer",
+      "accepted": [
+        "policeman",
+        "police"
+      ],
+      "banned": [
+        "law",
+        "uniform",
+        "arrest",
+        "fine"
+      ]
+    },
+    {
+      "id": "tb-025",
+      "answer": "Bed",
+      "accepted": [],
+      "banned": [
+        "sleep",
+        "pillow",
+        "night",
+        "lie"
+      ]
+    },
+    {
+      "id": "tb-026",
+      "answer": "Chocolate",
+      "accepted": [],
+      "banned": [
+        "sweet",
+        "brown",
+        "cocoa",
+        "milk"
+      ]
+    },
+    {
+      "id": "tb-027",
+      "answer": "Snake",
+      "accepted": [],
+      "banned": [
+        "poison",
+        "reptile",
+        "crawl",
+        "long"
+      ]
+    },
+    {
+      "id": "tb-028",
+      "answer": "Cinema",
+      "accepted": [
+        "movies",
+        "movie theater"
+      ],
+      "banned": [
+        "film",
+        "screen",
+        "popcorn",
+        "watch"
+      ]
+    },
+    {
+      "id": "tb-029",
+      "answer": "Shower",
+      "accepted": [],
+      "banned": [
+        "water",
+        "wash",
+        "bathroom",
+        "soap"
+      ]
+    },
+    {
+      "id": "tb-030",
+      "answer": "Moon",
+      "accepted": [],
+      "banned": [
+        "night",
+        "sky",
+        "astronaut",
+        "full"
+      ]
+    },
+    {
+      "id": "tb-031",
+      "answer": "Beer",
+      "accepted": [],
+      "banned": [
+        "drink",
+        "hops",
+        "pint",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "tb-032",
+      "answer": "Guitar",
+      "accepted": [],
+      "banned": [
+        "strings",
+        "play",
+        "music",
+        "rock"
+      ]
+    },
+    {
+      "id": "tb-033",
+      "answer": "Hairdresser",
+      "accepted": [
+        "barber"
+      ],
+      "banned": [
+        "hair",
+        "scissors",
+        "cut",
+        "salon"
+      ]
+    },
+    {
+      "id": "tb-034",
+      "answer": "Donkey",
+      "accepted": [],
+      "banned": [
+        "horse",
+        "stubborn",
+        "animal",
+        "ears"
+      ]
+    },
+    {
+      "id": "tb-035",
+      "answer": "Traffic light",
+      "accepted": [
+        "traffic lights"
+      ],
+      "banned": [
+        "red",
+        "green",
+        "car",
+        "crossing"
+      ]
+    },
+    {
+      "id": "tb-036",
+      "answer": "Watermelon",
+      "accepted": [],
+      "banned": [
+        "fruit",
+        "red",
+        "summer",
+        "seeds"
+      ]
+    },
+    {
+      "id": "tb-037",
+      "answer": "Mirror",
+      "accepted": [],
+      "banned": [
+        "look",
+        "reflection",
+        "glass",
+        "face"
+      ]
+    },
+    {
+      "id": "tb-038",
+      "answer": "Baby",
+      "accepted": [],
+      "banned": [
+        "small",
+        "cry",
+        "nappy",
+        "born"
+      ]
+    },
+    {
+      "id": "tb-039",
+      "answer": "Internet",
+      "accepted": [],
+      "banned": [
+        "web",
+        "page",
+        "computer",
+        "Google"
+      ]
+    },
+    {
+      "id": "tb-040",
+      "answer": "Ship",
+      "accepted": [
+        "boat"
+      ],
+      "banned": [
+        "sea",
+        "sail",
+        "captain",
+        "boat"
+      ]
+    },
+    {
+      "id": "tb-041",
+      "answer": "Cash machine",
+      "accepted": [
+        "atm"
+      ],
+      "banned": [
+        "money",
+        "card",
+        "bank",
+        "PIN"
+      ]
+    },
+    {
+      "id": "tb-042",
+      "answer": "Barbecue",
+      "accepted": [
+        "bbq"
+      ],
+      "banned": [
+        "meat",
+        "fire",
+        "grill",
+        "sausage"
+      ]
+    },
+    {
+      "id": "tb-043",
+      "answer": "Ghost",
+      "accepted": [],
+      "banned": [
+        "scary",
+        "white",
+        "dead",
+        "house"
+      ]
+    },
+    {
+      "id": "tb-044",
+      "answer": "Piano",
+      "accepted": [],
+      "banned": [
+        "keys",
+        "play",
+        "black",
+        "music"
+      ]
+    },
+    {
+      "id": "tb-045",
+      "answer": "Eiffel Tower",
+      "accepted": [],
+      "banned": [
+        "Paris",
+        "France",
+        "tall",
+        "iron"
+      ]
+    },
+    {
+      "id": "tb-046",
+      "answer": "Robot",
+      "accepted": [],
+      "banned": [
+        "machine",
+        "metal",
+        "artificial",
+        "future"
+      ]
+    },
+    {
+      "id": "tb-050",
+      "answer": "Ferry",
+      "accepted": [],
+      "banned": [
+        "island",
+        "car",
+        "sea",
+        "ship"
+      ]
+    },
+    {
+      "id": "tb-051",
+      "answer": "Cactus",
+      "accepted": [],
+      "banned": [
+        "spikes",
+        "desert",
+        "plant",
+        "green"
+      ]
+    },
+    {
+      "id": "tb-052",
+      "answer": "Prison",
+      "accepted": [],
+      "banned": [
+        "bars",
+        "thief",
+        "sentence",
+        "cell"
+      ]
+    },
+    {
+      "id": "tb-053",
+      "answer": "Glasses",
+      "accepted": [],
+      "banned": [
+        "see",
+        "eyes",
+        "nose",
+        "lenses"
+      ]
+    },
+    {
+      "id": "tb-054",
+      "answer": "Liar",
+      "accepted": [],
+      "banned": [
+        "truth",
+        "Pinocchio",
+        "tell",
+        "nose"
+      ]
+    },
+    {
+      "id": "tb-055",
+      "answer": "Hangover",
+      "accepted": [],
+      "banned": [
+        "alcohol",
+        "head",
+        "morning",
+        "drink"
+      ]
+    },
+    {
+      "id": "tb-056",
+      "answer": "Crocodile",
+      "accepted": [],
+      "banned": [
+        "teeth",
+        "river",
+        "green",
+        "alligator"
+      ]
+    },
+    {
+      "id": "tb-057",
+      "answer": "Marathon",
+      "accepted": [],
+      "banned": [
+        "run",
+        "forty",
+        "long",
+        "race"
+      ]
+    },
+    {
+      "id": "tb-058",
+      "answer": "Neighbour",
+      "accepted": [],
+      "banned": [
+        "building",
+        "next",
+        "flat",
+        "house"
+      ]
+    },
+    {
+      "id": "tb-059",
+      "answer": "Mother-in-law",
+      "accepted": [],
+      "banned": [
+        "wife",
+        "mother",
+        "marriage",
+        "husband"
+      ]
+    },
+    {
+      "id": "tb-060",
+      "answer": "Soap",
+      "accepted": [],
+      "banned": [
+        "hands",
+        "wash",
+        "bubbles",
+        "clean"
+      ]
+    },
+    {
+      "id": "tb-061",
+      "answer": "Tattoo",
+      "accepted": [],
+      "banned": [
+        "skin",
+        "needle",
+        "ink",
+        "drawing"
+      ]
+    },
+    {
+      "id": "tb-062",
+      "answer": "Earthquake",
+      "accepted": [],
+      "banned": [
+        "shake",
+        "ground",
+        "Richter",
+        "building"
+      ]
+    },
+    {
+      "id": "tb-063",
+      "answer": "Wizard",
+      "accepted": [],
+      "banned": [
+        "wand",
+        "Potter",
+        "magic",
+        "trick"
+      ]
+    },
+    {
+      "id": "tb-064",
+      "answer": "Horoscope",
+      "accepted": [],
+      "banned": [
+        "stars",
+        "sign",
+        "Virgo",
+        "future"
+      ]
+    },
+    {
+      "id": "tb-065",
+      "answer": "Weekend",
+      "accepted": [],
+      "banned": [
+        "Saturday",
+        "Sunday",
+        "week",
+        "rest"
+      ]
+    },
+    {
+      "id": "tb-066",
+      "answer": "Dinosaur",
+      "accepted": [],
+      "banned": [
+        "extinct",
+        "big",
+        "Jurassic",
+        "bones"
+      ]
+    },
+    {
+      "id": "tb-067",
+      "answer": "Selfie",
+      "accepted": [],
+      "banned": [
+        "photo",
+        "phone",
+        "self",
+        "camera"
+      ]
+    },
+    {
+      "id": "tb-068",
+      "answer": "Popcorn",
+      "accepted": [],
+      "banned": [
+        "cinema",
+        "corn",
+        "salt",
+        "pop"
+      ]
+    },
+    {
+      "id": "tb-069",
+      "answer": "Astronaut",
+      "accepted": [],
+      "banned": [
+        "space",
+        "rocket",
+        "Moon",
+        "NASA"
+      ]
+    },
+    {
+      "id": "tb-070",
+      "answer": "Chandelier",
+      "accepted": [],
+      "banned": [
+        "light",
+        "ceiling",
+        "hang",
+        "bulb"
+      ]
+    },
+    {
+      "id": "tb-071",
+      "answer": "Tie",
+      "accepted": [],
+      "banned": [
+        "neck",
+        "suit",
+        "shirt",
+        "knot"
+      ]
+    },
+    {
+      "id": "tb-072",
+      "answer": "Spy",
+      "accepted": [],
+      "banned": [
+        "secret",
+        "Bond",
+        "agent",
+        "follow"
+      ]
+    },
+    {
+      "id": "tb-073",
+      "answer": "Lottery",
+      "accepted": [],
+      "banned": [
+        "numbers",
+        "win",
+        "money",
+        "ticket"
+      ]
+    },
+    {
+      "id": "tb-074",
+      "answer": "Vacuum cleaner",
+      "accepted": [
+        "vacuum",
+        "hoover"
+      ],
+      "banned": [
+        "dust",
+        "clean",
+        "carpet",
+        "suck"
+      ]
+    },
+    {
+      "id": "tb-075",
+      "answer": "Desert",
+      "accepted": [],
+      "banned": [
+        "sand",
+        "dry",
+        "camel",
+        "Sahara"
+      ]
+    },
+    {
+      "id": "tb-076",
+      "answer": "Gym",
+      "accepted": [],
+      "banned": [
+        "exercise",
+        "weights",
+        "muscles",
+        "training"
+      ]
+    },
+    {
+      "id": "tb-077",
+      "answer": "Pirate",
+      "accepted": [],
+      "banned": [
+        "ship",
+        "treasure",
+        "patch",
+        "sea"
+      ]
+    },
+    {
+      "id": "tb-078",
+      "answer": "Exam",
+      "accepted": [],
+      "banned": [
+        "school",
+        "test",
+        "pass",
+        "study"
+      ]
+    },
+    {
+      "id": "tb-079",
+      "answer": "Spider",
+      "accepted": [],
+      "banned": [
+        "web",
+        "legs",
+        "eight",
+        "insect"
+      ]
+    },
+    {
+      "id": "tb-080",
+      "answer": "Honey",
+      "accepted": [],
+      "banned": [
+        "bee",
+        "sweet",
+        "hive",
+        "yellow"
+      ]
+    }
+  ]
+}

@@ -228,7 +228,7 @@ function Room({ code }: { code: string }) {
       <div className="body">
         {snap.phase === 'Lobby' && <PhoneMenu snap={snap} send={send} />}
         {/* No TV in the room: the question, and what the TV would show for it, are on the phone. */}
-        {snap.noTv && snap.question && <PocketTv key={`${snap.round?.index}-${snap.round?.questionIndex}`} snap={snap} conn={conn} folded={!roomy} standing={hold} />}
+        {snap.noTv && snap.question && !OWN_SCREEN.includes(snap.input?.type ?? '') && <PocketTv key={`${snap.round?.index}-${snap.round?.questionIndex}`} snap={snap} conn={conn} folded={!roomy} standing={hold} />}
         {screen(
           snap,
           rank,
@@ -391,6 +391,9 @@ function screen(
   }
   return <Status title={round?.tiebreak ? 'Razigravanje: gledaj TV' : 'Gledaj TV'} />
 }
+
+/** Inputs that need the whole phone; what the TV would say meanwhile can wait. */
+const OWN_SCREEN = ['maze', 'bomb', 'manual', 'sketch', 'word']
 
 /**
  * The evening without a TV: the question as text, and whenever there is something to look at (a picture that is

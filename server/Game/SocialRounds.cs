@@ -236,9 +236,6 @@ public class CodesRound : IRoundType
         if (string.IsNullOrWhiteSpace(q.Answer)) yield return "nedostaje \"answer\" (riječ)";
     }
 
-    static List<List<Player>> Teams(QuestionContext ctx) => ctx.Once("teams", () =>
-        ctx.Players.Where(p => p.Team != null).GroupBy(p => p.Team).OrderBy(g => g.Key).Select(g => g.ToList()).Where(t => t.Count >= 2).ToList());
-
     /// <summary>The twelve words on the TV; a different dozen for every board of the game.</summary>
     static List<string> Board(QuestionContext ctx) => ctx.Once("board", () =>
     {
@@ -250,28 +247,21 @@ public class CodesRound : IRoundType
     static List<int> Targets(QuestionContext ctx, int team) =>
         ctx.Once("targets", () => ctx.Shuffle(Enumerable.Range(0, BoardSize), 1)).Skip(team * PerTeam).Take(PerTeam).ToList();
 
-    static int TeamOf(QuestionContext ctx, Player player) => Teams(ctx).FindIndex(members => members.Contains(player));
-    /// <summary>Teammates take turns giving the clue; whoever is not connected is passed over.</summary>
-    static Player Giver(QuestionContext ctx, int team) => ctx.Once($"giver:{team}", () =>
-    {
-        var able = Teams(ctx)[team].Where(p => p.Connected).DefaultIfEmpty(Teams(ctx)[team][0]).ToList();
-        return able[ctx.QuestionIndex % able.Count];
-    });
-    static string? ClueOf(QuestionContext ctx, int team) => ctx.For(Clue).TryGetValue(Giver(ctx, team).Id, out var clue) ? clue.Value.GetString() : null;
+    static string? ClueOf(QuestionContext ctx, int team) => ctx.For(Clue).TryGetValue(Teams.Turn(ctx, team).Id, out var clue) ? clue.Value.GetString() : null;
 
     /// <summary>Board indices this player has picked so far, in order.</summary>
     static List<int> Picks(QuestionContext ctx, string playerId) =>
         [.. Enumerable.Range(0, PerTeam).Select(k => ctx.For($"Pick#{k}").TryGetValue(playerId, out var pick) ? pick.Value.GetInt32() : -1).Where(i => i >= 0)];
 
     public IReadOnlyList<Step> Steps(QuestionContext ctx) =>
-        Teams(ctx).Count == 0 ? []
+        Teams.Of(ctx).Count == 0 ? []
         : [new(Clue, ctx.Round.TimeLimitSeconds), .. Enumerable.Range(0, PerTeam).Select(k => new Step($"Pick#{k}", Math.Max(10, ctx.Round.TimeLimitSeconds / 2)))];
 
     public InputSpec? Input(QuestionContext ctx, Player player)
     {
-        var team = TeamOf(ctx, player);
+        var team = Teams.Index(ctx, player);
         if (team < 0) return null;
-        var giver = player == Giver(ctx, team);
+        var giver = player == Teams.Turn(ctx, team);
         if (ctx.Step == Clue)
             return giver
                 ? new InputSpec("text") { Label = $"Vaše riječi: {string.Join(", ", Targets(ctx, team).Select(i => Board(ctx)[i]))}. Napiši JEDNU riječ koja ih povezuje." }
@@ -296,17 +286,15 @@ public class CodesRound : IRoundType
 
     /// <summary>How many of its three words the team found: a word counts once, however many teammates picked it.</summary>
     static int Hits(QuestionContext ctx, int team) =>
-        Targets(ctx, team).Count(word => Teams(ctx)[team].Any(p => p != Giver(ctx, team) && Picks(ctx, p.Id).Contains(word)));
+        Targets(ctx, team).Count(word => Teams.Of(ctx)[team].Any(p => p != Teams.Turn(ctx, team) && Picks(ctx, p.Id).Contains(word)));
 
     public Dictionary<string, int> Score(QuestionContext ctx) =>
-        Teams(ctx).SelectMany((members, team) => members.Select(p => (p.Id, Points: Hits(ctx, team) * PerHit)))
-            .Where(g => g.Points > 0)
-            .ToDictionary(g => g.Id, g => g.Points);
+        Teams.Points(ctx, team => Hits(ctx, team) * PerHit);
 
     public HostQuestion HostView(QuestionContext ctx)
     {
-        var teams = Teams(ctx);
-        if (teams.Count == 0) return new HostQuestion { Prompt = "Za ovu igru trebaju timovi." };
+        var teams = Teams.Of(ctx);
+        if (teams.Count == 0) return new HostQuestion { Prompt = Teams.Missing };
         var clues = string.Join(" · ", teams.Select((members, team) => $"{members[0].TeamName}: „{ClueOf(ctx, team) ?? "nema traga"}”"));
         var view = new HostQuestion
         {
@@ -320,7 +308,7 @@ public class CodesRound : IRoundType
             if (!ctx.Revealed) return new OptionView(word, Label: $"{i + 1}");
             var owner = Enumerable.Range(0, teams.Count).FirstOrDefault(team => Targets(ctx, team).Contains(i), -1);
             var pickers = ctx.Players.Where(p => Picks(ctx, p.Id).Contains(i)).ToList();
-            var found = owner >= 0 && pickers.Any(p => TeamOf(ctx, p) == owner);
+            var found = owner >= 0 && pickers.Any(p => Teams.Index(ctx, p) == owner);
             return new OptionView(word, found ? "correct" : owner >= 0 ? null : "wrong", [.. pickers.Select(p => p.Id)], owner >= 0 ? teams[owner][0].TeamName : null, Label: $"{i + 1}");
         })];
         return view;
@@ -328,7 +316,7 @@ public class CodesRound : IRoundType
 
     public PlayerReveal? PlayerView(QuestionContext ctx, Player player)
     {
-        var team = TeamOf(ctx, player);
+        var team = Teams.Index(ctx, player);
         return team < 0 ? null : new($"{player.TeamName}: pogođeno {Hits(ctx, team)}", Tone: Hits(ctx, team) > 0 ? "good" : null);
     }
 

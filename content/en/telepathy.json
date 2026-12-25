@@ -1,0 +1,258 @@
+{
+  "roundType": "telepathy",
+  "id": "telepathy",
+  "category": "In teams",
+  "mode": "pairs",
+  "title": "Telepathy",
+  "intro": "Without talking, write the same word for a given topic. If you miss, you see both words and try to meet halfway.",
+  "howTo": [
+    "Everybody in the team writes one word for the same topic, no talking.",
+    "Different words? Try again, halfway between them.",
+    "The sooner you meet, the more points. No word twice."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "te-001",
+      "prompt": "Something in every fridge"
+    },
+    {
+      "id": "te-002",
+      "prompt": "Something you take to the beach"
+    },
+    {
+      "id": "te-003",
+      "prompt": "An animal at the zoo"
+    },
+    {
+      "id": "te-004",
+      "prompt": "A pizza topping"
+    },
+    {
+      "id": "te-005",
+      "prompt": "Something round"
+    },
+    {
+      "id": "te-006",
+      "prompt": "Something yellow"
+    },
+    {
+      "id": "te-007",
+      "prompt": "Something red"
+    },
+    {
+      "id": "te-008",
+      "prompt": "Something green"
+    },
+    {
+      "id": "te-009",
+      "prompt": "A job children dream of"
+    },
+    {
+      "id": "te-010",
+      "prompt": "Something people always lose"
+    },
+    {
+      "id": "te-011",
+      "prompt": "Something you do before bed"
+    },
+    {
+      "id": "te-012",
+      "prompt": "Something in a handbag"
+    },
+    {
+      "id": "te-013",
+      "prompt": "A farm animal"
+    },
+    {
+      "id": "te-014",
+      "prompt": "A fruit for a smoothie"
+    },
+    {
+      "id": "te-015",
+      "prompt": "Something you eat with your hands"
+    },
+    {
+      "id": "te-016",
+      "prompt": "A city for a weekend for two"
+    },
+    {
+      "id": "te-017",
+      "prompt": "Something with wheels"
+    },
+    {
+      "id": "te-018",
+      "prompt": "Something that flies"
+    },
+    {
+      "id": "te-019",
+      "prompt": "A sound that wakes you up"
+    },
+    {
+      "id": "te-020",
+      "prompt": "A smell of Christmas"
+    },
+    {
+      "id": "te-021",
+      "prompt": "Something people buy at a petrol station"
+    },
+    {
+      "id": "te-022",
+      "prompt": "Something in every bathroom"
+    },
+    {
+      "id": "te-023",
+      "prompt": "A reason to be late"
+    },
+    {
+      "id": "te-024",
+      "prompt": "An excuse to skip a party"
+    },
+    {
+      "id": "te-025",
+      "prompt": "Something cold"
+    },
+    {
+      "id": "te-026",
+      "prompt": "Something hot"
+    },
+    {
+      "id": "te-027",
+      "prompt": "Something sticky"
+    },
+    {
+      "id": "te-028",
+      "prompt": "Something that breaks easily"
+    },
+    {
+      "id": "te-029",
+      "prompt": "An Olympic sport"
+    },
+    {
+      "id": "te-030",
+      "prompt": "A superhero"
+    },
+    {
+      "id": "te-031",
+      "prompt": "A cartoon character"
+    },
+    {
+      "id": "te-032",
+      "prompt": "A famous band"
+    },
+    {
+      "id": "te-033",
+      "prompt": "A musical instrument"
+    },
+    {
+      "id": "te-034",
+      "prompt": "A drink for a toast"
+    },
+    {
+      "id": "te-035",
+      "prompt": "Something you light or switch on"
+    },
+    {
+      "id": "te-036",
+      "prompt": "Something in a school bag"
+    },
+    {
+      "id": "te-037",
+      "prompt": "A school subject nobody liked"
+    },
+    {
+      "id": "te-038",
+      "prompt": "Something you wear on your head"
+    },
+    {
+      "id": "te-039",
+      "prompt": "Something people are afraid of"
+    },
+    {
+      "id": "te-040",
+      "prompt": "A household chore"
+    },
+    {
+      "id": "te-041",
+      "prompt": "Something people collect"
+    },
+    {
+      "id": "te-042",
+      "prompt": "Something with a hole"
+    },
+    {
+      "id": "te-043",
+      "prompt": "Something soft"
+    },
+    {
+      "id": "te-044",
+      "prompt": "Something that stinks"
+    },
+    {
+      "id": "te-045",
+      "prompt": "A last-minute present"
+    },
+    {
+      "id": "te-046",
+      "prompt": "Something a tourist carries"
+    },
+    {
+      "id": "te-047",
+      "prompt": "A country where it is always warm"
+    },
+    {
+      "id": "te-048",
+      "prompt": "Food for a hangover"
+    },
+    {
+      "id": "te-049",
+      "prompt": "Something you do in a power cut"
+    },
+    {
+      "id": "te-050",
+      "prompt": "Something in a toolbox"
+    },
+    {
+      "id": "te-051",
+      "prompt": "Something no wedding is without"
+    },
+    {
+      "id": "te-052",
+      "prompt": "Something you see in the sky"
+    },
+    {
+      "id": "te-053",
+      "prompt": "Something that lives in the sea"
+    },
+    {
+      "id": "te-054",
+      "prompt": "The first thing you save from a burning house"
+    },
+    {
+      "id": "te-055",
+      "prompt": "Something you put in coffee"
+    },
+    {
+      "id": "te-056",
+      "prompt": "A baby's first word"
+    },
+    {
+      "id": "te-057",
+      "prompt": "Something children beg for in a shop"
+    },
+    {
+      "id": "te-058",
+      "prompt": "An ice cream flavour"
+    },
+    {
+      "id": "te-059",
+      "prompt": "Something that grows in a garden"
+    },
+    {
+      "id": "te-060",
+      "prompt": "Something you do on a five-hour drive"
+    }
+  ]
+}

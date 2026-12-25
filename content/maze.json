@@ -1,0 +1,46 @@
+{
+  "roundType": "maze",
+  "id": "maze",
+  "category": "U timovima",
+  "mode": "pairs",
+  "title": "Slijepi labirint",
+  "intro": "Jedan vozi točku kroz labirint, ali ne vidi zidove. Partner ih vidi i navodi ga glasom. Svi timovi voze u isto vrijeme!",
+  "howTo": [
+    "Vozač na mobitelu ima strelice, ali ne vidi zidove.",
+    "Partner vidi labirint i govori kamo treba ići.",
+    "Što prije stignete do zvijezde, to više bodova."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 90,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "lb-001",
+      "size": 5
+    },
+    {
+      "id": "lb-002",
+      "size": 5
+    },
+    {
+      "id": "lb-003",
+      "size": 6
+    },
+    {
+      "id": "lb-004",
+      "size": 6
+    },
+    {
+      "id": "lb-005",
+      "size": 6
+    },
+    {
+      "id": "lb-006",
+      "size": 7
+    },
+    {
+      "id": "lb-007",
+      "size": 7
+    }
+  ]
+}

@@ -1,0 +1,907 @@
+{
+  "roundType": "explain",
+  "id": "taboo",
+  "category": "U timovima",
+  "mode": "pairs",
+  "title": "Zabranjene riječi",
+  "intro": "Objasni riječ partneru, ali bez četiri najočitije riječi. Protivnici ih vide i paze!",
+  "howTo": [
+    "Jedan iz tima vidi riječ i četiri koje ne smije reći.",
+    "Partner upisuje što misli da je.",
+    "Protivnici vide zabranjene riječi. Omakne li ti se, preskoči."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 60,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "tb-001",
+      "answer": "More",
+      "accepted": [],
+      "banned": [
+        "plaža",
+        "voda",
+        "ljeto",
+        "plivati"
+      ]
+    },
+    {
+      "id": "tb-002",
+      "answer": "Kava",
+      "accepted": [],
+      "banned": [
+        "piti",
+        "šalica",
+        "jutro",
+        "crna"
+      ]
+    },
+    {
+      "id": "tb-003",
+      "answer": "Pas",
+      "accepted": [],
+      "banned": [
+        "lajati",
+        "životinja",
+        "mačka",
+        "ljubimac"
+      ]
+    },
+    {
+      "id": "tb-004",
+      "answer": "Snijeg",
+      "accepted": [],
+      "banned": [
+        "zima",
+        "bijelo",
+        "hladno",
+        "padati"
+      ]
+    },
+    {
+      "id": "tb-005",
+      "answer": "Pizza",
+      "accepted": [],
+      "banned": [
+        "Italija",
+        "sir",
+        "okrugla",
+        "tijesto"
+      ]
+    },
+    {
+      "id": "tb-006",
+      "answer": "Mobitel",
+      "accepted": [
+        "telefon"
+      ],
+      "banned": [
+        "zvati",
+        "ekran",
+        "poruka",
+        "telefon"
+      ]
+    },
+    {
+      "id": "tb-007",
+      "answer": "Zubar",
+      "accepted": [],
+      "banned": [
+        "zub",
+        "bol",
+        "bušiti",
+        "doktor"
+      ]
+    },
+    {
+      "id": "tb-008",
+      "answer": "Avion",
+      "accepted": [],
+      "banned": [
+        "letjeti",
+        "nebo",
+        "pilot",
+        "aerodrom"
+      ]
+    },
+    {
+      "id": "tb-009",
+      "answer": "Budilica",
+      "accepted": [],
+      "banned": [
+        "ujutro",
+        "zvoniti",
+        "sat",
+        "buđenje"
+      ]
+    },
+    {
+      "id": "tb-010",
+      "answer": "Škola",
+      "accepted": [],
+      "banned": [
+        "učiti",
+        "učitelj",
+        "djeca",
+        "razred"
+      ]
+    },
+    {
+      "id": "tb-011",
+      "answer": "Nogomet",
+      "accepted": [],
+      "banned": [
+        "lopta",
+        "gol",
+        "igrači",
+        "utakmica"
+      ]
+    },
+    {
+      "id": "tb-012",
+      "answer": "Djed Mraz",
+      "accepted": [],
+      "banned": [
+        "Božić",
+        "pokloni",
+        "brada",
+        "crveno"
+      ]
+    },
+    {
+      "id": "tb-013",
+      "answer": "Kišobran",
+      "accepted": [],
+      "banned": [
+        "kiša",
+        "mokro",
+        "otvoriti",
+        "nositi"
+      ]
+    },
+    {
+      "id": "tb-014",
+      "answer": "Sladoled",
+      "accepted": [],
+      "banned": [
+        "hladno",
+        "ljeto",
+        "kornet",
+        "lizati"
+      ]
+    },
+    {
+      "id": "tb-015",
+      "answer": "Knjiga",
+      "accepted": [],
+      "banned": [
+        "čitati",
+        "stranica",
+        "pisac",
+        "knjižnica"
+      ]
+    },
+    {
+      "id": "tb-016",
+      "answer": "Vjenčanje",
+      "accepted": [],
+      "banned": [
+        "mladenka",
+        "prsten",
+        "crkva",
+        "brak"
+      ]
+    },
+    {
+      "id": "tb-017",
+      "answer": "Vatrogasac",
+      "accepted": [],
+      "banned": [
+        "požar",
+        "voda",
+        "kamion",
+        "gasiti"
+      ]
+    },
+    {
+      "id": "tb-018",
+      "answer": "Hladnjak",
+      "accepted": [],
+      "banned": [
+        "hrana",
+        "hladno",
+        "kuhinja",
+        "vrata"
+      ]
+    },
+    {
+      "id": "tb-019",
+      "answer": "Bicikl",
+      "accepted": [
+        "bicikl",
+        "biciklo"
+      ],
+      "banned": [
+        "kotač",
+        "voziti",
+        "pedala",
+        "dva"
+      ]
+    },
+    {
+      "id": "tb-020",
+      "answer": "Vampir",
+      "accepted": [],
+      "banned": [
+        "krv",
+        "zubi",
+        "noć",
+        "Drakula"
+      ]
+    },
+    {
+      "id": "tb-021",
+      "answer": "Sunce",
+      "accepted": [],
+      "banned": [
+        "svijetliti",
+        "nebo",
+        "toplo",
+        "dan"
+      ]
+    },
+    {
+      "id": "tb-022",
+      "answer": "Torta",
+      "accepted": [],
+      "banned": [
+        "rođendan",
+        "slatko",
+        "svijeća",
+        "peći"
+      ]
+    },
+    {
+      "id": "tb-023",
+      "answer": "Lift",
+      "accepted": [
+        "dizalo"
+      ],
+      "banned": [
+        "kat",
+        "gumb",
+        "gore",
+        "zgrada"
+      ]
+    },
+    {
+      "id": "tb-024",
+      "answer": "Policajac",
+      "accepted": [
+        "policija"
+      ],
+      "banned": [
+        "zakon",
+        "uniforma",
+        "uhititi",
+        "kazna"
+      ]
+    },
+    {
+      "id": "tb-025",
+      "answer": "Krevet",
+      "accepted": [],
+      "banned": [
+        "spavati",
+        "jastuk",
+        "noć",
+        "ležati"
+      ]
+    },
+    {
+      "id": "tb-026",
+      "answer": "Čokolada",
+      "accepted": [],
+      "banned": [
+        "slatko",
+        "smeđe",
+        "kakao",
+        "mlijeko"
+      ]
+    },
+    {
+      "id": "tb-027",
+      "answer": "Zmija",
+      "accepted": [],
+      "banned": [
+        "otrov",
+        "gmaz",
+        "puzati",
+        "duga"
+      ]
+    },
+    {
+      "id": "tb-028",
+      "answer": "Kino",
+      "accepted": [],
+      "banned": [
+        "film",
+        "platno",
+        "kokice",
+        "gledati"
+      ]
+    },
+    {
+      "id": "tb-029",
+      "answer": "Tuš",
+      "accepted": [],
+      "banned": [
+        "voda",
+        "prati",
+        "kupaonica",
+        "sapun"
+      ]
+    },
+    {
+      "id": "tb-030",
+      "answer": "Mjesec",
+      "accepted": [],
+      "banned": [
+        "noć",
+        "nebo",
+        "astronaut",
+        "pun"
+      ]
+    },
+    {
+      "id": "tb-031",
+      "answer": "Pivo",
+      "accepted": [],
+      "banned": [
+        "piti",
+        "hmelj",
+        "krigla",
+        "alkohol"
+      ]
+    },
+    {
+      "id": "tb-032",
+      "answer": "Gitara",
+      "accepted": [],
+      "banned": [
+        "žice",
+        "svirati",
+        "glazba",
+        "rock"
+      ]
+    },
+    {
+      "id": "tb-033",
+      "answer": "Frizer",
+      "accepted": [],
+      "banned": [
+        "kosa",
+        "škare",
+        "šišati",
+        "salon"
+      ]
+    },
+    {
+      "id": "tb-034",
+      "answer": "Magarac",
+      "accepted": [],
+      "banned": [
+        "konj",
+        "tvrdoglav",
+        "životinja",
+        "uši"
+      ]
+    },
+    {
+      "id": "tb-035",
+      "answer": "Semafor",
+      "accepted": [],
+      "banned": [
+        "crveno",
+        "zeleno",
+        "auto",
+        "raskrižje"
+      ]
+    },
+    {
+      "id": "tb-036",
+      "answer": "Lubenica",
+      "accepted": [],
+      "banned": [
+        "voće",
+        "crveno",
+        "ljeto",
+        "koštice"
+      ]
+    },
+    {
+      "id": "tb-037",
+      "answer": "Ogledalo",
+      "accepted": [],
+      "banned": [
+        "gledati",
+        "odraz",
+        "staklo",
+        "lice"
+      ]
+    },
+    {
+      "id": "tb-038",
+      "answer": "Beba",
+      "accepted": [],
+      "banned": [
+        "mala",
+        "plakati",
+        "pelena",
+        "roditi"
+      ]
+    },
+    {
+      "id": "tb-039",
+      "answer": "Internet",
+      "accepted": [],
+      "banned": [
+        "mreža",
+        "stranica",
+        "računalo",
+        "Google"
+      ]
+    },
+    {
+      "id": "tb-040",
+      "answer": "Brod",
+      "accepted": [],
+      "banned": [
+        "more",
+        "ploviti",
+        "kapetan",
+        "jedro"
+      ]
+    },
+    {
+      "id": "tb-041",
+      "answer": "Bankomat",
+      "accepted": [],
+      "banned": [
+        "novac",
+        "kartica",
+        "banka",
+        "PIN"
+      ]
+    },
+    {
+      "id": "tb-042",
+      "answer": "Roštilj",
+      "accepted": [],
+      "banned": [
+        "meso",
+        "vatra",
+        "ćevapi",
+        "peći"
+      ]
+    },
+    {
+      "id": "tb-043",
+      "answer": "Duh",
+      "accepted": [],
+      "banned": [
+        "strašno",
+        "bijelo",
+        "mrtav",
+        "kuća"
+      ]
+    },
+    {
+      "id": "tb-044",
+      "answer": "Klavir",
+      "accepted": [],
+      "banned": [
+        "tipke",
+        "svirati",
+        "crno",
+        "glazba"
+      ]
+    },
+    {
+      "id": "tb-045",
+      "answer": "Eiffelov toranj",
+      "accepted": [],
+      "banned": [
+        "Pariz",
+        "Francuska",
+        "visok",
+        "željezo"
+      ]
+    },
+    {
+      "id": "tb-046",
+      "answer": "Robot",
+      "accepted": [],
+      "banned": [
+        "stroj",
+        "metal",
+        "umjetna",
+        "budućnost"
+      ]
+    },
+    {
+      "id": "tb-047",
+      "answer": "Sarma",
+      "accepted": [],
+      "banned": [
+        "kupus",
+        "meso",
+        "zelje",
+        "zima"
+      ]
+    },
+    {
+      "id": "tb-048",
+      "answer": "Pršut",
+      "accepted": [],
+      "banned": [
+        "meso",
+        "Dalmacija",
+        "rezati",
+        "svinja"
+      ]
+    },
+    {
+      "id": "tb-049",
+      "answer": "Burek",
+      "accepted": [],
+      "banned": [
+        "sir",
+        "meso",
+        "pekara",
+        "tijesto"
+      ]
+    },
+    {
+      "id": "tb-050",
+      "answer": "Trajekt",
+      "accepted": [],
+      "banned": [
+        "otok",
+        "auto",
+        "more",
+        "brod"
+      ]
+    },
+    {
+      "id": "tb-051",
+      "answer": "Kaktus",
+      "accepted": [],
+      "banned": [
+        "bodlje",
+        "pustinja",
+        "biljka",
+        "zeleno"
+      ]
+    },
+    {
+      "id": "tb-052",
+      "answer": "Zatvor",
+      "accepted": [],
+      "banned": [
+        "rešetke",
+        "lopov",
+        "kazna",
+        "ćelija"
+      ]
+    },
+    {
+      "id": "tb-053",
+      "answer": "Naočale",
+      "accepted": [],
+      "banned": [
+        "vidjeti",
+        "oči",
+        "nos",
+        "stakla"
+      ]
+    },
+    {
+      "id": "tb-054",
+      "answer": "Lažljivac",
+      "accepted": [],
+      "banned": [
+        "istina",
+        "Pinokio",
+        "govoriti",
+        "nos"
+      ]
+    },
+    {
+      "id": "tb-055",
+      "answer": "Mamurluk",
+      "accepted": [],
+      "banned": [
+        "alkohol",
+        "glava",
+        "jutro",
+        "piti"
+      ]
+    },
+    {
+      "id": "tb-056",
+      "answer": "Krokodil",
+      "accepted": [],
+      "banned": [
+        "zubi",
+        "rijeka",
+        "zeleno",
+        "aligator"
+      ]
+    },
+    {
+      "id": "tb-057",
+      "answer": "Maraton",
+      "accepted": [],
+      "banned": [
+        "trčati",
+        "četrdeset",
+        "dugo",
+        "utrka"
+      ]
+    },
+    {
+      "id": "tb-058",
+      "answer": "Susjed",
+      "accepted": [],
+      "banned": [
+        "zgrada",
+        "pored",
+        "stan",
+        "kuća"
+      ]
+    },
+    {
+      "id": "tb-059",
+      "answer": "Punica",
+      "accepted": [],
+      "banned": [
+        "žena",
+        "majka",
+        "brak",
+        "svekrva"
+      ]
+    },
+    {
+      "id": "tb-060",
+      "answer": "Sapun",
+      "accepted": [],
+      "banned": [
+        "ruke",
+        "prati",
+        "pjena",
+        "čisto"
+      ]
+    },
+    {
+      "id": "tb-061",
+      "answer": "Tetovaža",
+      "accepted": [],
+      "banned": [
+        "koža",
+        "igla",
+        "tinta",
+        "crtež"
+      ]
+    },
+    {
+      "id": "tb-062",
+      "answer": "Potres",
+      "accepted": [],
+      "banned": [
+        "tresti",
+        "tlo",
+        "Richter",
+        "zgrada"
+      ]
+    },
+    {
+      "id": "tb-063",
+      "answer": "Čarobnjak",
+      "accepted": [],
+      "banned": [
+        "štapić",
+        "Potter",
+        "magija",
+        "trik"
+      ]
+    },
+    {
+      "id": "tb-064",
+      "answer": "Horoskop",
+      "accepted": [],
+      "banned": [
+        "zvijezde",
+        "znak",
+        "djevica",
+        "budućnost"
+      ]
+    },
+    {
+      "id": "tb-065",
+      "answer": "Vikend",
+      "accepted": [],
+      "banned": [
+        "subota",
+        "nedjelja",
+        "tjedan",
+        "odmor"
+      ]
+    },
+    {
+      "id": "tb-066",
+      "answer": "Dinosaur",
+      "accepted": [],
+      "banned": [
+        "izumro",
+        "velik",
+        "Jurassic",
+        "kosti"
+      ]
+    },
+    {
+      "id": "tb-067",
+      "answer": "Selfie",
+      "accepted": [],
+      "banned": [
+        "slika",
+        "mobitel",
+        "sam",
+        "kamera"
+      ]
+    },
+    {
+      "id": "tb-068",
+      "answer": "Kokice",
+      "accepted": [],
+      "banned": [
+        "kino",
+        "kukuruz",
+        "sol",
+        "pucati"
+      ]
+    },
+    {
+      "id": "tb-069",
+      "answer": "Astronaut",
+      "accepted": [],
+      "banned": [
+        "svemir",
+        "raketa",
+        "Mjesec",
+        "NASA"
+      ]
+    },
+    {
+      "id": "tb-070",
+      "answer": "Luster",
+      "accepted": [],
+      "banned": [
+        "svjetlo",
+        "strop",
+        "visjeti",
+        "žarulja"
+      ]
+    },
+    {
+      "id": "tb-071",
+      "answer": "Kravata",
+      "accepted": [],
+      "banned": [
+        "vrat",
+        "odijelo",
+        "košulja",
+        "vezati"
+      ]
+    },
+    {
+      "id": "tb-072",
+      "answer": "Špijun",
+      "accepted": [],
+      "banned": [
+        "tajna",
+        "Bond",
+        "agent",
+        "pratiti"
+      ]
+    },
+    {
+      "id": "tb-073",
+      "answer": "Lutrija",
+      "accepted": [],
+      "banned": [
+        "brojevi",
+        "dobitak",
+        "novac",
+        "listić"
+      ]
+    },
+    {
+      "id": "tb-074",
+      "answer": "Usisavač",
+      "accepted": [],
+      "banned": [
+        "prašina",
+        "čistiti",
+        "tepih",
+        "struja"
+      ]
+    },
+    {
+      "id": "tb-075",
+      "answer": "Pustinja",
+      "accepted": [],
+      "banned": [
+        "pijesak",
+        "suho",
+        "deva",
+        "Sahara"
+      ]
+    },
+    {
+      "id": "tb-076",
+      "answer": "Teretana",
+      "accepted": [],
+      "banned": [
+        "vježbati",
+        "utezi",
+        "mišići",
+        "trening"
+      ]
+    },
+    {
+      "id": "tb-077",
+      "answer": "Gusar",
+      "accepted": [],
+      "banned": [
+        "brod",
+        "blago",
+        "povez",
+        "more"
+      ]
+    },
+    {
+      "id": "tb-078",
+      "answer": "Matura",
+      "accepted": [],
+      "banned": [
+        "škola",
+        "ispit",
+        "kraj",
+        "ples"
+      ]
+    },
+    {
+      "id": "tb-079",
+      "answer": "Pauk",
+      "accepted": [],
+      "banned": [
+        "mreža",
+        "noge",
+        "osam",
+        "kukac"
+      ]
+    },
+    {
+      "id": "tb-080",
+      "answer": "Med",
+      "accepted": [],
+      "banned": [
+        "pčela",
+        "slatko",
+        "košnica",
+        "žuto"
+      ]
+    }
+  ]
+}

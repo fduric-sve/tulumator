@@ -28,7 +28,7 @@ export type PlayerInfo = {
 }
 
 export type InputSpec = {
-  type: string // choice | vote | text | number | slider | truths | map | draw | order | word | path | pads
+  type: string // choice | vote | text | number | slider | truths | map | draw | order | word | path | pads | maze | bomb | manual | sketch
   /** Big text for this player only (the "word" input). */
   text?: string
   options?: string[]
@@ -45,6 +45,11 @@ export type InputSpec = {
   size?: number
   cells?: number[]
   passive?: boolean
+  /** Blind maze: the cell the dot is in and the one it has to reach; `cells` are then the ways out of every cell. */
+  at?: number
+  goal?: number
+  /** A picture to describe (the "sketch" input). */
+  strokes?: Stroke[]
   /** Pictures that go with the options (a vote between photos). */
   images?: string[]
   /** The "mini" input: which game (tap | catch | timing | reaction | shake | still | tilt) and what it needs. */
@@ -77,7 +82,7 @@ export type HostQuestion = {
   grid: { size: number; marks: number[]; path: number[] | null } | null
   /** Several drawings side by side; name and voters come at Reveal. */
   /** A mini-game as a race: a lane per player with the value their phone reports; places come at Reveal. */
-  race?: { kind: string; lowerWins: boolean; hidden: boolean; lanes: { id: string; name: string; color: string; value: number | null; done: boolean; place: number | null }[] } | null
+  race?: { kind: string; lowerWins: boolean; hidden: boolean; max?: number | null; lanes: { id: string; name: string; color: string; value: number | null; done: boolean; place: number | null }[] } | null
   gallery: { label: string; strokes?: Stroke[] | null; image?: string | null; name: string | null; players: string[] | null; state: string | null }[] | null
 }
 

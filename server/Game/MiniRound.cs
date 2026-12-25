@@ -7,8 +7,8 @@ namespace Trivia.Game;
 /// <summary>One lane of a race on the TV. Value is held back where watching it would give the game away; Place comes at Reveal.</summary>
 public record RaceLane(string Id, string Name, string Color, double? Value, bool Done, int? Place);
 
-/// <summary>A mini-game as the TV shows it: everybody side by side.</summary>
-public record RaceView(string Kind, bool LowerWins, bool Hidden, List<RaceLane> Lanes);
+/// <summary>A mini-game as the TV shows it: everybody side by side. Max: the number at the end of the lane; without one, the best so far.</summary>
+public record RaceView(string Kind, bool LowerWins, bool Hidden, List<RaceLane> Lanes, int? Max = null);
 
 /// <summary>
 /// Mini-games of skill: the phone measures by itself (taps, time, motion) and reports a number, and the server only ranks.

@@ -1,0 +1,258 @@
+{
+  "roundType": "telepathy",
+  "id": "telepathy",
+  "category": "U timovima",
+  "mode": "pairs",
+  "title": "Telepatija",
+  "intro": "Bez dogovora napišite istu riječ na zadanu temu. Ako se mimoiđete, vidite obje riječi i nađete se na pola puta.",
+  "howTo": [
+    "Svi u timu pišu jednu riječ na istu temu, bez razgovora.",
+    "Različite riječi? Pokušajte opet, na pola puta između njih.",
+    "Što se prije nađete, to više bodova. Riječ se ne ponavlja."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "te-001",
+      "prompt": "Nešto iz svakog hladnjaka"
+    },
+    {
+      "id": "te-002",
+      "prompt": "Nešto što poneseš na plažu"
+    },
+    {
+      "id": "te-003",
+      "prompt": "Životinja iz zoološkog vrta"
+    },
+    {
+      "id": "te-004",
+      "prompt": "Nadjev za pizzu"
+    },
+    {
+      "id": "te-005",
+      "prompt": "Nešto okruglo"
+    },
+    {
+      "id": "te-006",
+      "prompt": "Nešto žuto"
+    },
+    {
+      "id": "te-007",
+      "prompt": "Nešto crveno"
+    },
+    {
+      "id": "te-008",
+      "prompt": "Nešto zeleno"
+    },
+    {
+      "id": "te-009",
+      "prompt": "Posao iz dječjih snova"
+    },
+    {
+      "id": "te-010",
+      "prompt": "Nešto što ljudi stalno gube"
+    },
+    {
+      "id": "te-011",
+      "prompt": "Nešto što radiš prije spavanja"
+    },
+    {
+      "id": "te-012",
+      "prompt": "Nešto iz ženske torbice"
+    },
+    {
+      "id": "te-013",
+      "prompt": "Domaća životinja"
+    },
+    {
+      "id": "te-014",
+      "prompt": "Voće za smoothie"
+    },
+    {
+      "id": "te-015",
+      "prompt": "Nešto što se jede rukama"
+    },
+    {
+      "id": "te-016",
+      "prompt": "Grad za vikend u dvoje"
+    },
+    {
+      "id": "te-017",
+      "prompt": "Nešto što ima kotače"
+    },
+    {
+      "id": "te-018",
+      "prompt": "Nešto što leti"
+    },
+    {
+      "id": "te-019",
+      "prompt": "Zvuk koji te budi"
+    },
+    {
+      "id": "te-020",
+      "prompt": "Miris Božića"
+    },
+    {
+      "id": "te-021",
+      "prompt": "Nešto što se kupuje na benzinskoj"
+    },
+    {
+      "id": "te-022",
+      "prompt": "Nešto što stoji u kupaonici"
+    },
+    {
+      "id": "te-023",
+      "prompt": "Razlog za kašnjenje"
+    },
+    {
+      "id": "te-024",
+      "prompt": "Isprika za nedolazak na tulum"
+    },
+    {
+      "id": "te-025",
+      "prompt": "Nešto hladno"
+    },
+    {
+      "id": "te-026",
+      "prompt": "Nešto vruće"
+    },
+    {
+      "id": "te-027",
+      "prompt": "Nešto ljepljivo"
+    },
+    {
+      "id": "te-028",
+      "prompt": "Nešto što se lomi"
+    },
+    {
+      "id": "te-029",
+      "prompt": "Sport na Olimpijskim igrama"
+    },
+    {
+      "id": "te-030",
+      "prompt": "Superjunak"
+    },
+    {
+      "id": "te-031",
+      "prompt": "Lik iz crtića"
+    },
+    {
+      "id": "te-032",
+      "prompt": "Slavni bend"
+    },
+    {
+      "id": "te-033",
+      "prompt": "Glazbeni instrument"
+    },
+    {
+      "id": "te-034",
+      "prompt": "Piće za nazdravljanje"
+    },
+    {
+      "id": "te-035",
+      "prompt": "Nešto što se pali"
+    },
+    {
+      "id": "te-036",
+      "prompt": "Nešto iz školske torbe"
+    },
+    {
+      "id": "te-037",
+      "prompt": "Predmet koji nitko nije volio u školi"
+    },
+    {
+      "id": "te-038",
+      "prompt": "Nešto što se nosi na glavi"
+    },
+    {
+      "id": "te-039",
+      "prompt": "Nešto čega se ljudi boje"
+    },
+    {
+      "id": "te-040",
+      "prompt": "Kućanski posao"
+    },
+    {
+      "id": "te-041",
+      "prompt": "Nešto što se skuplja"
+    },
+    {
+      "id": "te-042",
+      "prompt": "Nešto s rupom"
+    },
+    {
+      "id": "te-043",
+      "prompt": "Nešto mekano"
+    },
+    {
+      "id": "te-044",
+      "prompt": "Nešto što smrdi"
+    },
+    {
+      "id": "te-045",
+      "prompt": "Poklon u zadnji čas"
+    },
+    {
+      "id": "te-046",
+      "prompt": "Nešto što nosi turist"
+    },
+    {
+      "id": "te-047",
+      "prompt": "Država u kojoj je uvijek toplo"
+    },
+    {
+      "id": "te-048",
+      "prompt": "Hrana za mamurluk"
+    },
+    {
+      "id": "te-049",
+      "prompt": "Nešto što radiš kad nestane struje"
+    },
+    {
+      "id": "te-050",
+      "prompt": "Nešto iz kutije s alatom"
+    },
+    {
+      "id": "te-051",
+      "prompt": "Nešto bez čega nema svadbe"
+    },
+    {
+      "id": "te-052",
+      "prompt": "Nešto što se vidi na nebu"
+    },
+    {
+      "id": "te-053",
+      "prompt": "Nešto što živi u moru"
+    },
+    {
+      "id": "te-054",
+      "prompt": "Prvo što spasiš iz kuće u plamenu"
+    },
+    {
+      "id": "te-055",
+      "prompt": "Nešto što se stavlja u kavu"
+    },
+    {
+      "id": "te-056",
+      "prompt": "Riječ koju beba nauči prvu"
+    },
+    {
+      "id": "te-057",
+      "prompt": "Nešto što djeca traže u trgovini"
+    },
+    {
+      "id": "te-058",
+      "prompt": "Okus sladoleda"
+    },
+    {
+      "id": "te-059",
+      "prompt": "Nešto što raste u vrtu"
+    },
+    {
+      "id": "te-060",
+      "prompt": "Nešto što radiš na putu dugom pet sati"
+    }
+  ]
+}

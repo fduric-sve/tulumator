@@ -1,0 +1,38 @@
+{
+  "roundType": "bomb",
+  "id": "bomb",
+  "category": "U timovima",
+  "mode": "pairs",
+  "title": "Bomba",
+  "intro": "Jedan ima bombu na mobitelu, a partner upute. Smijete samo razgovarati. Deaktivirajte je prije isteka vremena!",
+  "howTo": [
+    "Tko ima bombu, opisuje što vidi: žice, znakove, brojeve.",
+    "Partner čita upute i govori što treba dodirnuti.",
+    "Svaki dio nosi bodove. Treća pogreška i bomba eksplodira!"
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 120,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "bo-001",
+      "parts": 4
+    },
+    {
+      "id": "bo-002",
+      "parts": 5
+    },
+    {
+      "id": "bo-003",
+      "parts": 5
+    },
+    {
+      "id": "bo-004",
+      "parts": 6
+    },
+    {
+      "id": "bo-005",
+      "parts": 6
+    }
+  ]
+}

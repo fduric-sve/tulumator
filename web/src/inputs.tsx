@@ -3,6 +3,7 @@ import { MiniInput } from './mini'
 import { jpegUnder, photoCanvas } from './picture'
 import { DrawInput } from './draw'
 import { PathInput } from './path'
+import { BombInput, ManualInput, MazeInput, SketchInput } from './team'
 import type { InputSpec, SubmitResult } from './types'
 
 // Reusable phone inputs, looked up by InputSpec.type. Games pick one; they never bring their own.
@@ -235,12 +236,19 @@ function OrderInput({ spec, submit, draft }: InputProps) {
   )
 }
 
-/** A secret word for this player only, with optional buttons under it (e.g. skip). */
+/** A secret word for this player only, with the words they may not say and optional buttons under it (e.g. skip). */
 function WordInput({ spec, submit }: InputProps) {
   const { busy, error, send } = useSend(submit)
   return (
     <div className="entry word">
       <p>{spec.text}</p>
+      {spec.entries && (
+        <ul className="banned" aria-label="Zabranjene riječi">
+          {spec.entries.map(word => (
+            <li key={word}>{word}</li>
+          ))}
+        </ul>
+      )}
       {error && <p className="error">{error}</p>}
       {spec.options?.map((option, i) => (
         <button key={i} className="big quiet" disabled={busy} onClick={() => send(i)}>
@@ -373,4 +381,8 @@ export const inputs: Record<string, FC<InputProps>> = {
   word: WordInput,
   path: PathInput,
   pads: PadsInput,
+  maze: MazeInput,
+  bomb: BombInput,
+  manual: ManualInput,
+  sketch: SketchInput,
 }

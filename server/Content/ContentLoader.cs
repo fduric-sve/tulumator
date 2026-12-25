@@ -35,6 +35,9 @@ public record RoundDef(
     ];
     [JsonIgnore] public int ShelfOrder => Array.IndexOf(Shelves, Group) is >= 0 and var place ? place : Shelves.Length;
 
+    /// <summary>The id of another game with the same mechanic whose questions this one plays (its own list is then empty).</summary>
+    public string? QuestionsFrom { get; init; }
+
     /// <summary>The rules in one to four short lines, shown with the intro.</summary>
     public List<string>? HowTo { get; init; }
     /// <summary>How many players the game is at its best with, for the menu.</summary>
@@ -115,7 +118,7 @@ public static class ContentLoader
             else if (rounds.Any(r => r.Def.Id == def.Id)) Err($"\"id\" \"{def.Id}\" već koristi druga datoteka");
             if (string.IsNullOrWhiteSpace(def.Title)) Err("nedostaje \"title\"");
             if (def.TimeLimitSeconds <= 0) Err("\"timeLimitSeconds\" mora biti veći od 0");
-            if (def.Questions is not { Count: > 0 }) Err("nedostaje \"questions\" ili je popis prazan");
+            if (def.Questions is not { Count: > 0 } && def.QuestionsFrom == null) Err("nedostaje \"questions\" ili je popis prazan");
             if (def.HowTo is { } howTo && (howTo.Count is < 1 or > 4 || howTo.Any(line => string.IsNullOrWhiteSpace(line) || line.Length > 90)))
                 Err("\"howTo\" mora imati 1 do 4 retka, svaki do 90 znakova");
             if (def.BestMin < 1 || def.BestMax < 1 || def.BestMin > def.BestMax)
@@ -136,6 +139,18 @@ public static class ContentLoader
             }
 
             if (errors.Count == before) rounds.Add(new Round(def, type!));
+        }
+
+        foreach (var round in rounds.Where(r => r.Def.QuestionsFrom != null).ToList())
+        {
+            var place = rounds.IndexOf(round);
+            if (rounds.Find(r => r.Def.Id == round.Def.QuestionsFrom && r.Type == round.Type && r.Def.QuestionsFrom == null) is { } source)
+                rounds[place] = round with { Def = round.Def with { Questions = source.Def.Questions } };
+            else
+            {
+                errors.Add($"{round.Def.Id}: nema igre \"{round.Def.QuestionsFrom}\" s istim \"roundType\" (\"questionsFrom\")");
+                rounds.RemoveAt(place);
+            }
         }
 
         if (rounds.Count == 0 && errors.Count == 0)

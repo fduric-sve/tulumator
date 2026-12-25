@@ -1,0 +1,518 @@
+{
+  "roundType": "partner",
+  "id": "partner",
+  "category": "In teams",
+  "mode": "pairs",
+  "title": "Do You Know Your Partner?",
+  "intro": "One answers about themselves while the partner guesses what they picked. In the next question you swap.",
+  "howTo": [
+    "One teammate answers honestly about themselves.",
+    "The partner guesses that answer at the same time.",
+    "A right guess scores for the whole team, and the roles change."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "pn-001",
+      "prompt": "What is the first thing you do in the morning?",
+      "options": [
+        "Check my phone",
+        "Have a coffee",
+        "Take a shower",
+        "Hit snooze"
+      ]
+    },
+    {
+      "id": "pn-002",
+      "prompt": "Perfect Friday night?",
+      "options": [
+        "Sofa and a series",
+        "Dinner out",
+        "Party till morning",
+        "Early to bed"
+      ]
+    },
+    {
+      "id": "pn-003",
+      "prompt": "What are you most afraid of?",
+      "options": [
+        "Heights",
+        "Spiders and insects",
+        "Snakes",
+        "The dentist"
+      ]
+    },
+    {
+      "id": "pn-004",
+      "prompt": "Where do you go on holiday?",
+      "options": [
+        "The sea",
+        "The mountains",
+        "A big city",
+        "I stay home"
+      ]
+    },
+    {
+      "id": "pn-005",
+      "prompt": "How many coffees a day?",
+      "options": [
+        "None",
+        "One",
+        "Two or three",
+        "More than three"
+      ]
+    },
+    {
+      "id": "pn-006",
+      "prompt": "What annoys you fastest?",
+      "options": [
+        "Loud chewing",
+        "People being late",
+        "Slow internet",
+        "Other drivers"
+      ]
+    },
+    {
+      "id": "pn-007",
+      "prompt": "You win the lottery: what first?",
+      "options": [
+        "A house",
+        "A trip",
+        "A car",
+        "Straight into savings"
+      ]
+    },
+    {
+      "id": "pn-008",
+      "prompt": "Karaoke: what do you do?",
+      "options": [
+        "First to the microphone",
+        "Sing in a group",
+        "Only film the others",
+        "Run outside"
+      ]
+    },
+    {
+      "id": "pn-009",
+      "prompt": "What do you eat home alone?",
+      "options": [
+        "A proper meal",
+        "A sandwich",
+        "Delivery",
+        "Whatever is in the fridge"
+      ]
+    },
+    {
+      "id": "pn-010",
+      "prompt": "How do you settle an argument?",
+      "options": [
+        "Talk right away",
+        "Silence and wait",
+        "With a joke",
+        "I say sorry first"
+      ]
+    },
+    {
+      "id": "pn-011",
+      "prompt": "Which superpower do you pick?",
+      "options": [
+        "Flying",
+        "Being invisible",
+        "Reading minds",
+        "Time travel"
+      ]
+    },
+    {
+      "id": "pn-012",
+      "prompt": "A message you don't feel like answering?",
+      "options": [
+        "Answer at once",
+        "Answer in three days",
+        "Send an emoji",
+        "Pretend it isn't there"
+      ]
+    },
+    {
+      "id": "pn-013",
+      "prompt": "How early are you at the airport?",
+      "options": [
+        "Three hours",
+        "Two hours",
+        "One hour",
+        "Running to the gate"
+      ]
+    },
+    {
+      "id": "pn-014",
+      "prompt": "What relaxes you after a hard day?",
+      "options": [
+        "A hot bath",
+        "A workout",
+        "A glass of something",
+        "A series"
+      ]
+    },
+    {
+      "id": "pn-015",
+      "prompt": "Favourite season?",
+      "options": [
+        "Spring",
+        "Summer",
+        "Autumn",
+        "Winter"
+      ]
+    },
+    {
+      "id": "pn-016",
+      "prompt": "What is your room like?",
+      "options": [
+        "Everything in its place",
+        "Creative mess",
+        "Tidy, but don't open the wardrobe",
+        "Don't ask"
+      ]
+    },
+    {
+      "id": "pn-017",
+      "prompt": "Sweet or salty?",
+      "options": [
+        "Always sweet",
+        "Always salty",
+        "Salty, then sweet",
+        "Both at once"
+      ]
+    },
+    {
+      "id": "pn-018",
+      "prompt": "What do you do at the beach?",
+      "options": [
+        "Swim",
+        "Sunbathe",
+        "Read in the shade",
+        "Sit in the bar"
+      ]
+    },
+    {
+      "id": "pn-019",
+      "prompt": "How fast is your salary gone?",
+      "options": [
+        "In the first week",
+        "By mid-month",
+        "By the last day",
+        "There is always some left"
+      ]
+    },
+    {
+      "id": "pn-020",
+      "prompt": "The pet for you?",
+      "options": [
+        "Dog",
+        "Cat",
+        "Fish",
+        "None"
+      ]
+    },
+    {
+      "id": "pn-021",
+      "prompt": "How do you dance?",
+      "options": [
+        "All night",
+        "Only to a good song",
+        "Only after a drink",
+        "I don't"
+      ]
+    },
+    {
+      "id": "pn-022",
+      "prompt": "What do you do in a traffic jam?",
+      "options": [
+        "Sing",
+        "Swear",
+        "Call somebody",
+        "Look for a shortcut"
+      ]
+    },
+    {
+      "id": "pn-023",
+      "prompt": "Who pays for dinner?",
+      "options": [
+        "It's on me",
+        "We split it",
+        "Whoever invited",
+        "Somebody else"
+      ]
+    },
+    {
+      "id": "pn-024",
+      "prompt": "What do you look at most on your phone?",
+      "options": [
+        "Short videos",
+        "Messages",
+        "News",
+        "Games"
+      ]
+    },
+    {
+      "id": "pn-025",
+      "prompt": "A spontaneous trip tomorrow morning?",
+      "options": [
+        "Already packing",
+        "First: how much?",
+        "I need a week",
+        "No way"
+      ]
+    },
+    {
+      "id": "pn-026",
+      "prompt": "What do you cook for guests?",
+      "options": [
+        "Something ambitious",
+        "A safe recipe",
+        "I order in",
+        "Crisps from a bag"
+      ]
+    },
+    {
+      "id": "pn-027",
+      "prompt": "How do you wake up?",
+      "options": [
+        "Before the alarm",
+        "At the first alarm",
+        "At the fifth alarm",
+        "Somebody has to wake me"
+      ]
+    },
+    {
+      "id": "pn-028",
+      "prompt": "The chore you hate most?",
+      "options": [
+        "Ironing",
+        "Washing up",
+        "Cleaning the bathroom",
+        "Folding clothes"
+      ]
+    },
+    {
+      "id": "pn-029",
+      "prompt": "A horror film at the cinema?",
+      "options": [
+        "I sit still",
+        "I watch through my fingers",
+        "I scream",
+        "I'm not going in"
+      ]
+    },
+    {
+      "id": "pn-030",
+      "prompt": "What do you do when lost?",
+      "options": [
+        "Open the map",
+        "Ask a stranger",
+        "Trust my gut",
+        "Call somebody"
+      ]
+    },
+    {
+      "id": "pn-031",
+      "prompt": "The best present for you?",
+      "options": [
+        "Money",
+        "Something handmade",
+        "An experience or a trip",
+        "The latest gadget"
+      ]
+    },
+    {
+      "id": "pn-032",
+      "prompt": "Your role at a party?",
+      "options": [
+        "DJ",
+        "Kitchen and talks",
+        "The dance floor",
+        "Leaving without a goodbye"
+      ]
+    },
+    {
+      "id": "pn-033",
+      "prompt": "How long do you think before you buy?",
+      "options": [
+        "I buy at once",
+        "I compare prices",
+        "I wait for a sale",
+        "I give up at the till"
+      ]
+    },
+    {
+      "id": "pn-034",
+      "prompt": "What do you order in a restaurant?",
+      "options": [
+        "Always the same",
+        "Something new",
+        "What they recommend",
+        "The same as others"
+      ]
+    },
+    {
+      "id": "pn-035",
+      "prompt": "How long do you take to get ready?",
+      "options": [
+        "Five minutes",
+        "Half an hour",
+        "An hour",
+        "Better not ask"
+      ]
+    },
+    {
+      "id": "pn-036",
+      "prompt": "Alone on an island: what do you miss most?",
+      "options": [
+        "Music",
+        "Good food",
+        "Company",
+        "The internet"
+      ]
+    },
+    {
+      "id": "pn-037",
+      "prompt": "When somebody is sad, you…",
+      "options": [
+        "Give a hug",
+        "Bring food",
+        "Tell a joke",
+        "Give advice"
+      ]
+    },
+    {
+      "id": "pn-038",
+      "prompt": "What film do you pick?",
+      "options": [
+        "A comedy",
+        "A thriller",
+        "A romance",
+        "A documentary"
+      ]
+    },
+    {
+      "id": "pn-039",
+      "prompt": "The worst punishment for you?",
+      "options": [
+        "A day without a phone",
+        "A day without food",
+        "Waking at five",
+        "A public speech"
+      ]
+    },
+    {
+      "id": "pn-040",
+      "prompt": "In a lift with strangers?",
+      "options": [
+        "Talk about the weather",
+        "Look at my phone",
+        "Look at the floor",
+        "I take the stairs"
+      ]
+    },
+    {
+      "id": "pn-041",
+      "prompt": "How do you keep a secret?",
+      "options": [
+        "Like a safe",
+        "I tell just one person",
+        "Until I'm asked",
+        "I don't"
+      ]
+    },
+    {
+      "id": "pn-042",
+      "prompt": "Favourite meal of the day?",
+      "options": [
+        "Breakfast",
+        "Lunch",
+        "Dinner",
+        "The midnight fridge raid"
+      ]
+    },
+    {
+      "id": "pn-043",
+      "prompt": "How many photos are on your phone?",
+      "options": [
+        "Under a thousand",
+        "A few thousand",
+        "Over ten thousand",
+        "The memory is full"
+      ]
+    },
+    {
+      "id": "pn-044",
+      "prompt": "What do you like most about winter?",
+      "options": [
+        "Snow",
+        "Food and cakes",
+        "The holidays",
+        "Spring coming"
+      ]
+    },
+    {
+      "id": "pn-045",
+      "prompt": "How do you play board games?",
+      "options": [
+        "I must win",
+        "For fun",
+        "I read the rules aloud",
+        "I cheat a little"
+      ]
+    },
+    {
+      "id": "pn-046",
+      "prompt": "Which concert ticket do you buy?",
+      "options": [
+        "Front row",
+        "In the crowd",
+        "A seat",
+        "I watch it at home"
+      ]
+    },
+    {
+      "id": "pn-047",
+      "prompt": "The power goes out. You…",
+      "options": [
+        "Light candles",
+        "Go to sleep",
+        "Check the neighbours",
+        "Panic about the battery"
+      ]
+    },
+    {
+      "id": "pn-048",
+      "prompt": "You and exercise?",
+      "options": [
+        "Every day",
+        "A few times a week",
+        "From Monday",
+        "I only run for the bus"
+      ]
+    },
+    {
+      "id": "pn-049",
+      "prompt": "A rainy day and you?",
+      "options": [
+        "A walk with an umbrella",
+        "Blanket and film",
+        "Tidying up",
+        "Sleep"
+      ]
+    },
+    {
+      "id": "pn-050",
+      "prompt": "What do you notice first in people?",
+      "options": [
+        "Eyes",
+        "Smile",
+        "Shoes",
+        "Sense of humour"
+      ]
+    }
+  ]
+}

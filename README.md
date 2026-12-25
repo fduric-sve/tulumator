@@ -60,6 +60,18 @@ Tijekom igre gumbi voditelja nestanu kad miš miruje pet sekundi; pomakni ga i v
 **U parovima:** svatko na mobitelu odabere tim (A do D). Igra kreće kad su svi u timu, postoje barem dva tima i
 nijedan tim nema samo jednog igrača; kod neparnog broja jedan tim ima troje.
 
+Jedanaest je igara u parovima. U svima uloge idu ukrug, a svaki član tima dobije iste bodove:
+
+- **Objasni riječ, Pantomima, Pjevušilica, Zabranjene riječi:** jedan objašnjava, glumi ili pjevuši, partner upisuje. Kod
+  zabranjenih riječi protivnici na mobitelu vide što se ne smije reći.
+- **Asocijacije u timovima:** jedna riječ kao trag za tri riječi s TV-a.
+- **Telepatija:** oboje bez dogovora pišu istu riječ; tko se mimoiđe, ima još dva pokušaja za manje bodova.
+- **Poznaješ li partnera?** Jedan odgovara o sebi, partner u isto vrijeme pogađa što je odabrao.
+- **Slijepi labirint:** jedan vozi, a zidove vidi samo partner. Svi timovi imaju isti labirint, ali zrcaljen.
+- **Bomba:** jedan ima bombu, partner upute. Treća pogreška i gotovo.
+- **Crtaj po uputama:** jedan opisuje sliku, partner crta. Aplikacija izračuna sličnost, a za tri i više crteža se i glasa.
+- **Nabrojite zajedno:** Nabroji što više, ali s jednim popisom za cijeli tim.
+
 Nova igra je obična datoteka u `content/`. Polje `"category"` određuje kategoriju. Redoslijed kategorija je u `Shelves`
 (`server/Content/ContentLoader.cs`): Koliko se znamo, Blef i mašta, Mini-igre, Opće znanje, Film i glazba, Geografija,
 Logika i riječi, U timovima. Nova kategorija dolazi iza njih.
@@ -377,8 +389,16 @@ oblik datoteka (iste oznake u dvije igre, ponovljene odgovore, raspored točnih 
 | `photo` | Svi mobitelom slikaju zadano, slike idu na TV bez imena, pa se glasa za najbolju tuđu. | `prompt` (što se slika; na TV-u piše „Slikaj: …”) |
 | `gallery` | Svi crtaju isto na mobitelu, pa se glasa za najbolji crtež. | `prompt` (što se crta) |
 | `impostor` | Svi vide tajni pojam osim varalice; svatko kaže jednu riječ, pa se glasa tko blefira. | `prompt` (kategorija pojma), `answer` (tajni pojam), `accepted` |
-| `explain` | U timovima: jedan objašnjava riječi s mobitela, suigrači upisuju što misle da jest. S `"verb": "glumi"` na razini igre to je pantomima. | `answer` (riječ), `accepted`. Svaki unos je jedna riječ. |
+| `explain` | U timovima: jedan objašnjava riječi s mobitela, suigrači upisuju što misle da jest. S `"verb": "glumi"` na razini igre to je pantomima, s `"pjevuši"` pjevušilica. | `answer` (riječ), `accepted`; `banned`: riječi koje se ne smiju reći. Svaki unos je jedna riječ. |
+| `telepathy` | U timovima: svi pišu istu riječ na istu temu, do tri pokušaja. | `prompt` (tema) |
+| `partner` | U timovima: jedan odgovara o sebi, ostali pogađaju njegov odgovor. | `prompt`, `options` (2 do 6; nema točnog) |
+| `maze` | U timovima: vožnja kroz labirint naslijepo. Labirint slaže poslužitelj. | `size` (polja po stranici, 4 do 9) |
+| `bomb` | U timovima: bomba i upute. Dijelove slaže poslužitelj. | `parts` (koliko ih treba riješiti, 2 do 8) |
+| `dictate` | U timovima: crtanje po opisu. | `answer` (što je na slici), `strokes`: crte slike, svaka `[x, y, x, y, …]` od 0 do 1 na papiru 4:3 |
 | `codes` | U timovima: dvanaest riječi je na TV-u, a jedan suigrač jednom riječju navodi na tri riječi svog tima. | `answer` (riječ). Svaki unos je jedna riječ; za jednu ploču treba ih dvanaest. |
+
+Igra može igrati pitanja druge igre s istim `roundType`: umjesto pitanja ima `"questionsFrom": "<id>"` i prazan `questions`
+(Nabrojite zajedno). `list` s `"mode": "pairs"` dijeli popis unutar tima.
 
 Usporedba upisanog teksta ne gleda velika i mala slova, dijakritiku, interpunkciju ni razmake te
 oprašta sitne tipfelere: jedno slovo u odgovorima od 5 do 8 slova, dva u duljima, a zamjena dvaju susjednih

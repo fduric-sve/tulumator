@@ -660,7 +660,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     /// <summary>Picks tonight's questions: unused ones first, random, but kept in file order.</summary>
     List<QuestionDef> Sample(RoundDef def, int count)
     {
-        string Key(QuestionDef q) => $"{def.Id}/{q.Id}";
+        string Key(QuestionDef q) => $"{def.QuestionsFrom ?? def.Id}/{q.Id}"; // two games with the same questions do not repeat each other
         // Everything in this game has been asked: start it over.
         if (def.Questions.All(q => usedQuestions.Contains(Key(q)))) usedQuestions.ExceptWith(def.Questions.Select(Key));
         // Not asked yet first; among those the host's own questions, then the level the host asked for (the finale takes any).
@@ -827,7 +827,12 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
         if (!ctx!.Submissions.TryGetValue(step.Key, out var answers)) ctx.Submissions[step.Key] = answers = [];
         if (!step.Multi && answers.ContainsKey(player.Id)) return AlreadySent;
         if (type.Reject(ctx, player, value) is { } reason) return reason;
-        if (step.Multi) return null; // the module keeps its own record and the step runs until time is up
+        if (step.Multi)
+        {
+            // The module keeps its own record and the step runs until time is up, or until nobody has anything left to enter.
+            if (Players.All(p => InputFor(p) is not { Passive: false })) EndStep(now);
+            return null;
+        }
 
         answers[player.Id] = new Submission(value.Clone(), (deadline - now) / stepDuration);
         if (Players.Where(p => p.Connected && InputFor(p) is { Passive: false }).All(p => answers.ContainsKey(p.Id)))
@@ -971,7 +976,7 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
     {
         if (!InModuleStep || Paused || Current.Type.Input(ctx!, player)?.Type != "draw") return false;
         // One shared drawing, except where everybody draws their own.
-        var strokes = ctx!.Once(Current.Type is GalleryRound ? GalleryRound.StrokesKey(player) : "strokes", () => new List<JsonElement>());
+        var strokes = ctx!.Once(Current.Type is GalleryRound or DictateRound ? GalleryRound.StrokesKey(player) : "strokes", () => new List<JsonElement>());
         if (strokes.Count >= MaxStrokes) return false;
         strokes.Add(stroke.Clone());
         return true;

@@ -119,6 +119,11 @@ public static class RoundTypes
         new MemoryRound(),
         new PhotoRound(),
         new MiniRound(),
+        new TelepathyRound(),
+        new PartnerRound(),
+        new MazeRound(),
+        new BombRound(),
+        new DictateRound(),
     ];
 }
 
@@ -133,7 +138,7 @@ public record Step(string Key, int Seconds = 0, bool Multi = false, bool Fixed =
 
 public record Submission(JsonElement Value, double RemainingFraction);
 
-/// <summary>Describes a reusable phone input component: choice, vote, text, number, slider, truths, map, draw, order, word.</summary>
+/// <summary>Describes a reusable phone input component: choice, vote, text, number, slider, truths, map, draw, order, word, maze, bomb, manual, sketch.</summary>
 public record InputSpec(string Type)
 {
     const JsonIgnoreCondition IfSet = JsonIgnoreCondition.WhenWritingNull;
@@ -164,6 +169,11 @@ public record InputSpec(string Type)
     /// <summary>Path puzzle: cells per side, and the numbered cells in order (row * size + column).</summary>
     [JsonIgnore(Condition = IfSet)] public int? Size { get; init; }
     [JsonIgnore(Condition = IfSet)] public IReadOnlyList<int>? Cells { get; init; }
+    /// <summary>Blind maze: where the dot is and where it has to go. Cells then holds, per cell, the ways out of it (see <see cref="MazeRound"/>).</summary>
+    [JsonIgnore(Condition = IfSet)] public int? At { get; init; }
+    [JsonIgnore(Condition = IfSet)] public int? Goal { get; init; }
+    /// <summary>A picture only this player may see ("sketch" input), as strokes.</summary>
+    [JsonIgnore(Condition = IfSet)] public object? Strokes { get; init; }
     /// <summary>The player takes part without ever "answering" (the drawer), so nobody waits for them.</summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)] public bool Passive { get; init; }
 }

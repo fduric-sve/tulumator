@@ -27,6 +27,14 @@ Zadnje ažuriranje: 7. 12. 2026. Svih šest faza je implementirano, a nakon njih
 
 Nije provjereno: pravi TV i mobiteli, Edgeovi online glasovi. Paket u `dist/` je i dalje star.
 
+## Osam novih igara u parovima (25. 12. 2026., grana `ispeglano`)
+
+- Telepatija, Poznaješ li partnera?, Slijepi labirint, Bomba i Crtaj po uputama su nove mehanike (`server/Game/TeamRounds.cs`,
+  `web/src/team.tsx`). Pjevušilica i Zabranjene riječi su `explain`, a Nabrojite zajedno je `list` sa zajedničkim popisom.
+- Korak s više odgovora sada završi i prije isteka vremena ako nitko više nema što upisati (svi izašli iz labirinta).
+- Ispravljeno usput: u Objasni riječ i Pantomimi poslužitelj više ne bi prihvatio pogodak igrača koji nije u timu na redu.
+- Testovi: `server.Tests/TeamTests.cs`. Isprobano u pregledniku s četiri i šest igrača; ne na pravim mobitelima.
+
 ## Peglanje izgleda pred Novu godinu (24. 12. 2026.)
 
 Na zahtjev vlasnika pregledana je cijela igra; popravljeno je samo ono što je bilo neispravno ili teško čitljivo.

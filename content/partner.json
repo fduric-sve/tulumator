@@ -1,0 +1,518 @@
+{
+  "roundType": "partner",
+  "id": "partner",
+  "category": "U timovima",
+  "mode": "pairs",
+  "title": "Poznaješ li partnera?",
+  "intro": "Jedan odgovara o sebi, a partner u isto vrijeme pogađa što je odabrao. U sljedećem pitanju zamijenite uloge.",
+  "howTo": [
+    "Jedan iz tima iskreno odgovara o sebi.",
+    "Partner u isto vrijeme pogađa taj odgovor.",
+    "Pogodak nosi bodove cijelom timu, a uloge se mijenjaju."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 25,
+  "defaultQuestions": 4,
+  "questions": [
+    {
+      "id": "pn-001",
+      "prompt": "Što napraviš prvo kad se probudiš?",
+      "options": [
+        "Uzmem mobitel",
+        "Popijem kavu",
+        "Odem pod tuš",
+        "Odgodim budilicu"
+      ]
+    },
+    {
+      "id": "pn-002",
+      "prompt": "Idealan petak navečer?",
+      "options": [
+        "Kauč i serija",
+        "Večera vani",
+        "Tulum do jutra",
+        "Rano u krevet"
+      ]
+    },
+    {
+      "id": "pn-003",
+      "prompt": "Čega se najviše bojiš?",
+      "options": [
+        "Visine",
+        "Pauka i kukaca",
+        "Zmija",
+        "Zubara"
+      ]
+    },
+    {
+      "id": "pn-004",
+      "prompt": "Kamo ideš na godišnji?",
+      "options": [
+        "Na more",
+        "U planine",
+        "U veliki grad",
+        "Ostajem doma"
+      ]
+    },
+    {
+      "id": "pn-005",
+      "prompt": "Koliko kava popiješ dnevno?",
+      "options": [
+        "Nijednu",
+        "Jednu",
+        "Dvije ili tri",
+        "Više od tri"
+      ]
+    },
+    {
+      "id": "pn-006",
+      "prompt": "Što te najbrže iznervira?",
+      "options": [
+        "Glasno žvakanje",
+        "Kašnjenje",
+        "Spor internet",
+        "Vožnja drugih"
+      ]
+    },
+    {
+      "id": "pn-007",
+      "prompt": "Dobitak na lutriji: što prvo?",
+      "options": [
+        "Kuća",
+        "Putovanje",
+        "Auto",
+        "Sve na štednju"
+      ]
+    },
+    {
+      "id": "pn-008",
+      "prompt": "Kako se ponašaš na karaokama?",
+      "options": [
+        "Prvi mikrofon je moj",
+        "Pjevam u grupi",
+        "Samo snimam",
+        "Bježim van"
+      ]
+    },
+    {
+      "id": "pn-009",
+      "prompt": "Što jedeš kad nema nikoga doma?",
+      "options": [
+        "Pravi ručak",
+        "Sendvič",
+        "Dostavu",
+        "Što nađem u hladnjaku"
+      ]
+    },
+    {
+      "id": "pn-010",
+      "prompt": "Kako rješavaš svađu?",
+      "options": [
+        "Odmah razgovaram",
+        "Šutim i čekam",
+        "Šalom",
+        "Odmah se ispričam"
+      ]
+    },
+    {
+      "id": "pn-011",
+      "prompt": "Koju supermoć biraš?",
+      "options": [
+        "Letenje",
+        "Nevidljivost",
+        "Čitanje misli",
+        "Putovanje kroz vrijeme"
+      ]
+    },
+    {
+      "id": "pn-012",
+      "prompt": "Što radiš s porukom na koju ti se ne odgovara?",
+      "options": [
+        "Odgovorim odmah",
+        "Odgovorim za tri dana",
+        "Pošaljem emoji",
+        "Pravim se da je nema"
+      ]
+    },
+    {
+      "id": "pn-013",
+      "prompt": "Koliko rano dolaziš na aerodrom?",
+      "options": [
+        "Tri sata ranije",
+        "Dva sata ranije",
+        "Sat ranije",
+        "Trčim na ukrcaj"
+      ]
+    },
+    {
+      "id": "pn-014",
+      "prompt": "Što te opusti nakon napornog dana?",
+      "options": [
+        "Topla kupka",
+        "Trening",
+        "Čaša nečeg dobrog",
+        "Serija"
+      ]
+    },
+    {
+      "id": "pn-015",
+      "prompt": "Najdraže godišnje doba?",
+      "options": [
+        "Proljeće",
+        "Ljeto",
+        "Jesen",
+        "Zima"
+      ]
+    },
+    {
+      "id": "pn-016",
+      "prompt": "Kakva je tvoja soba?",
+      "options": [
+        "Sve na svom mjestu",
+        "Kreativni nered",
+        "Čisto, ali ne otvaraj ormar",
+        "Ne pitaj"
+      ]
+    },
+    {
+      "id": "pn-017",
+      "prompt": "Slatko ili slano?",
+      "options": [
+        "Uvijek slatko",
+        "Uvijek slano",
+        "Prvo slano pa slatko",
+        "Oboje odjednom"
+      ]
+    },
+    {
+      "id": "pn-018",
+      "prompt": "Što radiš na plaži?",
+      "options": [
+        "Plivam",
+        "Sunčam se",
+        "Čitam u hladu",
+        "Sjedim u kafiću"
+      ]
+    },
+    {
+      "id": "pn-019",
+      "prompt": "Koliko brzo potrošiš plaću?",
+      "options": [
+        "U prvom tjednu",
+        "Do sredine mjeseca",
+        "Do zadnjeg dana",
+        "Uvijek ostane"
+      ]
+    },
+    {
+      "id": "pn-020",
+      "prompt": "Kućni ljubimac po tvojoj mjeri?",
+      "options": [
+        "Pas",
+        "Mačka",
+        "Ribica",
+        "Nijedan"
+      ]
+    },
+    {
+      "id": "pn-021",
+      "prompt": "Kako plešeš?",
+      "options": [
+        "Cijelu noć",
+        "Samo uz dobru pjesmu",
+        "Samo nakon pića",
+        "Ne plešem"
+      ]
+    },
+    {
+      "id": "pn-022",
+      "prompt": "Što radiš u gužvi na cesti?",
+      "options": [
+        "Pjevam",
+        "Psujem",
+        "Zovem nekoga",
+        "Tražim prečac"
+      ]
+    },
+    {
+      "id": "pn-023",
+      "prompt": "Tko plaća večeru?",
+      "options": [
+        "Ja častim",
+        "Dijelimo po pola",
+        "Tko je pozvao",
+        "Netko drugi"
+      ]
+    },
+    {
+      "id": "pn-024",
+      "prompt": "Što gledaš na telefonu najviše?",
+      "options": [
+        "Kratke videe",
+        "Poruke",
+        "Vijesti",
+        "Igre"
+      ]
+    },
+    {
+      "id": "pn-025",
+      "prompt": "Spontano putovanje sutra ujutro?",
+      "options": [
+        "Već se pakiram",
+        "Prvo pitam koliko košta",
+        "Trebam tjedan dana",
+        "Nema šanse"
+      ]
+    },
+    {
+      "id": "pn-026",
+      "prompt": "Što kuhaš kad dođu gosti?",
+      "options": [
+        "Nešto složeno",
+        "Provjereni recept",
+        "Naručim hranu",
+        "Grickalice iz vrećice"
+      ]
+    },
+    {
+      "id": "pn-027",
+      "prompt": "Kako se budiš?",
+      "options": [
+        "Prije budilice",
+        "Na prvu budilicu",
+        "Na petu budilicu",
+        "Netko me mora buditi"
+      ]
+    },
+    {
+      "id": "pn-028",
+      "prompt": "Koji kućanski posao mrziš najviše?",
+      "options": [
+        "Peglanje",
+        "Pranje suđa",
+        "Čišćenje kupaonice",
+        "Slaganje robe"
+      ]
+    },
+    {
+      "id": "pn-029",
+      "prompt": "Horor u kinu?",
+      "options": [
+        "Sjedim mirno",
+        "Gledam kroz prste",
+        "Vrištim",
+        "Ne ulazim"
+      ]
+    },
+    {
+      "id": "pn-030",
+      "prompt": "Što napraviš kad se izgubiš?",
+      "options": [
+        "Otvorim kartu",
+        "Pitam prolaznika",
+        "Idem po osjećaju",
+        "Zovem nekoga"
+      ]
+    },
+    {
+      "id": "pn-031",
+      "prompt": "Najbolji poklon za tebe?",
+      "options": [
+        "Novac",
+        "Nešto ručno rađeno",
+        "Iskustvo ili putovanje",
+        "Najnoviji uređaj"
+      ]
+    },
+    {
+      "id": "pn-032",
+      "prompt": "Tvoja uloga na tulumu?",
+      "options": [
+        "DJ",
+        "Kuhinja i razgovori",
+        "Plesni podij",
+        "Odlazak bez pozdrava"
+      ]
+    },
+    {
+      "id": "pn-033",
+      "prompt": "Koliko razmišljaš prije kupnje?",
+      "options": [
+        "Kupim odmah",
+        "Usporedim cijene",
+        "Čekam popust",
+        "Odustanem na blagajni"
+      ]
+    },
+    {
+      "id": "pn-034",
+      "prompt": "Što naručuješ u restoranu?",
+      "options": [
+        "Uvijek isto",
+        "Nešto novo",
+        "Što preporuče",
+        "Isto što i drugi"
+      ]
+    },
+    {
+      "id": "pn-035",
+      "prompt": "Koliko dugo se spremaš za izlazak?",
+      "options": [
+        "Pet minuta",
+        "Pola sata",
+        "Sat vremena",
+        "Bolje ne pitaj"
+      ]
+    },
+    {
+      "id": "pn-036",
+      "prompt": "Pusti otok: bez čega ne možeš?",
+      "options": [
+        "Bez glazbe",
+        "Bez dobre hrane",
+        "Bez društva",
+        "Bez interneta"
+      ]
+    },
+    {
+      "id": "pn-037",
+      "prompt": "Kad je netko tužan, ti…",
+      "options": [
+        "Zagrlim",
+        "Donesem hranu",
+        "Ispričam vic",
+        "Dam savjet"
+      ]
+    },
+    {
+      "id": "pn-038",
+      "prompt": "Kakav film biraš?",
+      "options": [
+        "Komediju",
+        "Triler",
+        "Romantični",
+        "Dokumentarni"
+      ]
+    },
+    {
+      "id": "pn-039",
+      "prompt": "Najgora kazna za tebe?",
+      "options": [
+        "Dan bez mobitela",
+        "Dan bez hrane",
+        "Buđenje u pet",
+        "Javni govor"
+      ]
+    },
+    {
+      "id": "pn-040",
+      "prompt": "Što radiš u dizalu s nepoznatima?",
+      "options": [
+        "Pričam o vremenu",
+        "Gledam u mobitel",
+        "Gledam u pod",
+        "Idem stepenicama"
+      ]
+    },
+    {
+      "id": "pn-041",
+      "prompt": "Kako čuvaš tajnu?",
+      "options": [
+        "Kao sef",
+        "Kažem samo jednoj osobi",
+        "Dok me ne pitaju",
+        "Nikako"
+      ]
+    },
+    {
+      "id": "pn-042",
+      "prompt": "Najdraži obrok u danu?",
+      "options": [
+        "Doručak",
+        "Ručak",
+        "Večera",
+        "Ponoćni pohod na hladnjak"
+      ]
+    },
+    {
+      "id": "pn-043",
+      "prompt": "Koliko fotografija imaš na mobitelu?",
+      "options": [
+        "Manje od tisuću",
+        "Nekoliko tisuća",
+        "Više od deset tisuća",
+        "Memorija je puna"
+      ]
+    },
+    {
+      "id": "pn-044",
+      "prompt": "Što te najviše veseli zimi?",
+      "options": [
+        "Snijeg",
+        "Hrana i kolači",
+        "Blagdani",
+        "Dolazak proljeća"
+      ]
+    },
+    {
+      "id": "pn-045",
+      "prompt": "Kako igraš društvene igre?",
+      "options": [
+        "Moram pobijediti",
+        "Zbog zabave",
+        "Čitam pravila naglas",
+        "Varam malo"
+      ]
+    },
+    {
+      "id": "pn-046",
+      "prompt": "Koju kartu za koncert kupuješ?",
+      "options": [
+        "Prvi red",
+        "U gužvi u sredini",
+        "Sjedeće mjesto",
+        "Gledam kod kuće"
+      ]
+    },
+    {
+      "id": "pn-047",
+      "prompt": "Što radiš kad nestane struje?",
+      "options": [
+        "Palim svijeće",
+        "Idem spavati",
+        "Provjeravam susjede",
+        "Paničarim zbog baterije"
+      ]
+    },
+    {
+      "id": "pn-048",
+      "prompt": "Tvoj odnos prema vježbanju?",
+      "options": [
+        "Svaki dan",
+        "Par puta tjedno",
+        "Od ponedjeljka",
+        "Trčim samo na bus"
+      ]
+    },
+    {
+      "id": "pn-049",
+      "prompt": "Kišni dan i ti?",
+      "options": [
+        "Šetnja s kišobranom",
+        "Deka i film",
+        "Pospremanje",
+        "Spavanje"
+      ]
+    },
+    {
+      "id": "pn-050",
+      "prompt": "Na što prvo gledaš kod ljudi?",
+      "options": [
+        "Oči",
+        "Osmijeh",
+        "Cipele",
+        "Smisao za humor"
+      ]
+    }
+  ]
+}

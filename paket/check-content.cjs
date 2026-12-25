@@ -3,7 +3,7 @@
 // never content/maknuto/. Facts are not checked here.
 const fs = require('fs');
 const errors = [], warnings = [];
-const SMALL_ON_PURPOSE = ['memory', 'path', 'mini', 'mini-eye', 'mini-motion']; // the server builds these puzzles itself, the file only sets sizes
+const SMALL_ON_PURPOSE = ['memory', 'path', 'mini', 'mini-eye', 'mini-motion', 'maze', 'bomb', 'list-teams']; // the server builds these puzzles itself, the file only sets sizes; list-teams plays the questions of list
 const YEAR = new Date().getFullYear();
 
 const load = dir => fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort().map(f => {
@@ -79,7 +79,7 @@ function checkLanguage(dir, games) {
         const pair = [key(q.a), key(q.b)].sort().join('|') + '|' + (q.unit || key(q.prompt));
         if (pairs.has(pair)) warnings.push(`${where}: the same pair as ${pairs.get(pair)}`);
         else pairs.set(pair, `${file} ${q.id}`);
-      } else if (q.prompt && !['path', 'impostor', 'majority'].includes(def.roundType) && !q.image) {
+      } else if (q.prompt && !['path', 'impostor', 'majority', 'telepathy'].includes(def.roundType) && !q.image) {
         const p = key(q.prompt);
         if (p.length > 12 && prompts.has(p) && prompts.get(p).file !== file) warnings.push(`${where}: the same question as ${prompts.get(p).file} ${prompts.get(p).id}`);
         else if (p.length > 12) prompts.set(p, { file, id: q.id });

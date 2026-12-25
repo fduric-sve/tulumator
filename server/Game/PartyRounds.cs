@@ -157,19 +157,9 @@ public class ExplainRound : IRoundType
         if (string.IsNullOrWhiteSpace(q.Answer)) yield return "nedostaje \"answer\" (riječ)";
     }
 
-    static List<List<Player>> Teams(QuestionContext ctx) => ctx.Once("teams", () =>
-        ctx.Players.Where(p => p.Team != null).GroupBy(p => p.Team).OrderBy(g => g.Key).Select(g => g.ToList()).Where(t => t.Count >= 2).ToList());
-
     /// <summary>The turn being played or announced: ("Ready" | "Turn", team index).</summary>
     static (string Kind, int Team) Current(QuestionContext ctx) =>
         ctx.Step.Split('#') is [var kind, var index] ? (kind, int.Parse(index)) : (ctx.Step, -1);
-
-    /// <summary>Teammates take turns explaining; whoever is not connected is passed over.</summary>
-    static Player Explainer(QuestionContext ctx, int team) => ctx.Once($"explainer:{team}", () =>
-    {
-        var able = Teams(ctx)[team].Where(p => p.Connected).DefaultIfEmpty(Teams(ctx)[team][0]).ToList();
-        return able[ctx.QuestionIndex % able.Count];
-    });
 
     // One shuffled deck for the whole game, so a word comes back only after all the others.
     static List<QuestionDef> Deck(QuestionContext ctx) => ctx.RoundOnce("deck", () => ctx.Shuffle(ctx.Pool));
@@ -184,25 +174,32 @@ public class ExplainRound : IRoundType
         return list;
     }
 
+    /// <summary>Words the explainer may not say ("banned" in the file); null in the games without them.</summary>
+    static List<string>? Banned(QuestionDef word) =>
+        word.Raw("banned") is { ValueKind: JsonValueKind.Array } banned ? [.. banned.EnumerateArray().Select(w => w.AsText()).OfType<string>()] : null;
+
     static string Verb(QuestionContext ctx) => ctx.Round.Text("verb") ?? "objašnjava";
 
     public IReadOnlyList<Step> Steps(QuestionContext ctx) =>
-        [.. Teams(ctx).SelectMany((_, i) => new Step[] { new($"Ready#{i}"), new($"Turn#{i}", ctx.Round.TimeLimitSeconds, Multi: true) })];
+        [.. Teams.Of(ctx).SelectMany((_, i) => new Step[] { new($"Ready#{i}"), new($"Turn#{i}", ctx.Round.TimeLimitSeconds, Multi: true) })];
 
     public InputSpec? Input(QuestionContext ctx, Player player)
     {
-        if (Current(ctx) is not ("Turn", var team) || !Teams(ctx)[team].Contains(player)) return null;
-        var explainer = Explainer(ctx, team);
+        if (Current(ctx) is not ("Turn", var team)) return null;
+        var explainer = Teams.Turn(ctx, team);
+        var banned = Banned(Word(ctx));
+        if (!Teams.Of(ctx)[team].Contains(player)) // the others keep an eye on the forbidden words
+            return banned == null ? null : new InputSpec("word") { Label = "Pazite: ovo ne smiju reći", Text = Word(ctx).Answer, Entries = banned, Passive = true };
         return player == explainer
-            ? new InputSpec("word") { Label = "Tvoja riječ", Text = Word(ctx).Answer, Options = ["Preskoči"], Passive = true }
+            ? new InputSpec("word") { Label = banned == null ? "Tvoja riječ" : "Objasni bez zabranjenih riječi", Text = Word(ctx).Answer, Entries = banned, Options = ["Preskoči"], Passive = true }
             : new InputSpec("text") { Label = $"Što {explainer.Name} {Verb(ctx)}?", Entries = [.. Hits(ctx, team)] };
     }
 
     /// <summary>The turn takes many answers, so hits and skips are recorded here rather than by the core.</summary>
     public string? Reject(QuestionContext ctx, Player player, JsonElement value)
     {
-        if (Current(ctx) is not ("Turn", var team)) return "Neispravan odgovor.";
-        if (player != Explainer(ctx, team))
+        if (Current(ctx) is not ("Turn", var team) || Teams.Index(ctx, player) != team) return "Sad nije tvoj red.";
+        if (player != Teams.Turn(ctx, team))
         {
             if (value.AsText() is not { Length: <= 100 } text) return "Upiši odgovor.";
             if (!TextMatch.Matches(text, Word(ctx))) return "Nije to, probaj opet.";
@@ -213,14 +210,12 @@ public class ExplainRound : IRoundType
     }
 
     public Dictionary<string, int> Score(QuestionContext ctx) =>
-        Teams(ctx).SelectMany((members, i) => members.Select(p => (p.Id, Points: Hits(ctx, i).Count * ctx.Scoring.DrawPerGuess)))
-            .Where(g => g.Points > 0)
-            .ToDictionary(g => g.Id, g => g.Points);
+        Teams.Points(ctx, team => Hits(ctx, team).Count * ctx.Scoring.DrawPerGuess);
 
     public HostQuestion HostView(QuestionContext ctx)
     {
-        var teams = Teams(ctx);
-        if (teams.Count == 0) return new HostQuestion { Prompt = "Za ovu igru trebaju timovi." };
+        var teams = Teams.Of(ctx);
+        if (teams.Count == 0) return new HostQuestion { Prompt = Teams.Missing };
         if (ctx.Revealed)
             return new HostQuestion
             {
@@ -229,7 +224,7 @@ public class ExplainRound : IRoundType
             };
 
         var (kind, team) = Current(ctx);
-        var explainer = Explainer(ctx, team);
+        var explainer = Teams.Turn(ctx, team);
         var guessers = string.Join(", ", teams[team].Where(p => p != explainer).Select(p => p.Name));
         var view = new HostQuestion { Title = teams[team][0].TeamName, Prompt = $"{explainer.Name} {Verb(ctx)}, pogađa: {guessers}" };
         if (kind == "Ready") view.Note = $"Na redu je {teams[team][0].TeamName}. Riječi stižu na mobitel čim krenete: stisnite „Dalje”.";
@@ -239,7 +234,7 @@ public class ExplainRound : IRoundType
 
     public PlayerReveal? PlayerView(QuestionContext ctx, Player player)
     {
-        var team = Teams(ctx).FindIndex(members => members.Contains(player));
+        var team = Teams.Of(ctx).FindIndex(members => members.Contains(player));
         return team < 0 ? null : new($"{player.TeamName}: pogođeno {Hits(ctx, team).Count}", Tone: Hits(ctx, team).Count > 0 ? "good" : null);
     }
 

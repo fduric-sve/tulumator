@@ -1,0 +1,46 @@
+{
+  "roundType": "maze",
+  "id": "maze",
+  "category": "In teams",
+  "mode": "pairs",
+  "title": "Blind Maze",
+  "intro": "One drives a dot through a maze without seeing the walls. The partner sees them and gives directions. All teams at once!",
+  "howTo": [
+    "The driver has the arrows but does not see the walls.",
+    "The partner sees the maze and says where to go.",
+    "The sooner you reach the star, the more points."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 90,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "lb-001",
+      "size": 5
+    },
+    {
+      "id": "lb-002",
+      "size": 5
+    },
+    {
+      "id": "lb-003",
+      "size": 6
+    },
+    {
+      "id": "lb-004",
+      "size": 6
+    },
+    {
+      "id": "lb-005",
+      "size": 6
+    },
+    {
+      "id": "lb-006",
+      "size": 7
+    },
+    {
+      "id": "lb-007",
+      "size": 7
+    }
+  ]
+}

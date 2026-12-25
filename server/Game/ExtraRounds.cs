@@ -35,13 +35,17 @@ public class ListRound : IRoundType
     /// <summary>Indices of the items each player has found so far.</summary>
     static Dictionary<string, List<int>> Found(QuestionContext ctx) => ctx.Once("found", () => new Dictionary<string, List<int>>());
     static List<int> FoundBy(QuestionContext ctx, string playerId) => Found(ctx).GetValueOrDefault(playerId) ?? [];
+    /// <summary>What counts as this player's list: in teams ("mode": "pairs") it is shared.</summary>
+    static List<int> ListOf(QuestionContext ctx, Player player) =>
+        !ctx.Round.IsPairs || Teams.Index(ctx, player) is var team && team < 0 ? FoundBy(ctx, player.Id)
+        : [.. Teams.Of(ctx)[team].SelectMany(p => FoundBy(ctx, p.Id))];
 
     public IReadOnlyList<Step> Steps(QuestionContext ctx) => [new(Listing, ctx.Round.TimeLimitSeconds, Multi: true)];
 
     public InputSpec? Input(QuestionContext ctx, Player player)
     {
         var items = Items(ctx.Question);
-        return new InputSpec("text") { Label = "Upisuj jedan po jedan", Entries = [.. FoundBy(ctx, player.Id).Select(i => items[i][0])] };
+        return new InputSpec("text") { Label = ctx.Round.IsPairs ? "Popis je zajednički: podijelite se!" : "Upisuj jedan po jedan", Entries = [.. ListOf(ctx, player).Select(i => items[i][0])] };
     }
 
     /// <summary>The step takes many answers, so an accepted one is recorded here rather than by the core.</summary>
@@ -53,21 +57,23 @@ public class ListRound : IRoundType
         var index = items.FindIndex(spellings => spellings.Any(s => TextMatch.Key(s) == key));
         if (index < 0) index = items.FindIndex(spellings => TextMatch.Matches(text, spellings));
         if (index < 0) return "Nije na popisu.";
+        if (ListOf(ctx, player).Contains(index)) return ctx.Round.IsPairs ? "To već imate." : "To već imaš.";
         if (!Found(ctx).TryGetValue(player.Id, out var mine)) Found(ctx)[player.Id] = mine = [];
-        if (mine.Contains(index)) return "To već imaš.";
         mine.Add(index);
         return null;
     }
 
     public Dictionary<string, int> Score(QuestionContext ctx) =>
-        Found(ctx).Where(f => f.Value.Count > 0).ToDictionary(f => f.Key, f => f.Value.Count * ctx.Scoring.ListItem);
+        ctx.Players.Where(p => ListOf(ctx, p).Count > 0).ToDictionary(p => p.Id, p => ListOf(ctx, p).Count * ctx.Scoring.ListItem);
 
     public HostQuestion HostView(QuestionContext ctx)
     {
         var view = HostQuestion.For(ctx);
         if (!ctx.Revealed)
         {
-            view.Note = string.Join(" · ", ctx.Players.Select(p => $"{p.Name} {FoundBy(ctx, p.Id).Count}"));
+            view.Note = string.Join(" · ", ctx.Round.IsPairs
+                ? Teams.Of(ctx).Select((members, team) => $"{Teams.Title(ctx, team)} {ListOf(ctx, members[0]).Count}")
+                : ctx.Players.Select(p => $"{p.Name} {FoundBy(ctx, p.Id).Count}"));
             return view;
         }
         view.Answers = [.. Items(ctx.Question).Select((spellings, i) =>
@@ -79,7 +85,7 @@ public class ListRound : IRoundType
     }
 
     public PlayerReveal? PlayerView(QuestionContext ctx, Player player) =>
-        new($"Pogođeno: {FoundBy(ctx, player.Id).Count} od {Items(ctx.Question).Count}", Tone: FoundBy(ctx, player.Id).Count > 0 ? "good" : null);
+        new($"Pogođeno: {ListOf(ctx, player).Count} od {Items(ctx.Question).Count}", Tone: ListOf(ctx, player).Count > 0 ? "good" : null);
 
     public JsonElement? BotAnswer(QuestionContext ctx, Player bot, Random rng)
     {

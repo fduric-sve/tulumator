@@ -1,0 +1,495 @@
+{
+  "roundType": "explain",
+  "id": "hum",
+  "category": "In teams",
+  "mode": "pairs",
+  "title": "Hum It",
+  "intro": "One player from the team hums a tune without a single word, and their partner types the title of the song.",
+  "howTo": [
+    "One teammate sees a song title on the phone and hums it.",
+    "No words: only “na na na” or whistling.",
+    "The partner types the title. If it does not work, skip it."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 75,
+  "defaultQuestions": 2,
+  "verb": "hums",
+  "questions": [
+    {
+      "id": "hu-001",
+      "answer": "Happy Birthday",
+      "accepted": [
+        "happy birthday to you",
+        "sretan rodendan ti"
+      ]
+    },
+    {
+      "id": "hu-002",
+      "answer": "Jingle Bells",
+      "accepted": [
+        "jingle bells",
+        "zvoncici zvoncici"
+      ]
+    },
+    {
+      "id": "hu-003",
+      "answer": "Silent Night",
+      "accepted": [
+        "silent night"
+      ]
+    },
+    {
+      "id": "hu-004",
+      "answer": "Frère Jacques",
+      "accepted": [
+        "brate martine",
+        "frere jacques",
+        "brother john",
+        "are you sleeping"
+      ]
+    },
+    {
+      "id": "hu-005",
+      "answer": "Twinkle Twinkle Little Star",
+      "accepted": [
+        "twinkle twinkle little star",
+        "twinkle twinkle",
+        "blistaj blistaj"
+      ]
+    },
+    {
+      "id": "hu-006",
+      "answer": "Ode to Joy",
+      "accepted": [
+        "ode to joy",
+        "europska himna",
+        "himna europske unije"
+      ]
+    },
+    {
+      "id": "hu-007",
+      "answer": "Wedding March",
+      "accepted": [
+        "wedding march",
+        "here comes the bride",
+        "svadbena koracnica"
+      ]
+    },
+    {
+      "id": "hu-008",
+      "answer": "Für Elise",
+      "accepted": [
+        "fur elise",
+        "für elise"
+      ]
+    },
+    {
+      "id": "hu-009",
+      "answer": "The Imperial March",
+      "accepted": [
+        "imperial march",
+        "darth vader",
+        "star wars",
+        "ratovi zvijezda"
+      ]
+    },
+    {
+      "id": "hu-010",
+      "answer": "We Will Rock You",
+      "accepted": []
+    },
+    {
+      "id": "hu-011",
+      "answer": "Bohemian Rhapsody",
+      "accepted": []
+    },
+    {
+      "id": "hu-012",
+      "answer": "We Are the Champions",
+      "accepted": []
+    },
+    {
+      "id": "hu-013",
+      "answer": "Another One Bites the Dust",
+      "accepted": [
+        "another one bites"
+      ]
+    },
+    {
+      "id": "hu-014",
+      "answer": "Don't Stop Me Now",
+      "accepted": []
+    },
+    {
+      "id": "hu-015",
+      "answer": "Seven Nation Army",
+      "accepted": []
+    },
+    {
+      "id": "hu-016",
+      "answer": "Eye of the Tiger",
+      "accepted": []
+    },
+    {
+      "id": "hu-017",
+      "answer": "The Final Countdown",
+      "accepted": [
+        "final countdown"
+      ]
+    },
+    {
+      "id": "hu-018",
+      "answer": "Smoke on the Water",
+      "accepted": []
+    },
+    {
+      "id": "hu-019",
+      "answer": "Billie Jean",
+      "accepted": []
+    },
+    {
+      "id": "hu-020",
+      "answer": "Thriller",
+      "accepted": []
+    },
+    {
+      "id": "hu-021",
+      "answer": "Beat It",
+      "accepted": []
+    },
+    {
+      "id": "hu-022",
+      "answer": "Dancing Queen",
+      "accepted": []
+    },
+    {
+      "id": "hu-023",
+      "answer": "Mamma Mia",
+      "accepted": []
+    },
+    {
+      "id": "hu-024",
+      "answer": "Gimme! Gimme! Gimme!",
+      "accepted": [
+        "gimme gimme gimme a man after midnight",
+        "gimme gimme gimme"
+      ]
+    },
+    {
+      "id": "hu-025",
+      "answer": "Waterloo",
+      "accepted": []
+    },
+    {
+      "id": "hu-026",
+      "answer": "Stayin' Alive",
+      "accepted": [
+        "staying alive"
+      ]
+    },
+    {
+      "id": "hu-027",
+      "answer": "YMCA",
+      "accepted": []
+    },
+    {
+      "id": "hu-028",
+      "answer": "I Will Survive",
+      "accepted": []
+    },
+    {
+      "id": "hu-029",
+      "answer": "Africa",
+      "accepted": [
+        "toto africa"
+      ]
+    },
+    {
+      "id": "hu-030",
+      "answer": "Take On Me",
+      "accepted": []
+    },
+    {
+      "id": "hu-031",
+      "answer": "Sweet Caroline",
+      "accepted": []
+    },
+    {
+      "id": "hu-032",
+      "answer": "Hey Jude",
+      "accepted": []
+    },
+    {
+      "id": "hu-033",
+      "answer": "Yellow Submarine",
+      "accepted": []
+    },
+    {
+      "id": "hu-034",
+      "answer": "Let It Be",
+      "accepted": []
+    },
+    {
+      "id": "hu-035",
+      "answer": "Yesterday",
+      "accepted": []
+    },
+    {
+      "id": "hu-036",
+      "answer": "All You Need Is Love",
+      "accepted": []
+    },
+    {
+      "id": "hu-037",
+      "answer": "Livin' on a Prayer",
+      "accepted": [
+        "living on a prayer"
+      ]
+    },
+    {
+      "id": "hu-038",
+      "answer": "It's My Life",
+      "accepted": []
+    },
+    {
+      "id": "hu-039",
+      "answer": "Sweet Child O' Mine",
+      "accepted": [
+        "sweet child of mine"
+      ]
+    },
+    {
+      "id": "hu-040",
+      "answer": "Wonderwall",
+      "accepted": []
+    },
+    {
+      "id": "hu-041",
+      "answer": "Smells Like Teen Spirit",
+      "accepted": []
+    },
+    {
+      "id": "hu-042",
+      "answer": "Zombie",
+      "accepted": []
+    },
+    {
+      "id": "hu-043",
+      "answer": "Losing My Religion",
+      "accepted": []
+    },
+    {
+      "id": "hu-044",
+      "answer": "Viva la Vida",
+      "accepted": []
+    },
+    {
+      "id": "hu-045",
+      "answer": "Shape of You",
+      "accepted": []
+    },
+    {
+      "id": "hu-046",
+      "answer": "Despacito",
+      "accepted": []
+    },
+    {
+      "id": "hu-047",
+      "answer": "Macarena",
+      "accepted": []
+    },
+    {
+      "id": "hu-048",
+      "answer": "Gangnam Style",
+      "accepted": []
+    },
+    {
+      "id": "hu-049",
+      "answer": "Baby Shark",
+      "accepted": []
+    },
+    {
+      "id": "hu-050",
+      "answer": "Let It Go",
+      "accepted": []
+    },
+    {
+      "id": "hu-051",
+      "answer": "Rolling in the Deep",
+      "accepted": []
+    },
+    {
+      "id": "hu-052",
+      "answer": "Someone Like You",
+      "accepted": []
+    },
+    {
+      "id": "hu-053",
+      "answer": "Bad Romance",
+      "accepted": []
+    },
+    {
+      "id": "hu-054",
+      "answer": "Poker Face",
+      "accepted": []
+    },
+    {
+      "id": "hu-055",
+      "answer": "Uptown Funk",
+      "accepted": []
+    },
+    {
+      "id": "hu-056",
+      "answer": "Happy",
+      "accepted": []
+    },
+    {
+      "id": "hu-057",
+      "answer": "Blinding Lights",
+      "accepted": []
+    },
+    {
+      "id": "hu-058",
+      "answer": "Flowers",
+      "accepted": []
+    },
+    {
+      "id": "hu-059",
+      "answer": "Levitating",
+      "accepted": []
+    },
+    {
+      "id": "hu-060",
+      "answer": "Bad Guy",
+      "accepted": []
+    },
+    {
+      "id": "hu-061",
+      "answer": "Last Christmas",
+      "accepted": []
+    },
+    {
+      "id": "hu-062",
+      "answer": "All I Want for Christmas Is You",
+      "accepted": [
+        "all i want for christmas"
+      ]
+    },
+    {
+      "id": "hu-063",
+      "answer": "Feliz Navidad",
+      "accepted": []
+    },
+    {
+      "id": "hu-064",
+      "answer": "Volare",
+      "accepted": [
+        "nel blu dipinto di blu"
+      ]
+    },
+    {
+      "id": "hu-065",
+      "answer": "Bella Ciao",
+      "accepted": []
+    },
+    {
+      "id": "hu-066",
+      "answer": "L'Italiano",
+      "accepted": [
+        "lasciatemi cantare",
+        "litaliano"
+      ]
+    },
+    {
+      "id": "hu-067",
+      "answer": "Felicità",
+      "accepted": [
+        "felicita"
+      ]
+    },
+    {
+      "id": "hu-068",
+      "answer": "Hava Nagila",
+      "accepted": []
+    },
+    {
+      "id": "hu-069",
+      "answer": "La Bamba",
+      "accepted": []
+    },
+    {
+      "id": "hu-070",
+      "answer": "Lambada",
+      "accepted": []
+    },
+    {
+      "id": "hu-071",
+      "answer": "My Heart Will Go On",
+      "accepted": [
+        "titanic"
+      ]
+    },
+    {
+      "id": "hu-072",
+      "answer": "The Pink Panther",
+      "accepted": [
+        "pink panther",
+        "pink panter",
+        "pink panther theme"
+      ]
+    },
+    {
+      "id": "hu-073",
+      "answer": "Mission: Impossible",
+      "accepted": [
+        "nemoguca misija"
+      ]
+    },
+    {
+      "id": "hu-074",
+      "answer": "Game of Thrones",
+      "accepted": [
+        "igra prijestolja"
+      ]
+    },
+    {
+      "id": "hu-075",
+      "answer": "Pirates of the Caribbean",
+      "accepted": [
+        "pirati s kariba",
+        "hes a pirate"
+      ]
+    },
+    {
+      "id": "hu-076",
+      "answer": "Super Mario",
+      "accepted": [
+        "super mario bros",
+        "mario"
+      ]
+    },
+    {
+      "id": "hu-077",
+      "answer": "Tetris",
+      "accepted": [
+        "korobeiniki"
+      ]
+    },
+    {
+      "id": "hu-095",
+      "answer": "If You're Happy and You Know It",
+      "accepted": [
+        "kad si sretan lupi dlanom ti o dlan",
+        "if youre happy",
+        "if you are happy and you know it"
+      ]
+    },
+    {
+      "id": "hu-096",
+      "answer": "Hokey Pokey",
+      "accepted": [
+        "hokey cokey"
+      ]
+    }
+  ]
+}

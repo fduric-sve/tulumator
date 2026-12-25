@@ -120,6 +120,22 @@ export const OBJECTS: Record<string, ReactNode> = {
   'whose-answer': <><path d="M44 14h112v110H44z" fill="#fff" /><T x={100} y={84} size={76} fill={RED}>?</T><path d="M14 78l86 60 86-60v108H14z" fill={CREAM} /><path d="M14 186l64-62M186 186l-64-62" /></>,
   // A signpost.
   'would-you-rather': <><path d="M100 18v172" strokeWidth="28" /><path d="M100 18v172" stroke={WOOD} strokeWidth="12" /><path d="M40 34h116l32 25-32 25H40z" fill={YELLOW} /><path d="M160 98H44l-32 25 32 25h116z" fill={BLUE} /><path d="M62 59h62M138 123H76" strokeWidth="9" /></>,
+  // Two heads, one thought.
+  telepathy: <><path d="M22 188v-34q-14-14-12-40 4-34 38-34 32 0 36 30l8 22-10 4v18q0 8-10 8H62v26z" fill={PINK} /><path d="M178 188v-34q14-14 12-40-4-34-38-34-32 0-36 30l-8 22 10 4v18q0 8 10 8h10v26z" fill={BLUE} /><path d="M104 8L78 46h20l-8 32 34-42h-20l10-28z" fill={YELLOW} /><path d="M52 60q2-18 14-28M148 60q-2-18-14-28" strokeWidth="7" strokeDasharray="1 15" /></>,
+  // A heart in two halves of a puzzle.
+  partner: <><path d="M100 178C44 142 12 110 12 70c0-28 20-48 46-48 18 0 32 8 42 24v28a16 16 0 1 1 0 32v24z" fill={RED} /><path d="M100 178c56-36 88-68 88-108 0-28-20-48-46-48-18 0-32 8-42 24v28a16 16 0 1 1 0 32z" fill={PINK} /></>,
+  // A maze with the way out.
+  maze: <><rect x="14" y="14" width="172" height="172" rx="22" fill={CREAM} /><path d="M56 186V98h46M56 56h88v88M102 144v42M102 98h0M144 144h-42" strokeWidth="11" /><circle cx="36" cy="160" r="12" fill={RED} strokeWidth="6" /><path d="M164 22l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z" fill={YELLOW} strokeWidth="5" /></>,
+  // Sticks with a clock on them.
+  bomb: <><path d="M126 44q4-28 30-26 22 2 22 24" /><path d="M178 34l4 12 12 2-10 8 4 12-10-6-10 6 3-12-9-8 12-2z" fill={YELLOW} strokeWidth="5" /><rect x="18" y="44" width="44" height="144" rx="14" fill={RED} /><rect x="62" y="44" width="44" height="144" rx="14" fill={RED} /><rect x="106" y="44" width="44" height="144" rx="14" fill={RED} /><path d="M12 74h144M12 164h144" stroke={DARK} strokeWidth="14" /><rect x="30" y="90" width="108" height="56" rx="12" fill={INK} /><T x={84} y={131} size={36} fill="#7dff9b">0:07</T></>,
+  // Somebody says it, a pencil does it.
+  dictate: <><path d="M20 14h116q14 0 14 14v52q0 14-14 14H78l-30 28V94H20Q6 94 6 80V28q0-14 14-14z" fill="#fff" /><circle cx="42" cy="54" r="14" fill={BLUE} strokeWidth="6" /><path d="M66 68l16-28 16 28z" fill={YELLOW} strokeWidth="6" /><path d="M112 42h22v24h-22z" fill={RED} strokeWidth="6" /><g transform="rotate(42 134 142)"><path d="M118 82h32v74l-16 30-16-30z" fill={ORANGE} /><path d="M118 82h32v18h-32z" fill={PINK} /><path d="M118 156h32l-16 30z" fill={CREAM} /></g><path d="M20 184q18-20 34-4t36-4" strokeWidth="9" /></>,
+  // A bird that knows the tune but not the words.
+  hum: <><path d="M20 118q0-54 56-60 48-4 64 36l42 10-38 18q-4 50-60 52-64 0-64-56z" fill={YELLOW} /><path d="M52 122q30-22 56 2-10 28-34 28-20 0-22-30z" fill={ORANGE} /><circle cx="112" cy="90" r="7" fill={INK} stroke="none" /><path d="M66 174v18M92 174v18" /><path d="M150 62V20l34-8v40" /><ellipse cx="140" cy="62" rx="12" ry="9" fill={INK} /><ellipse cx="174" cy="53" rx="12" ry="9" fill={INK} /></>,
+  // A mouth taped shut.
+  taboo: <><circle cx="100" cy="100" r="86" fill={YELLOW} /><path d="M58 76q10-12 22 0M120 76q10-12 22 0" /><g transform="rotate(-7 100 128)"><rect x="42" y="108" width="116" height="40" rx="8" fill={RED} /><path d="M66 118l20 20M86 118l-20 20M114 118l20 20M134 118l-20 20" stroke="#fff" strokeWidth="8" /></g></>,
+  // One list, two pencils.
+  'list-teams': <><rect x="42" y="14" width="116" height="150" rx="14" fill="#fff" /><path d="M66 46h68M66 74h68M66 102h40" strokeWidth="9" /><g transform="rotate(-38 54 146)"><path d="M40 96h28v64l-14 28-14-28z" fill={BLUE} transform="rotate(180 54 142)" /></g><g transform="rotate(38 146 146)"><path d="M132 96h28v64l-14 28-14-28z" fill={RED} transform="rotate(180 146 142)" /></g></>,
 }
 
 /** For what has no object of its own: the last one picks, a game added later. */

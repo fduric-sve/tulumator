@@ -1,0 +1,18 @@
+{
+  "roundType": "list",
+  "id": "list-teams",
+  "category": "In teams",
+  "mode": "pairs",
+  "title": "List It Together",
+  "intro": "Like “Name as many as you can”, but the team shares one list: what your partner types, you see too. Split up and do not repeat.",
+  "howTo": [
+    "Read what you have to list and split it up.",
+    "You type into the same list and see what your partner added.",
+    "Every right answer scores for the whole team."
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 45,
+  "defaultQuestions": 2,
+  "questionsFrom": "list",
+  "questions": []
+}

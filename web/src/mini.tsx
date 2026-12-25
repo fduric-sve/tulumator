@@ -556,11 +556,13 @@ export function MiniInput({ spec, clock, progress }: InputProps) {
 type Race = NonNullable<HostQuestion['race']>
 
 /** A result in words, by the kind of game. */
-function worth(kind: string, value: number | null): string {
+function worth(kind: string, value: number | null, max?: number | null): string {
   if (value == null) return '–'
   if (kind === 'timing') return seconds(value, 2)
   if (kind === 'tilt') return seconds(value, 1)
   if (kind === 'reaction') return value >= 9999 ? 'prerano' : `${value} ms`
+  if (kind === 'maze') return `${value} %`
+  if (kind === 'bomb') return `${value}/${max}`
   return String(value)
 }
 
@@ -586,7 +588,7 @@ export function Race({ race, snap, conn }: { race: Race; snap: Snapshot; conn: H
   }, [conn])
 
   const value = (lane: Race['lanes'][number]) => live[lane.id] ?? lane.value
-  const most = Math.max(1, ...race.lanes.map(lane => value(lane) ?? 0))
+  const most = race.max ?? Math.max(1, ...race.lanes.map(lane => value(lane) ?? 0))
   const placed = race.lanes.some(lane => lane.place != null)
   // How far a lane's colour runs: with the number, or against it where the lowest number wins.
   const share = (v: number | null) => (v == null ? 0 : race.lowerWins ? 1 - Math.min(1, v / most) : Math.max(0, v) / most)
@@ -605,7 +607,7 @@ export function Race({ race, snap, conn }: { race: Race; snap: Snapshot; conn: H
                 {lane.name}
               </span>
             </span>
-            <u>{race.hidden && !placed ? '…' : worth(race.kind, v)}</u>
+            <u>{race.hidden && !placed ? '…' : worth(race.kind, v, race.max)}</u>
           </div>
         )
       })}

@@ -1,0 +1,38 @@
+{
+  "roundType": "bomb",
+  "id": "bomb",
+  "category": "In teams",
+  "mode": "pairs",
+  "title": "Bomb",
+  "intro": "One has a bomb on the phone, the partner has the manual. You may only talk. Defuse it before time runs out!",
+  "howTo": [
+    "Whoever has the bomb says what they see: wires, signs, numbers.",
+    "The partner reads the manual and says what to touch.",
+    "Every part scores. The third strike and the bomb goes off!"
+  ],
+  "bestMin": 4,
+  "timeLimitSeconds": 120,
+  "defaultQuestions": 2,
+  "questions": [
+    {
+      "id": "bo-001",
+      "parts": 4
+    },
+    {
+      "id": "bo-002",
+      "parts": 5
+    },
+    {
+      "id": "bo-003",
+      "parts": 5
+    },
+    {
+      "id": "bo-004",
+      "parts": 6
+    },
+    {
+      "id": "bo-005",
+      "parts": 6
+    }
+  ]
+}
