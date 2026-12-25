@@ -15,7 +15,7 @@ To builda frontend i pokreće server na portu 5000. Zatim:
 
 1. Na laptopu otvori <http://localhost:5000/host>.
 2. Igrači skeniraju QR kod s TV-a i upišu ime.
-3. Odaberi igru u izborniku i klikni „Igraj”, ili ih složi više u večer pa „Pokreni večer”.
+3. Klikni igru u izborniku, ili uključi **Party mode** i odaberi ih više.
 
 Ostale naredbe:
 
@@ -24,7 +24,6 @@ Ostale naredbe:
 | `npm run dev` | Isto kao `npm start`, ali s botovima: u lobbyju se pojavi gumb **+ Bot**. Botovi odgovaraju nasumično, unutar nekoliko sekundi. |
 | `npm test` | Unit testovi. |
 | `node paket/check-content.cjs` | Provjera pitanja: dupli id-jevi, ponovljena pitanja, razlike između hrvatske i engleske verzije. |
-| `node paket/check-spoken.mjs` | Provjera da komentator može pročitati svako pitanje. |
 | `npm --prefix web run dev` | Frontend s hot reloadom na portu 5173. Server mora već raditi na 5000. |
 
 ### Ako se mobiteli ne mogu spojiti
@@ -41,21 +40,20 @@ to ne radi. Ako mobitel zaspi ili se stranica osvježi, igrač se sam vraća u i
 
 ## Glavni izbornik
 
-Kad nitko ne igra, odabrana igra ispuni TV bojom svoje kategorije. Gore su kategorije, dolje ostale igre iste kategorije, a
-dolje desno igrači, QR kod i kod sobe. Klik na lica otvara popis igrača (tim, kapetan, „Makni”, „Bodovi na nulu”).
+Kad nitko ne igra, TV prikazuje veliki naslov, igrače i četiri izbora; desno su QR kod i kod sobe.
 
-- **Igraj** odmah pokreće odabranu igru. Ona završi svojom tablicom i vrati se u izbornik, a bodovi ostaju i zbrajaju se sa
-  sljedećom („Bodovi na nulu” ih briše). Kapetan (prvi spojeni igrač) to može i na mobitelu.
-- **Dodaj u večer** slaže party: igre dobiju redni broj, a „Pokreni večer” ih igra jednu za drugom. Party kreće od nule i bodovi
-  se zbrajaju kroz sve igre.
-- **Mix, Brza večer, Samo kviz, Za upoznavanje** izvuku igre umjesto tebe. Dva brojača mijenjaju **broj igara** (1 do 12) i
-  **rundi po igri** (1 do 10 ili „auto”); igra koja nema toliko pitanja traje kraće. Za novi izbor klikni × pa opet na jedan od
-  njih. Kapetan može pokrenuti Remix party sa šest igara i sa svog mobitela.
-- Blijeda igra još ne može krenuti: uz nju piše što joj nedostaje. Igre za koje je igrača premalo ne prikazuju se.
-- **Postavke** (zupčanik): sat, duljina igara, bodovi, supermoći i oklade, finale, zvuk i komentator, izazovi, vlastita
-  pitanja, Wi-Fi, jezik.
+- **Remix party:** aplikacija nasumično odabere igre koje sada mogu krenuti. Na ekranu biraš **broj igara** (1 do 12)
+  i **rundi po igri** (1 do 10, ili „kako igra kaže”); igra koja nema toliko pitanja traje kraće. „Promiješaj” daje
+  novi izbor, klik na igru je izbacuje, „Pokreni” kreće. Kapetan (prvi spojeni igrač) može pokrenuti Remix party sa
+  šest igara i sa svog mobitela.
+- **Custom party:** sam slažeš party. Igre su na policama (Party igre, Ekipa, Mini-igre, U parovima, pa kategorije); klikni koje želiš,
+  s bilo koje police, pa „Pokreni”.
+- **Single party:** odaberi jednu igru i ona odmah kreće. Završi svojom tablicom i vrati se u izbornik, a bodovi ostaju
+  i zbrajaju se sa sljedećom igrom („Bodovi na nulu” ih briše). Kapetan to može i na mobitelu.
+- **Postavke:** sat (opušteno, normalno, brzo), duljina igara, igra li se na bodove, vide li se vlastiti bodovi na
+  mobitelu, supermoći i oklade, finale s ulogom, glasnoća.
 
-Tijekom igre gumbi voditelja nestanu kad miš miruje pet sekundi; pomakni ga i vrate se. Razmak je uvijek „Dalje”.
+U mixu i customu party kreće od nule i bodovi se zbrajaju kroz sve igre.
 
 **U parovima:** svatko na mobitelu odabere tim (A do D). Igra kreće kad su svi u timu, postoje barem dva tima i
 nijedan tim nema samo jednog igrača; kod neparnog broja jedan tim ima troje.
@@ -72,21 +70,8 @@ Jedanaest je igara u parovima. U svima uloge idu ukrug, a svaki član tima dobij
 - **Crtaj po uputama:** jedan opisuje sliku, partner crta. Aplikacija izračuna sličnost, a za tri i više crteža se i glasa.
 - **Nabrojite zajedno:** Nabroji što više, ali s jednim popisom za cijeli tim.
 
-Nova igra je obična datoteka u `content/`. Polje `"category"` određuje kategoriju. Redoslijed kategorija je u `Shelves`
-(`server/Content/ContentLoader.cs`): Koliko se znamo, Blef i mašta, Mini-igre, Opće znanje, Film i glazba, Geografija,
-Logika i riječi, U timovima. Nova kategorija dolazi iza njih.
-
-## Komentator
-
-Komentator naglas čita uvod, pitanja, točan odgovor i zanimljivost, a niz, usamljeni pogodak, tablicu i pobjednika
-komentira. Ono što kaže piše dolje lijevo. Dok govori, glazba se stiša. Anagrame i emoji rebuse ne čita, a igre u kojima nema
-točnog odgovora ne komentira.
-
-- Uključuje se i isključuje u Postavkama, Zvuk. Ondje se bira i **glas**; izbor pamti preglednik na laptopu.
-- Koristi govor samog preglednika, pa ništa ne treba instalirati. Bez glasa za jezik igre samo piše komentare.
-- Glasovi s oznakom **Online** (Edge) zvuče prirodnije, ali tekst koji čitaju šalju Microsoftu ili Googleu. To uključuje i imena
-  igrača. Bez tvog izbora uzima se glas s računala, ako postoji.
-- Sat ne čeka da komentator završi čitanje.
+Nova igra je obična datoteka u `content/`. Polje `"category"` određuje policu; `"mode": "solo"` bez kategorije stavlja je među
+Party igre, a `"mode": "pairs"` među igre u parovima. Igre s `"roundType"` `mini`, `memory` ili `path` uvijek su na polici Mini-igre.
 
 ## Tijek party moda
 
@@ -119,7 +104,7 @@ Bodovi su uvijek vidljivi na TV-u, u popisu igrača. Uz njih (ako su uključene 
 ## Ako netko ispadne iz igre
 
 - Mobitel pamti igrača: dovoljno je ponovno otvoriti istu adresu u **istom pregledniku** i igra se nastavlja.
-- Ako to ne uspije (drugi preglednik, QR čitač koji otvara svoj prozor, anonimni način): skeniraj **mali QR kod u gornjem
+- Ako to ne uspije (drugi preglednik, QR čitač koji otvara svoj prozor, anonimni način): skeniraj **mali QR kod u donjem
   desnom kutu TV-a** i upiši **isto ime**. Dok je taj igrač odspojen, isto ime ga vraća u igru s njegovim bodovima.
   Ime igrača koji je spojen i dalje je zauzeto.
 - Mobitel usred igre pita prije zatvaranja stranice (gdje preglednik to dopušta; iPhone to uglavnom ne radi).
@@ -174,7 +159,7 @@ Police **Logika i riječi** i **Mini-igre** (Spoji put, Zapamti niz):
 
 Nove igre s brojevima i riječima:
 
-- **Kategorija i slovo** (`letter.json`, Logika i riječi): kategorija i nasumično slovo, svatko upiše riječ. Riječ koju
+- **Kategorija i slovo** (`letter.json`, Party igre): kategorija i nasumično slovo, svatko upiše riječ. Riječ koju
   nitko drugi nije napisao nosi pune bodove, ista riječ pola. Riječ koja ne vrijedi voditelj poništi klikom na nju
   na laptopu (drugi klik je vraća).
 - **Jesam li najbliže?** (`did-i-win.json`, maknuta 24. 12. 2026.): procjena broja, pa uz sve odgovore na TV-u svatko kaže
@@ -238,7 +223,7 @@ njihova pitanja nisu nigdje drugdje, pa se vraćaju premještanjem iz `content/m
 
 Sve je u Postavkama i isključeno dok ga ne uključiš.
 
-- **Foto-izazov** (igra u kategoriji Blef i mašta): TV zada što slikati, svatko slika mobitelom, slike idu na TV bez imena i
+- **Foto-izazov** (igra na polici Party igre): TV zada što slikati, svatko slika mobitelom, slike idu na TV bez imena i
   glasa se za najbolju tuđu. Slike ostaju samo u memoriji poslužitelja dok party traje. Zadaci su u `content/photo.json`.
 - **Preokreti između igara** (Tijek partyja): uz tablicu se izvuče karta za sljedeću igru: Dvostruki bodovi, Brzi sat
   (svaki sat 30 % kraći), Robin Hood (vodeći daje 500 bodova zadnjem), Uteg za vodećeg (pola bodova) ili Naslijepo

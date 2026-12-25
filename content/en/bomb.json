@@ -1,7 +1,6 @@
 {
   "roundType": "bomb",
   "id": "bomb",
-  "category": "In teams",
   "mode": "pairs",
   "title": "Bomb",
   "intro": "One has a bomb on the phone, the partner has the manual. You may only talk. Defuse it before time runs out!",

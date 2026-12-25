@@ -1,7 +1,6 @@
 {
   "roundType": "telepathy",
   "id": "telepathy",
-  "category": "In teams",
   "mode": "pairs",
   "title": "Telepathy",
   "intro": "Without talking, write the same word for a given topic. If you miss, you see both words and try to meet halfway.",

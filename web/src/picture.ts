@@ -8,11 +8,10 @@ type Result = {
   teams?: { name: string; score: number; members: string[] }[] | null
 }
 
-const DARK = '#0b0c11'
-const MUTED = '#cdc6dc'
-const GOLD = '#ffc233'
-const DISPLAY = "'Bricolage Grotesque Variable', sans-serif"
-const TEXT = "'Onest Variable', sans-serif"
+const INK = '#17130f'
+const CARD = '#fff3d6'
+const SOFT = '#f8e2ae'
+const ACCENT = '#f7b500'
 const W = 1080
 const H = 1350
 // A canvas is not part of the page, so what is written on it is translated here.
@@ -23,7 +22,7 @@ function draw({ players, awards, teams }: Result): HTMLCanvasElement {
   canvas.width = W
   canvas.height = H
   const c = canvas.getContext('2d')!
-  const text = (value: string, x: number, y: number, font: string, color = '#fff', align: CanvasTextAlign = 'left', width?: number) => {
+  const text = (value: string, x: number, y: number, font: string, color = INK, align: CanvasTextAlign = 'left', width?: number) => {
     c.font = font
     c.fillStyle = color
     c.textAlign = align
@@ -36,14 +35,12 @@ function draw({ players, awards, teams }: Result): HTMLCanvasElement {
     c.fill()
   }
 
-  const night = c.createLinearGradient(0, 0, 0, H)
-  night.addColorStop(0, '#5a3aa8')
-  night.addColorStop(0.6, '#15101f')
-  c.fillStyle = night
+  c.fillStyle = '#0f8b8d'
   c.fillRect(0, 0, W, H)
   c.textBaseline = 'middle'
-  text(say('Tulumator'), W / 2, 120, `800 124px ${DISPLAY}`, '#fff', 'center')
-  text(new Date().toLocaleDateString(language() === 'en' ? 'en-GB' : 'hr-HR'), W / 2, 222, `500 34px ${TEXT}`, MUTED, 'center')
+  text(say('Tulumator'), W / 2 + 8, 128, "130px 'Bagel Fat One', Rubik, sans-serif", INK, 'center')
+  text(say('Tulumator'), W / 2, 120, "130px 'Bagel Fat One', Rubik, sans-serif", CARD, 'center')
+  text(new Date().toLocaleDateString(language() === 'en' ? 'en-GB' : 'hr-HR'), W / 2, 222, '500 34px Rubik, sans-serif', CARD, 'center')
 
   // Underneath the table: the teams in one line each, then the titles of the evening.
   const lines = [
@@ -54,16 +51,17 @@ function draw({ players, awards, teams }: Result): HTMLCanvasElement {
   const bottom = H - 50 - lines.length * 50
   const order = [...players].sort((a, b) => b.score - a.score)
   const row = Math.min(104, Math.floor((bottom - top - 40) / Math.max(1, order.length)))
+  box(48, top + 8, W - 80, order.length * row + 40, 36, INK) // the hard shadow
+  box(40, top, W - 80, order.length * row + 40, 36, CARD)
   order.forEach((p, i) => {
     const y = top + 20 + i * row
     const middle = y + row / 2
     const first = p.score === order[0].score
-    const font = `700 ${Math.round(row * 0.42)}px ${TEXT}`
-    const ink = first ? DARK : '#fff'
-    box(60, y + 5, W - 120, row - 10, 30, first ? '#fff' : '#ffffff1f')
-    text(`${1 + order.filter(o => o.score > p.score).length}.`, 84, middle, font, ink)
+    const font = `900 ${Math.round(row * 0.42)}px Rubik, sans-serif`
+    box(60, y + 5, W - 120, row - 10, 26, first ? ACCENT : SOFT)
+    text(`${1 + order.filter(o => o.score > p.score).length}.`, 84, middle, font)
     c.fillStyle = p.color
-    c.strokeStyle = DARK
+    c.strokeStyle = INK
     c.lineWidth = 5
     c.beginPath()
     c.arc(190, middle, row * 0.27, 0, Math.PI * 2)
@@ -75,7 +73,7 @@ function draw({ players, awards, teams }: Result): HTMLCanvasElement {
       c.save()
       c.translate(190 - 32 * s, middle - row * 0.27 - 34 * s)
       c.scale(s, s)
-      c.fillStyle = GOLD
+      c.fillStyle = ACCENT
       c.lineWidth = 4
       c.lineJoin = 'round'
       const crown = new Path2D('M4 40L2 10l16 14L32 2l14 22 16-14-2 30z')
@@ -83,10 +81,10 @@ function draw({ players, awards, teams }: Result): HTMLCanvasElement {
       c.stroke(crown)
       c.restore()
     }
-    text(p.name, 250, middle, font, ink, 'left', 500)
-    text(String(p.score), W - 90, middle, font, ink, 'right')
+    text(p.name, 250, middle, font, INK, 'left', 500)
+    text(String(p.score), W - 90, middle, font, INK, 'right')
   })
-  lines.forEach((line, i) => text(line, W / 2, bottom + 40 + i * 50, `600 32px ${TEXT}`, MUTED, 'center', W - 100))
+  lines.forEach((line, i) => text(line, W / 2, bottom + 40 + i * 50, '700 32px Rubik, sans-serif', CARD, 'center', W - 100))
   return canvas
 }
 
@@ -122,7 +120,7 @@ export async function jpegUnder(canvas: HTMLCanvasElement, bytes: number): Promi
  * (that takes HTTPS); everywhere else, and always on the TV, it is saved as a PNG.
  */
 export async function keepResult(result: Result, share: boolean) {
-  await Promise.all([document.fonts.load(`700 40px ${TEXT}`), document.fonts.load(`800 124px ${DISPLAY}`)]).catch(() => {})
+  await Promise.all([document.fonts.load('900 40px Rubik'), document.fonts.load("130px 'Bagel Fat One'")]).catch(() => {})
   const blob = await new Promise<Blob | null>(done => draw(result).toBlob(done, 'image/png'))
   if (!blob) return
   const file = new File([blob], 'tulumator.png', { type: 'image/png' })

@@ -1,7 +1,6 @@
 {
   "roundType": "dictate",
   "id": "dictate",
-  "category": "In teams",
   "mode": "pairs",
   "title": "Draw What I Say",
   "intro": "One sees a picture and describes it, the partner draws what they hear. Then we compare it with the original.",

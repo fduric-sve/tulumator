@@ -1,6 +1,5 @@
 import type { HubConnection } from '@microsoft/signalr'
 import { lazy, Suspense, useEffect, useState, type CSSProperties } from 'react'
-import { Face } from './art'
 import { Sketch, Still } from './draw'
 import { useRemaining } from './hub'
 import { Race, ReadyCount } from './mini'
@@ -37,9 +36,6 @@ export function QuestionView({ q, snap, act, conn, standing = null }: { q: HostQ
   const visual = !!(q.image || q.map || q.strokes || q.grid)
   const color = (id: string) => snap.players.find(p => p.id === id)?.color ?? '#fff'
   const many = (q.options?.length ?? 0) > 4
-  // Once it is known who picked what, the colour of an answer runs as far as its share of the votes.
-  const votes = q.options?.reduce((sum, option) => sum + (option.players?.length ?? 0), 0) ?? 0
-  const wordy = q.options?.some(option => option.text.length > 46)
   const result = held ? null : (
     <>
       {q.answer && <p className="answer">{q.answer}</p>}
@@ -59,7 +55,7 @@ export function QuestionView({ q, snap, act, conn, standing = null }: { q: HostQ
 
   return (
     <>
-      {q.prompt && <h1 className={`prompt ${length > 220 ? 'tiny' : length > (q.options ? 70 : 100) || visual || many ? 'small' : ''}`}>{q.prompt}</h1>}
+      {q.prompt && <h1 className={`prompt ${length > 220 ? 'tiny' : length > (q.options ? 70 : 100) || visual ? 'small' : ''}`}>{q.prompt}</h1>}
       {visual && (
         <div className="stage">
           {q.image && <Picture q={q} snap={snap} />}
@@ -96,12 +92,12 @@ export function QuestionView({ q, snap, act, conn, standing = null }: { q: HostQ
         </div>
       )}
       {q.options && (
-        <div className={`options ${visual || many ? 'compact' : ''} ${votes ? 'voted' : ''} ${wordy ? 'wordy' : ''}`}>
+        <div className={`options ${visual || many ? 'compact' : ''}`}>
           {q.options.map((option, i) => (
             <div
               key={i}
               className={`option c${i % 6} ${held ? (dropped.includes(i) ? 'wrong' : 'held') : (option.state ?? '')}`}
-              style={{ '--w': `${(100 * (option.players?.length ?? 0)) / (votes || 1)}%`, ...(option.color && { '--c': option.color }) } as CSSProperties}
+              style={option.color ? ({ '--c': option.color } as CSSProperties) : undefined}
             >
               {/* No letters: every phone has its own order, so "it is B" would mean something else on each. The colours match. */}
               <span className="letter">{option.label ?? (option.state === 'correct' && !held && !option.color ? '✓' : null)}</span>
@@ -109,13 +105,7 @@ export function QuestionView({ q, snap, act, conn, standing = null }: { q: HostQ
                 {option.text}
                 {!held && option.note && <small>{option.note}</small>}
               </span>
-              <span className="picks">
-                {snap.players
-                  .filter(p => option.players?.includes(p.id))
-                  .map(p => (
-                    <Face key={p.id} avatar={p.avatar} color={p.color} photo={p.photo} />
-                  ))}
-              </span>
+              <span className={(option.players?.length ?? 0) > 4 ? 'picks crowd' : 'picks'}>{chips(option.players)}</span>
             </div>
           ))}
         </div>

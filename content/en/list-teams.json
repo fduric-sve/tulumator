@@ -1,7 +1,6 @@
 {
   "roundType": "list",
   "id": "list-teams",
-  "category": "In teams",
   "mode": "pairs",
   "title": "List It Together",
   "intro": "Like “Name as many as you can”, but the team shares one list: what your partner types, you see too. Split up and do not repeat.",

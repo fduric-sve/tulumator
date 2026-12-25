@@ -119,7 +119,7 @@ export default function WorldMap({ bounds, target, pins, pick, onPick, zoom = 1 
       {target && pins?.map((pin, i) => <line key={i} className="miss" x1={p.x(pin.lng)} y1={p.y(pin.lat)} x2={p.x(target.lng)} y2={p.y(target.lat)} stroke={pin.color} />)}
       {pins?.map((pin, i) => <Dart key={i} x={p.x(pin.lng)} y={p.y(pin.lat)} size={dot * 1.7} color={pin.color} name={pin.name} />)}
       {target && <Pin x={p.x(target.lng)} y={p.y(target.lat)} size={dot * 0.9} />}
-      {pick && <Dart x={p.x(pick.lng)} y={p.y(pick.lat)} size={dot * 1.4} color="#8b5cff" />}
+      {pick && <Dart x={p.x(pick.lng)} y={p.y(pick.lat)} size={dot * 1.4} color="var(--bg)" />}
     </svg>
   )
 }

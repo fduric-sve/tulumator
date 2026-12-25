@@ -1,7 +1,6 @@
 {
   "roundType": "maze",
   "id": "maze",
-  "category": "U timovima",
   "mode": "pairs",
   "title": "Slijepi labirint",
   "intro": "Jedan vozi točku kroz labirint, ali ne vidi zidove. Partner ih vidi i navodi ga glasom. Svi timovi voze u isto vrijeme!",

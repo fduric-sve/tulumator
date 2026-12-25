@@ -1,7 +1,6 @@
 {
   "roundType": "maze",
   "id": "maze",
-  "category": "In teams",
   "mode": "pairs",
   "title": "Blind Maze",
   "intro": "One drives a dot through a maze without seeing the walls. The partner sees them and gives directions. All teams at once!",

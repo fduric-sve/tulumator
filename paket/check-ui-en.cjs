@@ -39,7 +39,7 @@ for (const file of fs.readdirSync(path.join(root, 'content/en')).filter(f => f.e
 let left = 0;
 for (const [text, from] of texts) {
   if (!text || content.has(text) || /^[\w./#:?=&-]+$/.test(text)) continue; // ids, class names, addresses
-  if (from === 'art.tsx' || from === 'narrator.tsx' || !looksCroatian(text)) continue; // art.tsx only names the shelves to pick their colours; narrator.tsx has its own English lines
+  if (from === 'art.tsx' || !looksCroatian(text)) continue; // art.tsx only names the shelves to pick their colours
   // A text with ${…} in it is tried with a name or a number in each hole, as the page would fill it.
   const filled = text.replace(/\$\{([^}]*)\}/g, (_, inside) => (/name|winner|booster|player|title/i.test(inside) && !/length|count|score/i.test(inside) ? 'Ana' : '3'));
   if (translate(filled) !== filled) continue;

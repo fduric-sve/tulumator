@@ -2,7 +2,7 @@
   "roundType": "rank",
   "id": "rank-us",
   "mode": "solo",
-  "category": "Koliko se znamo",
+  "category": "Ekipa",
   "title": "Poredaj ekipu",
   "intro": "Svatko poreda ekipu. Bodove nosi svako mjesto na kojem se slažeš s većinom.",
   "howTo": [

@@ -1,7 +1,6 @@
 {
   "roundType": "explain",
   "id": "hum",
-  "category": "In teams",
   "mode": "pairs",
   "title": "Hum It",
   "intro": "One player from the team hums a tune without a single word, and their partner types the title of the song.",

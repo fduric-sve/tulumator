@@ -1,7 +1,6 @@
 {
   "roundType": "partner",
   "id": "partner",
-  "category": "In teams",
   "mode": "pairs",
   "title": "Do You Know Your Partner?",
   "intro": "One answers about themselves while the partner guesses what they picked. In the next question you swap.",

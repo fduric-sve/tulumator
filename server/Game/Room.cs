@@ -82,8 +82,6 @@ public record GameConfig(List<PlaylistItem>? Playlist, bool Jokers = true, bool 
     public int Volume { get; init; } = 100;
     /// <summary>Background music on the TV: in the menu, while the clock runs and at the final table.</summary>
     public bool Music { get; init; } = true;
-    /// <summary>The TV reads the questions out loud and comments on how it is going (web/src/narrator.tsx).</summary>
-    public bool Narrator { get; init; } = true;
     /// <summary>On New Year's Eve the TV counts down to midnight and pauses the game for it.</summary>
     public bool Midnight { get; init; } = true;
     /// <summary>The QR code leads over the internet when there is a tunnel (see Tunnel.cs), else over the Wi-Fi.</summary>
@@ -1642,9 +1640,9 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             // left out; an empty room shows them all, to look around (none of them starts without players).
             // Problem: why a game that is listed cannot start right now (teams not chosen yet).
             Menu = Phase == Phases.Lobby && (me == null || me == leader)
-                // Every game is its own card, category by category in the fixed order of RoundDef.Shelves.
+                // Every game is its own card. The party shelves come first, then the quiz categories by name.
                 ? library.Where(g => !g.Def.IsFinale && (Players.Count == 0 || Players.Count >= g.Type.MinPlayers)).OrderBy(g => g.Def.ShelfOrder).ThenBy(g => g.Def.Group, StringComparer.CurrentCulture)
-                    .Select(g => new { g.Def.Id, g.Def.Title, g.Def.Intro, Mode = g.Def.IsMini ? "mini" : g.Def.Mode ?? Quiz, g.Def.Group, Problem = Players.Count == 0 ? null : Problem(g), Questions = QuestionsIn(g, DefaultQuestions(g)), QuestionSeconds = QuestionSeconds(g), g.Def.BestMin, g.Def.BestMax })
+                    .Select(g => new { g.Def.Id, g.Def.Title, g.Def.Intro, Mode = g.Def.Mode ?? Quiz, g.Def.Group, Problem = Players.Count == 0 ? null : Problem(g), Questions = QuestionsIn(g, DefaultQuestions(g)), QuestionSeconds = QuestionSeconds(g), g.Def.BestMin, g.Def.BestMax })
                     .ToList()
                 : null,
             // What last place has to do in the next game (with the table, in a party).
@@ -1652,7 +1650,6 @@ public class Room(string code, IReadOnlyList<Round> croatian, ScoringConfig scor
             Audience = Audience.Count(s => s.ConnectionId != null),
             Single = single,
             Config.Music,
-            Config.Narrator,
             Config.Midnight,
             Awards = Phase == Phases.FinalResults ? Awards() : null,
             Highlights = me == null && Phase == Phases.FinalResults ? highlights.OrderByDescending(h => h.Votes).Take(4).ToList() : null,

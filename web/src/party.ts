@@ -12,7 +12,7 @@ export const PRESETS: Record<Preset, { name: string; games: number; rounds: numb
 }
 
 const DRAWING = ['draw', 'draw-best', 'dictate']
-const kind = (g: MenuItem) => (g.mode === 'mini' || g.mode === 'pairs' ? g.mode : g.mode === 'solo' ? 'social' : 'quiz')
+const kind = (g: MenuItem) => (g.group === 'Mini-igre' ? 'mini' : g.mode === 'pairs' ? 'pairs' : g.mode === 'solo' ? 'social' : 'quiz')
 const seconds = (g: MenuItem, rounds = g.questions) => Math.min(rounds, g.questions) * g.questionSeconds
 /** Whether a game is at its best with this many players. A game that says nothing suits everybody. */
 export const suits = (g: MenuItem, players: number) => players === 0 || ((g.bestMin == null || players >= g.bestMin) && (g.bestMax == null || players <= g.bestMax))

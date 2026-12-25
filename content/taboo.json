@@ -1,7 +1,6 @@
 {
   "roundType": "explain",
   "id": "taboo",
-  "category": "U timovima",
   "mode": "pairs",
   "title": "Zabranjene riječi",
   "intro": "Objasni riječ partneru, ali bez četiri najočitije riječi. Protivnici ih vide i paze!",

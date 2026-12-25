@@ -15,8 +15,9 @@ public record RoundDef(
     /// <summary>How many questions the lobby suggests for this game (default 5).</summary>
     public int? DefaultQuestions { get; init; }
 
-    /// <summary>The part of the menu this game belongs to (e.g. "Geografija"), whatever its mechanic.</summary>
+    /// <summary>The group this game belongs to (e.g. "Geografija"); the evening is played category by category.</summary>
     public string? Category { get; init; }
+    [JsonIgnore] public string CategoryName => !IsQuiz ? Title : string.IsNullOrWhiteSpace(Category) ? "Razno" : Category.Trim();
 
     /// <summary>Where the game lives in the main menu: "quiz" (default; part of the quiz), "solo" (everyone for themselves) or "pairs" (teams).</summary>
     public string? Mode { get; init; }
@@ -24,16 +25,12 @@ public record RoundDef(
     [JsonIgnore] public bool IsPairs => Mode == "pairs";
     /// <summary>The quick-fire game that closes every party; it is not in the menu.</summary>
     [JsonIgnore] public bool IsFinale => Mode == "finale";
-    /// <summary>Games of skill played on the phone, whichever mechanic they use; a random party takes only a few.</summary>
+    /// <summary>Games of skill played on the phone share a shelf, whichever mechanic they use.</summary>
     [JsonIgnore] public bool IsMini => RoundType is "mini" or "memory" or "path";
-    [JsonIgnore] public string Group => IsFinale ? "Finale" : string.IsNullOrWhiteSpace(Category) ? "Razno" : Category.Trim();
-    /// <summary>The order of the categories in the menu; one that is not listed comes after these.</summary>
-    static readonly string[] Shelves =
-    [
-        "Koliko se znamo", "Blef i mašta", "Mini-igre", "Opće znanje", "Film i glazba", "Geografija", "Logika i riječi", "U timovima",
-        "The gang", "Bluff & imagination", "Mini-games", "General knowledge", "Film & music", "Geography", "Logic & words", "In teams",
-    ];
-    [JsonIgnore] public int ShelfOrder => Array.IndexOf(Shelves, Group) is >= 0 and var place ? place : Shelves.Length;
+    /// <summary>The shelf of the main menu this game sits on: its category, or "Party igre" for a party game without one.</summary>
+    [JsonIgnore] public string Group => IsFinale ? "Finale" : IsPairs ? "U parovima" : IsMini ? "Mini-igre" : IsQuiz ? CategoryName : Category ?? "Party igre";
+    /// <summary>Where that shelf stands: party games, games about the company, mini-games, pairs, then the quiz categories.</summary>
+    [JsonIgnore] public int ShelfOrder => IsPairs ? 3 : IsMini ? 2 : IsQuiz ? 4 : Category == null ? 0 : 1;
 
     /// <summary>The id of another game with the same mechanic whose questions this one plays (its own list is then empty).</summary>
     public string? QuestionsFrom { get; init; }

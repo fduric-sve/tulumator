@@ -1,6 +1,5 @@
 import { HubConnectionBuilder, HubConnectionState, type HubConnection } from '@microsoft/signalr'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { flushSync } from 'react-dom'
 import type { Snapshot } from './types'
 import { setLang } from './i18n'
 
@@ -47,7 +46,6 @@ export function useHub(attach: (conn: HubConnection) => Promise<boolean>) {
   const [trouble, setTrouble] = useState(false)
   const attachRef = useRef(attach)
   attachRef.current = attach
-  const phase = useRef<string | undefined>(undefined)
 
   useEffect(() => {
     const c = new HubConnectionBuilder()
@@ -100,11 +98,7 @@ export function useHub(attach: (conn: HubConnection) => Promise<boolean>) {
     c.on('state', (state: Snapshot | null) => {
       if (state?.lang) setLang(state.lang) // the room decides the language of every screen in it
       if (state?.phase === 'RoundIntro' && MAP_GAMES.includes(state.round?.id ?? '')) void import('./map')
-      // From the menu into a game its drawing flies into the introduction (the same view-transition-name on both).
-      const enters = phase.current === 'Lobby' && state?.phase === 'RoundIntro' && state.role === 'host'
-      phase.current = state?.phase
-      if (enters && document.startViewTransition && document.visibilityState === 'visible') document.startViewTransition(() => flushSync(() => setSnap(state)))
-      else setSnap(state)
+      setSnap(state)
     })
     c.onreconnecting(() => setOnline(false))
     c.onreconnected(run)

@@ -15,25 +15,14 @@ Zadnje ažuriranje: 7. 12. 2026. Svih šest faza je implementirano, a nakon njih
 
 `npm test`: 96 od 96. Sadržaj: 50 igara (17 mehanika) u 10 kategorija, 25 testnih slika, 15 zastava i 12 obrisa država.
 
-## Kino, kategorije i komentator (25. 12. 2026., grana `ispeglano`)
-
-- **Izgled:** vlasnik je odabrao izbornik „Kino A” i pitanja „Kino D” (`dizajn/kino-prijedlozi.html`); opis je u `DESIGN.md`.
-  Likovi igara i gostiju su isti.
-- **Izbornik:** remix, custom i single party su sada jedan ekran. Igra se pokrene odmah ili se doda u večer.
-- **Kategorije:** osam, svaka igra u jednoj, redoslijed je stalan. „Party igre” i „Ekipa” su razdijeljene na Koliko se znamo i
-  Blef i mašta.
-- **Komentator** čita pitanja i komentira (`web/src/narrator.tsx`, `spoken.ts`; provjera `paket/check-spoken.mjs`).
-- **Mobitel:** nakon otkrivanja i uz tablicu vide se prva tri mjesta i vlastiti redak.
-
-Nije provjereno: pravi TV i mobiteli, Edgeovi online glasovi. Paket u `dist/` je i dalje star.
-
-## Osam novih igara u parovima (25. 12. 2026., grana `ispeglano`)
+## Osam novih igara u parovima (25. 12. 2026.)
 
 - Telepatija, Poznaješ li partnera?, Slijepi labirint, Bomba i Crtaj po uputama su nove mehanike (`server/Game/TeamRounds.cs`,
   `web/src/team.tsx`). Pjevušilica i Zabranjene riječi su `explain`, a Nabrojite zajedno je `list` sa zajedničkim popisom.
 - Korak s više odgovora sada završi i prije isteka vremena ako nitko više nema što upisati (svi izašli iz labirinta).
 - Ispravljeno usput: u Objasni riječ i Pantomimi poslužitelj više ne bi prihvatio pogodak igrača koji nije u timu na redu.
 - Testovi: `server.Tests/TeamTests.cs`. Isprobano u pregledniku s četiri i šest igrača; ne na pravim mobitelima.
+- Izgled je i dalje „Ambalaža”. Izgled „Kino”, nove kategorije i komentator su na grani `ispeglano`.
 
 ## Peglanje izgleda pred Novu godinu (24. 12. 2026.)
 

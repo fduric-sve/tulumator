@@ -1,7 +1,6 @@
 {
   "roundType": "explain",
   "id": "taboo",
-  "category": "In teams",
   "mode": "pairs",
   "title": "Forbidden Words",
   "intro": "Explain a word to your partner without the four most obvious words. The other teams see them and watch out!",
