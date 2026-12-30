@@ -1,20 +1,20 @@
 {
   "roundType": "choice",
   "id": "sport-quiz",
-  "category": "Sport",
-  "title": "Sportski kviz",
-  "intro": "Četiri odgovora, jedan točan.",
+  "category": "General knowledge",
+  "title": "Sports quiz",
+  "intro": "Four answers, one correct.",
   "howTo": [
-    "Pročitaj pitanje o sportu na TV-u.",
-    "Odaberi jedan od četiri odgovora na mobitelu.",
-    "Točan odgovor nosi bodove, a brži nosi više."
+    "Read the sports question on the TV.",
+    "Pick one of the four answers on your phone.",
+    "A right answer scores, and a faster one scores more."
   ],
   "timeLimitSeconds": 20,
   "defaultQuestions": 4,
   "questions": [
     {
       "id": "sp-001",
-      "prompt": "Koliko igrača jedne momčadi je na terenu u odbojci?",
+      "prompt": "How many players from one team are on the court in volleyball?",
       "image": null,
       "answer": "6",
       "accepted": null,
@@ -29,37 +29,37 @@
     },
     {
       "id": "sp-003",
-      "prompt": "Koje je godine Goran Ivanišević osvojio Wimbledon?",
+      "prompt": "In which year did Goran Ivanišević win Wimbledon?",
       "image": null,
-      "answer": "2001.",
+      "answer": "2001",
       "accepted": null,
       "options": [
-        "1998.",
-        "2003.",
-        "2000.",
-        "2001."
+        "1998",
+        "2003",
+        "2000",
+        "2001"
       ],
-      "funFact": "Na turnir je ušao s pozivnicom, kao 125. igrač svijeta.",
+      "funFact": "He entered the tournament on a wildcard, as the world number 125.",
       "level": 1
     },
     {
       "id": "sp-004",
-      "prompt": "Koliko je dug maraton?",
+      "prompt": "How long is a marathon?",
       "image": null,
-      "answer": "42,195 km",
+      "answer": "42.195 km",
       "accepted": null,
       "options": [
         "40 km",
-        "41,5 km",
-        "42,195 km",
-        "43,2 km"
+        "41.5 km",
+        "42.195 km",
+        "43.2 km"
       ],
       "funFact": null,
       "level": 1
     },
     {
       "id": "sp-005",
-      "prompt": "Koliko bodova vrijedi crna kugla u snookeru?",
+      "prompt": "How many points is the black ball worth in snooker?",
       "image": null,
       "answer": "7",
       "accepted": null,
@@ -74,52 +74,52 @@
     },
     {
       "id": "sp-006",
-      "prompt": "Na kojoj je visini obruč koša?",
+      "prompt": "How high is a basketball hoop?",
       "image": null,
-      "answer": "3,05 m",
+      "answer": "3.05 m",
       "accepted": null,
       "options": [
-        "3,05 m",
-        "2,95 m",
-        "3,15 m",
-        "3,25 m"
+        "3.05 m",
+        "2.95 m",
+        "3.15 m",
+        "3.25 m"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-007",
-      "prompt": "U kojoj je disciplini Sandra Perković osvojila dva olimpijska zlata?",
+      "prompt": "In which event did Sandra Perković win two Olympic golds?",
       "image": null,
-      "answer": "Bacanje diska",
+      "answer": "Discus throw",
       "accepted": null,
       "options": [
-        "Bacanje koplja",
-        "Bacanje kladiva",
-        "Bacanje kugle",
-        "Bacanje diska"
+        "Javelin throw",
+        "Hammer throw",
+        "Shot put",
+        "Discus throw"
       ],
       "funFact": null,
       "level": 1
     },
     {
       "id": "sp-008",
-      "prompt": "U kojem su gradu hrvatski rukometaši 2004. osvojili olimpijsko zlato?",
+      "prompt": "In which city did the Croatian handball players win Olympic gold in 2004?",
       "image": null,
-      "answer": "Atena",
+      "answer": "Athens",
       "accepted": null,
       "options": [
-        "Atena",
+        "Athens",
         "Atlanta",
         "Sydney",
-        "Peking"
+        "Beijing"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-009",
-      "prompt": "Koliko rundi najviše traje profesionalni boksački meč za naslov prvaka?",
+      "prompt": "What is the maximum number of rounds in a professional world title boxing match?",
       "image": null,
       "answer": "12",
       "accepted": null,
@@ -134,14 +134,14 @@
     },
     {
       "id": "sp-010",
-      "prompt": "U kojem se sportu osvaja Stanleyjev kup?",
+      "prompt": "In which sport is the Stanley Cup awarded?",
       "image": null,
-      "answer": "Hokej na ledu",
+      "answer": "Ice hockey",
       "accepted": null,
       "options": [
-        "Američki nogomet",
-        "Bejzbol",
-        "Hokej na ledu",
+        "American football",
+        "Baseball",
+        "Ice hockey",
         "Golf"
       ],
       "funFact": null,
@@ -149,7 +149,7 @@
     },
     {
       "id": "sp-011",
-      "prompt": "Koliko igrača jedne momčadi, s vratarom, istodobno igra u vaterpolu?",
+      "prompt": "How many players from one team, including the goalkeeper, play at the same time in water polo?",
       "image": null,
       "answer": "7",
       "accepted": null,
@@ -164,7 +164,7 @@
     },
     {
       "id": "sp-012",
-      "prompt": "Koliko minuta traje rukometna utakmica bez produžetaka?",
+      "prompt": "How many minutes does a handball match last without extra time?",
       "image": null,
       "answer": "60",
       "accepted": null,
@@ -179,22 +179,22 @@
     },
     {
       "id": "sp-013",
-      "prompt": "Na kojoj se podlozi igra Roland Garros?",
+      "prompt": "What surface is Roland Garros played on?",
       "image": null,
-      "answer": "Zemlja",
+      "answer": "Clay",
       "accepted": null,
       "options": [
-        "Trava",
-        "Beton",
-        "Tepih",
-        "Zemlja"
+        "Grass",
+        "Concrete",
+        "Carpet",
+        "Clay"
       ],
       "funFact": null,
       "level": 1
     },
     {
       "id": "sp-014",
-      "prompt": "U kojem je gradu rođen Luka Modrić?",
+      "prompt": "In which city was Luka Modrić born?",
       "image": null,
       "answer": "Zadar",
       "accepted": null,
@@ -209,7 +209,7 @@
     },
     {
       "id": "sp-015",
-      "prompt": "Tko je bio izbornik hrvatske nogometne reprezentacije na Svjetskom prvenstvu 1998.?",
+      "prompt": "Who was the Croatia national football team manager at the 1998 World Cup?",
       "image": null,
       "answer": "Miroslav Blažević",
       "accepted": null,
@@ -224,7 +224,7 @@
     },
     {
       "id": "sp-016",
-      "prompt": "Tko je bio najbolji strijelac Svjetskog nogometnog prvenstva 1998.?",
+      "prompt": "Who was the top scorer at the 1998 FIFA World Cup?",
       "image": null,
       "answer": "Davor Šuker",
       "accepted": null,
@@ -234,12 +234,12 @@
         "Zinédine Zidane",
         "Ronaldo"
       ],
-      "funFact": "Šuker je zabio šest golova i osvojio Zlatnu kopačku.",
+      "funFact": "Šuker scored six goals and won the Golden Boot.",
       "level": 1
     },
     {
       "id": "sp-017",
-      "prompt": "Koliko je olimpijskih zlata u karijeri osvojila Janica Kostelić?",
+      "prompt": "How many Olympic gold medals did Janica Kostelić win in her career?",
       "image": null,
       "answer": "4",
       "accepted": null,
@@ -249,27 +249,27 @@
         "3",
         "5"
       ],
-      "funFact": "Tri u Salt Lake Cityju 2002. i jedno u Torinu 2006.",
+      "funFact": "Three in Salt Lake City in 2002 and one in Turin in 2006.",
       "level": 2
     },
     {
       "id": "sp-018",
-      "prompt": "Koji sport igra reprezentacija poznata kao All Blacks?",
+      "prompt": "Which sport does the national team known as the All Blacks play?",
       "image": null,
-      "answer": "Ragbi",
+      "answer": "Rugby",
       "accepted": null,
       "options": [
-        "Kriket",
-        "Ragbi",
-        "Košarka",
-        "Hokej na travi"
+        "Cricket",
+        "Rugby",
+        "Basketball",
+        "Field hockey"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-019",
-      "prompt": "Koliko rupa ima standardno igralište za golf?",
+      "prompt": "How many holes does a standard golf course have?",
       "image": null,
       "answer": "18",
       "accepted": null,
@@ -284,7 +284,7 @@
     },
     {
       "id": "sp-020",
-      "prompt": "Koji je najveći zbroj koji se u pikadu može postići s tri strelice?",
+      "prompt": "What is the highest score you can get with three darts?",
       "image": null,
       "answer": "180",
       "accepted": null,
@@ -299,22 +299,22 @@
     },
     {
       "id": "sp-021",
-      "prompt": "Koje je boje majica vodećeg u ukupnom poretku Tour de Francea?",
+      "prompt": "What colour is the jersey of the overall leader in the Tour de France?",
       "image": null,
-      "answer": "Žuta",
+      "answer": "Yellow",
       "accepted": null,
       "options": [
-        "Zelena",
-        "Ružičasta",
-        "Žuta",
-        "Crvena"
+        "Green",
+        "Pink",
+        "Yellow",
+        "Red"
       ],
       "funFact": null,
       "level": 1
     },
     {
       "id": "sp-022",
-      "prompt": "Koliko je dugačak olimpijski bazen?",
+      "prompt": "How long is an Olympic swimming pool?",
       "image": null,
       "answer": "50 m",
       "accepted": null,
@@ -329,14 +329,14 @@
     },
     {
       "id": "sp-023",
-      "prompt": "Iz koje države potječe judo?",
+      "prompt": "Which country does judo come from?",
       "image": null,
       "answer": "Japan",
       "accepted": null,
       "options": [
-        "Kina",
-        "Južna Koreja",
-        "Tajland",
+        "China",
+        "South Korea",
+        "Thailand",
         "Japan"
       ],
       "funFact": null,
@@ -344,67 +344,67 @@
     },
     {
       "id": "sp-024",
-      "prompt": "Koje su godine održane prve moderne Olimpijske igre?",
+      "prompt": "In which year were the first modern Olympic Games held?",
       "image": null,
-      "answer": "1896.",
+      "answer": "1896",
       "accepted": null,
       "options": [
-        "1888.",
-        "1896.",
-        "1900.",
-        "1912."
+        "1888",
+        "1896",
+        "1900",
+        "1912"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-025",
-      "prompt": "U kojoj je disciplini Blanka Vlašić bila svjetska prvakinja?",
+      "prompt": "In which event was Blanka Vlašić a world champion?",
       "image": null,
-      "answer": "Skok u vis",
+      "answer": "High jump",
       "accepted": null,
       "options": [
-        "Skok u dalj",
-        "Skok u vis",
-        "Skok s motkom",
-        "Troskok"
+        "Long jump",
+        "High jump",
+        "Pole vault",
+        "Triple jump"
       ],
       "funFact": null,
       "level": 1
     },
     {
       "id": "sp-026",
-      "prompt": "Protiv koje su reprezentacije hrvatski košarkaši igrali olimpijsko finale 1992.?",
+      "prompt": "Which team did the Croatian basketball players play in the 1992 Olympic final?",
       "image": null,
-      "answer": "SAD",
+      "answer": "USA",
       "accepted": null,
       "options": [
-        "Litva",
-        "Australija",
-        "Španjolska",
-        "SAD"
+        "Lithuania",
+        "Australia",
+        "Spain",
+        "USA"
       ],
-      "funFact": "Bio je to prvi američki „Dream Team” s Jordanom, Birdom i Magicom Johnsonom.",
+      "funFact": "It was the first American \"Dream Team\", with Jordan, Bird and Magic Johnson.",
       "level": 1
     },
     {
       "id": "sp-027",
-      "prompt": "Koje je mjesto Hrvatska osvojila na Svjetskom nogometnom prvenstvu 2022.?",
+      "prompt": "What place did Croatia finish in at the 2022 FIFA World Cup?",
       "image": null,
-      "answer": "Treće",
+      "answer": "Third",
       "accepted": null,
       "options": [
-        "Drugo",
-        "Treće",
-        "Četvrto",
-        "Ispala je u četvrtfinalu"
+        "Second",
+        "Third",
+        "Fourth",
+        "Knocked out in the quarter-finals"
       ],
       "funFact": null,
       "level": 1
     },
     {
       "id": "sp-028",
-      "prompt": "Koji se Grand Slam turnir igra na travi?",
+      "prompt": "Which Grand Slam tournament is played on grass?",
       "image": null,
       "answer": "Wimbledon",
       "accepted": null,
@@ -419,7 +419,7 @@
     },
     {
       "id": "sp-029",
-      "prompt": "Koji je broj Dražen Petrović nosio u New Jersey Netsima?",
+      "prompt": "What number did Dražen Petrović wear for the New Jersey Nets?",
       "image": null,
       "answer": "3",
       "accepted": null,
@@ -434,22 +434,22 @@
     },
     {
       "id": "sp-030",
-      "prompt": "U kojem je sportu Mate Parlov bio olimpijski, europski i svjetski prvak?",
+      "prompt": "In which sport was Mate Parlov an Olympic, European and world champion?",
       "image": null,
-      "answer": "Boks",
+      "answer": "Boxing",
       "accepted": null,
       "options": [
-        "Hrvanje",
+        "Wrestling",
         "Judo",
-        "Boks",
-        "Dizanje utega"
+        "Boxing",
+        "Weightlifting"
       ],
       "funFact": null,
       "level": 1
     },
     {
       "id": "sp-031",
-      "prompt": "Koliko je metara bijela točka za jedanaesterac udaljena od gola?",
+      "prompt": "How many metres is the penalty spot from the goal?",
       "image": null,
       "answer": "11",
       "accepted": null,
@@ -464,7 +464,7 @@
     },
     {
       "id": "sp-032",
-      "prompt": "Koliko setova treba osvojiti za pobjedu u muškom meču na Grand Slam turniru?",
+      "prompt": "How many sets must a man win to take a match at a Grand Slam tournament?",
       "image": null,
       "answer": "3",
       "accepted": null,
@@ -479,7 +479,7 @@
     },
     {
       "id": "sp-033",
-      "prompt": "Kako se u golfu zove rezultat jedan udarac ispod para?",
+      "prompt": "What is a score of one stroke under par called in golf?",
       "image": null,
       "answer": "Birdie",
       "accepted": null,
@@ -487,14 +487,14 @@
         "Birdie",
         "Bogey",
         "Eagle",
-        "Albatros"
+        "Albatross"
       ],
       "funFact": null,
       "level": 3
     },
     {
       "id": "sp-034",
-      "prompt": "Na kojem stadionu domaće utakmice igra Liverpool?",
+      "prompt": "At which stadium does Liverpool play its home games?",
       "image": null,
       "answer": "Anfield",
       "accepted": null,
@@ -509,7 +509,7 @@
     },
     {
       "id": "sp-035",
-      "prompt": "Koliko je dug jedan krug atletske staze na otvorenom stadionu?",
+      "prompt": "How long is one lap of an athletics track in an outdoor stadium?",
       "image": null,
       "answer": "400 m",
       "accepted": null,
@@ -524,7 +524,7 @@
     },
     {
       "id": "sp-036",
-      "prompt": "Koji je hrvatski skijaš osvojio četiri olimpijska srebra?",
+      "prompt": "Which Croatian skier won four Olympic silver medals?",
       "image": null,
       "answer": "Ivica Kostelić",
       "accepted": null,
@@ -539,22 +539,22 @@
     },
     {
       "id": "sp-037",
-      "prompt": "U kojem su sportu braća Sinković olimpijski pobjednici?",
+      "prompt": "In which sport are the Sinković brothers Olympic champions?",
       "image": null,
-      "answer": "Veslanje",
+      "answer": "Rowing",
       "accepted": null,
       "options": [
-        "Veslanje",
-        "Kajak",
-        "Jedrenje",
-        "Plivanje"
+        "Rowing",
+        "Kayaking",
+        "Sailing",
+        "Swimming"
       ],
       "funFact": null,
       "level": 1
     },
     {
       "id": "sp-038",
-      "prompt": "Koji je hrvatski rukometni klub 1992. i 1993. bio prvak Europe?",
+      "prompt": "Which Croatian handball club were European champions in 1992 and 1993?",
       "image": null,
       "answer": "RK Zagreb",
       "accepted": null,
@@ -569,7 +569,7 @@
     },
     {
       "id": "sp-039",
-      "prompt": "Koji je košarkaš poznat pod nadimkom „košarkaški Mozart”?",
+      "prompt": "Which basketball player is known by the nickname \"the Mozart of basketball\"?",
       "image": null,
       "answer": "Dražen Petrović",
       "accepted": null,
@@ -584,7 +584,7 @@
     },
     {
       "id": "sp-040",
-      "prompt": "S kojim je NBA klubom Toni Kukoč osvojio tri naslova prvaka?",
+      "prompt": "With which NBA club did Toni Kukoč win three championships?",
       "image": null,
       "answer": "Chicago Bulls",
       "accepted": null,
@@ -599,7 +599,7 @@
     },
     {
       "id": "sp-041",
-      "prompt": "Koliko bodova u američkom nogometu vrijedi touchdown, bez dodatnog udarca?",
+      "prompt": "How many points is a touchdown worth in American football, without the extra kick?",
       "image": null,
       "answer": "6",
       "accepted": null,
@@ -614,29 +614,29 @@
     },
     {
       "id": "sp-042",
-      "prompt": "U kojem je gradu sjedište Međunarodnog olimpijskog odbora?",
+      "prompt": "In which city is the headquarters of the International Olympic Committee?",
       "image": null,
       "answer": "Lausanne",
       "accepted": null,
       "options": [
-        "Ženeva",
+        "Geneva",
         "Zürich",
         "Lausanne",
-        "Pariz"
+        "Paris"
       ],
       "funFact": null,
       "level": 3
     },
     {
       "id": "sp-043",
-      "prompt": "Koja je jedina reprezentacija nastupila na svim Svjetskim nogometnim prvenstvima do 2022.?",
+      "prompt": "Which is the only national team to have played at every FIFA World Cup up to 2022?",
       "image": null,
       "answer": "Brazil",
       "accepted": null,
       "options": [
-        "Njemačka",
+        "Germany",
         "Brazil",
-        "Italija",
+        "Italy",
         "Argentina"
       ],
       "funFact": null,
@@ -644,7 +644,7 @@
     },
     {
       "id": "sp-045",
-      "prompt": "Koliko igrača jedne momčadi, s vratarom, istodobno igra u hokeju na ledu?",
+      "prompt": "How many players from one team, including the goalkeeper, play at the same time in ice hockey?",
       "image": null,
       "answer": "6",
       "accepted": null,
@@ -659,7 +659,7 @@
     },
     {
       "id": "sp-047",
-      "prompt": "Koji je sportaš do 2024. osvojio najviše olimpijskih zlata u povijesti?",
+      "prompt": "Which athlete had won the most Olympic gold medals in history up to 2024?",
       "image": null,
       "answer": "Michael Phelps",
       "accepted": null,
@@ -674,22 +674,22 @@
     },
     {
       "id": "sp-048",
-      "prompt": "U kojem se sportu proslavio Dragutin Šurbek?",
+      "prompt": "In which sport did Dragutin Šurbek become famous?",
       "image": null,
-      "answer": "Stolni tenis",
+      "answer": "Table tennis",
       "accepted": null,
       "options": [
-        "Stolni tenis",
-        "Rukomet",
-        "Boks",
-        "Tenis"
+        "Table tennis",
+        "Handball",
+        "Boxing",
+        "Tennis"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-049",
-      "prompt": "U kojem se hrvatskom gradu od 1990. igra ATP turnir Croatia Open?",
+      "prompt": "In which Croatian town has the ATP tournament Croatia Open been played since 1990?",
       "image": null,
       "answer": "Umag",
       "accepted": null,
@@ -704,13 +704,13 @@
     },
     {
       "id": "sp-050",
-      "prompt": "U kojem se francuskom gradu vozi čuvena utrka „24 sata”?",
+      "prompt": "In which French town is the famous \"24 Hours\" race held?",
       "image": null,
       "answer": "Le Mans",
       "accepted": null,
       "options": [
         "Reims",
-        "Nica",
+        "Nice",
         "Le Mans",
         "Lyon"
       ],
@@ -719,7 +719,7 @@
     },
     {
       "id": "sp-051",
-      "prompt": "Koliko minuta traje jedna trećina u hokeju na ledu?",
+      "prompt": "How many minutes does one period last in ice hockey?",
       "image": null,
       "answer": "20",
       "accepted": null,
@@ -734,7 +734,7 @@
     },
     {
       "id": "sp-052",
-      "prompt": "Tko je prvi istrčao milju za manje od četiri minute?",
+      "prompt": "Who was the first to run a mile in under four minutes?",
       "image": null,
       "answer": "Roger Bannister",
       "accepted": null,
@@ -749,7 +749,7 @@
     },
     {
       "id": "sp-053",
-      "prompt": "Tko je bio izbornik hrvatske nogometne reprezentacije na Svjetskom prvenstvu 2018.?",
+      "prompt": "Who was the Croatia national football team manager at the 2018 World Cup?",
       "image": null,
       "answer": "Zlatko Dalić",
       "accepted": null,
@@ -764,22 +764,22 @@
     },
     {
       "id": "sp-054",
-      "prompt": "U kojoj je disciplini Sergej Bubka rušio svjetske rekorde?",
+      "prompt": "In which event did Sergey Bubka break world records?",
       "image": null,
-      "answer": "Skok s motkom",
+      "answer": "Pole vault",
       "accepted": null,
       "options": [
-        "Skok u vis",
-        "Troskok",
-        "Skok s motkom",
-        "Bacanje koplja"
+        "High jump",
+        "Triple jump",
+        "Pole vault",
+        "Javelin throw"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-055",
-      "prompt": "Koji je tenisač zbog 14 naslova na Roland Garrosu prozvan „kraljem zemlje”?",
+      "prompt": "Which tennis player is called the \"King of Clay\" for his 14 Roland Garros titles?",
       "image": null,
       "answer": "Rafael Nadal",
       "accepted": null,
@@ -794,7 +794,7 @@
     },
     {
       "id": "sp-056",
-      "prompt": "Koliko minuta traje jedna četvrtina vaterpolske utakmice?",
+      "prompt": "How many minutes does one quarter of a water polo match last?",
       "image": null,
       "answer": "8",
       "accepted": null,
@@ -809,7 +809,7 @@
     },
     {
       "id": "sp-057",
-      "prompt": "Na kojoj biciklističkoj utrci vodeći u ukupnom poretku nosi ružičastu majicu?",
+      "prompt": "In which cycling race does the overall leader wear a pink jersey?",
       "image": null,
       "answer": "Giro d'Italia",
       "accepted": null,
@@ -824,7 +824,7 @@
     },
     {
       "id": "sp-058",
-      "prompt": "Koji je hrvatski gimnastičar 2008. u Pekingu osvojio olimpijsko srebro na konju s hvataljkama?",
+      "prompt": "Which Croatian gymnast won an Olympic silver medal on the pommel horse in Beijing in 2008?",
       "image": null,
       "answer": "Filip Ude",
       "accepted": null,
@@ -839,7 +839,7 @@
     },
     {
       "id": "sp-059",
-      "prompt": "Tko drži svjetski rekord na 100 metara, 9,58 sekundi?",
+      "prompt": "Who holds the 100 metres world record, 9.58 seconds?",
       "image": null,
       "answer": "Usain Bolt",
       "accepted": null,
@@ -854,7 +854,7 @@
     },
     {
       "id": "sp-060",
-      "prompt": "U kojem gradu igra klub Boca Juniors?",
+      "prompt": "In which city does Boca Juniors play?",
       "image": null,
       "answer": "Buenos Aires",
       "accepted": null,
@@ -869,37 +869,37 @@
     },
     {
       "id": "sp-061",
-      "prompt": "Koja je država osvojila najviše svjetskih nogometnih prvenstava?",
+      "prompt": "Which country has won the most men's football World Cups?",
       "image": null,
       "answer": "Brazil",
       "accepted": null,
       "options": [
-        "Italija",
+        "Italy",
         "Argentina",
         "Brazil",
-        "Njemačka"
+        "Germany"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-062",
-      "prompt": "Iz koje države dolazi tenisač Rafael Nadal?",
+      "prompt": "Which country is tennis player Rafael Nadal from?",
       "image": null,
-      "answer": "Španjolska",
+      "answer": "Spain",
       "accepted": null,
       "options": [
         "Argentina",
         "Portugal",
-        "Italija",
-        "Španjolska"
+        "Italy",
+        "Spain"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-063",
-      "prompt": "Koliko je Grand Slam turnira pojedinačno osvojio Roger Federer?",
+      "prompt": "How many singles Grand Slams did Roger Federer win?",
       "image": null,
       "answer": "20",
       "accepted": null,
@@ -914,59 +914,59 @@
     },
     {
       "id": "sp-064",
-      "prompt": "A koje je boje majica vodećeg na Giru d'Italia?",
+      "prompt": "What colour is the leader's jersey in the Giro d'Italia?",
       "image": null,
-      "answer": "Ružičasta",
+      "answer": "Pink",
       "accepted": null,
       "options": [
-        "Plava",
-        "Ružičasta",
-        "Žuta",
-        "Zelena"
+        "Blue",
+        "Pink",
+        "Yellow",
+        "Green"
       ],
-      "funFact": "Boja dolazi od papira novina La Gazzetta dello Sport, koje su pokrenule utrku.",
+      "funFact": "The colour comes from the paper of La Gazzetta dello Sport, which started the race.",
       "level": 3
     },
     {
       "id": "sp-065",
-      "prompt": "U kojem gradu su održane Olimpijske igre 2012.?",
+      "prompt": "Which city hosted the 2012 Olympic Games?",
       "image": null,
       "answer": "London",
       "accepted": null,
       "options": [
-        "Atena",
-        "Pariz",
+        "Athens",
+        "Paris",
         "London",
-        "Peking"
+        "Beijing"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-066",
-      "prompt": "Što se u curlingu gura po ledu?",
+      "prompt": "What do players slide in curling?",
       "image": null,
-      "answer": "Kamen",
+      "answer": "Stones",
       "accepted": null,
       "options": [
-        "Pak",
-        "Lopta",
-        "Disk",
-        "Kamen"
+        "Pucks",
+        "Balls",
+        "Discs",
+        "Stones"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-067",
-      "prompt": "U kojem se sportu natjecao Muhammad Ali?",
+      "prompt": "Which sport did Muhammad Ali compete in?",
       "image": null,
-      "answer": "Boks",
+      "answer": "Boxing",
       "accepted": null,
       "options": [
-        "Boks",
-        "Hrvanje",
-        "Atletika",
+        "Boxing",
+        "Wrestling",
+        "Athletics",
         "Judo"
       ],
       "funFact": null,
@@ -974,7 +974,7 @@
     },
     {
       "id": "sp-068",
-      "prompt": "Tko je najbolji strijelac hrvatske nogometne reprezentacije?",
+      "prompt": "Who is the top scorer of the Croatian national football team?",
       "image": null,
       "answer": "Davor Šuker",
       "accepted": null,
@@ -989,7 +989,7 @@
     },
     {
       "id": "sp-069",
-      "prompt": "Koliko je olimpijskih medalja osvojila Janica Kostelić?",
+      "prompt": "How many Olympic medals did Janica Kostelić win?",
       "image": null,
       "answer": "6",
       "accepted": null,
@@ -999,27 +999,27 @@
         "6",
         "4"
       ],
-      "funFact": "Četiri su zlatne.",
+      "funFact": "Four of them are gold.",
       "level": 3
     },
     {
       "id": "sp-070",
-      "prompt": "Kako se zove rezultat 40:40 u tenisu?",
+      "prompt": "What is the score 40–40 in tennis called?",
       "image": null,
-      "answer": "Izjednačenje (deuce)",
+      "answer": "Deuce",
       "accepted": null,
       "options": [
         "Tie-break",
-        "Set lopta",
-        "Ljubav (love)",
-        "Izjednačenje (deuce)"
+        "Set point",
+        "Love",
+        "Deuce"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-071",
-      "prompt": "Tko je zabio jedini gol u finalu SP-a 2026.?",
+      "prompt": "Who scored the only goal of the 2026 World Cup final?",
       "image": null,
       "answer": "Ferran Torres",
       "accepted": null,
@@ -1029,12 +1029,12 @@
         "Mikel Oyarzabal",
         "Nico Williams"
       ],
-      "funFact": "Španjolska je u produžetku svladala Argentinu 1:0.",
+      "funFact": "Spain beat Argentina 1–0 in extra time.",
       "level": 2
     },
     {
       "id": "sp-072",
-      "prompt": "Tko je bio najbolji strijelac SP-a 2026.?",
+      "prompt": "Who was the top scorer of the 2026 World Cup?",
       "image": null,
       "answer": "Kylian Mbappé",
       "accepted": null,
@@ -1044,12 +1044,12 @@
         "Harry Kane",
         "Lionel Messi"
       ],
-      "funFact": "Zabio je deset golova.",
+      "funFact": "He scored ten goals.",
       "level": 2
     },
     {
       "id": "sp-073",
-      "prompt": "Tko je proglašen najboljim igračem SP-a 2026.?",
+      "prompt": "Who was named best player of the 2026 World Cup?",
       "image": null,
       "answer": "Rodri",
       "accepted": null,
@@ -1064,7 +1064,7 @@
     },
     {
       "id": "sp-074",
-      "prompt": "Koliko je reprezentacija igralo na SP-u 2026.?",
+      "prompt": "How many teams played at the 2026 World Cup?",
       "image": null,
       "answer": "48",
       "accepted": null,
@@ -1079,59 +1079,59 @@
     },
     {
       "id": "sp-075",
-      "prompt": "U kojoj je fazi Hrvatska ispala na SP-u 2026.?",
+      "prompt": "At which stage did Croatia go out of the 2026 World Cup?",
       "image": null,
-      "answer": "U šesnaestini finala",
+      "answer": "Round of 32",
       "accepted": null,
       "options": [
-        "U šesnaestini finala",
-        "U skupini",
-        "U osmini finala",
-        "U četvrtfinalu"
+        "Round of 32",
+        "Group stage",
+        "Round of 16",
+        "Quarter-final"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-076",
-      "prompt": "Koju su medalju hrvatski rukometaši osvojili na EP-u 2026.?",
+      "prompt": "Which medal did Croatia's handballers win at the 2026 European Championship?",
       "image": null,
-      "answer": "Broncu",
+      "answer": "Bronze",
       "accepted": null,
       "options": [
-        "Nijednu",
-        "Broncu",
-        "Zlato",
-        "Srebro"
+        "None",
+        "Bronze",
+        "Gold",
+        "Silver"
       ],
-      "funFact": "U borbi za broncu svladali su Island.",
+      "funFact": "They beat Iceland in the bronze medal match.",
       "level": 2
     },
     {
       "id": "sp-077",
-      "prompt": "Tko je europski rukometni prvak 2026.?",
+      "prompt": "Who won the 2026 European Men's Handball Championship?",
       "image": null,
-      "answer": "Danska",
+      "answer": "Denmark",
       "accepted": null,
       "options": [
-        "Francuska",
-        "Švedska",
-        "Danska",
-        "Njemačka"
+        "France",
+        "Sweden",
+        "Denmark",
+        "Germany"
       ],
       "funFact": null,
       "level": 3
     },
     {
       "id": "sp-078",
-      "prompt": "Tko je 2026. osvojio nogometnu Ligu prvaka?",
+      "prompt": "Who won the 2026 Champions League?",
       "image": null,
       "answer": "Paris Saint-Germain",
       "accepted": null,
       "options": [
         "Arsenal",
         "Real Madrid",
-        "Bayern München",
+        "Bayern Munich",
         "Paris Saint-Germain"
       ],
       "funFact": null,
@@ -1139,7 +1139,7 @@
     },
     {
       "id": "sp-079",
-      "prompt": "Tko je 2026. dobio Zlatnu loptu?",
+      "prompt": "Who won the 2026 Ballon d'Or?",
       "image": null,
       "answer": "Harry Kane",
       "accepted": null,
@@ -1154,12 +1154,12 @@
     },
     {
       "id": "sp-080",
-      "prompt": "Tko je 2026. osvojio Wimbledon u muškoj konkurenciji?",
+      "prompt": "Who won the men's singles at Wimbledon in 2026?",
       "image": null,
       "answer": "Jannik Sinner",
       "accepted": null,
       "options": [
-        "Novak Đoković",
+        "Novak Djokovic",
         "Jannik Sinner",
         "Carlos Alcaraz",
         "Alexander Zverev"
@@ -1169,7 +1169,7 @@
     },
     {
       "id": "sp-081",
-      "prompt": "Tko je 2026. peti put osvojio Tour de France?",
+      "prompt": "Who won the Tour de France for the fifth time in 2026?",
       "image": null,
       "answer": "Tadej Pogačar",
       "accepted": null,
@@ -1184,7 +1184,7 @@
     },
     {
       "id": "sp-082",
-      "prompt": "Tko je svjetski prvak Formule 1 za 2026.?",
+      "prompt": "Who is the 2026 Formula One world champion?",
       "image": null,
       "answer": "Kimi Antonelli",
       "accepted": null,
@@ -1199,28 +1199,28 @@
     },
     {
       "id": "sp-083",
-      "prompt": "Koja je država osvojila najviše medalja na Zimskim olimpijskim igrama 2026.?",
+      "prompt": "Which country won the most medals at the 2026 Winter Olympics?",
       "image": null,
-      "answer": "Norveška",
+      "answer": "Norway",
       "accepted": null,
       "options": [
-        "Norveška",
-        "SAD",
-        "Italija",
-        "Njemačka"
+        "Norway",
+        "USA",
+        "Italy",
+        "Germany"
       ],
-      "funFact": "Rekordnih 41, od toga 18 zlatnih.",
+      "funFact": "A record 41, 18 of them gold.",
       "level": 2
     },
     {
       "id": "sp-084",
-      "prompt": "Koji je sport prvi put bio na Zimskim olimpijskim igrama 2026.?",
+      "prompt": "Which sport made its Winter Olympic debut in 2026?",
       "image": null,
-      "answer": "Turno skijanje",
+      "answer": "Ski mountaineering",
       "accepted": null,
       "options": [
-        "Skijaški skokovi",
-        "Turno skijanje",
+        "Ski jumping",
+        "Ski mountaineering",
         "Curling",
         "Skeleton"
       ],
@@ -1229,7 +1229,7 @@
     },
     {
       "id": "sp-085",
-      "prompt": "Tko je nastupio u poluvremenu Super Bowla 2026.?",
+      "prompt": "Who headlined the 2026 Super Bowl halftime show?",
       "image": null,
       "answer": "Bad Bunny",
       "accepted": null,
@@ -1244,7 +1244,7 @@
     },
     {
       "id": "sp-086",
-      "prompt": "Kojim se plesom Novozelanđani zagrijavaju prije utakmice ragbija?",
+      "prompt": "Which dance do New Zealand's rugby players perform before a match?",
       "image": null,
       "answer": "Haka",
       "accepted": null,
@@ -1259,7 +1259,7 @@
     },
     {
       "id": "sp-087",
-      "prompt": "Koji je najbolji mogući rezultat u kuglanju s deset čunjeva?",
+      "prompt": "What is a perfect score in ten-pin bowling?",
       "image": null,
       "answer": "300",
       "accepted": null,
@@ -1274,37 +1274,37 @@
     },
     {
       "id": "sp-088",
-      "prompt": "Koja dva sporta čine biatlon?",
+      "prompt": "Which two sports make up the biathlon?",
       "image": null,
-      "answer": "Skijaško trčanje i streljaštvo",
+      "answer": "Cross-country skiing and shooting",
       "accepted": null,
       "options": [
-        "Biciklizam i veslanje",
-        "Skijaško trčanje i streljaštvo",
-        "Plivanje i trčanje",
-        "Skijaški skokovi i trčanje"
+        "Cycling and rowing",
+        "Cross-country skiing and shooting",
+        "Swimming and running",
+        "Ski jumping and running"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-089",
-      "prompt": "U kojoj je disciplini Dick Fosbury 1968. promijenio tehniku?",
+      "prompt": "In which event did Dick Fosbury change the technique in 1968?",
       "image": null,
-      "answer": "Skok u vis",
+      "answer": "High jump",
       "accepted": null,
       "options": [
-        "Skok s motkom",
-        "Bacanje koplja",
-        "Skok u vis",
-        "Skok u dalj"
+        "Pole vault",
+        "Javelin",
+        "High jump",
+        "Long jump"
       ],
       "funFact": null,
       "level": 3
     },
     {
       "id": "sp-090",
-      "prompt": "Gdje su održane prve Zimske olimpijske igre 1924.?",
+      "prompt": "Where were the first Winter Olympics held in 1924?",
       "image": null,
       "answer": "Chamonix",
       "accepted": null,
@@ -1319,37 +1319,37 @@
     },
     {
       "id": "sp-091",
-      "prompt": "Iz koje je države šahist Magnus Carlsen?",
+      "prompt": "Which country is chess player Magnus Carlsen from?",
       "image": null,
-      "answer": "Norveška",
+      "answer": "Norway",
       "accepted": null,
       "options": [
-        "Norveška",
-        "Švedska",
-        "Danska",
-        "Island"
+        "Norway",
+        "Sweden",
+        "Denmark",
+        "Iceland"
       ],
       "funFact": null,
       "level": 2
     },
     {
       "id": "sp-092",
-      "prompt": "Kako su novinari zvali Dražena Petrovića?",
+      "prompt": "What did journalists call Dražen Petrović?",
       "image": null,
-      "answer": "Mozart košarke",
+      "answer": "Mozart of basketball",
       "accepted": null,
       "options": [
-        "Bijeli Jordan",
-        "Mozart košarke",
-        "Leteći Šibenčanin",
-        "Kralj trice"
+        "White Jordan",
+        "Mozart of basketball",
+        "The Flying Šibenik",
+        "King of threes"
       ],
       "funFact": null,
       "level": 3
     },
     {
       "id": "sp-093",
-      "prompt": "Tko je prvi istrčao maraton ispod dva sata, u Beču 2019.?",
+      "prompt": "Who first ran a marathon distance under two hours, in Vienna in 2019?",
       "image": null,
       "answer": "Eliud Kipchoge",
       "accepted": null,
@@ -1359,7 +1359,7 @@
         "Eliud Kipchoge",
         "Mo Farah"
       ],
-      "funFact": "Zbog posebnih uvjeta nije se računalo kao rekord.",
+      "funFact": "Because of the special conditions it did not count as a record.",
       "level": 3
     }
   ]

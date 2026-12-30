@@ -133,6 +133,8 @@ export default function Host() {
   // What the lineup shows: until the answer is out, the points from before it.
   const points = (p: PlayerInfo) => (held ? p.score - (p.gain ?? 0) : p.score)
   const top = Math.max(...players.map(points))
+  // The leader on top; equal points keep the order in which they joined.
+  const standings = snap.showPoints ? [...players].sort((a, b) => points(b) - points(a)) : players
 
   return (
     <div className="host">
@@ -289,12 +291,13 @@ export default function Host() {
                   </i>
                 </>
               )}
-              {players.map(p => {
+              {/* The rows stay put in the page and slide to their place, so an overtaking is seen. */}
+              {players.map((p, i) => {
                 const reveal = phase === 'Reveal' && !held
                 const lit = reveal ? (p.gain ?? 0) > 0 : p.answered
                 const marked = reveal || p.answered || p.waiting
                 return (
-                  <div key={p.id} className={`${p.connected ? '' : 'offline'} ${marked ? (lit ? 'in' : 'out') : ''} ${snap.showPoints && points(p) > 0 && points(p) === top ? 'lead' : ''}`}>
+                  <div key={p.id} style={{ transform: `translateY(calc((var(--row) + 1cqh) * ${standings.indexOf(p) - i}))` }} className={`${p.connected ? '' : 'offline'} ${marked ? (lit ? 'in' : 'out') : ''} ${snap.showPoints && points(p) > 0 && points(p) === top ? 'lead' : ''}`}>
                     <Face avatar={p.avatar} color={p.color} photo={p.photo} mood={!reveal || !p.gain ? undefined : p.gain > 0 ? 'win' : 'low'} />
                     {/* The name on a line of its own, so the badges under it never push it out. */}
                     <span>

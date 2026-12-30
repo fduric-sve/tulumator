@@ -1,7 +1,7 @@
 {
   "roundType": "choice",
   "id": "history-quiz",
-  "category": "History",
+  "category": "General knowledge",
   "title": "History quiz",
   "intro": "Four answers, one correct.",
   "howTo": [

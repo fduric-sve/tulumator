@@ -154,7 +154,7 @@ public class Phase56Tests
         var (library, errors) = ContentLoader.Load(Path.Combine(root.FullName, "content"), RoundTypes.All);
         Assert.Empty(errors);
         // Every mechanic has content, except those whose games are set aside in content/maknuto.
-        Assert.Equal(["caption", "claim", "duel", "words", "worst"], RoundTypes.All.Select(t => t.Id).Except(library.Select(g => g.Type.Id)).Order());
+        Assert.Equal(["caption", "words", "worst"], RoundTypes.All.Select(t => t.Id).Except(library.Select(g => g.Type.Id)).Order());
 
         var room = new Room("TEST", library, new ScoringConfig(), random: new Random(3));
         for (var i = 0; i < 6; i++) room.AddBot(); // an even number: bots pair up for the games in teams

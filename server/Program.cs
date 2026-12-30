@@ -7,6 +7,18 @@ Console.OutputEncoding = System.Text.Encoding.UTF8; // č, š and ž in the cons
 var builder = WebApplication.CreateBuilder(args);
 
 var contentPath = Path.GetFullPath(builder.Configuration["ContentPath"] ?? "../content", builder.Environment.ContentRootPath);
+if (!Directory.Exists(contentPath))
+{
+    // Most often Tulumator.exe was opened inside the zip. Keep the window open to say so.
+    Console.Error.WriteLine($"""
+
+          Nema mape s pitanjima ({contentPath}).
+          Prvo raspakiraj cijeli Tulumator.zip (desni klik, Izdvoji sve), pa pokreni Tulumator.exe iz raspakirane mape.
+          Pritisni Enter za izlaz.
+        """);
+    Console.ReadLine();
+    return 1;
+}
 var (rounds, errors) = ContentLoader.Load(contentPath, RoundTypes.All);
 if (errors.Count > 0)
 {

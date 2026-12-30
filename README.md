@@ -1,5 +1,9 @@
 # Tulumator
 
+**Samo želiš igrati?** Na Windowsu preuzmi [Tulumator.zip](https://github.com/fduric-sve/tulumator/releases/latest/download/Tulumator.zip),
+raspakiraj ga i dvaput klikni `Tulumator.exe`. Ništa ne treba instalirati. Dok je repozitorij privatan, za preuzimanje se treba
+prijaviti na GitHub.
+
 Party igre i kviz za 2 do 8 igrača u istoj sobi. Laptop spojen na TV je host ekran, a mobiteli su kontroleri.
 Specifikacija je u [SPEC.md](SPEC.md), stanje razvoja u [PROGRESS.md](PROGRESS.md).
 
@@ -162,7 +166,7 @@ Nove igre s brojevima i riječima:
 - **Kategorija i slovo** (`letter.json`, Party igre): kategorija i nasumično slovo, svatko upiše riječ. Riječ koju
   nitko drugi nije napisao nosi pune bodove, ista riječ pola. Riječ koja ne vrijedi voditelj poništi klikom na nju
   na laptopu (drugi klik je vraća).
-- **Jesam li najbliže?** (`did-i-win.json`, maknuta 24. 12. 2026.): procjena broja, pa uz sve odgovore na TV-u svatko kaže
+- **Jesam li najbliže?** (`did-i-win.json`, Opće znanje): procjena broja, pa uz sve odgovore na TV-u svatko kaže
   misli li da je baš on najbliže. Točna procjena sebe nosi dodatnih 300.
 
 Maknute i spojene igre (2. 12. 2026.): datoteke maknutih igara su u `content/maknuto/` i ne učitavaju se; igra se
@@ -177,9 +181,8 @@ Procjenu, Google nastavak u Misli kao ekipa (pitanja počinju s „Dovrši pretr
 Europi nose svoj `bounds`). Stare datoteke su u `content/maknuto/` i `content/maknuto/en/`; ne vraćaj ih dok su im
 pitanja u spojenoj igri, jer bi se id-jevi ponovili (`node paket/check-content.cjs` to javlja).
 
-Spojeno 24. 12. 2026.: Povijesni, Sportski i Znanstveni kviz u Klasični kviz, Tko to pjeva u Glazbeni kviz, Niz brojeva u
-Brojke (prije Brza matematika). Te datoteke ne vraćaj. Maknuti su Dvoboj (`duel.json`) i Jesam li najbliže? (`did-i-win.json`);
-njihova pitanja nisu nigdje drugdje, pa se vraćaju premještanjem iz `content/maknuto/` (i `content/maknuto/en/`) u `content/`.
+Spojeno 24. 12. 2026.: Tko to pjeva u Glazbeni kviz, Niz brojeva u Brojke (prije Brza matematika). Te datoteke ne vraćaj.
+Povijesni, Sportski i Znanstveni kviz, Dvoboj i Jesam li najbliže? vraćeni su 30. 12. 2026. kao zasebne igre.
 
 ## Lik, reakcije i publika
 
@@ -203,7 +206,8 @@ njihova pitanja nisu nigdje drugdje, pa se vraćaju premještanjem iz `content/m
 - **Wi-Fi** (Postavke): upiši ime mreže i lozinku i TV uz kod igre pokazuje i QR kod za spajanje na Wi-Fi.
 - **Upute:** uvod u svaku igru pokazuje dva do četiri kratka koraka, na TV-u i na mobitelu (polje `howTo` u datoteci igre).
 - **Tvoj red:** mobitel zavibrira i bljesne kad igra čeka baš tebe (crtaš, objašnjavaš, biraš sljedeću igru).
-- **Remix party** pazi na omjer: najviše pola kviza, najviše jedno crtanje i jedna igra u parovima na četiri igre, prvo
+- **Remix party** uvijek ima barem jedan pravi kviz (Klasični, Sportski, Povijesni, Znanstveni ili Glazbeni), osim izbora
+  Za upoznavanje i partyja od jedne igre. Pazi na omjer: najviše pola kviza, najviše jedno crtanje i jedna igra u parovima na četiri igre, prvo
   igre koje odgovaraju broju igrača (`bestMin`, `bestMax`; oznaka „4+” na pločici). Gotovi izbori: Brza večer, Samo
   kviz, Za upoznavanje.
 - **Razigravanje:** ako na kraju partyja dvoje ili više dijeli prvo mjesto, odlučuje jedno dodatno pitanje.
@@ -276,9 +280,12 @@ do pola svojih bodova).
 **Paket (`Tulumator.exe`) to radi sam, besplatno.** Uz igru pokrene i `cloudflared.exe` (Cloudflare) i dobije privremenu
 adresu `https://….trycloudflare.com`. TV ostaje na `localhost:5000/host`, a QR kod vodi na tu adresu. Bez interneta QR vodi na
 adresu u kućnoj mreži. Isključuje se u Postavkama, Wi-Fi: „Igra preko interneta”. Adresa je pri svakom pokretanju
-nova, a Cloudflare za nju ne jamči. Igra je pokaže tek kad se izvana stvarno otvara (od nekoliko sekundi do dvije minute); ako ne proradi, sama traži novu.
+nova, a Cloudflare za nju ne jamči. Igra je pokaže tek kad se izvana stvarno otvara (od nekoliko sekundi do četiri minute); ako ne proradi, sama traži novu.
 
-Uz `npm start` isto se dobije s putanjom do programa: `npm start -- --Tunnel=C:/putanja/cloudflared.exe`.
+**Nova verzija za preuzimanje:** `git tag v1.1` pa `git push origin v1.1`. GitHub je tada sam provjeri, složi i objavi među
+izdanjima (`.github/workflows/paket.yml`), za desetak minuta. Na svom računalu isto radi `npm run package` (`dist/Tulumator.zip`).
+
+Uz `npm start` internetska se adresa dobije s putanjom do programa: `npm start -- --Tunnel=C:/putanja/cloudflared.exe`.
 
 **Cloud.** `Dockerfile` pakira sve u jedan servis koji sluša na portu 8080. Primjer za Fly.io:
 

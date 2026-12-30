@@ -1,0 +1,28 @@
+# A pushed tag (v1.1, v1.2, ...) becomes a release with Tulumator.zip, ready to download and run on Windows.
+name: Paket
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  paket:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: dotnet test server.Tests
+      - run: npm run package
+      - name: The packaged game starts
+        run: |
+          $game = Start-Process dist/Tulumator/Tulumator.exe -WorkingDirectory dist/Tulumator -ArgumentList '--OpenBrowser=false', '--Tunnel=' -PassThru
+          Invoke-WebRequest http://localhost:5000/host -RetryIntervalSec 2 -MaximumRetryCount 20 | Select-Object StatusCode
+          Stop-Process $game
+      - run: gh release create $env:GITHUB_REF_NAME dist/Tulumator.zip --title "Tulumator $env:GITHUB_REF_NAME" --notes-file paket/PROCITAJ.txt
+        env:
+          GH_TOKEN: ${{ github.token }}

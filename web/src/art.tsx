@@ -43,6 +43,9 @@ const ART: Record<string, [color: string, mark: ReactNode]> = {
 // (one added later) carries the mark of its category.
 const MARKS: Record<string, ReactNode> = {
   'classic-quiz': ART['Opće znanje'][1],
+  'history-quiz': <path d="M10 5h28M10 43h28M13 5c0 12 9 13 11 19-2 6-11 7-11 19M35 5c0 12-9 13-11 19 2 6 11 7 11 19" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />,
+  'science-quiz': <><path d="M19 5h10M21 5v13L8 40c-1 2 0 4 3 4h26c3 0 4-2 3-4L27 18V5" fill="none" stroke="currentColor" strokeWidth="5" strokeLinejoin="round" /><path d="M13 34h22l4 8H9z" fill="currentColor" /></>,
+  'sport-quiz': <><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" strokeWidth="5" /><path d="M24 14l10 7-4 12H18l-4-12z" fill="currentColor" /></>,
   'bad-movie-descriptions': ART['Film i glazba'][1],
   'music-quiz': <><path d="M18 36V8l22-4v28" fill="none" stroke="currentColor" strokeWidth="5" strokeLinejoin="round" /><circle cx="12" cy="36" r="7" fill="currentColor" /><circle cx="34" cy="32" r="7" fill="currentColor" /></>,
   'reveal-image': ART['Slike'][1],

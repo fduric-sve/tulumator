@@ -1,7 +1,7 @@
 {
   "roundType": "choice",
   "id": "history-quiz",
-  "category": "Povijest",
+  "category": "Opće znanje",
   "title": "Povijesni kviz",
   "intro": "Četiri odgovora, jedan točan.",
   "howTo": [

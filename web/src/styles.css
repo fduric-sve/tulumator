@@ -120,12 +120,12 @@ input[type='checkbox'], input[type='range'] { accent-color: var(--bg); }
 .bug .clock.low { background: var(--bad); color: var(--card); }
 
 /* The players: always on air, with their points; the dot fills when the answer is in. */
-.lineup { grid-column: 2; grid-row: 1 / -1; align-self: start; width: 26cqw; padding: 2.2cqh 1.2cqw; border-radius: 2.4cqh; background: var(--card); box-shadow: var(--pop); }
+.lineup { --row: min(8.6cqh, calc(62cqh / var(--n, 8))); /* eight rows end above the small QR code in the corner */ grid-column: 2; grid-row: 1 / -1; align-self: start; width: 26cqw; padding: 2.2cqh 1.2cqw; border-radius: 2.4cqh; background: var(--card); box-shadow: var(--pop); }
 .lineup p { display: flex; justify-content: space-between; align-items: baseline; padding: 0 0.6cqw 0.6cqh; font-size: 2.4cqh; color: var(--muted); }
 .lineup div {
   display: grid; grid-template-columns: 3.4cqh minmax(0, 1fr) auto 2.8cqh; align-items: center; gap: 0.8cqw;
-  height: min(8.6cqh, calc(62cqh / var(--n, 8))); /* eight rows end above the small QR code in the corner */ margin-top: 1cqh; padding: 0 1cqw; border-radius: 2.2cqh; background: var(--soft);
-  font-size: 3.3cqh; font-weight: 900; transition: background-color 0.2s;
+  height: var(--row); margin-top: 1cqh; padding: 0 1cqw; border-radius: 2.2cqh; background: var(--soft);
+  font-size: 3.3cqh; font-weight: 900; transition: background-color 0.2s, transform 0.7s 0.4s var(--out);
 }
 .lineup div.lead { background: var(--accent); }
 .lineup .face { width: 4.6cqh; height: 4.6cqh; margin: 0 -0.6cqh; }
@@ -802,7 +802,7 @@ body::before {
 .host main:has(.strips):has(> .dare, .teamrow) .board ol { --row: min(8.6cqh, calc(34cqh / var(--n, 8))); }
 .host main:has(.strips):has(> .dare ~ .dare) .board ol, .host main:has(.strips):has(> .dare):has(.teamrow) .board ol { --row: min(8.6cqh, calc(26cqh / var(--n, 8))); }
 /* The common goal at the top of the players' list; the rows give up a little height so that eight still end above the QR code. */
-.lineup:has(.goal) div { height: min(8.6cqh, calc(55cqh / var(--n, 8))); }
+.lineup:has(.goal) { --row: min(8.6cqh, calc(55cqh / var(--n, 8))); }
 .lineup .goal { padding-bottom: 0.4cqh; color: var(--ink); font-weight: 900; }
 .lineup .goal strong { font-variant-numeric: tabular-nums; }
 .lineup .goal.done { justify-content: center; color: #0a7a52; }

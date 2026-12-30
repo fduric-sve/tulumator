@@ -86,6 +86,12 @@ export const OBJECTS: Record<string, ReactNode> = {
   mini: <><path d="M100 122V70" strokeWidth="28" /><path d="M100 122V70" stroke={STEEL} strokeWidth="12" /><circle cx="100" cy="46" r="34" fill={BLUE} /><path d="M84 38q4-12 16-12" stroke="#fff" strokeWidth="8" /><path d="M34 118h132l22 68H12z" fill={YELLOW} /><path d="M76 118q24 14 48 0" /><circle cx="60" cy="156" r="13" fill={GREEN} strokeWidth="6" /><circle cx="140" cy="156" r="13" fill={PINK} strokeWidth="6" /></>,
   // An eye.
   'mini-eye': <><path d="M8 100q92-108 184 0-92 108-184 0z" fill="#fff" /><circle cx="100" cy="100" r="44" fill={GREEN} /><circle cx="100" cy="100" r="21" fill={INK} /><circle cx="114" cy="84" r="9" fill="#fff" stroke="none" /></>,
+  // A temple.
+  'history-quiz': <><path d="M100 16l86 48v18H14V64z" fill={CREAM} /><circle cx="100" cy="56" r="9" fill={ORANGE} strokeWidth="6" /><path d="M32 82h26v74H32zM87 82h26v74H87zM142 82h26v74h-26z" fill="#fff" /><path d="M20 156h160v14h12v18H8v-18h12z" fill={CREAM} /></>,
+  // A flask.
+  'science-quiz': <><path d="M78 20v54L24 158q-14 28 18 28h116q32 0 18-28l-54-84V20z" fill="#e6f6fb" /><path d="M55 116h90l28 44q8 20-14 20H41q-22 0-14-20z" fill={GREEN} stroke="none" /><path d="M78 20v54L24 158q-14 28 18 28h116q32 0 18-28l-54-84V20" /><path d="M66 18h68" strokeWidth="18" /><g fill="#d6f7c8" strokeWidth="5"><circle cx="82" cy="146" r="11" /><circle cx="118" cy="160" r="8" /><circle cx="112" cy="128" r="7" /></g></>,
+  // A football.
+  'sport-quiz': <><circle cx="100" cy="100" r="86" fill="#fff" /><path d="M100 64l36 26-14 42H78L64 90z" fill={INK} /><path d="M100 64V32M136 90l32-10M122 132l20 28M78 132l-20 28M64 90L32 80" /><path d="M76 18l24 15 24-15M176 60l-8 21 16 22M158 160l-19-2-10 24M42 160l19-2 10 24M24 60l8 21-16 22" fill={INK} /></>,
   // A phone being shaken.
   'mini-motion': <><g transform="rotate(16 100 100)"><rect x="58" y="18" width="84" height="164" rx="16" fill={DARK} /><rect x="68" y="38" width="64" height="112" rx="6" fill={BLUE} /><circle cx="100" cy="166" r="7" fill={CREAM} strokeWidth="5" /></g><path d="M34 62q-20 34-8 74M14 78q-8 22-2 42M166 138q20-34 8-74M186 122q8-22 2-42" strokeWidth="9" /></>,
   // A microphone.

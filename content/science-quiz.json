@@ -1,7 +1,7 @@
 {
   "roundType": "choice",
   "id": "science-quiz",
-  "category": "Znanost i priroda",
+  "category": "Opće znanje",
   "title": "Znanstveni kviz",
   "intro": "Četiri odgovora, jedan točan.",
   "howTo": [
@@ -536,36 +536,6 @@
       ],
       "funFact": null,
       "level": 2
-    },
-    {
-      "id": "sq-046",
-      "prompt": "Koji je hrvatski izumitelj u djelu „Machinae novae” opisao padobran („Homo volans”)?",
-      "image": null,
-      "answer": "Faust Vrančić",
-      "accepted": null,
-      "options": [
-        "Ruđer Bošković",
-        "Faust Vrančić",
-        "Ivan Lupis",
-        "Marin Getaldić"
-      ],
-      "funFact": null,
-      "level": 2
-    },
-    {
-      "id": "sq-047",
-      "prompt": "Koji je Hvaranin u Argentini razvio identifikaciju otiscima prstiju (daktiloskopiju)?",
-      "image": null,
-      "answer": "Ivan Vučetić",
-      "accepted": null,
-      "options": [
-        "Ivan Lupis",
-        "Ivan Vučetić",
-        "David Schwarz",
-        "Franjo Hanaman"
-      ],
-      "funFact": null,
-      "level": 3
     },
     {
       "id": "sq-048",

@@ -1,7 +1,7 @@
 {
   "roundType": "choice",
   "id": "science-quiz",
-  "category": "Science & nature",
+  "category": "General knowledge",
   "title": "Science quiz",
   "intro": "Four answers, one correct.",
   "howTo": [
@@ -536,36 +536,6 @@
       ],
       "funFact": null,
       "level": 2
-    },
-    {
-      "id": "sq-046",
-      "prompt": "Which Croatian inventor described the parachute (\"Homo volans\") in his work \"Machinae novae\"?",
-      "image": null,
-      "answer": "Faust Vrančić",
-      "accepted": null,
-      "options": [
-        "Ruđer Bošković",
-        "Faust Vrančić",
-        "Ivan Lupis",
-        "Marin Getaldić"
-      ],
-      "funFact": null,
-      "level": 2
-    },
-    {
-      "id": "sq-047",
-      "prompt": "Which man from the island of Hvar developed fingerprint identification (dactyloscopy) in Argentina?",
-      "image": null,
-      "answer": "Ivan Vučetić",
-      "accepted": null,
-      "options": [
-        "Ivan Lupis",
-        "Ivan Vučetić",
-        "David Schwarz",
-        "Franjo Hanaman"
-      ],
-      "funFact": null,
-      "level": 3
     },
     {
       "id": "sq-048",

@@ -3,13 +3,13 @@ TULUMATOR
 
 Pokretanje
 ----------
-1. Dvaput klikni Tulumator.exe. Otvorit ce se crni prozor: ostavi ga otvorenog dok igrate.
+1. Raspakiraj cijeli zip (desni klik, Izdvoji sve), pa u raspakiranoj mapi dvaput klikni Tulumator.exe. Otvorit ce se crni prozor: ostavi ga otvorenog dok igrate.
 2. Ako Windows pita smije li program koristiti mrezu, dopusti za PRIVATNE mreze.
    Bez toga se mobiteli ne mogu spojiti.
    Ako Windows upozori na nepoznat program ("Windows je zastitio vase racunalo"),
    klikni "Vise informacija" pa "Svejedno pokreni".
 3. Preglednik se sam otvara na http://localhost:5000/host . Taj ekran ide na TV.
-4. Igraci mobitelom skeniraju QR kod s ekrana. Nekoliko sekundi nakon pokretanja kod vodi na
+4. Igraci mobitelom skeniraju QR kod s ekrana. Obicno nekoliko sekundi, a ponekad i nekoliko minuta nakon pokretanja kod vodi na
    internetsku adresu, pa mobiteli mogu biti na bilo kojoj mrezi, i na mobilnim podacima.
    Ako racunalo nema interneta, kod vodi na adresu za isti Wi-Fi.
 
@@ -43,4 +43,4 @@ Sto je u mapi
                     Obrisi je ako zelis krenuti ispocetka.
 
 Mapu drzi na okupu: Tulumator.exe radi samo uz mape wwwroot i content pokraj sebe.
-Igra radi samo dok je program upaljen i samo unutar iste mreze; nije dostupna preko interneta.
+Igra radi samo dok je program upaljen.

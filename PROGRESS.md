@@ -15,6 +15,13 @@ Zadnje ažuriranje: 7. 12. 2026. Svih šest faza je implementirano, a nakon njih
 
 `npm test`: 96 od 96. Sadržaj: 50 igara (17 mehanika) u 10 kategorija, 25 testnih slika, 15 zastava i 12 obrisa država.
 
+## Prije dočeka (30. 12. 2026.)
+
+- **Vraćene igre:** Sportski, Povijesni i Znanstveni kviz (pitanja su izvađena iz Klasičnog), Dvoboj i Jesam li najbliže?
+- **Remix party** uvijek ima barem jedan pravi kviz (`QUIZZES` u `web/src/party.ts`; provjera `paket/check-party.mjs`).
+- **Tablica uz pitanje** poredana je po bodovima, prvi je na vrhu.
+- **Preuzimanje s GitHuba:** oznaka `v…` pokreće `.github/workflows/paket.yml`, koji objavi `Tulumator.zip`.
+
 ## Osam novih igara u parovima (25. 12. 2026.)
 
 - Telepatija, Poznaješ li partnera?, Slijepi labirint, Bomba i Crtaj po uputama su nove mehanike (`server/Game/TeamRounds.cs`,
